@@ -635,15 +635,22 @@
   }
  ],
  "store": {
-  "version": "1.4",
-  "news_ar": "بيعرف السكنة الفرعونية باسمها الجديد: الحضارة المصرية القديمة.",
-  "news_en": "Knows the pharaonic skin by its new name, Ancient Egypt.",
+  "version": "1.5",
+  "news_ar": "السكنة الشغالة بتتحدث كل ما تفتح المتجر، فاللي مكتوب هو اللي على التليفزيون فعلًا.",
+  "news_en": "The skin in use is asked for every time the store is opened, so that it is the one on the television.",
   "package": "com.abuarslan.store",
-  "code": 5,
-  "file": "files/Pharaoh_Store_1.4.apk",
+  "code": 6,
+  "file": "files/Pharaoh_Store_1.5.apk",
   "size": 1590105,
-  "sha256": "f9c2e309e019a5e00e0b8b806d7b96ddefafca98bc3e6e6d343e05ebdea6c565",
+  "sha256": "8d97fdbabf7bbad586139d68ef503bb22b02d02a3438d3bee08741f609d3c07e",
   "older": [
+   {
+    "version": "1.4",
+    "size": 1590105,
+    "sha256": "f9c2e309e019a5e00e0b8b806d7b96ddefafca98bc3e6e6d343e05ebdea6c565",
+    "code": 5,
+    "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/6834407007778debbf199bbd498174be6e69c66c/files/Pharaoh_Store_1.4.apk"
+   },
    {
     "version": "1.3",
     "size": 1590105,
@@ -664,13 +671,6 @@
     "sha256": "96e403eae38c9046c049367f4fdc4cb7a8b71ebaa7e30cdc551b892351d550bd",
     "code": 2,
     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/8e7775d73d0059c4764974df49d58a09f02133e1/files/Pharaoh_Store_1.1.apk"
-   },
-   {
-    "version": "1.0",
-    "size": 1581913,
-    "sha256": "202ae67ce4446bbd546d98176e61a8a79c13e10c6158375ee4878e69005cece0",
-    "code": 1,
-    "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/5d87eb93764c0cac45f938cb7c677df915293878/files/Pharaoh_Store_1.0.apk"
    }
   ],
   "date": "2026-12-25"
