@@ -607,28 +607,28 @@
    "en": "Enigma Tools Ultimate",
    "about_ar": "كل أدوات الريسيفر من الموبايل: ريموت، قنوات وبث، ملفات، محرر قنوات، كاشف إشارة وتقرير PDF، نسخ احتياطي وتلنت.",
    "about_en": "All tools for the receiver on the phone: remote control, channels and live picture, files, channel editor, signal finder with PDF report, backup and Telnet.",
-   "news_ar": "عن البرنامج، وفيه رقم الإصدار. وتصوير صفحات السكنة الشغالة بيبدأ من غير ريستارت (محتاج البانل 3.0 أو أحدث).",
-   "news_en": "About, with the version. The pages of the skin in use are photographed without a restart (needs the panel 3.0 or newer).",
-   "version": "17.5",
+   "news_ar": "الشغل بيكمل وانت فاتح برنامج تاني أو قافل الشاشة: مراجعة السكنات والطلبات والنسخ. وبيجيلك إشعار لما يخلص.",
+   "news_en": "Work goes on while you use another app or the screen is off: reviews, requests and copying. A notification tells when it is over.",
+   "version": "17.6",
    "package": "com.abuarslan.e2remote",
-   "code": 98,
-   "file": "files/Enigma_Tools_Ultimate_17.5.apk",
-   "size": 11913925,
-   "sha256": "21addd74dd5ba924b0d64071a4a3b8977d89645492dfa5f8abc5503c7482021f",
+   "code": 99,
+   "file": "files/Enigma_Tools_Ultimate_17.6.apk",
+   "size": 11938568,
+   "sha256": "6c1ce3d5703f897001da646f8d9b4dbd9b4c39469d79052af642591abfbe7a04",
    "older": [
+    {
+     "version": "17.5",
+     "size": 11913925,
+     "sha256": "21addd74dd5ba924b0d64071a4a3b8977d89645492dfa5f8abc5503c7482021f",
+     "code": 98,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/d89b10b60c6b7e36fda8ff71f91c432a5712e2ef/files/Enigma_Tools_Ultimate_17.5.apk"
+    },
     {
      "version": "17.4",
      "size": 11913925,
      "sha256": "14f31709d03514d09ca48a14e83c56f63f717daa7f184f8d9aa566a8be0e4698",
      "code": 97,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/7a531777de8be64573a9826fadf9d251bb05344a/files/Enigma_Tools_Ultimate_17.4.apk"
-    },
-    {
-     "version": "17.3",
-     "size": 11913925,
-     "sha256": "14d165deef1364ea8f30332718573adc449628054799c8304acd77219fe5f379",
-     "code": 96,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/b186b842207dd466405a230b0617828c4bf169c4/files/Enigma_Tools_Ultimate_17.3.apk"
     }
    ],
    "date": "2026-12-25",
@@ -677,31 +677,31 @@
   }
  ],
  "store": {
-  "version": "1.9",
-  "news_ar": "عن المتجر: رقم إصداره وأرقام كل اللي عندك، في صفحة الريسيفر.",
-  "news_en": "About: the version of the store and of all that you have, on the Receiver page.",
+  "version": "1.10",
+  "news_ar": "التنزيل والتركيب بيكملوا وانت فاتح برنامج تاني، وبيجيلك إشعار لما يخلص.",
+  "news_en": "Downloads and installations go on while you use another app, and a notification tells when they are over.",
   "package": "com.abuarslan.store",
-  "code": 10,
-  "file": "files/Pharaoh_Store_1.9.apk",
-  "size": 1590105,
-  "sha256": "6f0d16e8c39d00b76a975fb1e73cd8d7b0c80b509ed2f183d308cd5c4b67af84",
+  "code": 11,
+  "file": "files/Pharaoh_Store_1.10.apk",
+  "size": 1598297,
+  "sha256": "7b9b70789c598e5fc8b4bff35c872c9beaef996916ee852803503ba95ce6deb4",
   "older": [
+   {
+    "version": "1.9",
+    "size": 1590105,
+    "sha256": "6f0d16e8c39d00b76a975fb1e73cd8d7b0c80b509ed2f183d308cd5c4b67af84",
+    "code": 10,
+    "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/d89b10b60c6b7e36fda8ff71f91c432a5712e2ef/files/Pharaoh_Store_1.9.apk"
+   },
    {
     "version": "1.8",
     "size": 1590105,
     "sha256": "d10e13ff079bcee9203b68d4591b63681b94f4a0b5c7e93056c5aae94d0c5bff",
     "code": 9,
     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/7a531777de8be64573a9826fadf9d251bb05344a/files/Pharaoh_Store_1.8.apk"
-   },
-   {
-    "version": "1.7",
-    "size": 1590105,
-    "sha256": "25c054da56b0f6940a5d04b7bba5912273f43d389e732055101ee82c76f19f0c",
-    "code": 8,
-    "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/4afe7b2f317a983864d1cfb6d557991c1699a206/files/Pharaoh_Store_1.7.apk"
    }
   ],
   "date": "2026-12-25"
  },
- "updated": "2026-12-25 14:29"
+ "updated": "2026-12-25 14:42"
 }
