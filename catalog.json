@@ -337,16 +337,22 @@
    "en": "Signal Analyzer",
    "about_ar": "محلل الإشارة: يقيس كل ترددات القمر من غير ما يقلب القنوات، ويقولك أسماء القنوات على كل تردد، ويدور على الجديد ويثبته في باقة لوحدها.\n\nبيشتغل من الريموت، أو من تطبيق Enigma Tools.\n\nاسمه على الريسيفر: Signal Analyzer",
    "about_en": "Measures every frequency of a satellite without changing channels, names the channels of each one, and finds new ones and stores them in a bouquet of their own.\n\nBy remote control, or from the Enigma Tools app.",
-   "news_ar": "اسم جديد: Signal Analyzer (كان Pharaoh Signal). بيشتغل مع كل السكنات، وإعداداتك زي ما هي.",
-   "news_en": "A new name: Signal Analyzer (it was Pharaoh Signal). It serves every skin, and your settings stay.",
+   "news_ar": "رقم الإصدار بقى مكتوب في الصفحة نفسها.",
+   "news_en": "The version is written on the page itself.",
    "restart": true,
-   "version": "2.4",
+   "version": "2.5",
    "package": "enigma2-plugin-extensions-pharaohsignal",
    "installed": 2531328,
-   "file": "files/enigma2-plugin-extensions-pharaohsignal_2.4_all.ipk",
-   "size": 1869866,
-   "sha256": "1835fc73e205487504a51e6a4cc6413817d8c584ce8006c7cae05da40b1e7d2f",
+   "file": "files/enigma2-plugin-extensions-pharaohsignal_2.5_all.ipk",
+   "size": 1869860,
+   "sha256": "488c49bfa46b8c45e7900e0eb034065aad3f94920c4a604635f584d668c454fa",
    "older": [
+    {
+     "version": "2.4",
+     "size": 1869866,
+     "sha256": "1835fc73e205487504a51e6a4cc6413817d8c584ce8006c7cae05da40b1e7d2f",
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/7a531777de8be64573a9826fadf9d251bb05344a/files/enigma2-plugin-extensions-pharaohsignal_2.4_all.ipk"
+    },
     {
      "version": "2.3",
      "size": 1869856,
@@ -400,15 +406,23 @@
    "en": "Enigma Info",
    "about_ar": "لوحة معلومات على التليفزيون: الإشارة والمواتير والساعة والطقس وحالة الجهاز، بألوان كتير وخمس أشكال للإشارة.",
    "about_en": "An information board on the TV: signal, motors, clock, weather and the state of the receiver.",
-   "news_ar": "الطقس ومواقيت الصلاة بقوا حسب المدينة اللي تختارها من المتجر، والافتراضي القاهرة.",
-   "news_en": "Weather and prayer times now follow the town that you choose in the store; Cairo if none.",
+   "news_ar": "رقم الإصدار بقى مكتوب في الصفحة نفسها.",
+   "news_en": "The version is written on the page itself.",
    "restart": true,
-   "version": "2.2",
+   "version": "2.3",
    "package": "enigma2-plugin-extensions-enigmainfo",
    "installed": 15425536,
-   "file": "files/enigma2-plugin-extensions-enigmainfo_2.2_all.ipk",
-   "size": 11987606,
-   "sha256": "ecbd077ee602085669220b7c955d2b56710c01074375c1aa04ca9b2090babe6c",
+   "file": "files/enigma2-plugin-extensions-enigmainfo_2.3_all.ipk",
+   "size": 11987614,
+   "sha256": "bcc9120e8d0f5310ee5514954dcf56f07deb4635ba2a97348ec61486f4cd7564",
+   "older": [
+    {
+     "version": "2.2",
+     "size": 11987606,
+     "sha256": "ecbd077ee602085669220b7c955d2b56710c01074375c1aa04ca9b2090babe6c",
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/7a531777de8be64573a9826fadf9d251bb05344a/files/enigma2-plugin-extensions-enigmainfo_2.2_all.ipk"
+    }
+   ],
    "date": "2026-12-25",
    "icon": "icons/enigma-info.png",
    "shots": [
@@ -429,27 +443,27 @@
    "en": "Prayer Times",
    "about_ar": "مواقيت الصلاة بحساب الهيئة المصرية، وتنبيه هادي على الشاشة وقت كل صلاة، وعداد للصلاة الجاية.\n\nاسمه على الريسيفر: Prayer Times",
    "about_en": "Prayer times after the Egyptian authority, a quiet sign on the screen at each one, and a countdown to the next.",
-   "news_ar": "كلام الأزرار في صفحة الإعدادات بقى جنب ألوانها.",
-   "news_en": "The words of the buttons stand beside their colours in the settings.",
+   "news_ar": "رقم الإصدار بقى مكتوب في الصفحة نفسها.",
+   "news_en": "The version is written on the page itself.",
    "restart": true,
-   "version": "2.8",
+   "version": "2.9",
    "package": "enigma2-plugin-extensions-pharaohprayer",
-   "installed": 5255168,
-   "file": "files/enigma2-plugin-extensions-pharaohprayer_2.8_all.ipk",
-   "size": 4675208,
-   "sha256": "7e5d0e88353b9a4b360e21b13674b25546cc111854b313be1e6e6668b93f5a56",
+   "installed": 5259264,
+   "file": "files/enigma2-plugin-extensions-pharaohprayer_2.9_all.ipk",
+   "size": 4675216,
+   "sha256": "fdff240583f940f302686893d8e71f8db366f01accecca1823b616b25dbdf83b",
    "older": [
+    {
+     "version": "2.8",
+     "size": 4675208,
+     "sha256": "7e5d0e88353b9a4b360e21b13674b25546cc111854b313be1e6e6668b93f5a56",
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/7a531777de8be64573a9826fadf9d251bb05344a/files/enigma2-plugin-extensions-pharaohprayer_2.8_all.ipk"
+    },
     {
      "version": "2.7",
      "size": 4675200,
      "sha256": "7f0b2bcfa2240422ba7b9bc6c673ea7cb1b73b126db9cc6cc878ab3f5cc15068",
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/b186b842207dd466405a230b0617828c4bf169c4/files/enigma2-plugin-extensions-pharaohprayer_2.7_all.ipk"
-    },
-    {
-     "version": "2.6",
-     "size": 4675202,
-     "sha256": "56b57aa07e891f8d6d71a60eee82125e64866fe889027d68131f6091678e4dcd",
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/8a9e24a638f6addea0428d1e9043f4dd85826833/files/enigma2-plugin-extensions-pharaohprayer_2.6_all.ipk"
     }
    ],
    "date": "2026-12-25",
@@ -472,27 +486,27 @@
    "en": "LCD Pages",
    "about_ar": "صفحات على شاشة الـ LCD الأمامية بعد تغيير القناة: المواتير والإشارة والطقس والصلاة.\n\nللأجهزة اللي فيها شاشة أمامية ملونة زي Ultimo4K.\n\nاسمه على الريسيفر: LCD Pages",
    "about_en": "Pages on the front display after each channel: motors, signal, weather and prayers.\n\nFor receivers with a colour front display such as the Ultimo4K.",
-   "news_ar": "كلام الأزرار في صفحة الإعدادات بقى جنب ألوانها.",
-   "news_en": "The words of the buttons stand beside their colours in the settings.",
+   "news_ar": "رقم الإصدار بقى مكتوب في الصفحة نفسها.",
+   "news_en": "The version is written on the page itself.",
    "restart": true,
-   "version": "1.5",
+   "version": "1.6",
    "package": "enigma2-plugin-extensions-pharaohlcd",
    "installed": 4378624,
-   "file": "files/enigma2-plugin-extensions-pharaohlcd_1.5_all.ipk",
-   "size": 3662640,
-   "sha256": "698245e1c66d4debe36420aec438e2f842e80f67b9e71a8252457cae84d463cf",
+   "file": "files/enigma2-plugin-extensions-pharaohlcd_1.6_all.ipk",
+   "size": 3662664,
+   "sha256": "98cc7c5f0351f1140ca40f6864b01d75ceb0341f1db6f7a87513bf0ca754efa5",
    "older": [
+    {
+     "version": "1.5",
+     "size": 3662640,
+     "sha256": "698245e1c66d4debe36420aec438e2f842e80f67b9e71a8252457cae84d463cf",
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/7a531777de8be64573a9826fadf9d251bb05344a/files/enigma2-plugin-extensions-pharaohlcd_1.5_all.ipk"
+    },
     {
      "version": "1.4",
      "size": 3662642,
      "sha256": "c64806068ad514bbf394782c5cff864c3839895cfacbebdd99b3c8c196d0d1b9",
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/b186b842207dd466405a230b0617828c4bf169c4/files/enigma2-plugin-extensions-pharaohlcd_1.4_all.ipk"
-    },
-    {
-     "version": "1.3",
-     "size": 3662636,
-     "sha256": "b3960551ae70266106151941dc045fa7346f899e0a9a357197daa75632fc85e0",
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/8a9e24a638f6addea0428d1e9043f4dd85826833/files/enigma2-plugin-extensions-pharaohlcd_1.3_all.ipk"
     }
    ],
    "date": "2026-12-25",
@@ -511,27 +525,27 @@
    "en": "Abo Arslan Panel",
    "about_ar": "باب واحد لكل بلجناتنا، في معبد بالنهار وبالليل.\n\nاسمه على الريسيفر: Abo Arslan Panel",
    "about_en": "One door to all our plug-ins, in a temple by day and by night.",
-   "news_ar": "تصوير صفحات السكنة الشغالة من غير ريستارت. والبانل قايمة مرقمة: دوس الرقم يفتح على طول.",
-   "news_en": "The pages of the skin in use are photographed without a restart. The panel is a numbered list: a digit opens at once.",
+   "news_ar": "خانة التحديثات: يشوف الجديد لنفسه وللبلجنات والسكنات، وينزّله من على التليفزيون. ورقم إصدار كل بلجن مكتوب جنبه.",
+   "news_en": "Updates: it looks for new versions of itself, the plug-ins and the skins, and installs them from the TV. The version of each stands beside it.",
    "restart": true,
-   "version": "3.0",
+   "version": "3.1",
    "package": "enigma2-plugin-extensions-pharaohpanel",
-   "installed": 2433024,
-   "file": "files/enigma2-plugin-extensions-pharaohpanel_3.0_all.ipk",
-   "size": 2021472,
-   "sha256": "05b99593d165415684676332aeeac4240a5c63aa8bb950bdb3dc36bd94515c50",
+   "installed": 2482176,
+   "file": "files/enigma2-plugin-extensions-pharaohpanel_3.1_all.ipk",
+   "size": 2057084,
+   "sha256": "84c0da251890b99e5f67aa1f4b1169528a461cc1ef38912ac0dd428ce86bd3b5",
    "older": [
+    {
+     "version": "3.0",
+     "size": 2021472,
+     "sha256": "05b99593d165415684676332aeeac4240a5c63aa8bb950bdb3dc36bd94515c50",
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/7a531777de8be64573a9826fadf9d251bb05344a/files/enigma2-plugin-extensions-pharaohpanel_3.0_all.ipk"
+    },
     {
      "version": "2.9",
      "size": 2020974,
      "sha256": "276b879e338416e151ebf3394ca23900518699db170e624aeb88bb2dd560e062",
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/b186b842207dd466405a230b0617828c4bf169c4/files/enigma2-plugin-extensions-pharaohpanel_2.9_all.ipk"
-    },
-    {
-     "version": "2.8",
-     "size": 4814776,
-     "sha256": "d7189f3fb5656c554221ccaa0813ca487ce7ca3807a50300419ee5b3d55f59e0",
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/8a9e24a638f6addea0428d1e9043f4dd85826833/files/enigma2-plugin-extensions-pharaohpanel_2.8_all.ipk"
     }
    ],
    "date": "2026-12-25",
@@ -552,16 +566,22 @@
    "en": "Smart Cleaner",
    "about_ar": "ينضف الجهاز من الملفات اللي مالهاش لازمة، وعنده سلة محذوفات ترجع منها.\n\nاسمه على الريسيفر: Smart Cleaner",
    "about_en": "Cleans files that nothing needs, with a bin to bring them back from.",
-   "news_ar": "اسم جديد: Smart Cleaner (كان Pharaoh Cleaner). بيشتغل مع كل السكنات، وإعداداتك زي ما هي.",
-   "news_en": "A new name: Smart Cleaner (it was Pharaoh Cleaner). It serves every skin, and your settings stay.",
+   "news_ar": "رقم الإصدار بقى مكتوب في الصفحة نفسها.",
+   "news_en": "The version is written on the page itself.",
    "restart": true,
-   "version": "2.1",
+   "version": "2.2",
    "package": "enigma2-plugin-extensions-pharaohcleaner",
    "installed": 3923968,
-   "file": "files/enigma2-plugin-extensions-pharaohcleaner_2.1_all.ipk",
-   "size": 3383700,
-   "sha256": "6ee0a00dce18c9df5a63863912f7c47de7874174adc981c8d83c7918ac57a401",
+   "file": "files/enigma2-plugin-extensions-pharaohcleaner_2.2_all.ipk",
+   "size": 3383694,
+   "sha256": "3ab368692b3c16b6c30d858419e334dde87576315feb957b9be8bcee967af65b",
    "older": [
+    {
+     "version": "2.1",
+     "size": 3383700,
+     "sha256": "6ee0a00dce18c9df5a63863912f7c47de7874174adc981c8d83c7918ac57a401",
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/7a531777de8be64573a9826fadf9d251bb05344a/files/enigma2-plugin-extensions-pharaohcleaner_2.1_all.ipk"
+    },
     {
      "version": "2.0",
      "size": 3383696,
@@ -587,28 +607,28 @@
    "en": "Enigma Tools Ultimate",
    "about_ar": "كل أدوات الريسيفر من الموبايل: ريموت، قنوات وبث، ملفات، محرر قنوات، كاشف إشارة وتقرير PDF، نسخ احتياطي وتلنت.",
    "about_en": "All tools for the receiver on the phone: remote control, channels and live picture, files, channel editor, signal finder with PDF report, backup and Telnet.",
-   "news_ar": "تصوير صفحات السكنة الشغالة بقى يبدأ على طول من غير ريستارت (محتاج البانل 3.0).",
-   "news_en": "Photographing the pages of the skin in use starts right away, without a restart (needs the panel 3.0).",
-   "version": "17.4",
+   "news_ar": "عن البرنامج، وفيه رقم الإصدار. وتصوير صفحات السكنة الشغالة بيبدأ من غير ريستارت (محتاج البانل 3.0 أو أحدث).",
+   "news_en": "About, with the version. The pages of the skin in use are photographed without a restart (needs the panel 3.0 or newer).",
+   "version": "17.5",
    "package": "com.abuarslan.e2remote",
-   "code": 97,
-   "file": "files/Enigma_Tools_Ultimate_17.4.apk",
+   "code": 98,
+   "file": "files/Enigma_Tools_Ultimate_17.5.apk",
    "size": 11913925,
-   "sha256": "14f31709d03514d09ca48a14e83c56f63f717daa7f184f8d9aa566a8be0e4698",
+   "sha256": "21addd74dd5ba924b0d64071a4a3b8977d89645492dfa5f8abc5503c7482021f",
    "older": [
+    {
+     "version": "17.4",
+     "size": 11913925,
+     "sha256": "14f31709d03514d09ca48a14e83c56f63f717daa7f184f8d9aa566a8be0e4698",
+     "code": 97,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/7a531777de8be64573a9826fadf9d251bb05344a/files/Enigma_Tools_Ultimate_17.4.apk"
+    },
     {
      "version": "17.3",
      "size": 11913925,
      "sha256": "14d165deef1364ea8f30332718573adc449628054799c8304acd77219fe5f379",
      "code": 96,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/b186b842207dd466405a230b0617828c4bf169c4/files/Enigma_Tools_Ultimate_17.3.apk"
-    },
-    {
-     "version": "17.2",
-     "size": 11913925,
-     "sha256": "4f2dbe22c5d3c3b063ccac3076157968b46e906c6d77ba79930e92435b605e5f",
-     "code": 95,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/8a9e24a638f6addea0428d1e9043f4dd85826833/files/Enigma_Tools_Ultimate_17.2.apk"
     }
    ],
    "date": "2026-12-25",
@@ -627,14 +647,23 @@
    "en": "Enigma Info",
    "about_ar": "شاشة معلومات للموبايل أو التابلت أو Android TV: الإشارة والمواتير والساعة والصلاة والطقس من الريسيفر مباشرة.",
    "about_en": "An information screen for a phone, a tablet or Android TV: signal, motors, clock, prayers and weather straight from the receiver.",
-   "news_ar": "بياخد المدينة من الريسيفر لوحده.",
-   "news_en": "Takes the town from the receiver by itself.",
-   "version": "2.1",
+   "news_ar": "صفحة عن البرنامج في الإعدادات، وفيها رقم الإصدار.",
+   "news_en": "An About page with the version, in the settings.",
+   "version": "2.2",
    "package": "com.abuarslan.e2info",
-   "code": 11,
-   "file": "files/Enigma_Info_2.1.apk",
+   "code": 12,
+   "file": "files/Enigma_Info_2.2.apk",
    "size": 3631240,
-   "sha256": "960cef2aa7d143862a52ce1c9fb33383502b29a6ed5332b342da985608591d44",
+   "sha256": "4014d5a13661a9e3ea79405dcb0e9889be45849e2c0178bcda37f3b1a192055f",
+   "older": [
+    {
+     "version": "2.1",
+     "size": 3631240,
+     "sha256": "960cef2aa7d143862a52ce1c9fb33383502b29a6ed5332b342da985608591d44",
+     "code": 11,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/7a531777de8be64573a9826fadf9d251bb05344a/files/Enigma_Info_2.1.apk"
+    }
+   ],
    "date": "2026-12-25",
    "icon": "icons/enigma-info-app.png",
    "shots": [
@@ -648,31 +677,31 @@
   }
  ],
  "store": {
-  "version": "1.8",
-  "news_ar": "زرار نسخ سابقة: ترجع لأي واحدة من آخر نسختين.",
-  "news_en": "Earlier versions: go back to either of the last two.",
+  "version": "1.9",
+  "news_ar": "عن المتجر: رقم إصداره وأرقام كل اللي عندك، في صفحة الريسيفر.",
+  "news_en": "About: the version of the store and of all that you have, on the Receiver page.",
   "package": "com.abuarslan.store",
-  "code": 9,
-  "file": "files/Pharaoh_Store_1.8.apk",
+  "code": 10,
+  "file": "files/Pharaoh_Store_1.9.apk",
   "size": 1590105,
-  "sha256": "d10e13ff079bcee9203b68d4591b63681b94f4a0b5c7e93056c5aae94d0c5bff",
+  "sha256": "6f0d16e8c39d00b76a975fb1e73cd8d7b0c80b509ed2f183d308cd5c4b67af84",
   "older": [
+   {
+    "version": "1.8",
+    "size": 1590105,
+    "sha256": "d10e13ff079bcee9203b68d4591b63681b94f4a0b5c7e93056c5aae94d0c5bff",
+    "code": 9,
+    "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/7a531777de8be64573a9826fadf9d251bb05344a/files/Pharaoh_Store_1.8.apk"
+   },
    {
     "version": "1.7",
     "size": 1590105,
     "sha256": "25c054da56b0f6940a5d04b7bba5912273f43d389e732055101ee82c76f19f0c",
     "code": 8,
     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/4afe7b2f317a983864d1cfb6d557991c1699a206/files/Pharaoh_Store_1.7.apk"
-   },
-   {
-    "version": "1.6",
-    "size": 1590105,
-    "sha256": "efe0cec5caa3eeb85debac65519566717072db5d26facea6f99abec6e6852326",
-    "code": 7,
-    "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/8a9e24a638f6addea0428d1e9043f4dd85826833/files/Pharaoh_Store_1.6.apk"
    }
   ],
   "date": "2026-12-25"
  },
- "updated": "2026-12-25 14:12"
+ "updated": "2026-12-25 14:29"
 }
