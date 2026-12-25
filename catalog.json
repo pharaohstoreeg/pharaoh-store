@@ -581,27 +581,27 @@
    "en": "LCD Pages",
    "about_ar": "صفحات على شاشة الـ LCD الأمامية بعد تغيير القناة: المواتير والإشارة والطقس والصلاة.\n\nللأجهزة اللي فيها شاشة أمامية ملونة زي Ultimo4K.\n\nاسمه على الريسيفر: LCD Pages",
    "about_en": "Pages on the front display after each channel: motors, signal, weather and prayers.\n\nFor receivers with a colour front display such as the Ultimo4K.",
-   "news_ar": "بياخد الإعدادات من تطبيق Picon LCD في ساعتها من غير ريستارت.",
-   "news_en": "It takes its settings from the app Picon LCD at once, without a restart.",
+   "news_ar": "شاشة للطقس لوحدها، وشاشة للأذان لوحدها وفيها الصلاة الجاية وفاضل عليها قد إيه.",
+   "news_en": "A screen for the weather, and one for the prayers that tells the next one and how long is left.",
    "restart": true,
-   "version": "1.8",
+   "version": "1.9",
    "package": "enigma2-plugin-extensions-pharaohlcd",
-   "installed": 4276224,
-   "file": "files/enigma2-plugin-extensions-pharaohlcd_1.8_all.ipk",
-   "size": 3560994,
-   "sha256": "d60d77832797d94300935ca316a0daee260068b2a9c84f72528db98513c6c2f6",
+   "installed": 4481024,
+   "file": "files/enigma2-plugin-extensions-pharaohlcd_1.9_all.ipk",
+   "size": 3742646,
+   "sha256": "25cbd1247c3e69423b3948ae2502390aba94ffa7e9671d5e457b4b612145016b",
    "older": [
+    {
+     "version": "1.8",
+     "size": 3560994,
+     "sha256": "d60d77832797d94300935ca316a0daee260068b2a9c84f72528db98513c6c2f6",
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/4b4c1b949f94f04e858876b2402b427ca89eda3e/files/enigma2-plugin-extensions-pharaohlcd_1.8_all.ipk"
+    },
     {
      "version": "1.7",
      "size": 3560844,
      "sha256": "6df891653e3bdd5c9d3a21353cc66eb3aaafa020f719f8cb0108f9e217440e6d",
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/f83d1012c07972ef604f946595f8a8c4611c225a/files/enigma2-plugin-extensions-pharaohlcd_1.7_all.ipk"
-    },
-    {
-     "version": "1.6",
-     "size": 3662664,
-     "sha256": "98cc7c5f0351f1140ca40f6864b01d75ceb0341f1db6f7a87513bf0ca754efa5",
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/08f0577c686d5b9283ebd41e05495434ea65c261/files/enigma2-plugin-extensions-pharaohlcd_1.6_all.ipk"
     }
    ],
    "date": "2026-12-25",
@@ -760,28 +760,28 @@
    "en": "Picon LCD",
    "about_ar": "كل حاجة تخص الشاشة الأمامية من الموبايل: لوجوهات القنوات وإعدادات الشاشة.\n\n• بيسحب لوجوهات قنواتك من الريسيفر، والأصل مش بيتلمس\n• خلفية للكل بضغطة، أو لكل لوجو لوحده\n• الوضع الذكي: أبيض بس للوجوهات الغامقة اللي بتختفي على الأسود\n• بيقرا مقاس خانة اللوجو من سكنة شاشتك ويظبط عليه\n• يكبّر اللوجو الصغير ويوضّح حوافه، ويدوّر على نسخة أوضح، أو ياخد صورة من عندك\n• معاينة على شكل شاشتك قبل ما تبعت\n• زرار للقنوات الجديدة: يجهّز لوجوهاتها بس ويبعتها\n• لوجوهات من النت لقنوات الـIPTV، بيتعرف عليها من اسمها\n• صورة حية للشاشة، والسطوع، وصفحات المواتير والإشارة والطقس، والمدينة\n• رجوع زي الأول بضغطة\n\nللأجهزة اللي فيها شاشة أمامية ملونة زي Ultimo 4K.",
    "about_en": "Everything about the front display from the phone: the logos of the channels and the settings of the display.\n\n• Takes a copy of your channels' logos; the originals are not touched\n• One ground for all, or one for each logo\n• Smart: white only behind dark logos that would vanish on black\n• Reads the size of the logo's place from the display's skin\n• Enlarges small logos with crisp edges, looks for clearer ones, or takes a picture of yours\n• A preview of your display before anything is sent\n• One button for new channels: only their logos are made and sent\n• Logos from the internet for IPTV channels, found by their names\n• A live picture of the display, brightness, the pages of motors, signal and weather, and the town\n• One button brings everything back\n\nFor receivers with a colour front display such as the Ultimo 4K.",
-   "news_ar": "الشاشات بقت مرقمة ومرتبة: تشغيل الكل، وبعدها الرئيسية اللي مابتتطفيش، وتحتها كل شاشة تقفلها وتفتحها لوحدها.",
-   "news_en": "The screens are numbered and in order: all on or off, the main one that always stays, and each of the others by itself.",
-   "version": "1.8",
+   "news_ar": "خمس شاشات: الرئيسية والمواتير والإشارة والطقس والأذان، وكل واحدة تتقفل لوحدها ما عدا الرئيسية.",
+   "news_en": "Five screens: main, motors, signal, weather and prayers, each of them on or off by itself except the main one.",
+   "version": "1.9",
    "package": "com.abuarslan.lcd",
-   "code": 9,
-   "file": "files/Picon_LCD_1.8.apk",
-   "size": 1360757,
-   "sha256": "959986018cdb8a39d01307472a36135bb3b852edde72aaa9dbf2e9780465b62a",
+   "code": 10,
+   "file": "files/Picon_LCD_1.9.apk",
+   "size": 1364853,
+   "sha256": "10fb97672c40c0c4782340829f59b6b65224908d839fcd6ea316702accebbe95",
    "older": [
+    {
+     "version": "1.8",
+     "size": 1360757,
+     "sha256": "959986018cdb8a39d01307472a36135bb3b852edde72aaa9dbf2e9780465b62a",
+     "code": 9,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/4b4c1b949f94f04e858876b2402b427ca89eda3e/files/Picon_LCD_1.8.apk"
+    },
     {
      "version": "1.7",
      "size": 1360757,
      "sha256": "fba8c1cc9125c4659947642743bb025435b691c0b323d32eb767e8c060f40233",
      "code": 8,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/b6a9c2e21890ff5745cf8ee8c40fc82e7233bcbc/files/Picon_LCD_1.7.apk"
-    },
-    {
-     "version": "1.6",
-     "size": 1360757,
-     "sha256": "37ba7f1c6753ba41f254c446d7c637486801858d9c3638bca33b738add687ed1",
-     "code": 7,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/93d9a3514c9809c8d76f1d8c2f3f0e85970e0daf/files/Picon_LCD_1.6.apk"
     }
    ],
    "date": "2026-12-25",
@@ -865,5 +865,5 @@
   ],
   "date": "2026-12-25"
  },
- "updated": "2026-12-25 18:29"
+ "updated": "2026-12-25 18:32"
 }
