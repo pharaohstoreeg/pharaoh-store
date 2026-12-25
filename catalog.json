@@ -4,22 +4,28 @@
   {
    "id": "pharaoh-fhd",
    "kind": "skin",
-   "ar": "Pharaoh FHD",
-   "en": "Pharaoh FHD",
-   "about_ar": "سكن البردي والمعابد، بسبع ألوان وشفافية تختارها من بلجن Pharaoh Skin اللي معاه.\n\nمصممة على صورة EGAMI وشاشة Full HD. على الصور التانية ممكن حاجات بسيطة ماتظهرش.",
+   "ar": "الحضارة المصرية القديمة",
+   "en": "Ancient Egypt",
+   "about_ar": "سكن البردي والمعابد، بسبع ألوان وشفافية تختارها من بلجن Ancient Egypt Skin اللي معاه.\n\nمصممة على صورة EGAMI وشاشة Full HD. على الصور التانية ممكن حاجات بسيطة ماتظهرش.",
    "about_en": "Papyrus and temples, in seven colours and with a clearness that you choose in its own plug-in.\n\nMade for the EGAMI image and Full HD. On other images small things may be missing.",
-   "news_ar": "الشفافية بقت بالنسبة: من 0% لـ 40%، وكل ضغطة 5%، وبتشوفها قدامك قبل ما تحفظ.",
-   "news_en": "Clearness is told in percent now: from 0 to 40, five at a time, seen at once before anything is saved.",
+   "news_ar": "اسم جديد: الحضارة المصرية القديمة، وعلى الريسيفر Ancient-Egypt-FHD. اللون والشفافية اللي اخترتهم بيتنقلوا لوحدهم.",
+   "news_en": "A new name: Ancient Egypt, on the receiver Ancient-Egypt-FHD (it was Pharaoh FHD). The colour and clearness that you chose move along.",
    "credits": "openDreamy by mmark, mod Madhouse",
    "restart": true,
-   "version": "6.3",
+   "version": "7.0",
    "package": "enigma2-plugin-skins-pharaoh-fhd",
-   "installed": 38879232,
-   "skin": "Pharaoh-FHD",
-   "file": "files/enigma2-plugin-skins-pharaoh-fhd_6.3_all.ipk",
-   "size": 30638100,
-   "sha256": "81c93a55beae88880a6104c072a3044c1cc0a816041e168fbda5a158d25071a1",
+   "installed": 38899712,
+   "skin": "Ancient-Egypt-FHD",
+   "file": "files/enigma2-plugin-skins-pharaoh-fhd_7.0_all.ipk",
+   "size": 30639602,
+   "sha256": "2195d570a8307be59767391d2c2bb0dadb27d1bb3db0c6e30b374a9e1e92c720",
    "older": [
+    {
+     "version": "6.3",
+     "size": 30638100,
+     "sha256": "81c93a55beae88880a6104c072a3044c1cc0a816041e168fbda5a158d25071a1",
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/6a8702147234b438c44db6408c020d33e75c6b96/files/enigma2-plugin-skins-pharaoh-fhd_6.3_all.ipk"
+    },
     {
      "version": "6.2",
      "size": 30637974,
@@ -569,14 +575,23 @@
    "en": "Enigma Tools Ultimate",
    "about_ar": "كل أدوات الريسيفر من الموبايل: ريموت، قنوات وبث، ملفات، محرر قنوات، كاشف إشارة وتقرير PDF، نسخ احتياطي وتلنت.",
    "about_en": "All tools for the receiver on the phone: remote control, channels and live picture, files, channel editor, signal finder with PDF report, backup and Telnet.",
-   "news_ar": "كاشف الإشارة بأسماء القنوات والبحث عن الجديد.",
-   "news_en": "The signal finder names channels and finds new ones.",
-   "version": "17.1",
+   "news_ar": "بيعرف السكنة الفرعونية باسمها الجديد: الحضارة المصرية القديمة.",
+   "news_en": "Knows the pharaonic skin by its new name, Ancient Egypt.",
+   "version": "17.2",
    "package": "com.abuarslan.e2remote",
-   "code": 94,
-   "file": "files/Enigma_Tools_Ultimate_17.1.apk",
+   "code": 95,
+   "file": "files/Enigma_Tools_Ultimate_17.2.apk",
    "size": 11913925,
-   "sha256": "5f32ec01c9b566f8697eb62192c2b4ae93b1de5156859db337cdea9675271e35",
+   "sha256": "4f2dbe22c5d3c3b063ccac3076157968b46e906c6d77ba79930e92435b605e5f",
+   "older": [
+    {
+     "version": "17.1",
+     "size": 11913925,
+     "sha256": "5f32ec01c9b566f8697eb62192c2b4ae93b1de5156859db337cdea9675271e35",
+     "code": 94,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/6a8702147234b438c44db6408c020d33e75c6b96/files/Enigma_Tools_Ultimate_17.1.apk"
+    }
+   ],
    "date": "2026-12-25",
    "icon": "icons/enigma-tools.png",
    "shots": [
@@ -614,15 +629,22 @@
   }
  ],
  "store": {
-  "version": "1.3",
-  "news_ar": "زرار الرجوع للسكنة اللي قبلها بقى فوق في صفحة السكنات، ومكتوب عليه اسمها.",
-  "news_en": "The button that brings back the skin before is now at the top of the Skins page, with its name on it.",
+  "version": "1.4",
+  "news_ar": "بيعرف السكنة الفرعونية باسمها الجديد: الحضارة المصرية القديمة.",
+  "news_en": "Knows the pharaonic skin by its new name, Ancient Egypt.",
   "package": "com.abuarslan.store",
-  "code": 4,
-  "file": "files/Pharaoh_Store_1.3.apk",
+  "code": 5,
+  "file": "files/Pharaoh_Store_1.4.apk",
   "size": 1590105,
-  "sha256": "df120983f3233b276dd7dadce6d78a79b18120b2d7e8c6169ff6f57561b60387",
+  "sha256": "f9c2e309e019a5e00e0b8b806d7b96ddefafca98bc3e6e6d343e05ebdea6c565",
   "older": [
+   {
+    "version": "1.3",
+    "size": 1590105,
+    "sha256": "df120983f3233b276dd7dadce6d78a79b18120b2d7e8c6169ff6f57561b60387",
+    "code": 4,
+    "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/6a8702147234b438c44db6408c020d33e75c6b96/files/Pharaoh_Store_1.3.apk"
+   },
    {
     "version": "1.2",
     "size": 1590105,
@@ -647,5 +669,5 @@
   ],
   "date": "2026-12-25"
  },
- "updated": "2026-12-25 13:10"
+ "updated": "2026-12-25 13:15"
 }
