@@ -754,6 +754,32 @@
    ]
   },
   {
+   "id": "lcd-studio",
+   "kind": "app",
+   "ar": "LCD Studio",
+   "en": "LCD Studio",
+   "about_ar": "لوجوهات الشاشة الأمامية من الموبايل: خلفية بيضا أو شفافة أو لون، والمقاس المظبوط لشاشتك.\n\n• بيسحب لوجوهات قنواتك من الريسيفر، والأصل مش بيتلمس\n• خلفية للكل بضغطة، أو لكل لوجو لوحده\n• الوضع الذكي: أبيض بس للوجوهات الغامقة اللي بتختفي على الأسود\n• بيقرا مقاس خانة اللوجو من سكنة شاشتك ويظبط عليه\n• يكبّر اللوجو الصغير ويوضّح حوافه، ويدوّر على نسخة أوضح، أو ياخد صورة من عندك\n• معاينة على شكل شاشتك قبل ما تبعت\n• إعدادات صفحات LCD Pages\n• رجوع زي الأول بضغطة\n\nللأجهزة اللي فيها شاشة أمامية ملونة زي Ultimo 4K.",
+   "about_en": "The logos of the front display from the phone: a white, clear or coloured ground, and exactly the size your display needs.\n\n• Takes a copy of your channels' logos; the originals are not touched\n• One ground for all, or one for each logo\n• Smart: white only behind dark logos that would vanish on black\n• Reads the size of the logo's place from the display's skin\n• Enlarges small logos with crisp edges, looks for clearer ones, or takes a picture of yours\n• A preview of your display before anything is sent\n• The settings of LCD Pages\n• One button brings everything back\n\nFor receivers with a colour front display such as the Ultimo 4K.",
+   "news_ar": "أول نسخة.",
+   "news_en": "The first version.",
+   "version": "1.0",
+   "package": "com.abuarslan.lcd",
+   "code": 1,
+   "file": "files/LCD_Studio_1.0.apk",
+   "size": 1319797,
+   "sha256": "b83c027e9285ab9e1187997a6c70fb1019653d1522da752a3ae12b9888ae8659",
+   "date": "2026-12-25",
+   "icon": "icons/lcd-studio.png",
+   "shots": [
+    "shots/lcd-studio/01.jpg",
+    "shots/lcd-studio/02.jpg"
+   ],
+   "shapes": [
+    1.0375,
+    1.5091
+   ]
+  },
+  {
    "id": "enigma-info-app",
    "kind": "app",
    "ar": "Enigma Info",
@@ -797,31 +823,31 @@
   }
  ],
  "store": {
-  "version": "1.21",
-  "news_ar": "السكنات والبلجنات والتطبيقات بقوا مربعات صغيرة، والتفاصيل جوه. وترصّهم زي ما تحب: ضغطة طويلة وحرّك بصباعك.",
-  "news_en": "Skins, plug-ins and apps are small tiles, with the details inside. Put them in the order you like: press one for a moment and move it with your finger.",
+  "version": "1.22",
+  "news_ar": "بيعرف تطبيق LCD Studio الجديد لما يتركب.",
+  "news_en": "It knows the new app LCD Studio once it is installed.",
   "package": "com.abuarslan.store",
-  "code": 22,
-  "file": "files/Abo_Arslan_Store_1.21.apk",
+  "code": 23,
+  "file": "files/Abo_Arslan_Store_1.22.apk",
   "size": 1581913,
-  "sha256": "e73fdb74a205b17010d3173e320d770b05ea12fb57e226c3893a0b6ad41069aa",
+  "sha256": "034031d70f5c1b45584c067bc77de9a6a4b5ac4246232bc3a969f1227ec468ce",
   "older": [
+   {
+    "version": "1.21",
+    "size": 1581913,
+    "sha256": "e73fdb74a205b17010d3173e320d770b05ea12fb57e226c3893a0b6ad41069aa",
+    "code": 22,
+    "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/81bc6710f6399cf72ff92da6d1b74cc329ba5f58/files/Abo_Arslan_Store_1.21.apk"
+   },
    {
     "version": "1.20",
     "size": 1581913,
     "sha256": "66c1fd104833974b78b3afcb49092acc1cfc3d5c7ffb16be7dc1835d27ad86d2",
     "code": 21,
     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/98a8538af8af51b1776b6edc0819457e3d8e9500/files/Abo_Arslan_Store_1.20.apk"
-   },
-   {
-    "version": "1.19",
-    "size": 1581913,
-    "sha256": "e79b298c44aab3fa5f1f4e91a1ff501f4fb2d65dcf483c2167ffcbd60d1e6cd9",
-    "code": 20,
-    "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/198a2bb4975356f99ec326a3ee68ddf4ca35b153/files/Abo_Arslan_Store_1.19.apk"
    }
   ],
   "date": "2026-12-25"
  },
- "updated": "2026-12-25 17:18"
+ "updated": "2026-12-25 17:26"
 }
