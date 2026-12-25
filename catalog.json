@@ -8,18 +8,24 @@
    "en": "Pharaoh FHD",
    "about_ar": "سكن البردي والمعابد، بسبع ألوان وشفافية تختارها من بلجن Pharaoh Skin اللي معاه.\n\nمصممة على صورة EGAMI وشاشة Full HD. على الصور التانية ممكن حاجات بسيطة ماتظهرش.",
    "about_en": "Papyrus and temples, in seven colours and with a clearness that you choose in its own plug-in.\n\nMade for the EGAMI image and Full HD. On other images small things may be missing.",
-   "news_ar": "صفحة الإعدادات بقت فوق القناة: اللون والشفافية والخلفية وحجم الخط بيتغيروا قدامك قبل ما تحفظ.",
-   "news_en": "The settings stand over the channel now: colour, clearness, ground and letters change before your eyes, before anything is saved.",
+   "news_ar": "تصليح مهم: الشاشة الزرقا وانت خارج من الإعدادات اتحلت. وصفحة الإعدادات فوق القناة: اللون والشفافية والخلفية وحجم الخط بيتغيروا قدامك قبل ما تحفظ.",
+   "news_en": "Fixed: the crash on leaving the settings. The settings stand over the channel now: colour, clearness, ground and letters change before your eyes, before anything is saved.",
    "credits": "openDreamy by mmark, mod Madhouse",
    "restart": true,
-   "version": "6.1",
+   "version": "6.2",
    "package": "enigma2-plugin-skins-pharaoh-fhd",
-   "installed": 38875136,
+   "installed": 38879232,
    "skin": "Pharaoh-FHD",
-   "file": "files/enigma2-plugin-skins-pharaoh-fhd_6.1_all.ipk",
-   "size": 30637740,
-   "sha256": "5b58319438f28a5fc312e9487251aa81260dc893e385dcc0845938627f0e2a0c",
+   "file": "files/enigma2-plugin-skins-pharaoh-fhd_6.2_all.ipk",
+   "size": 30637974,
+   "sha256": "ba3080b59430d964ca1ea97a58d43c71ae0c72c6684741df555ff68119af7d09",
    "older": [
+    {
+     "version": "6.1",
+     "size": 30637740,
+     "sha256": "5b58319438f28a5fc312e9487251aa81260dc893e385dcc0845938627f0e2a0c",
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/42f8c8e5137806cfdb85cc10c73f798469a0370d/files/enigma2-plugin-skins-pharaoh-fhd_6.1_all.ipk"
+    },
     {
      "version": "6.0",
      "size": 30635436,
@@ -51,18 +57,24 @@
    "en": "Al-Aqsa",
    "about_ar": "قبة الصخرة وقت الغروب، بخمس ألوان (فاتح وليلي وأزرق قاشاني ونبيتي وفيروزي) وشفافية تختارها من بلجن Aqsa Skin اللي معاه.\n\nمصممة على صورة EGAMI وشاشة Full HD. على الصور التانية ممكن حاجات بسيطة ماتظهرش.",
    "about_en": "The Dome of the Rock at sunset, in five colours (light, night, tile blue, wine, turquoise) and with a clearness that you choose in its own plug-in.\n\nMade for the EGAMI image and Full HD. On other images small things may be missing.",
-   "news_ar": "خمس ألوان وست درجات شفافية وأربع أحجام خط، من صفحة إعدادات بتوريك كل حاجة في ساعتها. هتلاقيها في البلجنات باسم Aqsa Skin.",
-   "news_en": "Five colours, six degrees of clearness and four sizes of letters, on a page that shows each of them at once. It is among the plug-ins as Aqsa Skin.",
+   "news_ar": "تصليح مهم: الشاشة الزرقا وانت خارج من الإعدادات اتحلت. ولو الاسكين مش الشغال بيعرض يشغله. خمس ألوان وست درجات شفافية وأربع أحجام خط، من صفحة إعدادات بتوريك كل حاجة في ساعتها. هتلاقيها في البلجنات باسم Aqsa Skin.",
+   "news_en": "Fixed: the crash on leaving the settings. Five colours, six degrees of clearness and four sizes of letters, on a page that shows each of them at once. It is among the plug-ins as Aqsa Skin.",
    "credits": "openDreamy by mmark, mod Madhouse",
    "restart": true,
-   "version": "1.2",
+   "version": "1.3",
    "package": "enigma2-plugin-skins-aqsa-fhd",
-   "installed": 48005120,
+   "installed": 48009216,
    "skin": "Aqsa-FHD",
-   "file": "files/enigma2-plugin-skins-aqsa-fhd_1.2_all.ipk",
-   "size": 35115864,
-   "sha256": "dfbb175a31df197c70e8476e09bb4dde8b3c920a304055e3c0b42fd557390efa",
+   "file": "files/enigma2-plugin-skins-aqsa-fhd_1.3_all.ipk",
+   "size": 35115932,
+   "sha256": "904b21973aa46a5a1136d9266545ead2d05a5d8a257a5242ea790445e4ba41cc",
    "older": [
+    {
+     "version": "1.2",
+     "size": 35115864,
+     "sha256": "dfbb175a31df197c70e8476e09bb4dde8b3c920a304055e3c0b42fd557390efa",
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/42f8c8e5137806cfdb85cc10c73f798469a0370d/files/enigma2-plugin-skins-aqsa-fhd_1.2_all.ipk"
+    },
     {
      "version": "1.1",
      "size": 10095846,
@@ -525,5 +537,5 @@
   ],
   "date": "2026-12-25"
  },
- "updated": "2026-12-25 12:39"
+ "updated": "2026-12-25 12:53"
 }
