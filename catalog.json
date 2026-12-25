@@ -1541,31 +1541,31 @@
   }
  ],
  "store": {
-  "version": "1.25",
+  "version": "1.26",
   "news_ar": "جوه صفحة كل سكنة وبلجن: متوافق مع أنهي صور وأنهي بايثون. وركّب على صوري التانية من صفحة الريسيفر.",
   "news_en": "The page of every skin and plug-in tells which images and which Python it works with. And: install on my other images, on the Receiver page.",
   "package": "com.abuarslan.store",
-  "code": 26,
-  "file": "files/Abo_Arslan_Store_1.25.apk",
+  "code": 27,
+  "file": "files/Abo_Arslan_Store_1.26.apk",
   "size": 1598297,
-  "sha256": "49dab0dcced98f70bee0fe62e8c2df2c6a5393103f5b74333b8a9a1e09440e40",
+  "sha256": "22d7932f0b170f9edc00e02a22e29a5f859a68b2439ea817c9ef26851b316c47",
   "older": [
+   {
+    "version": "1.25",
+    "size": 1598297,
+    "sha256": "49dab0dcced98f70bee0fe62e8c2df2c6a5393103f5b74333b8a9a1e09440e40",
+    "code": 26,
+    "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/8668e9c2e2aec0333c3d45386282eac91345e31e/files/Abo_Arslan_Store_1.25.apk"
+   },
    {
     "version": "1.24",
     "size": 1598297,
     "sha256": "f66bc2c21197114e4eba0f7c9e6df6f2019e83959df9d4556519d61e974e708e",
     "code": 25,
     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/8408505272ece60142a832a261b675c262a14602/files/Abo_Arslan_Store_1.24.apk"
-   },
-   {
-    "version": "1.23",
-    "size": 1590105,
-    "sha256": "823f5a7b3f965697e9474f948a6fe914a277ad7764d5a6c2a423fc8ab7e70a45",
-    "code": 24,
-    "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/39e439eded5a7e33285fb8402191a0950bc9129e/files/Abo_Arslan_Store_1.23.apk"
    }
   ],
   "date": "2026-12-25"
  },
- "updated": "2026-12-25 19:03"
+ "updated": "2026-12-25 19:05"
 }
