@@ -1458,30 +1458,30 @@
    "en": "Picon LCD",
    "about_ar": "كل حاجة تخص الشاشة الأمامية من الموبايل: لوجوهات القنوات وإعدادات الشاشة.\n\n• بيسحب لوجوهات قنواتك من الريسيفر، والأصل مش بيتلمس\n• خلفية للكل بضغطة، أو لكل لوجو لوحده\n• الوضع الذكي: أبيض بس للوجوهات الغامقة اللي بتختفي على الأسود\n• بيقرا مقاس خانة اللوجو من سكنة شاشتك ويظبط عليه\n• يكبّر اللوجو الصغير ويوضّح حوافه، ويدوّر على نسخة أوضح، أو ياخد صورة من عندك\n• معاينة على شكل شاشتك قبل ما تبعت\n• زرار للقنوات الجديدة: يجهّز لوجوهاتها بس ويبعتها\n• لوجوهات من النت لقنوات الـIPTV، بيتعرف عليها من اسمها\n• صورة حية للشاشة، والسطوع، وصفحات المواتير والإشارة والطقس، والمدينة\n• رجوع زي الأول بضغطة\n\nللأجهزة اللي فيها شاشة أمامية ملونة زي Ultimo 4K.",
    "about_en": "Everything about the front display from the phone: the logos of the channels and the settings of the display.\n\n• Takes a copy of your channels' logos; the originals are not touched\n• One ground for all, or one for each logo\n• Smart: white only behind dark logos that would vanish on black\n• Reads the size of the logo's place from the display's skin\n• Enlarges small logos with crisp edges, looks for clearer ones, or takes a picture of yours\n• A preview of your display before anything is sent\n• One button for new channels: only their logos are made and sent\n• Logos from the internet for IPTV channels, found by their names\n• A live picture of the display, brightness, the pages of motors, signal and weather, and the town\n• One button brings everything back\n\nFor receivers with a colour front display such as the Ultimo 4K.",
-   "news_ar": "شكل جديد لشاشة التحديث: هرم بيتبني حجر حجر. وبيانات الريسيفر بتتكتب مرة واحدة: البرنامج بياخدها من برامجنا التانية على الموبايل لوحده.",
-   "news_en": "A new look for updates: a pyramid built stone by stone. The receiver is typed once: the app takes it from our other apps on the phone by itself.",
-   "version": "2.2",
+   "news_ar": "لوجوهات القنوات في صفحة، ولوجوهات الـIPTV في صفحة لوحدها: كل واحدة بتتجاب وتتبعت من غير ما تلمس التانية. وتقدر تشوف كل باقة لوحدها.",
+   "news_en": "Logos of channels on one page and those of IPTV on their own: each is brought and sent without touching the other. And each list can be seen by itself.",
+   "version": "2.3",
    "package": "com.abuarslan.lcd",
-   "code": 13,
+   "code": 14,
    "needs_ar": "أندرويد 5 أو أحدث، وريسيفر Enigma2 بشاشة أمامية ملونة على نفس الشبكة.",
    "needs_en": "Android 5 or newer, and an Enigma2 receiver with a colour front display on the same network.",
-   "file": "files/Picon_LCD_2.2.apk",
-   "size": 1373045,
-   "sha256": "e4b5c64f06dd14581f4e9b4f67a9cf2d3d1ac0390170a0ce8fb551cda7326135",
+   "file": "files/Picon_LCD_2.3.apk",
+   "size": 1377141,
+   "sha256": "2118466f8b43a5d8a2a54a73fde9c9482d3445d61bbaf365325b60f2cd4bba75",
    "older": [
+    {
+     "version": "2.2",
+     "size": 1373045,
+     "sha256": "e4b5c64f06dd14581f4e9b4f67a9cf2d3d1ac0390170a0ce8fb551cda7326135",
+     "code": 13,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/0d9e0e93d43c3f37dbeb949901d6c8c9a0cc440d/files/Picon_LCD_2.2.apk"
+    },
     {
      "version": "2.1",
      "size": 1368949,
      "sha256": "c44d4e7aab8881397255ee3f8ee8f1363bb6ff202b4f78eaa37f5168ffde6fd1",
      "code": 12,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/a99e7dd31fead7d5b84e3f7cedef9ab3f399ca74/files/Picon_LCD_2.1.apk"
-    },
-    {
-     "version": "2.0",
-     "size": 1364853,
-     "sha256": "65124e2263659c23f942f81acef8494134c6c7e75625e30f062dcc9977427fa8",
-     "code": 11,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/33e59df31038e623a16b7caa92d5f6eeb1ad01cd/files/Picon_LCD_2.0.apk"
     }
    ],
    "date": "2026-12-25",
@@ -1619,5 +1619,5 @@
   ],
   "date": "2026-12-25"
  },
- "updated": "2026-12-25 19:34"
+ "updated": "2026-12-25 19:38"
 }
