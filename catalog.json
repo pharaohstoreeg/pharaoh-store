@@ -1543,30 +1543,30 @@
    "en": "Enigma Tools Ultimate",
    "about_ar": "كل أدوات الريسيفر من الموبايل. بيلاقي الريسيفر على الشبكة لوحده.\n\n• ريموت كامل، وتغيير القنوات بلمسة\n• مشاهدة قناة على الموبايل والتليفزيون على غيرها، وراديو\n• كاشف إشارة: كل ترددات القمر في صورة، ولوحة إشارة وانت بتظبط الطبق\n• تقرير PDF كامل عن أي قمر\n• محرر الباقات والقنوات، واقتراح لوجو لكل قناة\n• توحيد لوجوهات التليفزيون والشاشة الأمامية\n• مدير ملفات بين الموبايل والريسيفر\n• وسائط الهارد: فيديو وصوت وصور\n• تركيب وحذف البلجنات، وتبديل السكنات\n• نسخ احتياطي ونقل الإعدادات بين الصور\n• حالة الجهاز: المعالج والذاكرة والحرارة\n• التحكم في المواتير التلاتة، وسماعة بلوتوث بالليل\n• تصوير شاشة التليفزيون، وأوامر Telnet\n• أشكال وألوان كتير، وعربي وإنجليزي",
    "about_en": "All tools for the receiver on the phone. It finds the receiver on the network by itself.\n\n• A complete remote control, and channels at a touch\n• Watch one channel on the phone while the TV shows another, and radio\n• Signal finder: a whole satellite in one picture, and a live meter for aiming the dish\n• A full PDF report of any satellite\n• Editor for bouquets and channels, with a logo suggested for each\n• One tidy folder of logos for the TV and one for the front display\n• File manager between phone and receiver\n• Media on the hard disk: video, music and pictures\n• Install and remove plug-ins, change the skin\n• Backup, and settings carried from one image to another\n• State of the receiver: processor, memory, temperature\n• The three motors, and Bluetooth headphones at night\n• Screenshots of the TV, and Telnet commands\n• Many looks and colours, Arabic and English",
-   "news_ar": "شكل التقدم بقى ساعة رملية، والرملة بتبني هرم.",
-   "news_en": "Progress is now an hourglass whose sand builds a pyramid.",
-   "version": "19.1",
+   "news_ar": "البلجنات اللي بيركّبها على الريسيفر بقت أحدث نسخ.",
+   "news_en": "The plug-ins that it installs on the receiver are the newest versions now.",
+   "version": "19.2",
    "package": "com.abuarslan.e2remote",
-   "code": 114,
+   "code": 115,
    "needs_ar": "أندرويد 5 أو أحدث، وريسيفر Enigma2 على نفس الشبكة.",
    "needs_en": "Android 5 or newer, and an Enigma2 receiver on the same network.",
-   "file": "files/Enigma_Tools_Ultimate_19.1.apk",
-   "size": 11905800,
-   "sha256": "bf365ac7afb225083b649690e3d33158675dc1e305d3d4f9912b92a60d55ba9a",
+   "file": "files/Enigma_Tools_Ultimate_19.2.apk",
+   "size": 11873032,
+   "sha256": "22b9147cbbfcd892d3a570be3ad18f67eb928e9247ac22070f9d1112438b5e70",
    "older": [
+    {
+     "version": "19.1",
+     "size": 11905800,
+     "sha256": "bf365ac7afb225083b649690e3d33158675dc1e305d3d4f9912b92a60d55ba9a",
+     "code": 114,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/b6e23dff78f089e4a82189e9eec7a08d9a07fefc/files/Enigma_Tools_Ultimate_19.1.apk"
+    },
     {
      "version": "19.0",
      "size": 11905800,
      "sha256": "ec2ee8ca105a39a20da43903cc3cfa1d691373d16a2a0c31a4774894d86b483c",
      "code": 113,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/a4b2dc472beb04be8a5ac86d9248686888c04f94/files/Enigma_Tools_Ultimate_19.0.apk"
-    },
-    {
-     "version": "18.9",
-     "size": 11901704,
-     "sha256": "58a1f7f8d9a5779417d02de8fb77ae2147669250f30b3db87de307453b8588fd",
-     "code": 112,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/a99e7dd31fead7d5b84e3f7cedef9ab3f399ca74/files/Enigma_Tools_Ultimate_18.9.apk"
     }
    ],
    "date": "2026-12-25",
@@ -1603,30 +1603,30 @@
    "en": "Picon LCD",
    "about_ar": "كل حاجة تخص الشاشة الأمامية من الموبايل: لوجوهات القنوات وإعدادات الشاشة.\n\n• بيسحب لوجوهات قنواتك من الريسيفر، والأصل مش بيتلمس\n• خلفية للكل بضغطة، أو لكل لوجو لوحده\n• الوضع الذكي: أبيض بس للوجوهات الغامقة اللي بتختفي على الأسود\n• بيقرا مقاس خانة اللوجو من سكنة شاشتك ويظبط عليه\n• يكبّر اللوجو الصغير ويوضّح حوافه، ويدوّر على نسخة أوضح، أو ياخد صورة من عندك\n• معاينة على شكل شاشتك قبل ما تبعت\n• زرار للقنوات الجديدة: يجهّز لوجوهاتها بس ويبعتها\n• لوجوهات من النت لقنوات الـIPTV، بيتعرف عليها من اسمها\n• صورة حية للشاشة، والسطوع، وصفحات المواتير والإشارة والطقس، والمدينة\n• رجوع زي الأول بضغطة\n\nللأجهزة اللي فيها شاشة أمامية ملونة زي Ultimo 4K.",
    "about_en": "Everything about the front display from the phone: the logos of the channels and the settings of the display.\n\n• Takes a copy of your channels' logos; the originals are not touched\n• One ground for all, or one for each logo\n• Smart: white only behind dark logos that would vanish on black\n• Reads the size of the logo's place from the display's skin\n• Enlarges small logos with crisp edges, looks for clearer ones, or takes a picture of yours\n• A preview of your display before anything is sent\n• One button for new channels: only their logos are made and sent\n• Logos from the internet for IPTV channels, found by their names\n• A live picture of the display, brightness, the pages of motors, signal and weather, and the town\n• One button brings everything back\n\nFor receivers with a colour front display such as the Ultimo 4K.",
-   "news_ar": "شكل التقدم بقى ساعة رملية، والرملة بتبني هرم.",
-   "news_en": "Progress is now an hourglass whose sand builds a pyramid.",
-   "version": "2.4",
+   "news_ar": "الساعة الرملية: العمودين والرملة بلونهم الدهبي على كل الموبايلات.",
+   "news_en": "The hourglass: both columns and the sand in their gold on every phone.",
+   "version": "2.5",
    "package": "com.abuarslan.lcd",
-   "code": 15,
+   "code": 16,
    "needs_ar": "أندرويد 5 أو أحدث، وريسيفر Enigma2 بشاشة أمامية ملونة على نفس الشبكة.",
    "needs_en": "Android 5 or newer, and an Enigma2 receiver with a colour front display on the same network.",
-   "file": "files/Picon_LCD_2.4.apk",
+   "file": "files/Picon_LCD_2.5.apk",
    "size": 1377141,
-   "sha256": "4c1ce18b3b463cf78e068859c476f1b8e7063ac079ad0a37165b416dd2e3aa84",
+   "sha256": "e4d55c832efa0181c58c0df77604acb885b56b9b6d40c33c4cdeb1d66ae42b12",
    "older": [
+    {
+     "version": "2.4",
+     "size": 1377141,
+     "sha256": "4c1ce18b3b463cf78e068859c476f1b8e7063ac079ad0a37165b416dd2e3aa84",
+     "code": 15,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/b6e23dff78f089e4a82189e9eec7a08d9a07fefc/files/Picon_LCD_2.4.apk"
+    },
     {
      "version": "2.3",
      "size": 1377141,
      "sha256": "2118466f8b43a5d8a2a54a73fde9c9482d3445d61bbaf365325b60f2cd4bba75",
      "code": 14,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/a4b2dc472beb04be8a5ac86d9248686888c04f94/files/Picon_LCD_2.3.apk"
-    },
-    {
-     "version": "2.2",
-     "size": 1373045,
-     "sha256": "e4b5c64f06dd14581f4e9b4f67a9cf2d3d1ac0390170a0ce8fb551cda7326135",
-     "code": 13,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/0d9e0e93d43c3f37dbeb949901d6c8c9a0cc440d/files/Picon_LCD_2.2.apk"
     }
    ],
    "date": "2026-12-25",
@@ -1647,30 +1647,30 @@
    "en": "MultiBoot Studio",
    "about_ar": "كل أنظمة المالتي بوت من الموبايل: صور البداية، ونقل الإعدادات، وتركيب السكنات والبلجنات.\n\n• اظبط نظام واحد وانقل إعداداته للباقي، والقديم بيتحفظ\n• ركّب السكنات والبلجنات على الأنظمة المقفولة من غير ما تفتحها\n• بيلاقي كل الأنظمة اللي على الجهاز ويوريك صورة كل واحد\n• صورة من موبايلك، أو 10 مشاهد جاهزة عليها اسم النظام\n• بتشوفها قبل ما تتبعت\n• الصورة الأصلية مش بتتلمس، وترجع لها بزرار",
    "about_en": "All systems of the multiboot from the phone: start pictures, settings, and our skins and plug-ins.\n\n• Set up one system and carry its settings to the others; what was there is kept\n• Install skins and plug-ins on sleeping systems without starting them\n• Finds all systems in the receiver and shows the picture of each\n• A picture from your phone, or one of 10 ready scenes with the name of the system\n• You see it before it is sent\n• The original picture is not touched, and one tap brings it back",
-   "news_ar": "شكل التقدم بقى ساعة رملية، والرملة بتبني هرم.",
-   "news_en": "Progress is now an hourglass whose sand builds a pyramid.",
-   "version": "1.3",
+   "news_ar": "الساعة الرملية: العمودين والرملة بلونهم الدهبي على كل الموبايلات.",
+   "news_en": "The hourglass: both columns and the sand in their gold on every phone.",
+   "version": "1.4",
    "package": "com.abuarslan.boot",
-   "code": 4,
+   "code": 5,
    "needs_ar": "أندرويد 5 أو أحدث، وريسيفر Enigma2 على نفس الشبكة.",
    "needs_en": "Android 5 or newer, and an Enigma2 receiver on the same network.",
-   "file": "files/MultiBoot_Studio_1.3.apk",
+   "file": "files/MultiBoot_Studio_1.4.apk",
    "size": 5285488,
-   "sha256": "44cec74583e34692a7b24408b0360effc25b515ab0fe8bd826c9c6a1623a6f9e",
+   "sha256": "42f523637d5e856cb2255c94034ea16c43a25682acbe600c65dc7bcfc844f536",
    "older": [
+    {
+     "version": "1.3",
+     "size": 5285488,
+     "sha256": "44cec74583e34692a7b24408b0360effc25b515ab0fe8bd826c9c6a1623a6f9e",
+     "code": 4,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/b6e23dff78f089e4a82189e9eec7a08d9a07fefc/files/MultiBoot_Studio_1.3.apk"
+    },
     {
      "version": "1.2",
      "size": 5285488,
      "sha256": "a28964b6eb3330fcb7a2455a15b35d88308311f288fd77fd238a0e138646eb44",
      "code": 3,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/a4b2dc472beb04be8a5ac86d9248686888c04f94/files/MultiBoot_Studio_1.2.apk"
-    },
-    {
-     "version": "1.1",
-     "size": 5281392,
-     "sha256": "e6a773e0c05d99caf6adce2595645e4f571f8738a2aa73c626deda9bbd42a7d6",
-     "code": 2,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/a99e7dd31fead7d5b84e3f7cedef9ab3f399ca74/files/MultiBoot_Studio_1.1.apk"
     }
    ],
    "date": "2026-12-25",
@@ -1699,17 +1699,24 @@
    "en": "Daily Skin",
    "about_ar": "رتّب من الموبايل سكن كل يوم على الريسيفر.\n\n• بالدور: كل يوم اللي بعده\n• أو بأيام الأسبوع: كل يوم له سكنه\n• عجبك سكن؟ ثبّته بضغطة، وارجع للدور وقت ما تحب\n• شغّل أي سكن دلوقتي من مكانك\n• لو البلجن مش على الريسيفر، بيركّبه لوحده",
    "about_en": "Arrange from the phone which skin the receiver wears each day.\n\n• In turn: every day the next one\n• Or by weekday: each day its own\n• Keep the one you like with one tap, and let it change again whenever you want\n• Use any skin at once from where you are\n• Installs the plug-in on the receiver if it is missing",
-   "news_ar": "شكل التقدم بقى ساعة رملية، والرملة بتبني هرم.",
-   "news_en": "Progress is now an hourglass whose sand builds a pyramid.",
-   "version": "1.1",
+   "news_ar": "الساعة الرملية: العمودين والرملة بلونهم الدهبي على كل الموبايلات.",
+   "news_en": "The hourglass: both columns and the sand in their gold on every phone.",
+   "version": "1.2",
    "package": "com.abuarslan.daily",
-   "code": 2,
+   "code": 3,
    "needs_ar": "أندرويد 5 أو أحدث، وريسيفر Enigma2 على نفس الشبكة.",
    "needs_en": "Android 5 or newer, and an Enigma2 receiver on the same network.",
-   "file": "files/Daily_Skin_1.1.apk",
+   "file": "files/Daily_Skin_1.2.apk",
    "size": 758457,
-   "sha256": "a39744e523e227bd3e0ea41eccb2b5c258181465388344de686d44d03c5a9f2c",
+   "sha256": "86c0a62d411dc1d2cde7ee113e23ffdb19cfc2f667560e72a23c892c8cbadcb4",
    "older": [
+    {
+     "version": "1.1",
+     "size": 758457,
+     "sha256": "a39744e523e227bd3e0ea41eccb2b5c258181465388344de686d44d03c5a9f2c",
+     "code": 2,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/b6e23dff78f089e4a82189e9eec7a08d9a07fefc/files/Daily_Skin_1.1.apk"
+    },
     {
      "version": "1.0",
      "size": 754361,
@@ -1736,16 +1743,25 @@
    "en": "Adhkar & Adhan",
    "about_ar": "برنامج واحد للأذكار والمؤذن اللي على الريسيفر.\n\n• الأذكار: كل ربع أو نص ساعة أو ساعة، وتختار منهم اللي عايزه\n• المؤذن: لكل صلاة لوحدها، وتنبيه قبلها\n• الأذان بصوت تختاره من موبايلك، وواحد مخصوص للفجر لو حبيت\n• مفيش حاجة منهم بتدخل في التسجيل",
    "about_en": "One app for the remembrances and the call to prayer on the receiver.\n\n• Remembrances every quarter, half or whole hour; choose which\n• The sign for each prayer by itself, and one before it\n• The call aloud, with a sound from your phone, and one of its own for Fajr if you like\n• Nothing of it gets into a recording",
-   "news_ar": "أول نسخة.",
-   "news_en": "First version.",
-   "version": "1.0",
+   "news_ar": "الساعة الرملية: العمودين والرملة بلونهم الدهبي على كل الموبايلات.",
+   "news_en": "The hourglass: both columns and the sand in their gold on every phone.",
+   "version": "1.1",
    "package": "com.abuarslan.adhkar",
-   "code": 1,
+   "code": 2,
    "needs_ar": "أندرويد 5 أو أحدث، وريسيفر Enigma2 على نفس الشبكة.",
    "needs_en": "Android 5 or newer, and an Enigma2 receiver on the same network.",
-   "file": "files/Adhkar_and_Adhan_1.0.apk",
+   "file": "files/Adhkar_and_Adhan_1.1.apk",
    "size": 783033,
-   "sha256": "0c03ab20031e7a60b22e99eb0f5d14a7d307c8c0bb07edadadc6063451e616a3",
+   "sha256": "32d0612ef49f52123f7f00ce9c55f40c08a93723d613bc9928931937a2181bfb",
+   "older": [
+    {
+     "version": "1.0",
+     "size": 783033,
+     "sha256": "0c03ab20031e7a60b22e99eb0f5d14a7d307c8c0bb07edadadc6063451e616a3",
+     "code": 1,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/b6e23dff78f089e4a82189e9eec7a08d9a07fefc/files/Adhkar_and_Adhan_1.0.apk"
+    }
+   ],
    "date": "2026-12-25",
    "icon": "icons/adhkar-app.png",
    "shots": [
@@ -1758,36 +1774,64 @@
    ]
   },
   {
+   "id": "dish-studio",
+   "kind": "app",
+   "ar": "Dish Studio",
+   "en": "Dish Studio",
+   "about_ar": "كل حاجة تخص الطبق في برنامج لوحده، ويفتح على الإشارة على طول.\n\n• كاشف الإشارة لحظة بلحظة، بصوت، وبوضع السطح للي فوق جنب الطبق\n• مسح كل ترددات القمر، وتقرير PDF\n• المواتير التلاتة: السكيو واللينس والفيد هورن، والأوضاع المحفوظة",
+   "about_en": "Everything about the dish in an app of its own that opens on the signal.\n\n• The signal moment by moment, with sound, and a roof mode for whoever stands at the dish\n• A scan of all frequencies of the satellite, and a PDF report\n• The three motors: skew, lens and feedhorn, with their saved positions",
+   "news_ar": "أول نسخة. نفس الكاشف والمواتير اللي في Enigma Tools، في برنامج لوحدهم.",
+   "news_en": "First version. The finder and motors of Enigma Tools, in an app of their own.",
+   "version": "1.0",
+   "package": "com.abuarslan.dish",
+   "code": 1,
+   "needs_ar": "أندرويد 5 أو أحدث، وريسيفر Enigma2 على نفس الشبكة.",
+   "needs_en": "Android 5 or newer, and an Enigma2 receiver on the same network.",
+   "file": "files/Dish_Studio_1.0.apk",
+   "size": 7903693,
+   "sha256": "84dd9a9c5b7a7bfed5490d8ed6eaee55109f1ea8535987356831fc6dd4f0c093",
+   "date": "2026-12-25",
+   "icon": "icons/dish-studio.png",
+   "shots": [
+    "shots/dish-studio/1.jpg",
+    "shots/dish-studio/2.jpg"
+   ],
+   "shapes": [
+    0.6299,
+    0.48
+   ]
+  },
+  {
    "id": "enigma-info-app",
    "kind": "app",
    "ar": "Enigma Info",
    "en": "Enigma Info",
    "about_ar": "شاشة معلومات للموبايل أو التابلت أو Android TV: الإشارة والمواتير والساعة والصلاة والطقس من الريسيفر مباشرة.",
    "about_en": "An information screen for a phone, a tablet or Android TV: signal, motors, clock, prayers and weather straight from the receiver.",
-   "news_ar": "شكل التقدم بقى ساعة رملية، والرملة بتبني هرم.",
-   "news_en": "Progress is now an hourglass whose sand builds a pyramid.",
-   "version": "3.1",
+   "news_ar": "الساعة الرملية: العمودين والرملة بلونهم الدهبي على كل الموبايلات.",
+   "news_en": "The hourglass: both columns and the sand in their gold on every phone.",
+   "version": "3.2",
    "package": "com.abuarslan.e2info",
-   "code": 21,
+   "code": 22,
    "needs_ar": "أندرويد 5 أو أحدث، وريسيفر Enigma2 على نفس الشبكة.",
    "needs_en": "Android 5 or newer, and an Enigma2 receiver on the same network.",
-   "file": "files/Enigma_Info_3.1.apk",
+   "file": "files/Enigma_Info_3.2.apk",
    "size": 3516552,
-   "sha256": "f10da4a9462c37736b06548d56e61dd01f15d36560db2b150877e3adb7bde8d3",
+   "sha256": "887bfb1842ae29a03bae8eae082def7bc9f2c037fad06e9f785b3b7bc6dd5d7d",
    "older": [
+    {
+     "version": "3.1",
+     "size": 3516552,
+     "sha256": "f10da4a9462c37736b06548d56e61dd01f15d36560db2b150877e3adb7bde8d3",
+     "code": 21,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/b6e23dff78f089e4a82189e9eec7a08d9a07fefc/files/Enigma_Info_3.1.apk"
+    },
     {
      "version": "3.0",
      "size": 3512456,
      "sha256": "3da9a3172e25ef2d842d7605e8e3a147e1b35a994495579d8b22555cb096ccd9",
      "code": 20,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/a4b2dc472beb04be8a5ac86d9248686888c04f94/files/Enigma_Info_3.0.apk"
-    },
-    {
-     "version": "2.9",
-     "size": 3508360,
-     "sha256": "a7a5e69af437cb61976e614dc824cdb710ac0ec2fcf543daa90a3b74c4f34d00",
-     "code": 19,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/a99e7dd31fead7d5b84e3f7cedef9ab3f399ca74/files/Enigma_Info_2.9.apk"
     }
    ],
    "date": "2026-12-25",
@@ -1803,31 +1847,31 @@
   }
  ],
  "store": {
-  "version": "1.31",
-  "news_ar": "شكل التقدم بقى ساعة رملية، والرملة بتبني هرم.",
-  "news_en": "Progress is now an hourglass whose sand builds a pyramid.",
+  "version": "1.32",
+  "news_ar": "الساعة الرملية: العمودين والرملة بلونهم الدهبي على كل الموبايلات.",
+  "news_en": "The hourglass: both columns and the sand in their gold on every phone.",
   "package": "com.abuarslan.store",
-  "code": 32,
-  "file": "files/Abo_Arslan_Store_1.31.apk",
+  "code": 33,
+  "file": "files/Abo_Arslan_Store_1.32.apk",
   "size": 1622873,
-  "sha256": "604e227ce1cead59387045d510eabfbee708f3d4461a4e113714138d88e7b69b",
+  "sha256": "c3b4cf2b86b73c22e55216c13a0e9242f86dc405238f654b54364a1dc8a68117",
   "older": [
+   {
+    "version": "1.31",
+    "size": 1622873,
+    "sha256": "604e227ce1cead59387045d510eabfbee708f3d4461a4e113714138d88e7b69b",
+    "code": 32,
+    "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/b6e23dff78f089e4a82189e9eec7a08d9a07fefc/files/Abo_Arslan_Store_1.31.apk"
+   },
    {
     "version": "1.30",
     "size": 1622873,
     "sha256": "4b96355ee71fbe969048494c1c78a84458d8afc6dd888f0f3abfa3ba5884ec41",
     "code": 31,
     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/a4b2dc472beb04be8a5ac86d9248686888c04f94/files/Abo_Arslan_Store_1.30.apk"
-   },
-   {
-    "version": "1.29",
-    "size": 1618777,
-    "sha256": "a0bdb3e51a04f48e1e749a71c90ccfb92740cf9f7e2cd6b1e5cefcd1d94ad4da",
-    "code": 30,
-    "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/dc41a73320b5cea0c6dbfe1f94d3c617b0f80b0a/files/Abo_Arslan_Store_1.29.apk"
    }
   ],
   "date": "2026-12-25"
  },
- "updated": "2026-12-25 20:26"
+ "updated": "2026-12-25 20:34"
 }
