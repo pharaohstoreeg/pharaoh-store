@@ -8,18 +8,24 @@
    "en": "Pharaoh FHD",
    "about_ar": "سكن البردي والمعابد، بسبع ألوان وشفافية تختارها من بلجن Pharaoh Skin اللي معاه.\n\nمصممة على صورة EGAMI وشاشة Full HD. على الصور التانية ممكن حاجات بسيطة ماتظهرش.",
    "about_en": "Papyrus and temples, in seven colours and with a clearness that you choose in its own plug-in.\n\nMade for the EGAMI image and Full HD. On other images small things may be missing.",
-   "news_ar": "تصليح مهم: الشاشة الزرقا وانت خارج من الإعدادات اتحلت. وصفحة الإعدادات فوق القناة: اللون والشفافية والخلفية وحجم الخط بيتغيروا قدامك قبل ما تحفظ.",
-   "news_en": "Fixed: the crash on leaving the settings. The settings stand over the channel now: colour, clearness, ground and letters change before your eyes, before anything is saved.",
+   "news_ar": "الشفافية بقت بالنسبة: من 0% لـ 40%، وكل ضغطة 5%، وبتشوفها قدامك قبل ما تحفظ.",
+   "news_en": "Clearness is told in percent now: from 0 to 40, five at a time, seen at once before anything is saved.",
    "credits": "openDreamy by mmark, mod Madhouse",
    "restart": true,
-   "version": "6.2",
+   "version": "6.3",
    "package": "enigma2-plugin-skins-pharaoh-fhd",
    "installed": 38879232,
    "skin": "Pharaoh-FHD",
-   "file": "files/enigma2-plugin-skins-pharaoh-fhd_6.2_all.ipk",
-   "size": 30637974,
-   "sha256": "ba3080b59430d964ca1ea97a58d43c71ae0c72c6684741df555ff68119af7d09",
+   "file": "files/enigma2-plugin-skins-pharaoh-fhd_6.3_all.ipk",
+   "size": 30638100,
+   "sha256": "81c93a55beae88880a6104c072a3044c1cc0a816041e168fbda5a158d25071a1",
    "older": [
+    {
+     "version": "6.2",
+     "size": 30637974,
+     "sha256": "ba3080b59430d964ca1ea97a58d43c71ae0c72c6684741df555ff68119af7d09",
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/7a87cd21248da08f5d5dbced7010e4d2d79481e9/files/enigma2-plugin-skins-pharaoh-fhd_6.2_all.ipk"
+    },
     {
      "version": "6.1",
      "size": 30637740,
@@ -40,7 +46,7 @@
     "shots/pharaoh-fhd/2.jpg",
     "shots/pharaoh-fhd/3.jpg",
     "shots/pharaoh-fhd/4.jpg",
-    "shots/pharaoh-fhd/5.jpg"
+    "shots/pharaoh-fhd/6.jpg"
    ],
    "shapes": [
     1.7778,
@@ -57,18 +63,24 @@
    "en": "Al-Aqsa",
    "about_ar": "قبة الصخرة وقت الغروب، بخمس ألوان (فاتح وليلي وأزرق قاشاني ونبيتي وفيروزي) وشفافية تختارها من بلجن Aqsa Skin اللي معاه.\n\nمصممة على صورة EGAMI وشاشة Full HD. على الصور التانية ممكن حاجات بسيطة ماتظهرش.",
    "about_en": "The Dome of the Rock at sunset, in five colours (light, night, tile blue, wine, turquoise) and with a clearness that you choose in its own plug-in.\n\nMade for the EGAMI image and Full HD. On other images small things may be missing.",
-   "news_ar": "تصليح مهم: الشاشة الزرقا وانت خارج من الإعدادات اتحلت. ولو الاسكين مش الشغال بيعرض يشغله. خمس ألوان وست درجات شفافية وأربع أحجام خط، من صفحة إعدادات بتوريك كل حاجة في ساعتها. هتلاقيها في البلجنات باسم Aqsa Skin.",
-   "news_en": "Fixed: the crash on leaving the settings. Five colours, six degrees of clearness and four sizes of letters, on a page that shows each of them at once. It is among the plug-ins as Aqsa Skin.",
+   "news_ar": "الشفافية بقت بالنسبة: من 0% لـ 40%، وكل ضغطة 5%، وبتشوفها قدامك قبل ما تحفظ.",
+   "news_en": "Clearness is told in percent now: from 0 to 40, five at a time, seen at once before anything is saved.",
    "credits": "openDreamy by mmark, mod Madhouse",
    "restart": true,
-   "version": "1.3",
+   "version": "1.4",
    "package": "enigma2-plugin-skins-aqsa-fhd",
    "installed": 48009216,
    "skin": "Aqsa-FHD",
-   "file": "files/enigma2-plugin-skins-aqsa-fhd_1.3_all.ipk",
-   "size": 35115932,
-   "sha256": "904b21973aa46a5a1136d9266545ead2d05a5d8a257a5242ea790445e4ba41cc",
+   "file": "files/enigma2-plugin-skins-aqsa-fhd_1.4_all.ipk",
+   "size": 35116062,
+   "sha256": "4b8b119ea5e08486a38a5e92948810c266a271593dc134141600dfdbc8a1afd0",
    "older": [
+    {
+     "version": "1.3",
+     "size": 35115932,
+     "sha256": "904b21973aa46a5a1136d9266545ead2d05a5d8a257a5242ea790445e4ba41cc",
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/7a87cd21248da08f5d5dbced7010e4d2d79481e9/files/enigma2-plugin-skins-aqsa-fhd_1.3_all.ipk"
+    },
     {
      "version": "1.2",
      "size": 35115864,
@@ -92,7 +104,7 @@
     "shots/aqsa-fhd/5.jpg",
     "shots/aqsa-fhd/6.jpg",
     "shots/aqsa-fhd/7.jpg",
-    "shots/aqsa-fhd/8.jpg"
+    "shots/aqsa-fhd/9.jpg"
    ],
    "shapes": [
     1.7778,
@@ -112,25 +124,43 @@
    "en": "Al-Haram",
    "about_ar": "مآذن الحرم المكي وزخارف الرخام.\n\nمصممة على صورة EGAMI وشاشة Full HD. على الصور التانية ممكن حاجات بسيطة ماتظهرش.",
    "about_en": "The minarets of the Holy Mosque in Mecca, with marble ornaments.\n\nMade for the EGAMI image and Full HD. On other images small things may be missing.",
-   "news_ar": "الطقس ومواقيت الصلاة بقوا حسب المدينة اللي تختارها من المتجر، والافتراضي القاهرة.",
-   "news_en": "Weather and prayer times now follow the town that you choose in the store; Cairo if none.",
+   "news_ar": "خمس ألوان (وفيهم النبيتي والفيروزي)، وشفافية وخلفية وحجم خط، من صفحة إعدادات بتوريك كل حاجة في ساعتها. هتلاقيها في البلجنات باسم Haram Skin. الشفافية بقت بالنسبة: من 0% لـ 40%، وكل ضغطة 5%، وبتشوفها قدامك قبل ما تحفظ.",
+   "news_en": "Five colours (wine and turquoise among them), clearness, ground and letters, on a page that shows each of them at once. It is among the plug-ins as Haram Skin.",
    "credits": "openDreamy by mmark, mod Madhouse",
    "restart": true,
-   "version": "1.1",
+   "version": "1.2",
    "package": "enigma2-plugin-skins-haram-fhd",
-   "installed": 14569472,
+   "installed": 45625344,
    "skin": "Haram-FHD",
-   "file": "files/enigma2-plugin-skins-haram-fhd_1.1_all.ipk",
-   "size": 9471734,
-   "sha256": "b32ec3aff071fb164467944a6f1df8ce58ce376991c1b2bba3069c936de348d9",
+   "file": "files/enigma2-plugin-skins-haram-fhd_1.2_all.ipk",
+   "size": 32623616,
+   "sha256": "9c5579b21c705b2de5194db9b3b86083c07770c767858e615b959e20b2fa2823",
+   "older": [
+    {
+     "version": "1.1",
+     "size": 9471734,
+     "sha256": "b32ec3aff071fb164467944a6f1df8ce58ce376991c1b2bba3069c936de348d9",
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/7a87cd21248da08f5d5dbced7010e4d2d79481e9/files/enigma2-plugin-skins-haram-fhd_1.1_all.ipk"
+    }
+   ],
    "date": "2026-12-25",
    "icon": "",
    "shots": [
     "shots/haram-fhd/1.jpg",
     "shots/haram-fhd/2.jpg",
-    "shots/haram-fhd/3.jpg"
+    "shots/haram-fhd/3.jpg",
+    "shots/haram-fhd/4.jpg",
+    "shots/haram-fhd/5.jpg",
+    "shots/haram-fhd/6.jpg",
+    "shots/haram-fhd/7.jpg",
+    "shots/haram-fhd/8.jpg"
    ],
    "shapes": [
+    1.7778,
+    1.7778,
+    1.7778,
+    1.7778,
+    1.7778,
     1.7778,
     1.7778,
     1.7778
@@ -143,25 +173,43 @@
    "en": "An-Nabawi",
    "about_ar": "القبة الخضراء والأقواس، بالأخضر والعاجي.\n\nمصممة على صورة EGAMI وشاشة Full HD. على الصور التانية ممكن حاجات بسيطة ماتظهرش.",
    "about_en": "The Green Dome and the arches, in green and ivory.\n\nMade for the EGAMI image and Full HD. On other images small things may be missing.",
-   "news_ar": "الطقس ومواقيت الصلاة بقوا حسب المدينة اللي تختارها من المتجر، والافتراضي القاهرة.",
-   "news_en": "Weather and prayer times now follow the town that you choose in the store; Cairo if none.",
+   "news_ar": "خمس ألوان (وفيهم النبيتي والفيروزي)، وشفافية وخلفية وحجم خط، من صفحة إعدادات بتوريك كل حاجة في ساعتها. هتلاقيها في البلجنات باسم Nabawi Skin. الشفافية بقت بالنسبة: من 0% لـ 40%، وكل ضغطة 5%، وبتشوفها قدامك قبل ما تحفظ.",
+   "news_en": "Five colours (wine and turquoise among them), clearness, ground and letters, on a page that shows each of them at once. It is among the plug-ins as Nabawi Skin.",
    "credits": "openDreamy by mmark, mod Madhouse",
    "restart": true,
-   "version": "1.1",
+   "version": "1.2",
    "package": "enigma2-plugin-skins-nabawi-fhd",
-   "installed": 14598144,
+   "installed": 47804416,
    "skin": "Nabawi-FHD",
-   "file": "files/enigma2-plugin-skins-nabawi-fhd_1.1_all.ipk",
-   "size": 9508632,
-   "sha256": "9125444cd6bc73c320fe2b9bb4f8bda1a8ceb0084bb6fc890a43bce3e7dc3ba7",
+   "file": "files/enigma2-plugin-skins-nabawi-fhd_1.2_all.ipk",
+   "size": 34612752,
+   "sha256": "8d1a1babcf5ad2192396f512fd89d5020701586c7e49c9bf264aa16bd2f95e0b",
+   "older": [
+    {
+     "version": "1.1",
+     "size": 9508632,
+     "sha256": "9125444cd6bc73c320fe2b9bb4f8bda1a8ceb0084bb6fc890a43bce3e7dc3ba7",
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/7a87cd21248da08f5d5dbced7010e4d2d79481e9/files/enigma2-plugin-skins-nabawi-fhd_1.1_all.ipk"
+    }
+   ],
    "date": "2026-12-25",
    "icon": "",
    "shots": [
     "shots/nabawi-fhd/1.jpg",
     "shots/nabawi-fhd/2.jpg",
-    "shots/nabawi-fhd/3.jpg"
+    "shots/nabawi-fhd/3.jpg",
+    "shots/nabawi-fhd/4.jpg",
+    "shots/nabawi-fhd/5.jpg",
+    "shots/nabawi-fhd/6.jpg",
+    "shots/nabawi-fhd/7.jpg",
+    "shots/nabawi-fhd/8.jpg"
    ],
    "shapes": [
+    1.7778,
+    1.7778,
+    1.7778,
+    1.7778,
+    1.7778,
     1.7778,
     1.7778,
     1.7778
@@ -174,25 +222,43 @@
    "en": "Ocean",
    "about_ar": "السلحفاة والشعاب المرجانية تحت المية.\n\nمصممة على صورة EGAMI وشاشة Full HD. على الصور التانية ممكن حاجات بسيطة ماتظهرش.",
    "about_en": "A turtle over the coral reef.\n\nMade for the EGAMI image and Full HD. On other images small things may be missing.",
-   "news_ar": "الطقس ومواقيت الصلاة بقوا حسب المدينة اللي تختارها من المتجر، والافتراضي القاهرة.",
-   "news_en": "Weather and prayer times now follow the town that you choose in the store; Cairo if none.",
+   "news_ar": "خمس ألوان (وفيهم النبيتي والفيروزي)، وشفافية وخلفية وحجم خط، من صفحة إعدادات بتوريك كل حاجة في ساعتها. هتلاقيها في البلجنات باسم Ocean Skin. الشفافية بقت بالنسبة: من 0% لـ 40%، وكل ضغطة 5%، وبتشوفها قدامك قبل ما تحفظ.",
+   "news_en": "Five colours (wine and turquoise among them), clearness, ground and letters, on a page that shows each of them at once. It is among the plug-ins as Ocean Skin.",
    "credits": "openDreamy by mmark, mod Madhouse",
    "restart": true,
-   "version": "1.1",
+   "version": "1.2",
    "package": "enigma2-plugin-skins-ocean-fhd",
-   "installed": 13946880,
+   "installed": 44093440,
    "skin": "Ocean-FHD",
-   "file": "files/enigma2-plugin-skins-ocean-fhd_1.1_all.ipk",
-   "size": 8874888,
-   "sha256": "5a19cbe4ac1c23787763d21342d44b25689c8ca1659d26debc6f78dc7063ac77",
+   "file": "files/enigma2-plugin-skins-ocean-fhd_1.2_all.ipk",
+   "size": 30969786,
+   "sha256": "69d77a2a4be3872443d524f2a440ae6fde7e6822f2b4a1fdc5a9e7c18941b8de",
+   "older": [
+    {
+     "version": "1.1",
+     "size": 8874888,
+     "sha256": "5a19cbe4ac1c23787763d21342d44b25689c8ca1659d26debc6f78dc7063ac77",
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/7a87cd21248da08f5d5dbced7010e4d2d79481e9/files/enigma2-plugin-skins-ocean-fhd_1.1_all.ipk"
+    }
+   ],
    "date": "2026-12-25",
    "icon": "",
    "shots": [
     "shots/ocean-fhd/1.jpg",
     "shots/ocean-fhd/2.jpg",
-    "shots/ocean-fhd/3.jpg"
+    "shots/ocean-fhd/3.jpg",
+    "shots/ocean-fhd/4.jpg",
+    "shots/ocean-fhd/5.jpg",
+    "shots/ocean-fhd/6.jpg",
+    "shots/ocean-fhd/7.jpg",
+    "shots/ocean-fhd/8.jpg"
    ],
    "shapes": [
+    1.7778,
+    1.7778,
+    1.7778,
+    1.7778,
+    1.7778,
     1.7778,
     1.7778,
     1.7778
@@ -205,25 +271,43 @@
    "en": "Wild",
    "about_ar": "الأسد وقت غروب السافانا.\n\nمصممة على صورة EGAMI وشاشة Full HD. على الصور التانية ممكن حاجات بسيطة ماتظهرش.",
    "about_en": "The lion in the evening of the savanna.\n\nMade for the EGAMI image and Full HD. On other images small things may be missing.",
-   "news_ar": "الطقس ومواقيت الصلاة بقوا حسب المدينة اللي تختارها من المتجر، والافتراضي القاهرة.",
-   "news_en": "Weather and prayer times now follow the town that you choose in the store; Cairo if none.",
+   "news_ar": "خمس ألوان (وفيهم النبيتي والفيروزي)، وشفافية وخلفية وحجم خط، من صفحة إعدادات بتوريك كل حاجة في ساعتها. هتلاقيها في البلجنات باسم Wild Skin. الشفافية بقت بالنسبة: من 0% لـ 40%، وكل ضغطة 5%، وبتشوفها قدامك قبل ما تحفظ.",
+   "news_en": "Five colours (wine and turquoise among them), clearness, ground and letters, on a page that shows each of them at once. It is among the plug-ins as Wild Skin.",
    "credits": "openDreamy by mmark, mod Madhouse",
    "restart": true,
-   "version": "1.1",
+   "version": "1.2",
    "package": "enigma2-plugin-skins-wild-fhd",
-   "installed": 14557184,
+   "installed": 44466176,
    "skin": "Wild-FHD",
-   "file": "files/enigma2-plugin-skins-wild-fhd_1.1_all.ipk",
-   "size": 9539244,
-   "sha256": "44a2790ea5aa0e4a3761dae3df43ac5c969ddca8e1378f1d1f46a7f16e733940",
+   "file": "files/enigma2-plugin-skins-wild-fhd_1.2_all.ipk",
+   "size": 31680056,
+   "sha256": "2ed65864de4c9affc2aa7a9d4c972004509319e25ef74f3b940cbfd503fd1a96",
+   "older": [
+    {
+     "version": "1.1",
+     "size": 9539244,
+     "sha256": "44a2790ea5aa0e4a3761dae3df43ac5c969ddca8e1378f1d1f46a7f16e733940",
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/7a87cd21248da08f5d5dbced7010e4d2d79481e9/files/enigma2-plugin-skins-wild-fhd_1.1_all.ipk"
+    }
+   ],
    "date": "2026-12-25",
    "icon": "",
    "shots": [
     "shots/wild-fhd/1.jpg",
     "shots/wild-fhd/2.jpg",
-    "shots/wild-fhd/3.jpg"
+    "shots/wild-fhd/3.jpg",
+    "shots/wild-fhd/4.jpg",
+    "shots/wild-fhd/5.jpg",
+    "shots/wild-fhd/6.jpg",
+    "shots/wild-fhd/7.jpg",
+    "shots/wild-fhd/8.jpg"
    ],
    "shapes": [
+    1.7778,
+    1.7778,
+    1.7778,
+    1.7778,
+    1.7778,
     1.7778,
     1.7778,
     1.7778
@@ -236,25 +320,43 @@
    "en": "Birds",
    "about_ar": "بغبغانات الغابة بألوانها.\n\nمصممة على صورة EGAMI وشاشة Full HD. على الصور التانية ممكن حاجات بسيطة ماتظهرش.",
    "about_en": "Macaws of the rain forest in all their colours.\n\nMade for the EGAMI image and Full HD. On other images small things may be missing.",
-   "news_ar": "الطقس ومواقيت الصلاة بقوا حسب المدينة اللي تختارها من المتجر، والافتراضي القاهرة.",
-   "news_en": "Weather and prayer times now follow the town that you choose in the store; Cairo if none.",
+   "news_ar": "خمس ألوان (وفيهم النبيتي والفيروزي)، وشفافية وخلفية وحجم خط، من صفحة إعدادات بتوريك كل حاجة في ساعتها. هتلاقيها في البلجنات باسم Birds Skin. الشفافية بقت بالنسبة: من 0% لـ 40%، وكل ضغطة 5%، وبتشوفها قدامك قبل ما تحفظ.",
+   "news_en": "Five colours (wine and turquoise among them), clearness, ground and letters, on a page that shows each of them at once. It is among the plug-ins as Birds Skin.",
    "credits": "openDreamy by mmark, mod Madhouse",
    "restart": true,
-   "version": "1.1",
+   "version": "1.2",
    "package": "enigma2-plugin-skins-birds-fhd",
-   "installed": 14843904,
+   "installed": 44417024,
    "skin": "Birds-FHD",
-   "file": "files/enigma2-plugin-skins-birds-fhd_1.1_all.ipk",
-   "size": 9775688,
-   "sha256": "849492f54c9a24cd1f036b0c224bea1e6f70e7dc0f2d528cb677196b303c7828",
+   "file": "files/enigma2-plugin-skins-birds-fhd_1.2_all.ipk",
+   "size": 31358754,
+   "sha256": "1033fbde57ebf49ad94bfa334fcf79ae722acadd0cf3808ae80c484878d3b43e",
+   "older": [
+    {
+     "version": "1.1",
+     "size": 9775688,
+     "sha256": "849492f54c9a24cd1f036b0c224bea1e6f70e7dc0f2d528cb677196b303c7828",
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/7a87cd21248da08f5d5dbced7010e4d2d79481e9/files/enigma2-plugin-skins-birds-fhd_1.1_all.ipk"
+    }
+   ],
    "date": "2026-12-25",
    "icon": "",
    "shots": [
     "shots/birds-fhd/1.jpg",
     "shots/birds-fhd/2.jpg",
-    "shots/birds-fhd/3.jpg"
+    "shots/birds-fhd/3.jpg",
+    "shots/birds-fhd/4.jpg",
+    "shots/birds-fhd/5.jpg",
+    "shots/birds-fhd/6.jpg",
+    "shots/birds-fhd/7.jpg",
+    "shots/birds-fhd/8.jpg"
    ],
    "shapes": [
+    1.7778,
+    1.7778,
+    1.7778,
+    1.7778,
+    1.7778,
     1.7778,
     1.7778,
     1.7778
@@ -537,5 +639,5 @@
   ],
   "date": "2026-12-25"
  },
- "updated": "2026-12-25 12:53"
+ "updated": "2026-12-25 13:09"
 }
