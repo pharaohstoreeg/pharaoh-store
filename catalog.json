@@ -8,18 +8,24 @@
    "en": "Ancient Egypt",
    "about_ar": "سكن البردي والمعابد، بسبع ألوان وشفافية تختارها من بلجن Ancient Egypt Skin اللي معاه.\n\nمصممة على صورة EGAMI وشاشة Full HD. على الصور التانية ممكن حاجات بسيطة ماتظهرش.",
    "about_en": "Papyrus and temples, in seven colours and with a clearness that you choose in its own plug-in.\n\nMade for the EGAMI image and Full HD. On other images small things may be missing.",
-   "news_ar": "رقم الإصدار في صفحة الإعدادات، وتظبيطات صغيرة.",
-   "news_en": "The version on the settings page, and small corrections.",
+   "news_ar": "تظبيطات صغيرة.",
+   "news_en": "Small corrections.",
    "credits": "openDreamy by mmark, mod Madhouse",
    "restart": true,
-   "version": "7.1",
+   "version": "7.2",
    "package": "enigma2-plugin-skins-pharaoh-fhd",
    "installed": 38899712,
    "skin": "Ancient-Egypt-FHD",
-   "file": "files/enigma2-plugin-skins-pharaoh-fhd_7.1_all.ipk",
-   "size": 30639686,
-   "sha256": "6c18b425397480de1b6e39a780bbc56942a531149c8182a94e95ecd9d5504172",
+   "file": "files/enigma2-plugin-skins-pharaoh-fhd_7.2_all.ipk",
+   "size": 30640336,
+   "sha256": "8b1fffe4849045e1d3d1bbaf73e303a04caf33d1ea8abca01bbe9cf8806b94cb",
    "older": [
+    {
+     "version": "7.1",
+     "size": 30639686,
+     "sha256": "6c18b425397480de1b6e39a780bbc56942a531149c8182a94e95ecd9d5504172",
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/08f0577c686d5b9283ebd41e05495434ea65c261/files/enigma2-plugin-skins-pharaoh-fhd_7.1_all.ipk"
+    },
     {
      "version": "7.0",
      "size": 30639602,
@@ -51,29 +57,29 @@
    "en": "Al-Aqsa",
    "about_ar": "قبة الصخرة وقت الغروب، بخمس ألوان (فاتح وليلي وأزرق قاشاني ونبيتي وفيروزي) وشفافية تختارها من بلجن Aqsa Skin اللي معاه.\n\nمصممة على صورة EGAMI وشاشة Full HD. على الصور التانية ممكن حاجات بسيطة ماتظهرش.",
    "about_en": "The Dome of the Rock at sunset, in five colours (light, night, tile blue, wine, turquoise) and with a clearness that you choose in its own plug-in.\n\nMade for the EGAMI image and Full HD. On other images small things may be missing.",
-   "news_ar": "صورة السكنة الصح في قايمة السكنات بدل الصورة الفرعونية، ودليل البرامج ولوحة الحروف أوضح في الألوان الغامقة، ورقم الإصدار في صفحة الإعدادات.",
-   "news_en": "Its own picture in the list of skins, a clearer programme guide and letter pad in the dark colours, and the version on the settings page.",
+   "news_ar": "القناة المختارة في دليل البرامج بلون السكنة، وصفحة التسجيلات أوضح في اللون الفاتح.",
+   "news_en": "The chosen channel in the programme guide has the colour of the skin, and the page of recordings is clearer on the light sheet.",
    "credits": "openDreamy by mmark, mod Madhouse",
    "restart": true,
-   "version": "1.5",
+   "version": "1.6",
    "package": "enigma2-plugin-skins-aqsa-fhd",
-   "installed": 48050176,
+   "installed": 48132096,
    "skin": "Aqsa-FHD",
-   "file": "files/enigma2-plugin-skins-aqsa-fhd_1.5_all.ipk",
-   "size": 35171388,
-   "sha256": "bc78a1e61905c653ab469814c3098e14e9709cd51415d32f59e8c1864c271939",
+   "file": "files/enigma2-plugin-skins-aqsa-fhd_1.6_all.ipk",
+   "size": 35250886,
+   "sha256": "019095ff00a012b163445ce0d4b25a46329bb9c866a340ea2fbc96ab4e50a1aa",
    "older": [
+    {
+     "version": "1.5",
+     "size": 35171388,
+     "sha256": "bc78a1e61905c653ab469814c3098e14e9709cd51415d32f59e8c1864c271939",
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/08f0577c686d5b9283ebd41e05495434ea65c261/files/enigma2-plugin-skins-aqsa-fhd_1.5_all.ipk"
+    },
     {
      "version": "1.4",
      "size": 35116062,
      "sha256": "4b8b119ea5e08486a38a5e92948810c266a271593dc134141600dfdbc8a1afd0",
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/634bb6c726728987aab9940f79b429a6c26f91c3/files/enigma2-plugin-skins-aqsa-fhd_1.4_all.ipk"
-    },
-    {
-     "version": "1.3",
-     "size": 35115932,
-     "sha256": "904b21973aa46a5a1136d9266545ead2d05a5d8a257a5242ea790445e4ba41cc",
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/7a87cd21248da08f5d5dbced7010e4d2d79481e9/files/enigma2-plugin-skins-aqsa-fhd_1.3_all.ipk"
     }
    ],
    "date": "2026-12-25",
@@ -106,29 +112,29 @@
    "en": "Al-Haram",
    "about_ar": "مآذن الحرم المكي وزخارف الرخام، بخمس ألوان (فاتح وأسود دهبي ونبيتي وفيروزي وبني) وشفافية تختارها من بلجن Haram Skin اللي معاه.\n\nمصممة على صورة EGAMI وشاشة Full HD. على الصور التانية ممكن حاجات بسيطة ماتظهرش.",
    "about_en": "The minarets of the Holy Mosque in Mecca, with marble ornaments.\n\nMade for the EGAMI image and Full HD. On other images small things may be missing.",
-   "news_ar": "صورة السكنة الصح في قايمة السكنات بدل الصورة الفرعونية، ودليل البرامج ولوحة الحروف أوضح في الألوان الغامقة، ورقم الإصدار في صفحة الإعدادات.",
-   "news_en": "Its own picture in the list of skins, a clearer programme guide and letter pad in the dark colours, and the version on the settings page.",
+   "news_ar": "القناة المختارة في دليل البرامج بلون السكنة، وصفحة التسجيلات أوضح في اللون الفاتح.",
+   "news_en": "The chosen channel in the programme guide has the colour of the skin, and the page of recordings is clearer on the light sheet.",
    "credits": "openDreamy by mmark, mod Madhouse",
    "restart": true,
-   "version": "1.3",
+   "version": "1.4",
    "package": "enigma2-plugin-skins-haram-fhd",
-   "installed": 45654016,
+   "installed": 45735936,
    "skin": "Haram-FHD",
-   "file": "files/enigma2-plugin-skins-haram-fhd_1.3_all.ipk",
-   "size": 32675102,
-   "sha256": "3ca981039a82ce39ffb357d3232f49724a2ab1d4df571bc2d8b25b469f1004f8",
+   "file": "files/enigma2-plugin-skins-haram-fhd_1.4_all.ipk",
+   "size": 32752978,
+   "sha256": "c204bae0a780fcb945eef44bc8b343b1f15d8b8066af1bb1055eeecd3278744f",
    "older": [
+    {
+     "version": "1.3",
+     "size": 32675102,
+     "sha256": "3ca981039a82ce39ffb357d3232f49724a2ab1d4df571bc2d8b25b469f1004f8",
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/08f0577c686d5b9283ebd41e05495434ea65c261/files/enigma2-plugin-skins-haram-fhd_1.3_all.ipk"
+    },
     {
      "version": "1.2",
      "size": 32623616,
      "sha256": "9c5579b21c705b2de5194db9b3b86083c07770c767858e615b959e20b2fa2823",
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/634bb6c726728987aab9940f79b429a6c26f91c3/files/enigma2-plugin-skins-haram-fhd_1.2_all.ipk"
-    },
-    {
-     "version": "1.1",
-     "size": 9471734,
-     "sha256": "b32ec3aff071fb164467944a6f1df8ce58ce376991c1b2bba3069c936de348d9",
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/7a87cd21248da08f5d5dbced7010e4d2d79481e9/files/enigma2-plugin-skins-haram-fhd_1.1_all.ipk"
     }
    ],
    "date": "2026-12-25",
@@ -161,29 +167,29 @@
    "en": "An-Nabawi",
    "about_ar": "القبة الخضراء والأقواس، بخمس ألوان (فاتح وليلي ونبيتي وفيروزي وأخضر غامق) وشفافية تختارها من بلجن Nabawi Skin اللي معاه.\n\nمصممة على صورة EGAMI وشاشة Full HD. على الصور التانية ممكن حاجات بسيطة ماتظهرش.",
    "about_en": "The Green Dome and the arches, in green and ivory.\n\nMade for the EGAMI image and Full HD. On other images small things may be missing.",
-   "news_ar": "صورة السكنة الصح في قايمة السكنات بدل الصورة الفرعونية، ودليل البرامج ولوحة الحروف أوضح في الألوان الغامقة، ورقم الإصدار في صفحة الإعدادات.",
-   "news_en": "Its own picture in the list of skins, a clearer programme guide and letter pad in the dark colours, and the version on the settings page.",
+   "news_ar": "القناة المختارة في دليل البرامج بلون السكنة، وصفحة التسجيلات أوضح في اللون الفاتح.",
+   "news_en": "The chosen channel in the programme guide has the colour of the skin, and the page of recordings is clearer on the light sheet.",
    "credits": "openDreamy by mmark, mod Madhouse",
    "restart": true,
-   "version": "1.3",
+   "version": "1.4",
    "package": "enigma2-plugin-skins-nabawi-fhd",
-   "installed": 47849472,
+   "installed": 47931392,
    "skin": "Nabawi-FHD",
-   "file": "files/enigma2-plugin-skins-nabawi-fhd_1.3_all.ipk",
-   "size": 34667032,
-   "sha256": "927afcb576c0eba26ff202bfbbccda2cf2cea1f992a024587811f47c07ffb97e",
+   "file": "files/enigma2-plugin-skins-nabawi-fhd_1.4_all.ipk",
+   "size": 34740278,
+   "sha256": "9991627f636682c13945fd35703743ff176582a76155e7aea9a5c2c7c2100089",
    "older": [
+    {
+     "version": "1.3",
+     "size": 34667032,
+     "sha256": "927afcb576c0eba26ff202bfbbccda2cf2cea1f992a024587811f47c07ffb97e",
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/08f0577c686d5b9283ebd41e05495434ea65c261/files/enigma2-plugin-skins-nabawi-fhd_1.3_all.ipk"
+    },
     {
      "version": "1.2",
      "size": 34612752,
      "sha256": "8d1a1babcf5ad2192396f512fd89d5020701586c7e49c9bf264aa16bd2f95e0b",
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/634bb6c726728987aab9940f79b429a6c26f91c3/files/enigma2-plugin-skins-nabawi-fhd_1.2_all.ipk"
-    },
-    {
-     "version": "1.1",
-     "size": 9508632,
-     "sha256": "9125444cd6bc73c320fe2b9bb4f8bda1a8ceb0084bb6fc890a43bce3e7dc3ba7",
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/7a87cd21248da08f5d5dbced7010e4d2d79481e9/files/enigma2-plugin-skins-nabawi-fhd_1.1_all.ipk"
     }
    ],
    "date": "2026-12-25",
@@ -216,29 +222,29 @@
    "en": "Ocean",
    "about_ar": "السلحفاة والشعاب المرجانية تحت المية، بخمس ألوان (فاتح وليلي ونبيتي وفيروزي وكحلي) وشفافية تختارها من بلجن Ocean Skin اللي معاه.\n\nمصممة على صورة EGAMI وشاشة Full HD. على الصور التانية ممكن حاجات بسيطة ماتظهرش.",
    "about_en": "A turtle over the coral reef.\n\nMade for the EGAMI image and Full HD. On other images small things may be missing.",
-   "news_ar": "صورة السكنة الصح في قايمة السكنات بدل الصورة الفرعونية، ودليل البرامج ولوحة الحروف أوضح في الألوان الغامقة، ورقم الإصدار في صفحة الإعدادات.",
-   "news_en": "Its own picture in the list of skins, a clearer programme guide and letter pad in the dark colours, and the version on the settings page.",
+   "news_ar": "القناة المختارة في دليل البرامج بلون السكنة، وصفحة التسجيلات أوضح في اللون الفاتح.",
+   "news_en": "The chosen channel in the programme guide has the colour of the skin, and the page of recordings is clearer on the light sheet.",
    "credits": "openDreamy by mmark, mod Madhouse",
    "restart": true,
-   "version": "1.3",
+   "version": "1.4",
    "package": "enigma2-plugin-skins-ocean-fhd",
-   "installed": 44171264,
+   "installed": 44253184,
    "skin": "Ocean-FHD",
-   "file": "files/enigma2-plugin-skins-ocean-fhd_1.3_all.ipk",
-   "size": 31035930,
-   "sha256": "a58973ffa08e4c4eae0dc68c340403f3d259902f8e181f69546ff85c9a86c92f",
+   "file": "files/enigma2-plugin-skins-ocean-fhd_1.4_all.ipk",
+   "size": 31113804,
+   "sha256": "24adf38005b6147787fc981a330764cf0d93cf6600a8f4d4dd79b4ef73e14bfb",
    "older": [
+    {
+     "version": "1.3",
+     "size": 31035930,
+     "sha256": "a58973ffa08e4c4eae0dc68c340403f3d259902f8e181f69546ff85c9a86c92f",
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/08f0577c686d5b9283ebd41e05495434ea65c261/files/enigma2-plugin-skins-ocean-fhd_1.3_all.ipk"
+    },
     {
      "version": "1.2",
      "size": 30969786,
      "sha256": "69d77a2a4be3872443d524f2a440ae6fde7e6822f2b4a1fdc5a9e7c18941b8de",
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/634bb6c726728987aab9940f79b429a6c26f91c3/files/enigma2-plugin-skins-ocean-fhd_1.2_all.ipk"
-    },
-    {
-     "version": "1.1",
-     "size": 8874888,
-     "sha256": "5a19cbe4ac1c23787763d21342d44b25689c8ca1659d26debc6f78dc7063ac77",
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/7a87cd21248da08f5d5dbced7010e4d2d79481e9/files/enigma2-plugin-skins-ocean-fhd_1.1_all.ipk"
     }
    ],
    "date": "2026-12-25",
@@ -271,29 +277,29 @@
    "en": "Wild",
    "about_ar": "الأسد وقت غروب السافانا، بخمس ألوان (فاتح وليلي ونبيتي وفيروزي وزيتوني) وشفافية تختارها من بلجن Wild Skin اللي معاه.\n\nمصممة على صورة EGAMI وشاشة Full HD. على الصور التانية ممكن حاجات بسيطة ماتظهرش.",
    "about_en": "The lion in the evening of the savanna.\n\nMade for the EGAMI image and Full HD. On other images small things may be missing.",
-   "news_ar": "صورة السكنة الصح في قايمة السكنات بدل الصورة الفرعونية، ودليل البرامج ولوحة الحروف أوضح في الألوان الغامقة، ورقم الإصدار في صفحة الإعدادات.",
-   "news_en": "Its own picture in the list of skins, a clearer programme guide and letter pad in the dark colours, and the version on the settings page.",
+   "news_ar": "القناة المختارة في دليل البرامج بلون السكنة، وصفحة التسجيلات أوضح في اللون الفاتح.",
+   "news_en": "The chosen channel in the programme guide has the colour of the skin, and the page of recordings is clearer on the light sheet.",
    "credits": "openDreamy by mmark, mod Madhouse",
    "restart": true,
-   "version": "1.3",
+   "version": "1.4",
    "package": "enigma2-plugin-skins-wild-fhd",
-   "installed": 44515328,
+   "installed": 44597248,
    "skin": "Wild-FHD",
-   "file": "files/enigma2-plugin-skins-wild-fhd_1.3_all.ipk",
-   "size": 31738884,
-   "sha256": "14117c2e1cb87cc9b86458135ddf473ef3d00bcc11b5f29cfd98ecd6653057ff",
+   "file": "files/enigma2-plugin-skins-wild-fhd_1.4_all.ipk",
+   "size": 31820590,
+   "sha256": "4da8b10a45ffbe4ccd72cbea6f0abcc033dbf9d554a811acd21ec3e914daea54",
    "older": [
+    {
+     "version": "1.3",
+     "size": 31738884,
+     "sha256": "14117c2e1cb87cc9b86458135ddf473ef3d00bcc11b5f29cfd98ecd6653057ff",
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/08f0577c686d5b9283ebd41e05495434ea65c261/files/enigma2-plugin-skins-wild-fhd_1.3_all.ipk"
+    },
     {
      "version": "1.2",
      "size": 31680056,
      "sha256": "2ed65864de4c9affc2aa7a9d4c972004509319e25ef74f3b940cbfd503fd1a96",
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/634bb6c726728987aab9940f79b429a6c26f91c3/files/enigma2-plugin-skins-wild-fhd_1.2_all.ipk"
-    },
-    {
-     "version": "1.1",
-     "size": 9539244,
-     "sha256": "44a2790ea5aa0e4a3761dae3df43ac5c969ddca8e1378f1d1f46a7f16e733940",
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/7a87cd21248da08f5d5dbced7010e4d2d79481e9/files/enigma2-plugin-skins-wild-fhd_1.1_all.ipk"
     }
    ],
    "date": "2026-12-25",
@@ -326,29 +332,29 @@
    "en": "Birds",
    "about_ar": "بغبغانات الغابة بألوانها، بخمس ألوان (فاتح وليلي ونبيتي وفيروزي وأخضر الغابة) وشفافية تختارها من بلجن Birds Skin اللي معاه.\n\nمصممة على صورة EGAMI وشاشة Full HD. على الصور التانية ممكن حاجات بسيطة ماتظهرش.",
    "about_en": "Macaws of the rain forest in all their colours.\n\nMade for the EGAMI image and Full HD. On other images small things may be missing.",
-   "news_ar": "صورة السكنة الصح في قايمة السكنات بدل الصورة الفرعونية، ودليل البرامج ولوحة الحروف أوضح في الألوان الغامقة، ورقم الإصدار في صفحة الإعدادات.",
-   "news_en": "Its own picture in the list of skins, a clearer programme guide and letter pad in the dark colours, and the version on the settings page.",
+   "news_ar": "القناة المختارة في دليل البرامج بلون السكنة، وصفحة التسجيلات أوضح في اللون الفاتح.",
+   "news_en": "The chosen channel in the programme guide has the colour of the skin, and the page of recordings is clearer on the light sheet.",
    "credits": "openDreamy by mmark, mod Madhouse",
    "restart": true,
-   "version": "1.3",
+   "version": "1.4",
    "package": "enigma2-plugin-skins-birds-fhd",
-   "installed": 44482560,
+   "installed": 44564480,
    "skin": "Birds-FHD",
-   "file": "files/enigma2-plugin-skins-birds-fhd_1.3_all.ipk",
-   "size": 31425766,
-   "sha256": "b09fe346ee44bf059737cd999f5c6017eb1a09532fea1aa877b555b3838818e8",
+   "file": "files/enigma2-plugin-skins-birds-fhd_1.4_all.ipk",
+   "size": 31498322,
+   "sha256": "52e8692621a93d31f346ae48800087d249cb3443b814e5294382d510c6cddddc",
    "older": [
+    {
+     "version": "1.3",
+     "size": 31425766,
+     "sha256": "b09fe346ee44bf059737cd999f5c6017eb1a09532fea1aa877b555b3838818e8",
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/08f0577c686d5b9283ebd41e05495434ea65c261/files/enigma2-plugin-skins-birds-fhd_1.3_all.ipk"
+    },
     {
      "version": "1.2",
      "size": 31358754,
      "sha256": "1033fbde57ebf49ad94bfa334fcf79ae722acadd0cf3808ae80c484878d3b43e",
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/634bb6c726728987aab9940f79b429a6c26f91c3/files/enigma2-plugin-skins-birds-fhd_1.2_all.ipk"
-    },
-    {
-     "version": "1.1",
-     "size": 9775688,
-     "sha256": "849492f54c9a24cd1f036b0c224bea1e6f70e7dc0f2d528cb677196b303c7828",
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/7a87cd21248da08f5d5dbced7010e4d2d79481e9/files/enigma2-plugin-skins-birds-fhd_1.1_all.ipk"
     }
    ],
    "date": "2026-12-25",
@@ -381,27 +387,27 @@
    "en": "Signal Analyzer",
    "about_ar": "محلل الإشارة: يقيس كل ترددات القمر من غير ما يقلب القنوات، ويقولك أسماء القنوات على كل تردد، ويدور على الجديد ويثبته في باقة لوحدها.\n\nبيشتغل من الريموت، أو من تطبيق Enigma Tools.\n\nاسمه على الريسيفر: Signal Analyzer",
    "about_en": "Measures every frequency of a satellite without changing channels, names the channels of each one, and finds new ones and stores them in a bouquet of their own.\n\nBy remote control, or from the Enigma Tools app.",
-   "news_ar": "رقم الإصدار بقى مكتوب في الصفحة نفسها.",
-   "news_en": "The version is written on the page itself.",
+   "news_ar": "أيقونة جديدة بتدل على شغل البرنامج.",
+   "news_en": "A new icon that tells what it does.",
    "restart": true,
-   "version": "2.5",
+   "version": "2.6",
    "package": "enigma2-plugin-extensions-pharaohsignal",
-   "installed": 2531328,
-   "file": "files/enigma2-plugin-extensions-pharaohsignal_2.5_all.ipk",
-   "size": 1869860,
-   "sha256": "488c49bfa46b8c45e7900e0eb034065aad3f94920c4a604635f584d668c454fa",
+   "installed": 2527232,
+   "file": "files/enigma2-plugin-extensions-pharaohsignal_2.6_all.ipk",
+   "size": 1863244,
+   "sha256": "b6bad1c0bd07dfa2bb5b4ec10a0cea2f3793aa047cab6d59e76ff9479f5f8ef8",
    "older": [
+    {
+     "version": "2.5",
+     "size": 1869860,
+     "sha256": "488c49bfa46b8c45e7900e0eb034065aad3f94920c4a604635f584d668c454fa",
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/08f0577c686d5b9283ebd41e05495434ea65c261/files/enigma2-plugin-extensions-pharaohsignal_2.5_all.ipk"
+    },
     {
      "version": "2.4",
      "size": 1869866,
      "sha256": "1835fc73e205487504a51e6a4cc6413817d8c584ce8006c7cae05da40b1e7d2f",
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/7a531777de8be64573a9826fadf9d251bb05344a/files/enigma2-plugin-extensions-pharaohsignal_2.4_all.ipk"
-    },
-    {
-     "version": "2.3",
-     "size": 1869856,
-     "sha256": "22de7fcad99159a78b44f6cd98c8feb5e6eaa34b0a9c0ab46ab73199e0fda6bc",
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/8a9e24a638f6addea0428d1e9043f4dd85826833/files/enigma2-plugin-extensions-pharaohsignal_2.3_all.ipk"
     }
    ],
    "date": "2026-12-25",
@@ -420,16 +426,24 @@
    "en": "Ultimate Signal 3X",
    "about_ar": "تحكم في 3 مواتير على الطبق (السكيو واللينس والفيد هورن) من تيونر واحد، بوضع محفوظ لكل تردد. اختراع أبو أرسلان.\n\nمحتاج المواتير والدايزك متركبين.",
    "about_en": "Moves three motors on the dish (skew, lens and feedhorn) from one tuner, with a stored place for every frequency. Invented by Abo Arslan.\n\nNeeds the motors and the DiSEqC switch.",
-   "news_ar": "أول نسخة على المتجر.",
-   "news_en": "First version in the store.",
+   "news_ar": "أيقونة جديدة بتدل على شغل البرنامج.",
+   "news_en": "A new icon that tells what it does.",
    "restart": true,
    "credits": "Wikimedia Commons: kallerna (CC BY-SA 4.0), Diego Delso (CC BY-SA 4.0), Marc Ryckaert (CC BY 3.0), Vyacheslav Argenberg (CC BY 4.0)",
-   "version": "5.2",
+   "version": "5.3",
    "package": "enigma2-plugin-extensions-trimotor",
-   "installed": 2277376,
-   "file": "files/enigma2-plugin-extensions-trimotor_5.2_all.ipk",
-   "size": 2135622,
-   "sha256": "db71cb1da8fbb09cf4fa928c7203dd78ebcb1d988a0628bf76b1e9b56b0f06b6",
+   "installed": 2256896,
+   "file": "files/enigma2-plugin-extensions-trimotor_5.3_all.ipk",
+   "size": 2114396,
+   "sha256": "9f98e03958a3b0db0142bb7372d6afed2e8c3357897a3df64a28a68e14ac3d30",
+   "older": [
+    {
+     "version": "5.2",
+     "size": 2135622,
+     "sha256": "db71cb1da8fbb09cf4fa928c7203dd78ebcb1d988a0628bf76b1e9b56b0f06b6",
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/08f0577c686d5b9283ebd41e05495434ea65c261/files/enigma2-plugin-extensions-trimotor_5.2_all.ipk"
+    }
+   ],
    "date": "2026-12-25",
    "icon": "icons/ultimate-signal.png",
    "shots": [
@@ -450,16 +464,22 @@
    "en": "Enigma Info",
    "about_ar": "لوحة معلومات على التليفزيون: الإشارة والمواتير والساعة والطقس وحالة الجهاز، بألوان كتير وخمس أشكال للإشارة.",
    "about_en": "An information board on the TV: signal, motors, clock, weather and the state of the receiver.",
-   "news_ar": "رقم الإصدار بقى مكتوب في الصفحة نفسها.",
-   "news_en": "The version is written on the page itself.",
+   "news_ar": "أيقونة جديدة بتدل على شغل البرنامج.",
+   "news_en": "A new icon that tells what it does.",
    "restart": true,
-   "version": "2.3",
+   "version": "2.4",
    "package": "enigma2-plugin-extensions-enigmainfo",
-   "installed": 15425536,
-   "file": "files/enigma2-plugin-extensions-enigmainfo_2.3_all.ipk",
-   "size": 11987614,
-   "sha256": "bcc9120e8d0f5310ee5514954dcf56f07deb4635ba2a97348ec61486f4cd7564",
+   "installed": 15429632,
+   "file": "files/enigma2-plugin-extensions-enigmainfo_2.4_all.ipk",
+   "size": 11991574,
+   "sha256": "b5fc32b60edb23b923a17e91d1d33ffd6e46bbd96e30be802bb57b647d58cbe2",
    "older": [
+    {
+     "version": "2.3",
+     "size": 11987614,
+     "sha256": "bcc9120e8d0f5310ee5514954dcf56f07deb4635ba2a97348ec61486f4cd7564",
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/08f0577c686d5b9283ebd41e05495434ea65c261/files/enigma2-plugin-extensions-enigmainfo_2.3_all.ipk"
+    },
     {
      "version": "2.2",
      "size": 11987606,
@@ -487,27 +507,27 @@
    "en": "Prayer Times",
    "about_ar": "مواقيت الصلاة بحساب الهيئة المصرية، وتنبيه هادي على الشاشة وقت كل صلاة، وعداد للصلاة الجاية.\n\nاسمه على الريسيفر: Prayer Times",
    "about_en": "Prayer times after the Egyptian authority, a quiet sign on the screen at each one, and a countdown to the next.",
-   "news_ar": "رقم الإصدار بقى مكتوب في الصفحة نفسها.",
-   "news_en": "The version is written on the page itself.",
+   "news_ar": "أيقونة جديدة بتدل على شغل البرنامج.",
+   "news_en": "A new icon that tells what it does.",
    "restart": true,
-   "version": "2.9",
+   "version": "3.0",
    "package": "enigma2-plugin-extensions-pharaohprayer",
-   "installed": 5259264,
-   "file": "files/enigma2-plugin-extensions-pharaohprayer_2.9_all.ipk",
-   "size": 4675216,
-   "sha256": "fdff240583f940f302686893d8e71f8db366f01accecca1823b616b25dbdf83b",
+   "installed": 5255168,
+   "file": "files/enigma2-plugin-extensions-pharaohprayer_3.0_all.ipk",
+   "size": 4672970,
+   "sha256": "b4e66e3d15a97386cb8ea1313feebdf587fa3a60a1131f6979d37704df251f09",
    "older": [
+    {
+     "version": "2.9",
+     "size": 4675216,
+     "sha256": "fdff240583f940f302686893d8e71f8db366f01accecca1823b616b25dbdf83b",
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/08f0577c686d5b9283ebd41e05495434ea65c261/files/enigma2-plugin-extensions-pharaohprayer_2.9_all.ipk"
+    },
     {
      "version": "2.8",
      "size": 4675208,
      "sha256": "7e5d0e88353b9a4b360e21b13674b25546cc111854b313be1e6e6668b93f5a56",
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/7a531777de8be64573a9826fadf9d251bb05344a/files/enigma2-plugin-extensions-pharaohprayer_2.8_all.ipk"
-    },
-    {
-     "version": "2.7",
-     "size": 4675200,
-     "sha256": "7f0b2bcfa2240422ba7b9bc6c673ea7cb1b73b126db9cc6cc878ab3f5cc15068",
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/b186b842207dd466405a230b0617828c4bf169c4/files/enigma2-plugin-extensions-pharaohprayer_2.7_all.ipk"
     }
    ],
    "date": "2026-12-25",
@@ -530,27 +550,27 @@
    "en": "LCD Pages",
    "about_ar": "صفحات على شاشة الـ LCD الأمامية بعد تغيير القناة: المواتير والإشارة والطقس والصلاة.\n\nللأجهزة اللي فيها شاشة أمامية ملونة زي Ultimo4K.\n\nاسمه على الريسيفر: LCD Pages",
    "about_en": "Pages on the front display after each channel: motors, signal, weather and prayers.\n\nFor receivers with a colour front display such as the Ultimo4K.",
-   "news_ar": "رقم الإصدار بقى مكتوب في الصفحة نفسها.",
-   "news_en": "The version is written on the page itself.",
+   "news_ar": "أيقونة جديدة بتدل على شغل البرنامج.",
+   "news_en": "A new icon that tells what it does.",
    "restart": true,
-   "version": "1.6",
+   "version": "1.7",
    "package": "enigma2-plugin-extensions-pharaohlcd",
-   "installed": 4378624,
-   "file": "files/enigma2-plugin-extensions-pharaohlcd_1.6_all.ipk",
-   "size": 3662664,
-   "sha256": "98cc7c5f0351f1140ca40f6864b01d75ceb0341f1db6f7a87513bf0ca754efa5",
+   "installed": 4276224,
+   "file": "files/enigma2-plugin-extensions-pharaohlcd_1.7_all.ipk",
+   "size": 3560844,
+   "sha256": "6df891653e3bdd5c9d3a21353cc66eb3aaafa020f719f8cb0108f9e217440e6d",
    "older": [
+    {
+     "version": "1.6",
+     "size": 3662664,
+     "sha256": "98cc7c5f0351f1140ca40f6864b01d75ceb0341f1db6f7a87513bf0ca754efa5",
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/08f0577c686d5b9283ebd41e05495434ea65c261/files/enigma2-plugin-extensions-pharaohlcd_1.6_all.ipk"
+    },
     {
      "version": "1.5",
      "size": 3662640,
      "sha256": "698245e1c66d4debe36420aec438e2f842e80f67b9e71a8252457cae84d463cf",
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/7a531777de8be64573a9826fadf9d251bb05344a/files/enigma2-plugin-extensions-pharaohlcd_1.5_all.ipk"
-    },
-    {
-     "version": "1.4",
-     "size": 3662642,
-     "sha256": "c64806068ad514bbf394782c5cff864c3839895cfacbebdd99b3c8c196d0d1b9",
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/b186b842207dd466405a230b0617828c4bf169c4/files/enigma2-plugin-extensions-pharaohlcd_1.4_all.ipk"
     }
    ],
    "date": "2026-12-25",
@@ -569,27 +589,27 @@
    "en": "Abo Arslan Panel",
    "about_ar": "باب واحد لكل بلجناتنا، في معبد بالنهار وبالليل.\n\nاسمه على الريسيفر: Abo Arslan Panel",
    "about_en": "One door to all our plug-ins, in a temple by day and by night.",
-   "news_ar": "خانة التحديثات: يشوف الجديد لنفسه وللبلجنات والسكنات، وينزّله من على التليفزيون. ورقم إصدار كل بلجن مكتوب جنبه.",
-   "news_en": "Updates: it looks for new versions of itself, the plug-ins and the skins, and installs them from the TV. The version of each stands beside it.",
+   "news_ar": "أيقونة جديدة بتدل على شغل البرنامج.",
+   "news_en": "A new icon that tells what it does.",
    "restart": true,
-   "version": "3.1",
+   "version": "3.2",
    "package": "enigma2-plugin-extensions-pharaohpanel",
-   "installed": 2482176,
-   "file": "files/enigma2-plugin-extensions-pharaohpanel_3.1_all.ipk",
-   "size": 2057084,
-   "sha256": "84c0da251890b99e5f67aa1f4b1169528a461cc1ef38912ac0dd428ce86bd3b5",
+   "installed": 2473984,
+   "file": "files/enigma2-plugin-extensions-pharaohpanel_3.2_all.ipk",
+   "size": 2046660,
+   "sha256": "85adce87a7e06f1027e3b3465e13d035a69a7b97abb2c5d334d8aef6b90c187d",
    "older": [
+    {
+     "version": "3.1",
+     "size": 2057084,
+     "sha256": "84c0da251890b99e5f67aa1f4b1169528a461cc1ef38912ac0dd428ce86bd3b5",
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/08f0577c686d5b9283ebd41e05495434ea65c261/files/enigma2-plugin-extensions-pharaohpanel_3.1_all.ipk"
+    },
     {
      "version": "3.0",
      "size": 2021472,
      "sha256": "05b99593d165415684676332aeeac4240a5c63aa8bb950bdb3dc36bd94515c50",
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/7a531777de8be64573a9826fadf9d251bb05344a/files/enigma2-plugin-extensions-pharaohpanel_3.0_all.ipk"
-    },
-    {
-     "version": "2.9",
-     "size": 2020974,
-     "sha256": "276b879e338416e151ebf3394ca23900518699db170e624aeb88bb2dd560e062",
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/b186b842207dd466405a230b0617828c4bf169c4/files/enigma2-plugin-extensions-pharaohpanel_2.9_all.ipk"
     }
    ],
    "date": "2026-12-25",
@@ -610,27 +630,27 @@
    "en": "Smart Cleaner",
    "about_ar": "ينضف الجهاز من الملفات اللي مالهاش لازمة، وعنده سلة محذوفات ترجع منها.\n\nاسمه على الريسيفر: Smart Cleaner",
    "about_en": "Cleans files that nothing needs, with a bin to bring them back from.",
-   "news_ar": "رقم الإصدار بقى مكتوب في الصفحة نفسها.",
-   "news_en": "The version is written on the page itself.",
+   "news_ar": "أيقونة جديدة بتدل على شغل البرنامج.",
+   "news_en": "A new icon that tells what it does.",
    "restart": true,
-   "version": "2.2",
+   "version": "2.3",
    "package": "enigma2-plugin-extensions-pharaohcleaner",
-   "installed": 3923968,
-   "file": "files/enigma2-plugin-extensions-pharaohcleaner_2.2_all.ipk",
-   "size": 3383694,
-   "sha256": "3ab368692b3c16b6c30d858419e334dde87576315feb957b9be8bcee967af65b",
+   "installed": 3919872,
+   "file": "files/enigma2-plugin-extensions-pharaohcleaner_2.3_all.ipk",
+   "size": 3378688,
+   "sha256": "5bd805ad096c1771abbd290ad419093de93bbed3abd8670d6d16d45172e7f56c",
    "older": [
+    {
+     "version": "2.2",
+     "size": 3383694,
+     "sha256": "3ab368692b3c16b6c30d858419e334dde87576315feb957b9be8bcee967af65b",
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/08f0577c686d5b9283ebd41e05495434ea65c261/files/enigma2-plugin-extensions-pharaohcleaner_2.2_all.ipk"
+    },
     {
      "version": "2.1",
      "size": 3383700,
      "sha256": "6ee0a00dce18c9df5a63863912f7c47de7874174adc981c8d83c7918ac57a401",
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/7a531777de8be64573a9826fadf9d251bb05344a/files/enigma2-plugin-extensions-pharaohcleaner_2.1_all.ipk"
-    },
-    {
-     "version": "2.0",
-     "size": 3383696,
-     "sha256": "b3850fe629abd8e3c67281a0930fb8a8fbe50c7c8d5ddbc39f8c68fef0b6d8ca",
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/8a9e24a638f6addea0428d1e9043f4dd85826833/files/enigma2-plugin-extensions-pharaohcleaner_2.0_all.ipk"
     }
    ],
    "date": "2026-12-25",
@@ -651,28 +671,28 @@
    "en": "Enigma Tools Ultimate",
    "about_ar": "كل أدوات الريسيفر من الموبايل: ريموت، قنوات وبث، ملفات، محرر قنوات، كاشف إشارة وتقرير PDF، نسخ احتياطي وتلنت.",
    "about_en": "All tools for the receiver on the phone: remote control, channels and live picture, files, channel editor, signal finder with PDF report, backup and Telnet.",
-   "news_ar": "مراجعة السكنات مابتقفش لو الشبكة قطعت لحظة: بتحاول تاني وتكمل. وزرار كاميرا في كل الصفحات اللي بتغطي البرنامج.",
-   "news_en": "The review of a skin goes on after the network was cut for a moment. And a camera button on every page that covers the app.",
-   "version": "17.9",
+   "news_ar": "أيقونة جديدة بتدل على شغل البرنامج.",
+   "news_en": "A new icon that tells what it does.",
+   "version": "18.0",
    "package": "com.abuarslan.e2remote",
-   "code": 102,
-   "file": "files/Enigma_Tools_Ultimate_17.9.apk",
-   "size": 11938568,
-   "sha256": "5773d6099ec044c19e2df840c3a1968f366b708f08ade3338f84d40e2a320913",
+   "code": 103,
+   "file": "files/Enigma_Tools_Ultimate_18.0.apk",
+   "size": 11885320,
+   "sha256": "2d394c015d409e8ee423402768036a7ad25e0ab92d583889074820deb4b801b9",
    "older": [
+    {
+     "version": "17.9",
+     "size": 11938568,
+     "sha256": "5773d6099ec044c19e2df840c3a1968f366b708f08ade3338f84d40e2a320913",
+     "code": 102,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/08f0577c686d5b9283ebd41e05495434ea65c261/files/Enigma_Tools_Ultimate_17.9.apk"
+    },
     {
      "version": "17.8",
      "size": 11938568,
      "sha256": "0485be245584be31eba1c1584dea90d6085802933e485979c05c67bb57404cab",
      "code": 101,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/ddcf03fe50d78b1b8bb4f18ddef590d4d5be646a/files/Enigma_Tools_Ultimate_17.8.apk"
-    },
-    {
-     "version": "17.7",
-     "size": 11938568,
-     "sha256": "1b2e9022f4d85d53670d4fd49e7ead36a05dacf1195b7326016c9a18465f6895",
-     "code": 100,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/cdba8f879aa08fedc66ed45cd7800011e946ace5/files/Enigma_Tools_Ultimate_17.7.apk"
     }
    ],
    "date": "2026-12-25",
@@ -691,28 +711,28 @@
    "en": "Enigma Info",
    "about_ar": "شاشة معلومات للموبايل أو التابلت أو Android TV: الإشارة والمواتير والساعة والصلاة والطقس من الريسيفر مباشرة.",
    "about_en": "An information screen for a phone, a tablet or Android TV: signal, motors, clock, prayers and weather straight from the receiver.",
-   "news_ar": "رقم الإصدار بقى فوق جنب اسم البرنامج على طول.",
-   "news_en": "The version stands beside the name at the top.",
-   "version": "2.3",
+   "news_ar": "أيقونة جديدة بتدل على شغل البرنامج.",
+   "news_en": "A new icon that tells what it does.",
+   "version": "2.4",
    "package": "com.abuarslan.e2info",
-   "code": 13,
-   "file": "files/Enigma_Info_2.3.apk",
-   "size": 3631240,
-   "sha256": "8974cf03716d0bffd6e943019d8bc1343508d22833e3f0ab0e79d00a72b9a14c",
+   "code": 14,
+   "file": "files/Enigma_Info_2.4.apk",
+   "size": 3491976,
+   "sha256": "ea713b3dcd578551f053cebc75404b798a9b42bc903360317e2235187742ba3f",
    "older": [
+    {
+     "version": "2.3",
+     "size": 3631240,
+     "sha256": "8974cf03716d0bffd6e943019d8bc1343508d22833e3f0ab0e79d00a72b9a14c",
+     "code": 13,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/08f0577c686d5b9283ebd41e05495434ea65c261/files/Enigma_Info_2.3.apk"
+    },
     {
      "version": "2.2",
      "size": 3631240,
      "sha256": "4014d5a13661a9e3ea79405dcb0e9889be45849e2c0178bcda37f3b1a192055f",
      "code": 12,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/634bb6c726728987aab9940f79b429a6c26f91c3/files/Enigma_Info_2.2.apk"
-    },
-    {
-     "version": "2.1",
-     "size": 3631240,
-     "sha256": "960cef2aa7d143862a52ce1c9fb33383502b29a6ed5332b342da985608591d44",
-     "code": 11,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/7a531777de8be64573a9826fadf9d251bb05344a/files/Enigma_Info_2.1.apk"
     }
    ],
    "date": "2026-12-25",
@@ -728,31 +748,31 @@
   }
  ],
  "store": {
-  "version": "1.14",
-  "news_ar": "اسم جديد: Abo Arslan Store (كان Pharaoh Store). وفي صفحة الريسيفر: اسم الجهاز بحروف كبيرة، وآخر إصدار جنب كل حاجة.",
-  "news_en": "A new name: Abo Arslan Store (it was Pharaoh Store). On the Receiver page the model in capitals, and the newest beside everything.",
+  "version": "1.15",
+  "news_ar": "أيقونة جديدة بتدل على شغل البرنامج.",
+  "news_en": "A new icon that tells what it does.",
   "package": "com.abuarslan.store",
-  "code": 15,
-  "file": "files/Abo_Arslan_Store_1.14.apk",
-  "size": 1598297,
-  "sha256": "ba91015cd1e1e7898894ca693a8c27eae5bc65647f88607b9477a369ac121c83",
+  "code": 16,
+  "file": "files/Abo_Arslan_Store_1.15.apk",
+  "size": 1577817,
+  "sha256": "7774186e2547dd2628a2dfea0236c9ed3b7c1da44634f4f091782daa7dae7a7a",
   "older": [
+   {
+    "version": "1.14",
+    "size": 1598297,
+    "sha256": "ba91015cd1e1e7898894ca693a8c27eae5bc65647f88607b9477a369ac121c83",
+    "code": 15,
+    "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/08f0577c686d5b9283ebd41e05495434ea65c261/files/Abo_Arslan_Store_1.14.apk"
+   },
    {
     "version": "1.13",
     "size": 1598297,
     "sha256": "581c853615bbcdc0c087d14376f9f80c8cc7c23ae9f56e3a3dcbca2a435ccb1e",
     "code": 14,
     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/b07011d1b0370fe5ffb190aa435bc0b7aa998537/files/Pharaoh_Store_1.13.apk"
-   },
-   {
-    "version": "1.12",
-    "size": 1598297,
-    "sha256": "ea5359e18eb3b93fa6faa7862e77ec1dbd6fc2bc91457a3afb0072eafffa49ca",
-    "code": 13,
-    "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/ddcf03fe50d78b1b8bb4f18ddef590d4d5be646a/files/Pharaoh_Store_1.12.apk"
    }
   ],
   "date": "2026-12-25"
  },
- "updated": "2026-12-25 15:45"
+ "updated": "2026-12-25 16:11"
 }
