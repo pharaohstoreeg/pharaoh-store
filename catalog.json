@@ -1226,12 +1226,12 @@
    "en": "Abo Arslan Panel",
    "about_ar": "باب واحد لكل بلجناتنا، في معبد بالنهار وبالليل.\n\nاسمه على الريسيفر: Abo Arslan Panel",
    "about_en": "One door to all our plug-ins, in a temple by day and by night.",
-   "news_ar": "بيعرف سكنة الفضاء ويفتح إعداداتها.",
-   "news_en": "It knows the Space skin and opens its settings.",
+   "news_ar": "بيعرف بلجن سكن اليوم، وبيقولك سكن بكره إيه.",
+   "news_en": "It knows Daily Skin and tells which skin comes tomorrow.",
    "restart": true,
-   "version": "3.3",
+   "version": "3.4",
    "package": "enigma2-plugin-extensions-pharaohpanel",
-   "installed": 2473984,
+   "installed": 2502656,
    "anywhere": true,
    "fits": [
     [
@@ -1277,21 +1277,21 @@
      "new"
     ]
    ],
-   "file": "files/enigma2-plugin-extensions-pharaohpanel_3.3_all.ipk",
-   "size": 2046678,
-   "sha256": "75e2268970ee7b428f99a76d718fdb3fa84351a706f6c105b4486b0c80aad9f8",
+   "file": "files/enigma2-plugin-extensions-pharaohpanel_3.4_all.ipk",
+   "size": 2070232,
+   "sha256": "6d26c7396e152d287fe7e22f957f1d39a4bbbcc12b3dd515a56c7a52edddcd55",
    "older": [
+    {
+     "version": "3.3",
+     "size": 2046678,
+     "sha256": "75e2268970ee7b428f99a76d718fdb3fa84351a706f6c105b4486b0c80aad9f8",
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/ea96172f05e71d0b7fd6bf8fc31f2982fdea7f9e/files/enigma2-plugin-extensions-pharaohpanel_3.3_all.ipk"
+    },
     {
      "version": "3.2",
      "size": 2046660,
      "sha256": "85adce87a7e06f1027e3b3465e13d035a69a7b97abb2c5d334d8aef6b90c187d",
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/507974ce5dd5d143544a06e51094514234b5b92f/files/enigma2-plugin-extensions-pharaohpanel_3.2_all.ipk"
-    },
-    {
-     "version": "3.1",
-     "size": 2057084,
-     "sha256": "84c0da251890b99e5f67aa1f4b1169528a461cc1ef38912ac0dd428ce86bd3b5",
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/08f0577c686d5b9283ebd41e05495434ea65c261/files/enigma2-plugin-extensions-pharaohpanel_3.1_all.ipk"
     }
    ],
    "date": "2026-12-25",
@@ -1299,6 +1299,78 @@
    "shots": [
     "shots/pharaoh-panel/3.jpg",
     "shots/pharaoh-panel/4.jpg"
+   ],
+   "shapes": [
+    1.7778,
+    1.7778
+   ]
+  },
+  {
+   "id": "daily-skin",
+   "kind": "plugin",
+   "ar": "سكن اليوم",
+   "en": "Daily Skin",
+   "about_ar": "كل يوم سكن جديد: بالدور، أو كل يوم من أيام الأسبوع له سكنه. وتثبّت اللي يعجبك أو تغيره في أي وقت.\n\nاسمه على الريسيفر: Daily Skin",
+   "about_en": "Another skin every day: in turn, or one for each day of the week. Keep the one you like or change it whenever you want.",
+   "news_ar": "أول نسخة على المتجر.",
+   "news_en": "First version in the store.",
+   "restart": true,
+   "version": "1.0",
+   "package": "enigma2-plugin-extensions-dailyskin",
+   "installed": 1863680,
+   "anywhere": true,
+   "fits": [
+    [
+     "EGAMI",
+     "11.0",
+     "3.13",
+     "used"
+    ],
+    [
+     "OpenATV",
+     "8.0.1",
+     "3.14",
+     "code"
+    ],
+    [
+     "OpenDroid",
+     "8.1.2",
+     "3.14",
+     "code"
+    ],
+    [
+     "OpenViX",
+     "6.9",
+     "3.14",
+     "code"
+    ],
+    [
+     "OpenPLi",
+     "scarthgap",
+     "3.12",
+     "code"
+    ],
+    [
+     "PurE2",
+     "7.6",
+     "3.13",
+     "new"
+    ],
+    [
+     "OpenSPA",
+     "8.7",
+     "3.14",
+     "new"
+    ]
+   ],
+   "file": "files/enigma2-plugin-extensions-dailyskin_1.0_all.ipk",
+   "size": 1433590,
+   "sha256": "67e0a6601750a553f493af8ffa29417bae1d030098a5857bab5ae6d4ce203337",
+   "date": "2026-12-25",
+   "icon": "icons/daily-skin.png",
+   "shots": [
+    "shots/daily-skin/1.jpg",
+    "shots/daily-skin/2.jpg"
    ],
    "shapes": [
     1.7778,
@@ -1619,5 +1691,5 @@
   ],
   "date": "2026-12-25"
  },
- "updated": "2026-12-25 19:38"
+ "updated": "2026-12-25 19:45"
 }
