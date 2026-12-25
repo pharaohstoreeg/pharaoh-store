@@ -1693,31 +1693,31 @@
   }
  ],
  "store": {
-  "version": "1.29",
-  "news_ar": "احفظ نسخة من كل حاجة عندك: على الموبايل، أو هارد الريسيفر، أو هارد الشبكة، أو Google Drive. ولو المتجر وقع، البرنامج بيركّب من نسختك.",
-  "news_en": "Keep a copy of everything: on the phone, the receiver's disk, a network disk or Google Drive. If the store is ever gone, the app installs from your copy.",
+  "version": "1.30",
+  "news_ar": "احفظ النسخ على هارد WD My Cloud Home أو أي فولدر مشترك على شبكة البيت، والبرنامج بيدوّر على الهارد لوحده.",
+  "news_en": "Keep copies on a WD My Cloud Home or any shared folder of your home network; the app finds the disk by itself.",
   "package": "com.abuarslan.store",
-  "code": 30,
-  "file": "files/Abo_Arslan_Store_1.29.apk",
-  "size": 1618777,
-  "sha256": "a0bdb3e51a04f48e1e749a71c90ccfb92740cf9f7e2cd6b1e5cefcd1d94ad4da",
+  "code": 31,
+  "file": "files/Abo_Arslan_Store_1.30.apk",
+  "size": 1622873,
+  "sha256": "4b96355ee71fbe969048494c1c78a84458d8afc6dd888f0f3abfa3ba5884ec41",
   "older": [
+   {
+    "version": "1.29",
+    "size": 1618777,
+    "sha256": "a0bdb3e51a04f48e1e749a71c90ccfb92740cf9f7e2cd6b1e5cefcd1d94ad4da",
+    "code": 30,
+    "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/dc41a73320b5cea0c6dbfe1f94d3c617b0f80b0a/files/Abo_Arslan_Store_1.29.apk"
+   },
    {
     "version": "1.28",
     "size": 1602393,
     "sha256": "bfc6ba52e974f27cb1831ffb6bcc3538c28ef250ac12c9c72c1b8c7dc0c9cf99",
     "code": 29,
     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/2dcaa72ad1b14239fc446bba324fd7b6e3a7f3a2/files/Abo_Arslan_Store_1.28.apk"
-   },
-   {
-    "version": "1.27",
-    "size": 1602393,
-    "sha256": "54a3812e8646f411dc483cfb7d4074f9edd87eb3a0cac9777198e234d6c9e47c",
-    "code": 28,
-    "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/a99e7dd31fead7d5b84e3f7cedef9ab3f399ca74/files/Abo_Arslan_Store_1.27.apk"
    }
   ],
   "date": "2026-12-25"
  },
- "updated": "2026-12-25 19:51"
+ "updated": "2026-12-25 20:04"
 }
