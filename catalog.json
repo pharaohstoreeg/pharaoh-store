@@ -1398,30 +1398,30 @@
    "en": "Enigma Tools Ultimate",
    "about_ar": "كل أدوات الريسيفر من الموبايل. بيلاقي الريسيفر على الشبكة لوحده.\n\n• ريموت كامل، وتغيير القنوات بلمسة\n• مشاهدة قناة على الموبايل والتليفزيون على غيرها، وراديو\n• كاشف إشارة: كل ترددات القمر في صورة، ولوحة إشارة وانت بتظبط الطبق\n• تقرير PDF كامل عن أي قمر\n• محرر الباقات والقنوات، واقتراح لوجو لكل قناة\n• توحيد لوجوهات التليفزيون والشاشة الأمامية\n• مدير ملفات بين الموبايل والريسيفر\n• وسائط الهارد: فيديو وصوت وصور\n• تركيب وحذف البلجنات، وتبديل السكنات\n• نسخ احتياطي ونقل الإعدادات بين الصور\n• حالة الجهاز: المعالج والذاكرة والحرارة\n• التحكم في المواتير التلاتة، وسماعة بلوتوث بالليل\n• تصوير شاشة التليفزيون، وأوامر Telnet\n• أشكال وألوان كتير، وعربي وإنجليزي",
    "about_en": "All tools for the receiver on the phone. It finds the receiver on the network by itself.\n\n• A complete remote control, and channels at a touch\n• Watch one channel on the phone while the TV shows another, and radio\n• Signal finder: a whole satellite in one picture, and a live meter for aiming the dish\n• A full PDF report of any satellite\n• Editor for bouquets and channels, with a logo suggested for each\n• One tidy folder of logos for the TV and one for the front display\n• File manager between phone and receiver\n• Media on the hard disk: video, music and pictures\n• Install and remove plug-ins, change the skin\n• Backup, and settings carried from one image to another\n• State of the receiver: processor, memory, temperature\n• The three motors, and Bluetooth headphones at night\n• Screenshots of the TV, and Telnet commands\n• Many looks and colours, Arabic and English",
-   "news_ar": "بيانات الريسيفر بتتكتب مرة واحدة: البرنامج بياخدها من برامجنا التانية على الموبايل لوحده.",
-   "news_en": "The receiver is typed once: the app takes it from our other apps on the phone by itself.",
-   "version": "18.9",
+   "news_ar": "شكل جديد لشاشة التحديث: هرم بيتبني حجر حجر. وبيانات الريسيفر بتتكتب مرة واحدة: البرنامج بياخدها من برامجنا التانية على الموبايل لوحده.",
+   "news_en": "A new look for updates: a pyramid built stone by stone. The receiver is typed once: the app takes it from our other apps on the phone by itself.",
+   "version": "19.0",
    "package": "com.abuarslan.e2remote",
-   "code": 112,
+   "code": 113,
    "needs_ar": "أندرويد 5 أو أحدث، وريسيفر Enigma2 على نفس الشبكة.",
    "needs_en": "Android 5 or newer, and an Enigma2 receiver on the same network.",
-   "file": "files/Enigma_Tools_Ultimate_18.9.apk",
-   "size": 11901704,
-   "sha256": "58a1f7f8d9a5779417d02de8fb77ae2147669250f30b3db87de307453b8588fd",
+   "file": "files/Enigma_Tools_Ultimate_19.0.apk",
+   "size": 11905800,
+   "sha256": "ec2ee8ca105a39a20da43903cc3cfa1d691373d16a2a0c31a4774894d86b483c",
    "older": [
+    {
+     "version": "18.9",
+     "size": 11901704,
+     "sha256": "58a1f7f8d9a5779417d02de8fb77ae2147669250f30b3db87de307453b8588fd",
+     "code": 112,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/a99e7dd31fead7d5b84e3f7cedef9ab3f399ca74/files/Enigma_Tools_Ultimate_18.9.apk"
+    },
     {
      "version": "18.8",
      "size": 11897608,
      "sha256": "7ccc7cac09d031357d9cb0e5216062c5a56e47bb96e04e7fd1e46abcb2aa2cc7",
      "code": 111,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/33e59df31038e623a16b7caa92d5f6eeb1ad01cd/files/Enigma_Tools_Ultimate_18.8.apk"
-    },
-    {
-     "version": "18.7",
-     "size": 16321969,
-     "sha256": "cb8d26cc50188810910acaa6aae4bdf03d484a53f465eaf9dab667ebdada4617",
-     "code": 110,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/275c52e6da195f398bd43383ff9d936b855de06c/files/Enigma_Tools_Ultimate_18.7.apk"
     }
    ],
    "date": "2026-12-25",
@@ -1458,30 +1458,30 @@
    "en": "Picon LCD",
    "about_ar": "كل حاجة تخص الشاشة الأمامية من الموبايل: لوجوهات القنوات وإعدادات الشاشة.\n\n• بيسحب لوجوهات قنواتك من الريسيفر، والأصل مش بيتلمس\n• خلفية للكل بضغطة، أو لكل لوجو لوحده\n• الوضع الذكي: أبيض بس للوجوهات الغامقة اللي بتختفي على الأسود\n• بيقرا مقاس خانة اللوجو من سكنة شاشتك ويظبط عليه\n• يكبّر اللوجو الصغير ويوضّح حوافه، ويدوّر على نسخة أوضح، أو ياخد صورة من عندك\n• معاينة على شكل شاشتك قبل ما تبعت\n• زرار للقنوات الجديدة: يجهّز لوجوهاتها بس ويبعتها\n• لوجوهات من النت لقنوات الـIPTV، بيتعرف عليها من اسمها\n• صورة حية للشاشة، والسطوع، وصفحات المواتير والإشارة والطقس، والمدينة\n• رجوع زي الأول بضغطة\n\nللأجهزة اللي فيها شاشة أمامية ملونة زي Ultimo 4K.",
    "about_en": "Everything about the front display from the phone: the logos of the channels and the settings of the display.\n\n• Takes a copy of your channels' logos; the originals are not touched\n• One ground for all, or one for each logo\n• Smart: white only behind dark logos that would vanish on black\n• Reads the size of the logo's place from the display's skin\n• Enlarges small logos with crisp edges, looks for clearer ones, or takes a picture of yours\n• A preview of your display before anything is sent\n• One button for new channels: only their logos are made and sent\n• Logos from the internet for IPTV channels, found by their names\n• A live picture of the display, brightness, the pages of motors, signal and weather, and the town\n• One button brings everything back\n\nFor receivers with a colour front display such as the Ultimo 4K.",
-   "news_ar": "بيانات الريسيفر بتتكتب مرة واحدة: البرنامج بياخدها من برامجنا التانية على الموبايل لوحده.",
-   "news_en": "The receiver is typed once: the app takes it from our other apps on the phone by itself.",
-   "version": "2.1",
+   "news_ar": "شكل جديد لشاشة التحديث: هرم بيتبني حجر حجر. وبيانات الريسيفر بتتكتب مرة واحدة: البرنامج بياخدها من برامجنا التانية على الموبايل لوحده.",
+   "news_en": "A new look for updates: a pyramid built stone by stone. The receiver is typed once: the app takes it from our other apps on the phone by itself.",
+   "version": "2.2",
    "package": "com.abuarslan.lcd",
-   "code": 12,
+   "code": 13,
    "needs_ar": "أندرويد 5 أو أحدث، وريسيفر Enigma2 بشاشة أمامية ملونة على نفس الشبكة.",
    "needs_en": "Android 5 or newer, and an Enigma2 receiver with a colour front display on the same network.",
-   "file": "files/Picon_LCD_2.1.apk",
-   "size": 1368949,
-   "sha256": "c44d4e7aab8881397255ee3f8ee8f1363bb6ff202b4f78eaa37f5168ffde6fd1",
+   "file": "files/Picon_LCD_2.2.apk",
+   "size": 1373045,
+   "sha256": "e4b5c64f06dd14581f4e9b4f67a9cf2d3d1ac0390170a0ce8fb551cda7326135",
    "older": [
+    {
+     "version": "2.1",
+     "size": 1368949,
+     "sha256": "c44d4e7aab8881397255ee3f8ee8f1363bb6ff202b4f78eaa37f5168ffde6fd1",
+     "code": 12,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/a99e7dd31fead7d5b84e3f7cedef9ab3f399ca74/files/Picon_LCD_2.1.apk"
+    },
     {
      "version": "2.0",
      "size": 1364853,
      "sha256": "65124e2263659c23f942f81acef8494134c6c7e75625e30f062dcc9977427fa8",
      "code": 11,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/33e59df31038e623a16b7caa92d5f6eeb1ad01cd/files/Picon_LCD_2.0.apk"
-    },
-    {
-     "version": "1.9",
-     "size": 1364853,
-     "sha256": "10fb97672c40c0c4782340829f59b6b65224908d839fcd6ea316702accebbe95",
-     "code": 10,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/a0277aa9a220319e9a566088b81b06a125d0c6a2/files/Picon_LCD_1.9.apk"
     }
    ],
    "date": "2026-12-25",
@@ -1502,17 +1502,24 @@
    "en": "MultiBoot Studio",
    "about_ar": "كل أنظمة المالتي بوت من الموبايل: صور البداية، ونقل الإعدادات، وتركيب السكنات والبلجنات.\n\n• اظبط نظام واحد وانقل إعداداته للباقي، والقديم بيتحفظ\n• ركّب السكنات والبلجنات على الأنظمة المقفولة من غير ما تفتحها\n• بيلاقي كل الأنظمة اللي على الجهاز ويوريك صورة كل واحد\n• صورة من موبايلك، أو 10 مشاهد جاهزة عليها اسم النظام\n• بتشوفها قبل ما تتبعت\n• الصورة الأصلية مش بتتلمس، وترجع لها بزرار",
    "about_en": "All systems of the multiboot from the phone: start pictures, settings, and our skins and plug-ins.\n\n• Set up one system and carry its settings to the others; what was there is kept\n• Install skins and plug-ins on sleeping systems without starting them\n• Finds all systems in the receiver and shows the picture of each\n• A picture from your phone, or one of 10 ready scenes with the name of the system\n• You see it before it is sent\n• The original picture is not touched, and one tap brings it back",
-   "news_ar": "نقل الإعدادات بين الأنظمة، وتركيب السكنات والبلجنات على الأنظمة المقفولة. وبيانات الريسيفر بتتكتب مرة واحدة: البرنامج بياخدها من برامجنا التانية على الموبايل لوحده.",
-   "news_en": "Move settings between systems, and install skins and plug-ins on the sleeping ones. The receiver is typed once: the app takes it from our other apps on the phone by itself.",
-   "version": "1.1",
+   "news_ar": "شكل جديد لشاشة التحديث: هرم بيتبني حجر حجر. ونقل الإعدادات بين الأنظمة، وتركيب السكنات والبلجنات على الأنظمة المقفولة. وبيانات الريسيفر بتتكتب مرة واحدة: البرنامج بياخدها من برامجنا التانية على الموبايل لوحده.",
+   "news_en": "A new look for updates: a pyramid built stone by stone. Move settings between systems, and install skins and plug-ins on the sleeping ones. The receiver is typed once: the app takes it from our other apps on the phone by itself.",
+   "version": "1.2",
    "package": "com.abuarslan.boot",
-   "code": 2,
+   "code": 3,
    "needs_ar": "أندرويد 5 أو أحدث، وريسيفر Enigma2 على نفس الشبكة.",
    "needs_en": "Android 5 or newer, and an Enigma2 receiver on the same network.",
-   "file": "files/MultiBoot_Studio_1.1.apk",
-   "size": 5281392,
-   "sha256": "e6a773e0c05d99caf6adce2595645e4f571f8738a2aa73c626deda9bbd42a7d6",
+   "file": "files/MultiBoot_Studio_1.2.apk",
+   "size": 5285488,
+   "sha256": "a28964b6eb3330fcb7a2455a15b35d88308311f288fd77fd238a0e138646eb44",
    "older": [
+    {
+     "version": "1.1",
+     "size": 5281392,
+     "sha256": "e6a773e0c05d99caf6adce2595645e4f571f8738a2aa73c626deda9bbd42a7d6",
+     "code": 2,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/a99e7dd31fead7d5b84e3f7cedef9ab3f399ca74/files/MultiBoot_Studio_1.1.apk"
+    },
     {
      "version": "1.0",
      "size": 5248560,
@@ -1547,30 +1554,30 @@
    "en": "Enigma Info",
    "about_ar": "شاشة معلومات للموبايل أو التابلت أو Android TV: الإشارة والمواتير والساعة والصلاة والطقس من الريسيفر مباشرة.",
    "about_en": "An information screen for a phone, a tablet or Android TV: signal, motors, clock, prayers and weather straight from the receiver.",
-   "news_ar": "بيانات الريسيفر بتتكتب مرة واحدة: البرنامج بياخدها من برامجنا التانية على الموبايل لوحده.",
-   "news_en": "The receiver is typed once: the app takes it from our other apps on the phone by itself.",
-   "version": "2.9",
+   "news_ar": "شكل جديد لشاشة التحديث: هرم بيتبني حجر حجر. وبيانات الريسيفر بتتكتب مرة واحدة: البرنامج بياخدها من برامجنا التانية على الموبايل لوحده.",
+   "news_en": "A new look for updates: a pyramid built stone by stone. The receiver is typed once: the app takes it from our other apps on the phone by itself.",
+   "version": "3.0",
    "package": "com.abuarslan.e2info",
-   "code": 19,
+   "code": 20,
    "needs_ar": "أندرويد 5 أو أحدث، وريسيفر Enigma2 على نفس الشبكة.",
    "needs_en": "Android 5 or newer, and an Enigma2 receiver on the same network.",
-   "file": "files/Enigma_Info_2.9.apk",
-   "size": 3508360,
-   "sha256": "a7a5e69af437cb61976e614dc824cdb710ac0ec2fcf543daa90a3b74c4f34d00",
+   "file": "files/Enigma_Info_3.0.apk",
+   "size": 3512456,
+   "sha256": "3da9a3172e25ef2d842d7605e8e3a147e1b35a994495579d8b22555cb096ccd9",
    "older": [
+    {
+     "version": "2.9",
+     "size": 3508360,
+     "sha256": "a7a5e69af437cb61976e614dc824cdb710ac0ec2fcf543daa90a3b74c4f34d00",
+     "code": 19,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/a99e7dd31fead7d5b84e3f7cedef9ab3f399ca74/files/Enigma_Info_2.9.apk"
+    },
     {
      "version": "2.8",
      "size": 3504264,
      "sha256": "7077725c9de129882bbae677038323070bdb810be6f06c29a3379695c5700fc9",
      "code": 18,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/33e59df31038e623a16b7caa92d5f6eeb1ad01cd/files/Enigma_Info_2.8.apk"
-    },
-    {
-     "version": "2.7",
-     "size": 3504264,
-     "sha256": "e8f3dec6f624adb82d48b586d6f091c6ef4bee33cdaf5b7132f748b52e5b5ef1",
-     "code": 17,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/a0277aa9a220319e9a566088b81b06a125d0c6a2/files/Enigma_Info_2.7.apk"
     }
    ],
    "date": "2026-12-25",
@@ -1586,31 +1593,31 @@
   }
  ],
  "store": {
-  "version": "1.27",
-  "news_ar": "بيانات الريسيفر بتتكتب مرة واحدة: البرنامج بياخدها من برامجنا التانية على الموبايل لوحده.",
-  "news_en": "The receiver is typed once: the app takes it from our other apps on the phone by itself.",
+  "version": "1.28",
+  "news_ar": "التقدم بقى هرم بيتبني حجر حجر والشمس بتطلع وراه. وبيانات الريسيفر بتتكتب مرة واحدة: البرنامج بياخدها من برامجنا التانية على الموبايل لوحده.",
+  "news_en": "Progress is now a pyramid that is built stone by stone, with the sun rising behind it. The receiver is typed once: the app takes it from our other apps on the phone by itself.",
   "package": "com.abuarslan.store",
-  "code": 28,
-  "file": "files/Abo_Arslan_Store_1.27.apk",
+  "code": 29,
+  "file": "files/Abo_Arslan_Store_1.28.apk",
   "size": 1602393,
-  "sha256": "54a3812e8646f411dc483cfb7d4074f9edd87eb3a0cac9777198e234d6c9e47c",
+  "sha256": "bfc6ba52e974f27cb1831ffb6bcc3538c28ef250ac12c9c72c1b8c7dc0c9cf99",
   "older": [
+   {
+    "version": "1.27",
+    "size": 1602393,
+    "sha256": "54a3812e8646f411dc483cfb7d4074f9edd87eb3a0cac9777198e234d6c9e47c",
+    "code": 28,
+    "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/a99e7dd31fead7d5b84e3f7cedef9ab3f399ca74/files/Abo_Arslan_Store_1.27.apk"
+   },
    {
     "version": "1.26",
     "size": 1598297,
     "sha256": "22d7932f0b170f9edc00e02a22e29a5f859a68b2439ea817c9ef26851b316c47",
     "code": 27,
     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/33e59df31038e623a16b7caa92d5f6eeb1ad01cd/files/Abo_Arslan_Store_1.26.apk"
-   },
-   {
-    "version": "1.25",
-    "size": 1598297,
-    "sha256": "49dab0dcced98f70bee0fe62e8c2df2c6a5393103f5b74333b8a9a1e09440e40",
-    "code": 26,
-    "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/8668e9c2e2aec0333c3d45386282eac91345e31e/files/Abo_Arslan_Store_1.25.apk"
    }
   ],
   "date": "2026-12-25"
  },
- "updated": "2026-12-25 19:29"
+ "updated": "2026-12-25 19:34"
 }
