@@ -19,32 +19,6 @@
    "file": "files/enigma2-plugin-skins-pharaoh-fhd_7.0_all.ipk",
    "size": 30639602,
    "sha256": "2195d570a8307be59767391d2c2bb0dadb27d1bb3db0c6e30b374a9e1e92c720",
-   "older": [
-    {
-     "version": "6.3",
-     "size": 30638100,
-     "sha256": "81c93a55beae88880a6104c072a3044c1cc0a816041e168fbda5a158d25071a1",
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/6a8702147234b438c44db6408c020d33e75c6b96/files/enigma2-plugin-skins-pharaoh-fhd_6.3_all.ipk"
-    },
-    {
-     "version": "6.2",
-     "size": 30637974,
-     "sha256": "ba3080b59430d964ca1ea97a58d43c71ae0c72c6684741df555ff68119af7d09",
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/7a87cd21248da08f5d5dbced7010e4d2d79481e9/files/enigma2-plugin-skins-pharaoh-fhd_6.2_all.ipk"
-    },
-    {
-     "version": "6.1",
-     "size": 30637740,
-     "sha256": "5b58319438f28a5fc312e9487251aa81260dc893e385dcc0845938627f0e2a0c",
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/42f8c8e5137806cfdb85cc10c73f798469a0370d/files/enigma2-plugin-skins-pharaoh-fhd_6.1_all.ipk"
-    },
-    {
-     "version": "6.0",
-     "size": 30635436,
-     "sha256": "99c7e444f1093b95bc3e0bb8cb5f4cafd5d1a157af21db2f8bf96ff6ea2174f8",
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/cd6e582ca17951eff715881620044d45fc78370b/files/enigma2-plugin-skins-pharaoh-fhd_6.0_all.ipk"
-    }
-   ],
    "date": "2026-12-25",
    "icon": "",
    "shots": [
@@ -86,18 +60,6 @@
      "size": 35115932,
      "sha256": "904b21973aa46a5a1136d9266545ead2d05a5d8a257a5242ea790445e4ba41cc",
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/7a87cd21248da08f5d5dbced7010e4d2d79481e9/files/enigma2-plugin-skins-aqsa-fhd_1.3_all.ipk"
-    },
-    {
-     "version": "1.2",
-     "size": 35115864,
-     "sha256": "dfbb175a31df197c70e8476e09bb4dde8b3c920a304055e3c0b42fd557390efa",
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/42f8c8e5137806cfdb85cc10c73f798469a0370d/files/enigma2-plugin-skins-aqsa-fhd_1.2_all.ipk"
-    },
-    {
-     "version": "1.1",
-     "size": 10095846,
-     "sha256": "1c20e1be822b5b070781d7d40ae02f47c9606009c1a9d38f7f54c9d671f5478d",
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/cd6e582ca17951eff715881620044d45fc78370b/files/enigma2-plugin-skins-aqsa-fhd_1.1_all.ipk"
     }
    ],
    "date": "2026-12-25",
@@ -570,18 +532,6 @@
      "size": 4814776,
      "sha256": "d7189f3fb5656c554221ccaa0813ca487ce7ca3807a50300419ee5b3d55f59e0",
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/8a9e24a638f6addea0428d1e9043f4dd85826833/files/enigma2-plugin-extensions-pharaohpanel_2.8_all.ipk"
-    },
-    {
-     "version": "2.7",
-     "size": 4814496,
-     "sha256": "5d05a340b8e63f706ab0c110b483b985443612b10ecd92e9716f69399a01bcc0",
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/bff40f4936d26f4ee8ea13f36bc3b458028424f6/files/enigma2-plugin-extensions-pharaohpanel_2.7_all.ipk"
-    },
-    {
-     "version": "2.6",
-     "size": 4814464,
-     "sha256": "b6977a79961d5e776ba293cf043ebaccd8f83707fd7581de1b7f79aaed016b22",
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/6b43be0ce19872cfcbfa2758e0170b0611de9e9d/files/enigma2-plugin-extensions-pharaohpanel_2.6_all.ipk"
     }
    ],
    "date": "2026-12-25",
@@ -659,13 +609,6 @@
      "sha256": "4f2dbe22c5d3c3b063ccac3076157968b46e906c6d77ba79930e92435b605e5f",
      "code": 95,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/8a9e24a638f6addea0428d1e9043f4dd85826833/files/Enigma_Tools_Ultimate_17.2.apk"
-    },
-    {
-     "version": "17.1",
-     "size": 11913925,
-     "sha256": "5f32ec01c9b566f8697eb62192c2b4ae93b1de5156859db337cdea9675271e35",
-     "code": 94,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/6a8702147234b438c44db6408c020d33e75c6b96/files/Enigma_Tools_Ultimate_17.1.apk"
     }
    ],
    "date": "2026-12-25",
@@ -705,45 +648,31 @@
   }
  ],
  "store": {
-  "version": "1.7",
-  "news_ar": "الأسامي الجديدة للبلجنات.",
-  "news_en": "The new names of the plug-ins.",
+  "version": "1.8",
+  "news_ar": "زرار نسخ سابقة: ترجع لأي واحدة من آخر نسختين.",
+  "news_en": "Earlier versions: go back to either of the last two.",
   "package": "com.abuarslan.store",
-  "code": 8,
-  "file": "files/Pharaoh_Store_1.7.apk",
+  "code": 9,
+  "file": "files/Pharaoh_Store_1.8.apk",
   "size": 1590105,
-  "sha256": "25c054da56b0f6940a5d04b7bba5912273f43d389e732055101ee82c76f19f0c",
+  "sha256": "d10e13ff079bcee9203b68d4591b63681b94f4a0b5c7e93056c5aae94d0c5bff",
   "older": [
+   {
+    "version": "1.7",
+    "size": 1590105,
+    "sha256": "25c054da56b0f6940a5d04b7bba5912273f43d389e732055101ee82c76f19f0c",
+    "code": 8,
+    "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/4afe7b2f317a983864d1cfb6d557991c1699a206/files/Pharaoh_Store_1.7.apk"
+   },
    {
     "version": "1.6",
     "size": 1590105,
     "sha256": "efe0cec5caa3eeb85debac65519566717072db5d26facea6f99abec6e6852326",
     "code": 7,
     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/8a9e24a638f6addea0428d1e9043f4dd85826833/files/Pharaoh_Store_1.6.apk"
-   },
-   {
-    "version": "1.5",
-    "size": 1590105,
-    "sha256": "8d97fdbabf7bbad586139d68ef503bb22b02d02a3438d3bee08741f609d3c07e",
-    "code": 6,
-    "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/3823304dfe364c1f8513861d2e863361626ce1ef/files/Pharaoh_Store_1.5.apk"
-   },
-   {
-    "version": "1.4",
-    "size": 1590105,
-    "sha256": "f9c2e309e019a5e00e0b8b806d7b96ddefafca98bc3e6e6d343e05ebdea6c565",
-    "code": 5,
-    "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/6834407007778debbf199bbd498174be6e69c66c/files/Pharaoh_Store_1.4.apk"
-   },
-   {
-    "version": "1.3",
-    "size": 1590105,
-    "sha256": "df120983f3233b276dd7dadce6d78a79b18120b2d7e8c6169ff6f57561b60387",
-    "code": 4,
-    "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/6a8702147234b438c44db6408c020d33e75c6b96/files/Pharaoh_Store_1.3.apk"
    }
   ],
   "date": "2026-12-25"
  },
- "updated": "2026-12-25 14:06"
+ "updated": "2026-12-25 14:12"
 }
