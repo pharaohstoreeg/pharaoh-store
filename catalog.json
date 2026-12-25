@@ -22,7 +22,7 @@
    "date": "2026-12-25",
    "icon": "",
    "shots": [
-    "shots/pharaoh-fhd/1.jpg",
+    "shots/pharaoh-fhd/0.jpg",
     "shots/pharaoh-fhd/2.jpg",
     "shots/pharaoh-fhd/3.jpg",
     "shots/pharaoh-fhd/4.jpg"
@@ -464,15 +464,22 @@
   }
  ],
  "store": {
-  "version": "1.1",
-  "news_ar": "زرارين ثابتين في كل الصفحات: واحد يصور صفحة المتجر، والصفحة الطويلة كلها في صورة واحدة، وواحد يصور شاشة الريسيفر. وتبعت الصورة على طول.",
-  "news_en": "Two buttons on every page: one photographs the store, a long page as one tall picture, the other the television. The picture can be sent at once.",
+  "version": "1.2",
+  "news_ar": "شرح كل حاجة في القوايم بقى جملة كاملة، واسم الصورة على الريسيفر بقى مفهوم، وكلمة السر مابتظهرش في الصور خالص.",
+  "news_en": "Whole sentences in the lists, the image of the receiver told in plain words, and nothing of the password in pictures.",
   "package": "com.abuarslan.store",
-  "code": 2,
-  "file": "files/Pharaoh_Store_1.1.apk",
+  "code": 3,
+  "file": "files/Pharaoh_Store_1.2.apk",
   "size": 1590105,
-  "sha256": "96e403eae38c9046c049367f4fdc4cb7a8b71ebaa7e30cdc551b892351d550bd",
+  "sha256": "d8040294af982d8ba5a6cc4f13b6a23f8847aa76a1ef9a83861307e39938e94d",
   "older": [
+   {
+    "version": "1.1",
+    "size": 1590105,
+    "sha256": "96e403eae38c9046c049367f4fdc4cb7a8b71ebaa7e30cdc551b892351d550bd",
+    "code": 2,
+    "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/8e7775d73d0059c4764974df49d58a09f02133e1/files/Pharaoh_Store_1.1.apk"
+   },
    {
     "version": "1.0",
     "size": 1581913,
@@ -483,5 +490,5 @@
   ],
   "date": "2026-12-25"
  },
- "updated": "2026-12-25 12:15"
+ "updated": "2026-12-25 12:18"
 }
