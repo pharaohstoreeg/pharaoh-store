@@ -702,28 +702,28 @@
    "en": "Enigma Tools Ultimate",
    "about_ar": "كل أدوات الريسيفر من الموبايل. بيلاقي الريسيفر على الشبكة لوحده.\n\n• ريموت كامل، وتغيير القنوات بلمسة\n• مشاهدة قناة على الموبايل والتليفزيون على غيرها، وراديو\n• كاشف إشارة: كل ترددات القمر في صورة، ولوحة إشارة وانت بتظبط الطبق\n• تقرير PDF كامل عن أي قمر\n• محرر الباقات والقنوات، واقتراح لوجو لكل قناة\n• توحيد لوجوهات التليفزيون والشاشة الأمامية\n• مدير ملفات بين الموبايل والريسيفر\n• وسائط الهارد: فيديو وصوت وصور\n• تركيب وحذف البلجنات، وتبديل السكنات\n• نسخ احتياطي ونقل الإعدادات بين الصور\n• حالة الجهاز: المعالج والذاكرة والحرارة\n• التحكم في المواتير التلاتة، وسماعة بلوتوث بالليل\n• تصوير شاشة التليفزيون، وأوامر Telnet\n• أشكال وألوان كتير، وعربي وإنجليزي",
    "about_en": "All tools for the receiver on the phone. It finds the receiver on the network by itself.\n\n• A complete remote control, and channels at a touch\n• Watch one channel on the phone while the TV shows another, and radio\n• Signal finder: a whole satellite in one picture, and a live meter for aiming the dish\n• A full PDF report of any satellite\n• Editor for bouquets and channels, with a logo suggested for each\n• One tidy folder of logos for the TV and one for the front display\n• File manager between phone and receiver\n• Media on the hard disk: video, music and pictures\n• Install and remove plug-ins, change the skin\n• Backup, and settings carried from one image to another\n• State of the receiver: processor, memory, temperature\n• The three motors, and Bluetooth headphones at night\n• Screenshots of the TV, and Telnet commands\n• Many looks and colours, Arabic and English",
-   "news_ar": "صور الصفحات الكاملة بتوصل لـ Claude أوضح.",
-   "news_en": "Pictures of whole pages reach Claude much clearer.",
-   "version": "18.3",
+   "news_ar": "طلبات Claude بتجيب أسماء كل الصور اللي على الجهاز، ولو لزقت أمر Telnet هناك بتوديه صفحة الأوامر.",
+   "news_en": "Requests from Claude can list all images in the receiver, and a Telnet command pasted there is taken to its own page.",
+   "version": "18.4",
    "package": "com.abuarslan.e2remote",
-   "code": 106,
-   "file": "files/Enigma_Tools_Ultimate_18.3.apk",
-   "size": 11893512,
-   "sha256": "a09c9468637e34f7cfe4e7427ebd9ed156983061282cacce0b07df65ce15fddb",
+   "code": 107,
+   "file": "files/Enigma_Tools_Ultimate_18.4.apk",
+   "size": 11897608,
+   "sha256": "353e4c567a60850f23a5bfa43613c5d6f7447dc3b1f1f1299dba975b8d37a77a",
    "older": [
+    {
+     "version": "18.3",
+     "size": 11893512,
+     "sha256": "a09c9468637e34f7cfe4e7427ebd9ed156983061282cacce0b07df65ce15fddb",
+     "code": 106,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/047b19ca0fad1d7179c41a27233abdfdd68cbee6/files/Enigma_Tools_Ultimate_18.3.apk"
+    },
     {
      "version": "18.2",
      "size": 11893512,
      "sha256": "0df07a5ff9265641eb236c6aa27a41e034c78bf9c5c0f0c263f942d95588ef83",
      "code": 105,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/321b768d1d3afa218eb96a9765c22a3d403b08d2/files/Enigma_Tools_Ultimate_18.2.apk"
-    },
-    {
-     "version": "18.1",
-     "size": 11889416,
-     "sha256": "88ba35bc0c793000164c93c9bed6713725f6dd694092f3cc06f99dcc0c10c85f",
-     "code": 104,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/870009a643d94a684189b4a6d07258d6aad2be80/files/Enigma_Tools_Ultimate_18.1.apk"
     }
    ],
    "date": "2026-12-25",
@@ -865,5 +865,5 @@
   ],
   "date": "2026-12-25"
  },
- "updated": "2026-12-25 18:32"
+ "updated": "2026-12-25 18:38"
 }
