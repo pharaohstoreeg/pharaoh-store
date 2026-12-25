@@ -581,27 +581,27 @@
    "en": "LCD Pages",
    "about_ar": "صفحات على شاشة الـ LCD الأمامية بعد تغيير القناة: المواتير والإشارة والطقس والصلاة.\n\nللأجهزة اللي فيها شاشة أمامية ملونة زي Ultimo4K.\n\nاسمه على الريسيفر: LCD Pages",
    "about_en": "Pages on the front display after each channel: motors, signal, weather and prayers.\n\nFor receivers with a colour front display such as the Ultimo4K.",
-   "news_ar": "أيقونة جديدة بتدل على شغل البرنامج.",
-   "news_en": "A new icon that tells what it does.",
+   "news_ar": "بياخد الإعدادات من تطبيق Picon LCD في ساعتها من غير ريستارت.",
+   "news_en": "It takes its settings from the app Picon LCD at once, without a restart.",
    "restart": true,
-   "version": "1.7",
+   "version": "1.8",
    "package": "enigma2-plugin-extensions-pharaohlcd",
    "installed": 4276224,
-   "file": "files/enigma2-plugin-extensions-pharaohlcd_1.7_all.ipk",
-   "size": 3560844,
-   "sha256": "6df891653e3bdd5c9d3a21353cc66eb3aaafa020f719f8cb0108f9e217440e6d",
+   "file": "files/enigma2-plugin-extensions-pharaohlcd_1.8_all.ipk",
+   "size": 3560994,
+   "sha256": "d60d77832797d94300935ca316a0daee260068b2a9c84f72528db98513c6c2f6",
    "older": [
+    {
+     "version": "1.7",
+     "size": 3560844,
+     "sha256": "6df891653e3bdd5c9d3a21353cc66eb3aaafa020f719f8cb0108f9e217440e6d",
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/f83d1012c07972ef604f946595f8a8c4611c225a/files/enigma2-plugin-extensions-pharaohlcd_1.7_all.ipk"
+    },
     {
      "version": "1.6",
      "size": 3662664,
      "sha256": "98cc7c5f0351f1140ca40f6864b01d75ceb0341f1db6f7a87513bf0ca754efa5",
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/08f0577c686d5b9283ebd41e05495434ea65c261/files/enigma2-plugin-extensions-pharaohlcd_1.6_all.ipk"
-    },
-    {
-     "version": "1.5",
-     "size": 3662640,
-     "sha256": "698245e1c66d4debe36420aec438e2f842e80f67b9e71a8252457cae84d463cf",
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/7a531777de8be64573a9826fadf9d251bb05344a/files/enigma2-plugin-extensions-pharaohlcd_1.5_all.ipk"
     }
    ],
    "date": "2026-12-25",
@@ -758,30 +758,30 @@
    "kind": "app",
    "ar": "Picon LCD",
    "en": "Picon LCD",
-   "about_ar": "لوجوهات الشاشة الأمامية من الموبايل: خلفية بيضا أو شفافة أو لون، والمقاس المظبوط لشاشتك.\n\n• بيسحب لوجوهات قنواتك من الريسيفر، والأصل مش بيتلمس\n• خلفية للكل بضغطة، أو لكل لوجو لوحده\n• الوضع الذكي: أبيض بس للوجوهات الغامقة اللي بتختفي على الأسود\n• بيقرا مقاس خانة اللوجو من سكنة شاشتك ويظبط عليه\n• يكبّر اللوجو الصغير ويوضّح حوافه، ويدوّر على نسخة أوضح، أو ياخد صورة من عندك\n• معاينة على شكل شاشتك قبل ما تبعت\n• زرار للقنوات الجديدة: يجهّز لوجوهاتها بس ويبعتها\n• سطوع الشاشة من الموبايل\n• رجوع زي الأول بضغطة\n\nللأجهزة اللي فيها شاشة أمامية ملونة زي Ultimo 4K.",
-   "about_en": "The logos of the front display from the phone: a white, clear or coloured ground, and exactly the size your display needs.\n\n• Takes a copy of your channels' logos; the originals are not touched\n• One ground for all, or one for each logo\n• Smart: white only behind dark logos that would vanish on black\n• Reads the size of the logo's place from the display's skin\n• Enlarges small logos with crisp edges, looks for clearer ones, or takes a picture of yours\n• A preview of your display before anything is sent\n• One button for new channels: only their logos are made and sent\n• The brightness of the display\n• One button brings everything back\n\nFor receivers with a colour front display such as the Ultimo 4K.",
-   "news_ar": "اسم جديد: Picon LCD (كان LCD Studio)، ومخصص للوجوهات القنوات بس. زرار للقنوات الجديدة، وسطوع الشاشة، والوضع الذكي أول اختيار.",
-   "news_en": "A new name: Picon LCD (it was LCD Studio), for channel logos only. A button for new channels, the brightness of the display, and Smart as the first choice.",
-   "version": "1.2",
+   "about_ar": "كل حاجة تخص الشاشة الأمامية من الموبايل: لوجوهات القنوات وإعدادات الشاشة.\n\n• بيسحب لوجوهات قنواتك من الريسيفر، والأصل مش بيتلمس\n• خلفية للكل بضغطة، أو لكل لوجو لوحده\n• الوضع الذكي: أبيض بس للوجوهات الغامقة اللي بتختفي على الأسود\n• بيقرا مقاس خانة اللوجو من سكنة شاشتك ويظبط عليه\n• يكبّر اللوجو الصغير ويوضّح حوافه، ويدوّر على نسخة أوضح، أو ياخد صورة من عندك\n• معاينة على شكل شاشتك قبل ما تبعت\n• زرار للقنوات الجديدة: يجهّز لوجوهاتها بس ويبعتها\n• لوجوهات من النت لقنوات الـIPTV، بيتعرف عليها من اسمها\n• صورة حية للشاشة، والسطوع، وصفحات المواتير والإشارة والطقس، والمدينة\n• رجوع زي الأول بضغطة\n\nللأجهزة اللي فيها شاشة أمامية ملونة زي Ultimo 4K.",
+   "about_en": "Everything about the front display from the phone: the logos of the channels and the settings of the display.\n\n• Takes a copy of your channels' logos; the originals are not touched\n• One ground for all, or one for each logo\n• Smart: white only behind dark logos that would vanish on black\n• Reads the size of the logo's place from the display's skin\n• Enlarges small logos with crisp edges, looks for clearer ones, or takes a picture of yours\n• A preview of your display before anything is sent\n• One button for new channels: only their logos are made and sent\n• Logos from the internet for IPTV channels, found by their names\n• A live picture of the display, brightness, the pages of motors, signal and weather, and the town\n• One button brings everything back\n\nFor receivers with a colour front display such as the Ultimo 4K.",
+   "news_ar": "صفحة لإعدادات الشاشة كلها: صورة حية ليها، والسطوع، وصفحات المواتير والإشارة والطقس، والمدينة. ولوجوهات من النت لقنوات الـIPTV.",
+   "news_en": "A page for all settings of the display: a live picture of it, brightness, the pages of motors, signal and weather, and the town. And logos from the internet for IPTV channels.",
+   "version": "1.3",
    "package": "com.abuarslan.lcd",
-   "code": 3,
-   "file": "files/Picon_LCD_1.2.apk",
-   "size": 1323893,
-   "sha256": "d26f5d0934459881d01f0f3d9680647e57a8b15b2aed712afc3bf5b42f043b1b",
+   "code": 4,
+   "file": "files/Picon_LCD_1.3.apk",
+   "size": 1344373,
+   "sha256": "3193d8608087eb2e590c110775320885d86802edb2dcd972d0f065e06b6930cf",
    "older": [
+    {
+     "version": "1.2",
+     "size": 1323893,
+     "sha256": "d26f5d0934459881d01f0f3d9680647e57a8b15b2aed712afc3bf5b42f043b1b",
+     "code": 3,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/f83d1012c07972ef604f946595f8a8c4611c225a/files/Picon_LCD_1.2.apk"
+    },
     {
      "version": "1.1",
      "size": 1319797,
      "sha256": "45ec368ffc43ae805e36c76ded3ea76ee8b65d7f1f2bfcd23769a0068dcd61c0",
      "code": 2,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/7e5ca908e4d9468e5e6c83e19632ae1fb96ba5c6/files/LCD_Studio_1.1.apk"
-    },
-    {
-     "version": "1.0",
-     "size": 1319797,
-     "sha256": "b83c027e9285ab9e1187997a6c70fb1019653d1522da752a3ae12b9888ae8659",
-     "code": 1,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/b063d3186df30146a6b72c986712abd79ec3002f/files/LCD_Studio_1.0.apk"
     }
    ],
    "date": "2026-12-25",
@@ -865,5 +865,5 @@
   ],
   "date": "2026-12-25"
  },
- "updated": "2026-12-25 17:56"
+ "updated": "2026-12-25 18:06"
 }
