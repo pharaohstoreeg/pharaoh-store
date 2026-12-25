@@ -760,14 +760,23 @@
    "en": "LCD Studio",
    "about_ar": "لوجوهات الشاشة الأمامية من الموبايل: خلفية بيضا أو شفافة أو لون، والمقاس المظبوط لشاشتك.\n\n• بيسحب لوجوهات قنواتك من الريسيفر، والأصل مش بيتلمس\n• خلفية للكل بضغطة، أو لكل لوجو لوحده\n• الوضع الذكي: أبيض بس للوجوهات الغامقة اللي بتختفي على الأسود\n• بيقرا مقاس خانة اللوجو من سكنة شاشتك ويظبط عليه\n• يكبّر اللوجو الصغير ويوضّح حوافه، ويدوّر على نسخة أوضح، أو ياخد صورة من عندك\n• معاينة على شكل شاشتك قبل ما تبعت\n• إعدادات صفحات LCD Pages\n• رجوع زي الأول بضغطة\n\nللأجهزة اللي فيها شاشة أمامية ملونة زي Ultimo 4K.",
    "about_en": "The logos of the front display from the phone: a white, clear or coloured ground, and exactly the size your display needs.\n\n• Takes a copy of your channels' logos; the originals are not touched\n• One ground for all, or one for each logo\n• Smart: white only behind dark logos that would vanish on black\n• Reads the size of the logo's place from the display's skin\n• Enlarges small logos with crisp edges, looks for clearer ones, or takes a picture of yours\n• A preview of your display before anything is sent\n• The settings of LCD Pages\n• One button brings everything back\n\nFor receivers with a colour front display such as the Ultimo 4K.",
-   "news_ar": "أول نسخة.",
-   "news_en": "The first version.",
-   "version": "1.0",
+   "news_ar": "مابقاش يعلّق عند «الشاشة بتطفي وترجع»: بيتابع التليفزيون لحد ما يرجع ويقولك. ولو الواجهة ماثبتتش، بيرجّع كل حاجة زي الأول لوحده.",
+   "news_en": "It no longer hangs while the screen goes off and comes back: it watches until the television is there, and puts everything back by itself if it does not stay.",
+   "version": "1.1",
    "package": "com.abuarslan.lcd",
-   "code": 1,
-   "file": "files/LCD_Studio_1.0.apk",
+   "code": 2,
+   "file": "files/LCD_Studio_1.1.apk",
    "size": 1319797,
-   "sha256": "b83c027e9285ab9e1187997a6c70fb1019653d1522da752a3ae12b9888ae8659",
+   "sha256": "45ec368ffc43ae805e36c76ded3ea76ee8b65d7f1f2bfcd23769a0068dcd61c0",
+   "older": [
+    {
+     "version": "1.0",
+     "size": 1319797,
+     "sha256": "b83c027e9285ab9e1187997a6c70fb1019653d1522da752a3ae12b9888ae8659",
+     "code": 1,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/b063d3186df30146a6b72c986712abd79ec3002f/files/LCD_Studio_1.0.apk"
+    }
+   ],
    "date": "2026-12-25",
    "icon": "icons/lcd-studio.png",
    "shots": [
@@ -849,5 +858,5 @@
   ],
   "date": "2026-12-25"
  },
- "updated": "2026-12-25 17:26"
+ "updated": "2026-12-25 17:36"
 }
