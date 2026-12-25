@@ -1398,30 +1398,30 @@
    "en": "Enigma Tools Ultimate",
    "about_ar": "كل أدوات الريسيفر من الموبايل. بيلاقي الريسيفر على الشبكة لوحده.\n\n• ريموت كامل، وتغيير القنوات بلمسة\n• مشاهدة قناة على الموبايل والتليفزيون على غيرها، وراديو\n• كاشف إشارة: كل ترددات القمر في صورة، ولوحة إشارة وانت بتظبط الطبق\n• تقرير PDF كامل عن أي قمر\n• محرر الباقات والقنوات، واقتراح لوجو لكل قناة\n• توحيد لوجوهات التليفزيون والشاشة الأمامية\n• مدير ملفات بين الموبايل والريسيفر\n• وسائط الهارد: فيديو وصوت وصور\n• تركيب وحذف البلجنات، وتبديل السكنات\n• نسخ احتياطي ونقل الإعدادات بين الصور\n• حالة الجهاز: المعالج والذاكرة والحرارة\n• التحكم في المواتير التلاتة، وسماعة بلوتوث بالليل\n• تصوير شاشة التليفزيون، وأوامر Telnet\n• أشكال وألوان كتير، وعربي وإنجليزي",
    "about_en": "All tools for the receiver on the phone. It finds the receiver on the network by itself.\n\n• A complete remote control, and channels at a touch\n• Watch one channel on the phone while the TV shows another, and radio\n• Signal finder: a whole satellite in one picture, and a live meter for aiming the dish\n• A full PDF report of any satellite\n• Editor for bouquets and channels, with a logo suggested for each\n• One tidy folder of logos for the TV and one for the front display\n• File manager between phone and receiver\n• Media on the hard disk: video, music and pictures\n• Install and remove plug-ins, change the skin\n• Backup, and settings carried from one image to another\n• State of the receiver: processor, memory, temperature\n• The three motors, and Bluetooth headphones at night\n• Screenshots of the TV, and Telnet commands\n• Many looks and colours, Arabic and English",
-   "news_ar": "طلبات Claude بتجيب صور بداية التشغيل لكل صورة على الجهاز.",
-   "news_en": "Requests from Claude can list the start pictures of every image.",
-   "version": "18.6",
+   "news_ar": "صور بداية التشغيل: غيّر الصورة اللي كل نظام في المالتي بوت بيفتح عليها، بمشاهد جاهزة أو بصورة من موبايلك.",
+   "news_en": "Start pictures: change what every image of the multiboot shows while it starts, with ready scenes or a picture from your phone.",
+   "version": "18.7",
    "package": "com.abuarslan.e2remote",
-   "code": 109,
+   "code": 110,
    "needs_ar": "أندرويد 5 أو أحدث، وريسيفر Enigma2 على نفس الشبكة.",
    "needs_en": "Android 5 or newer, and an Enigma2 receiver on the same network.",
-   "file": "files/Enigma_Tools_Ultimate_18.6.apk",
-   "size": 11897608,
-   "sha256": "80e12339c4df0e71535d424485d404eec905bfdcb66c456de43754d6c5f83610",
+   "file": "files/Enigma_Tools_Ultimate_18.7.apk",
+   "size": 16321969,
+   "sha256": "cb8d26cc50188810910acaa6aae4bdf03d484a53f465eaf9dab667ebdada4617",
    "older": [
+    {
+     "version": "18.6",
+     "size": 11897608,
+     "sha256": "80e12339c4df0e71535d424485d404eec905bfdcb66c456de43754d6c5f83610",
+     "code": 109,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/fe83c520adf68d1083c776a6c3116f86b2d806c3/files/Enigma_Tools_Ultimate_18.6.apk"
+    },
     {
      "version": "18.5",
      "size": 11897608,
      "sha256": "07ae11b97b3998045f9891aafce3648f5c6430d24e4ec4f54b740b134b95c581",
      "code": 108,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/920aae605e5796d5bee416f68b555ea2fcd2b21e/files/Enigma_Tools_Ultimate_18.5.apk"
-    },
-    {
-     "version": "18.4",
-     "size": 11897608,
-     "sha256": "353e4c567a60850f23a5bfa43613c5d6f7447dc3b1f1f1299dba975b8d37a77a",
-     "code": 107,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/a0277aa9a220319e9a566088b81b06a125d0c6a2/files/Enigma_Tools_Ultimate_18.4.apk"
     }
    ],
    "date": "2026-12-25",
@@ -1567,5 +1567,5 @@
   ],
   "date": "2026-12-25"
  },
- "updated": "2026-12-25 19:08"
+ "updated": "2026-12-25 19:16"
 }

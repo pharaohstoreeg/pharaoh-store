@@ -9,4 +9,5 @@ Skins and plug-ins for Enigma2 receivers, and the Android apps that go with them
 ## Credits
 - The skins are based on **openDreamy** by mmark, mod Madhouse.
 - Ultimate Signal 3X uses photographs from Wikimedia Commons by kallerna (CC BY-SA 4.0), Diego Delso (CC BY-SA 4.0), Marc Ryckaert (CC BY 3.0) and Vyacheslav Argenberg (CC BY 4.0). The backgrounds and icons made from the CC BY-SA photographs are under CC BY-SA 4.0 too.
+- The start pictures in Enigma Tools use the same photographs from Wikimedia Commons (Abu Simbel: Diego Delso, CC BY-SA 4.0; Giza: kallerna, CC BY-SA 4.0; Luxor: Vyacheslav Argenberg, CC BY 4.0; Philae: Marc Ryckaert, CC BY 3.0), with changed colours and size. The pictures made from the CC BY-SA photographs are under CC BY-SA 4.0 too.
 - Weather: Open-Meteo.com
