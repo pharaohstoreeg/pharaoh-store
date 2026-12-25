@@ -2,9 +2,9 @@
 
 Skins and plug-ins for Enigma2 receivers, and the Android apps that go with them. By Abu Arslan.
 
-**[Pharaoh Store for Android](https://github.com/pharaohstoreeg/pharaoh-store/releases)** installs them on a receiver and tells when there is something new.
+**[Pharaoh Store for Android](https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/main/Pharaoh_Store.apk)** installs them on a receiver and tells when there is something new.
 
-`catalog.json` is the list that the app reads. The packages themselves are under *Releases*.
+`catalog.json` is the list that the app reads. The packages themselves are in `files/`.
 
 ## Credits
 - The skins are based on **openDreamy** by mmark, mod Madhouse.
