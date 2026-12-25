@@ -507,15 +507,23 @@
    "en": "Pharaoh Panel",
    "about_ar": "باب واحد لكل بلجناتنا، في معبد بالنهار وبالليل.",
    "about_en": "One door to all our plug-ins, in a temple by day and by night.",
-   "news_ar": "الطقس ومواقيت الصلاة بقوا حسب المدينة اللي تختارها من المتجر، والافتراضي القاهرة.",
-   "news_en": "Weather and prayer times now follow the town that you choose in the store; Cairo if none.",
+   "news_ar": "أكواد الاختبار بقت تقدر تجرب صفحات إعدادات كل السكنات.",
+   "news_en": "The test codes can try the settings pages of all the skins now.",
    "restart": true,
-   "version": "2.6",
+   "version": "2.7",
    "package": "enigma2-plugin-extensions-pharaohpanel",
    "installed": 5570560,
-   "file": "files/enigma2-plugin-extensions-pharaohpanel_2.6_all.ipk",
-   "size": 4814464,
-   "sha256": "b6977a79961d5e776ba293cf043ebaccd8f83707fd7581de1b7f79aaed016b22",
+   "file": "files/enigma2-plugin-extensions-pharaohpanel_2.7_all.ipk",
+   "size": 4814496,
+   "sha256": "5d05a340b8e63f706ab0c110b483b985443612b10ecd92e9716f69399a01bcc0",
+   "older": [
+    {
+     "version": "2.6",
+     "size": 4814464,
+     "sha256": "b6977a79961d5e776ba293cf043ebaccd8f83707fd7581de1b7f79aaed016b22",
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/6b43be0ce19872cfcbfa2758e0170b0611de9e9d/files/enigma2-plugin-extensions-pharaohpanel_2.6_all.ipk"
+    }
+   ],
    "date": "2026-12-25",
    "icon": "icons/pharaoh-panel.png",
    "shots": [
@@ -639,5 +647,5 @@
   ],
   "date": "2026-12-25"
  },
- "updated": "2026-12-25 13:09"
+ "updated": "2026-12-25 13:10"
 }
