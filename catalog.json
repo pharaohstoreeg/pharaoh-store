@@ -1052,12 +1052,12 @@
    "en": "Prayer Times",
    "about_ar": "مواقيت الصلاة بحساب الهيئة المصرية، وتنبيه هادي على الشاشة وقت كل صلاة، وعداد للصلاة الجاية.\n\nاسمه على الريسيفر: Prayer Times",
    "about_en": "Prayer times after the Egyptian authority, a quiet sign on the screen at each one, and a countdown to the next.",
-   "news_ar": "أيقونة جديدة بتدل على شغل البرنامج.",
-   "news_en": "A new icon that tells what it does.",
+   "news_ar": "أذان بصوت: ملف تختاره من موبايلك يشتغل وقت الصلاة، والقناة ترجع بعده. والتحكم من برنامج الأذكار والمؤذن.",
+   "news_en": "The call aloud: a sound from your phone at prayer time, and the channel comes back after it. Set it from the Adhkar & Adhan app.",
    "restart": true,
-   "version": "3.0",
+   "version": "3.1",
    "package": "enigma2-plugin-extensions-pharaohprayer",
-   "installed": 5255168,
+   "installed": 5259264,
    "anywhere": true,
    "fits": [
     [
@@ -1103,21 +1103,21 @@
      "new"
     ]
    ],
-   "file": "files/enigma2-plugin-extensions-pharaohprayer_3.0_all.ipk",
-   "size": 4672970,
-   "sha256": "b4e66e3d15a97386cb8ea1313feebdf587fa3a60a1131f6979d37704df251f09",
+   "file": "files/enigma2-plugin-extensions-pharaohprayer_3.1_all.ipk",
+   "size": 4674744,
+   "sha256": "2b9fe7f110d9e68bd28ac2b2c5655697f0cf4f86ca9b6a2327e53693ffb9fa62",
    "older": [
+    {
+     "version": "3.0",
+     "size": 4672970,
+     "sha256": "b4e66e3d15a97386cb8ea1313feebdf587fa3a60a1131f6979d37704df251f09",
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/a4b2dc472beb04be8a5ac86d9248686888c04f94/files/enigma2-plugin-extensions-pharaohprayer_3.0_all.ipk"
+    },
     {
      "version": "2.9",
      "size": 4675216,
      "sha256": "fdff240583f940f302686893d8e71f8db366f01accecca1823b616b25dbdf83b",
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/08f0577c686d5b9283ebd41e05495434ea65c261/files/enigma2-plugin-extensions-pharaohprayer_2.9_all.ipk"
-    },
-    {
-     "version": "2.8",
-     "size": 4675208,
-     "sha256": "7e5d0e88353b9a4b360e21b13674b25546cc111854b313be1e6e6668b93f5a56",
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/7a531777de8be64573a9826fadf9d251bb05344a/files/enigma2-plugin-extensions-pharaohprayer_2.8_all.ipk"
     }
    ],
    "date": "2026-12-25",
@@ -1226,12 +1226,12 @@
    "en": "Abo Arslan Panel",
    "about_ar": "باب واحد لكل بلجناتنا، في معبد بالنهار وبالليل.\n\nاسمه على الريسيفر: Abo Arslan Panel",
    "about_en": "One door to all our plug-ins, in a temple by day and by night.",
-   "news_ar": "بيعرف بلجن سكن اليوم، وبيقولك سكن بكره إيه.",
-   "news_en": "It knows Daily Skin and tells which skin comes tomorrow.",
+   "news_ar": "بيعرف بلجن الأذكار.",
+   "news_en": "It knows Adhkar.",
    "restart": true,
-   "version": "3.4",
+   "version": "3.5",
    "package": "enigma2-plugin-extensions-pharaohpanel",
-   "installed": 2502656,
+   "installed": 2535424,
    "anywhere": true,
    "fits": [
     [
@@ -1277,21 +1277,21 @@
      "new"
     ]
    ],
-   "file": "files/enigma2-plugin-extensions-pharaohpanel_3.4_all.ipk",
-   "size": 2070232,
-   "sha256": "6d26c7396e152d287fe7e22f957f1d39a4bbbcc12b3dd515a56c7a52edddcd55",
+   "file": "files/enigma2-plugin-extensions-pharaohpanel_3.5_all.ipk",
+   "size": 2096756,
+   "sha256": "02b1fb48a20277b6b94b86a16e840291cb384ba93f734500632a6fa7c7c152bc",
    "older": [
+    {
+     "version": "3.4",
+     "size": 2070232,
+     "sha256": "6d26c7396e152d287fe7e22f957f1d39a4bbbcc12b3dd515a56c7a52edddcd55",
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/a4b2dc472beb04be8a5ac86d9248686888c04f94/files/enigma2-plugin-extensions-pharaohpanel_3.4_all.ipk"
+    },
     {
      "version": "3.3",
      "size": 2046678,
      "sha256": "75e2268970ee7b428f99a76d718fdb3fa84351a706f6c105b4486b0c80aad9f8",
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/ea96172f05e71d0b7fd6bf8fc31f2982fdea7f9e/files/enigma2-plugin-extensions-pharaohpanel_3.3_all.ipk"
-    },
-    {
-     "version": "3.2",
-     "size": 2046660,
-     "sha256": "85adce87a7e06f1027e3b3465e13d035a69a7b97abb2c5d334d8aef6b90c187d",
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/507974ce5dd5d143544a06e51094514234b5b92f/files/enigma2-plugin-extensions-pharaohpanel_3.2_all.ipk"
     }
    ],
    "date": "2026-12-25",
@@ -1371,6 +1371,79 @@
    "shots": [
     "shots/daily-skin/1.jpg",
     "shots/daily-skin/2.jpg"
+   ],
+   "shapes": [
+    1.7778,
+    1.7778
+   ]
+  },
+  {
+   "id": "adhkar",
+   "kind": "plugin",
+   "ar": "الأذكار",
+   "en": "Adhkar",
+   "about_ar": "ذكر يظهر على التليفزيون كل ربع أو نص ساعة أو ساعة، ويختفي لوحده من غير ما يوقف القناة. 10 أذكار مشهورة تختار منهم.\n\nاسمه على الريسيفر: Adhkar",
+   "about_en": "A remembrance over the picture every quarter, half or whole hour. It goes by itself and never stops the channel. Ten well-known ones to choose from.",
+   "news_ar": "أول نسخة على المتجر.",
+   "news_en": "First version in the store.",
+   "restart": true,
+   "credits": "Amiri font: The Amiri Project Authors, SIL OFL 1.1",
+   "version": "1.0",
+   "package": "enigma2-plugin-extensions-adhkar",
+   "installed": 2252800,
+   "anywhere": true,
+   "fits": [
+    [
+     "EGAMI",
+     "11.0",
+     "3.13",
+     "used"
+    ],
+    [
+     "OpenATV",
+     "8.0.1",
+     "3.14",
+     "code"
+    ],
+    [
+     "OpenDroid",
+     "8.1.2",
+     "3.14",
+     "code"
+    ],
+    [
+     "OpenViX",
+     "6.9",
+     "3.14",
+     "code"
+    ],
+    [
+     "OpenPLi",
+     "scarthgap",
+     "3.12",
+     "code"
+    ],
+    [
+     "PurE2",
+     "7.6",
+     "3.13",
+     "new"
+    ],
+    [
+     "OpenSPA",
+     "8.7",
+     "3.14",
+     "new"
+    ]
+   ],
+   "file": "files/enigma2-plugin-extensions-adhkar_1.0_all.ipk",
+   "size": 1591162,
+   "sha256": "ba1c4874ee61572d5e85e7d099b1534c62cb69644fb1a261a4bcea98b8bd15ec",
+   "date": "2026-12-25",
+   "icon": "icons/adhkar.png",
+   "shots": [
+    "shots/adhkar/1.jpg",
+    "shots/adhkar/2.jpg"
    ],
    "shapes": [
     1.7778,
@@ -1470,30 +1543,30 @@
    "en": "Enigma Tools Ultimate",
    "about_ar": "كل أدوات الريسيفر من الموبايل. بيلاقي الريسيفر على الشبكة لوحده.\n\n• ريموت كامل، وتغيير القنوات بلمسة\n• مشاهدة قناة على الموبايل والتليفزيون على غيرها، وراديو\n• كاشف إشارة: كل ترددات القمر في صورة، ولوحة إشارة وانت بتظبط الطبق\n• تقرير PDF كامل عن أي قمر\n• محرر الباقات والقنوات، واقتراح لوجو لكل قناة\n• توحيد لوجوهات التليفزيون والشاشة الأمامية\n• مدير ملفات بين الموبايل والريسيفر\n• وسائط الهارد: فيديو وصوت وصور\n• تركيب وحذف البلجنات، وتبديل السكنات\n• نسخ احتياطي ونقل الإعدادات بين الصور\n• حالة الجهاز: المعالج والذاكرة والحرارة\n• التحكم في المواتير التلاتة، وسماعة بلوتوث بالليل\n• تصوير شاشة التليفزيون، وأوامر Telnet\n• أشكال وألوان كتير، وعربي وإنجليزي",
    "about_en": "All tools for the receiver on the phone. It finds the receiver on the network by itself.\n\n• A complete remote control, and channels at a touch\n• Watch one channel on the phone while the TV shows another, and radio\n• Signal finder: a whole satellite in one picture, and a live meter for aiming the dish\n• A full PDF report of any satellite\n• Editor for bouquets and channels, with a logo suggested for each\n• One tidy folder of logos for the TV and one for the front display\n• File manager between phone and receiver\n• Media on the hard disk: video, music and pictures\n• Install and remove plug-ins, change the skin\n• Backup, and settings carried from one image to another\n• State of the receiver: processor, memory, temperature\n• The three motors, and Bluetooth headphones at night\n• Screenshots of the TV, and Telnet commands\n• Many looks and colours, Arabic and English",
-   "news_ar": "شكل جديد لشاشة التحديث: هرم بيتبني حجر حجر. وبيانات الريسيفر بتتكتب مرة واحدة: البرنامج بياخدها من برامجنا التانية على الموبايل لوحده.",
-   "news_en": "A new look for updates: a pyramid built stone by stone. The receiver is typed once: the app takes it from our other apps on the phone by itself.",
-   "version": "19.0",
+   "news_ar": "شكل التقدم بقى ساعة رملية، والرملة بتبني هرم.",
+   "news_en": "Progress is now an hourglass whose sand builds a pyramid.",
+   "version": "19.1",
    "package": "com.abuarslan.e2remote",
-   "code": 113,
+   "code": 114,
    "needs_ar": "أندرويد 5 أو أحدث، وريسيفر Enigma2 على نفس الشبكة.",
    "needs_en": "Android 5 or newer, and an Enigma2 receiver on the same network.",
-   "file": "files/Enigma_Tools_Ultimate_19.0.apk",
+   "file": "files/Enigma_Tools_Ultimate_19.1.apk",
    "size": 11905800,
-   "sha256": "ec2ee8ca105a39a20da43903cc3cfa1d691373d16a2a0c31a4774894d86b483c",
+   "sha256": "bf365ac7afb225083b649690e3d33158675dc1e305d3d4f9912b92a60d55ba9a",
    "older": [
+    {
+     "version": "19.0",
+     "size": 11905800,
+     "sha256": "ec2ee8ca105a39a20da43903cc3cfa1d691373d16a2a0c31a4774894d86b483c",
+     "code": 113,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/a4b2dc472beb04be8a5ac86d9248686888c04f94/files/Enigma_Tools_Ultimate_19.0.apk"
+    },
     {
      "version": "18.9",
      "size": 11901704,
      "sha256": "58a1f7f8d9a5779417d02de8fb77ae2147669250f30b3db87de307453b8588fd",
      "code": 112,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/a99e7dd31fead7d5b84e3f7cedef9ab3f399ca74/files/Enigma_Tools_Ultimate_18.9.apk"
-    },
-    {
-     "version": "18.8",
-     "size": 11897608,
-     "sha256": "7ccc7cac09d031357d9cb0e5216062c5a56e47bb96e04e7fd1e46abcb2aa2cc7",
-     "code": 111,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/33e59df31038e623a16b7caa92d5f6eeb1ad01cd/files/Enigma_Tools_Ultimate_18.8.apk"
     }
    ],
    "date": "2026-12-25",
@@ -1530,30 +1603,30 @@
    "en": "Picon LCD",
    "about_ar": "كل حاجة تخص الشاشة الأمامية من الموبايل: لوجوهات القنوات وإعدادات الشاشة.\n\n• بيسحب لوجوهات قنواتك من الريسيفر، والأصل مش بيتلمس\n• خلفية للكل بضغطة، أو لكل لوجو لوحده\n• الوضع الذكي: أبيض بس للوجوهات الغامقة اللي بتختفي على الأسود\n• بيقرا مقاس خانة اللوجو من سكنة شاشتك ويظبط عليه\n• يكبّر اللوجو الصغير ويوضّح حوافه، ويدوّر على نسخة أوضح، أو ياخد صورة من عندك\n• معاينة على شكل شاشتك قبل ما تبعت\n• زرار للقنوات الجديدة: يجهّز لوجوهاتها بس ويبعتها\n• لوجوهات من النت لقنوات الـIPTV، بيتعرف عليها من اسمها\n• صورة حية للشاشة، والسطوع، وصفحات المواتير والإشارة والطقس، والمدينة\n• رجوع زي الأول بضغطة\n\nللأجهزة اللي فيها شاشة أمامية ملونة زي Ultimo 4K.",
    "about_en": "Everything about the front display from the phone: the logos of the channels and the settings of the display.\n\n• Takes a copy of your channels' logos; the originals are not touched\n• One ground for all, or one for each logo\n• Smart: white only behind dark logos that would vanish on black\n• Reads the size of the logo's place from the display's skin\n• Enlarges small logos with crisp edges, looks for clearer ones, or takes a picture of yours\n• A preview of your display before anything is sent\n• One button for new channels: only their logos are made and sent\n• Logos from the internet for IPTV channels, found by their names\n• A live picture of the display, brightness, the pages of motors, signal and weather, and the town\n• One button brings everything back\n\nFor receivers with a colour front display such as the Ultimo 4K.",
-   "news_ar": "لوجوهات القنوات في صفحة، ولوجوهات الـIPTV في صفحة لوحدها: كل واحدة بتتجاب وتتبعت من غير ما تلمس التانية. وتقدر تشوف كل باقة لوحدها.",
-   "news_en": "Logos of channels on one page and those of IPTV on their own: each is brought and sent without touching the other. And each list can be seen by itself.",
-   "version": "2.3",
+   "news_ar": "شكل التقدم بقى ساعة رملية، والرملة بتبني هرم.",
+   "news_en": "Progress is now an hourglass whose sand builds a pyramid.",
+   "version": "2.4",
    "package": "com.abuarslan.lcd",
-   "code": 14,
+   "code": 15,
    "needs_ar": "أندرويد 5 أو أحدث، وريسيفر Enigma2 بشاشة أمامية ملونة على نفس الشبكة.",
    "needs_en": "Android 5 or newer, and an Enigma2 receiver with a colour front display on the same network.",
-   "file": "files/Picon_LCD_2.3.apk",
+   "file": "files/Picon_LCD_2.4.apk",
    "size": 1377141,
-   "sha256": "2118466f8b43a5d8a2a54a73fde9c9482d3445d61bbaf365325b60f2cd4bba75",
+   "sha256": "4c1ce18b3b463cf78e068859c476f1b8e7063ac079ad0a37165b416dd2e3aa84",
    "older": [
+    {
+     "version": "2.3",
+     "size": 1377141,
+     "sha256": "2118466f8b43a5d8a2a54a73fde9c9482d3445d61bbaf365325b60f2cd4bba75",
+     "code": 14,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/a4b2dc472beb04be8a5ac86d9248686888c04f94/files/Picon_LCD_2.3.apk"
+    },
     {
      "version": "2.2",
      "size": 1373045,
      "sha256": "e4b5c64f06dd14581f4e9b4f67a9cf2d3d1ac0390170a0ce8fb551cda7326135",
      "code": 13,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/0d9e0e93d43c3f37dbeb949901d6c8c9a0cc440d/files/Picon_LCD_2.2.apk"
-    },
-    {
-     "version": "2.1",
-     "size": 1368949,
-     "sha256": "c44d4e7aab8881397255ee3f8ee8f1363bb6ff202b4f78eaa37f5168ffde6fd1",
-     "code": 12,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/a99e7dd31fead7d5b84e3f7cedef9ab3f399ca74/files/Picon_LCD_2.1.apk"
     }
    ],
    "date": "2026-12-25",
@@ -1574,30 +1647,30 @@
    "en": "MultiBoot Studio",
    "about_ar": "كل أنظمة المالتي بوت من الموبايل: صور البداية، ونقل الإعدادات، وتركيب السكنات والبلجنات.\n\n• اظبط نظام واحد وانقل إعداداته للباقي، والقديم بيتحفظ\n• ركّب السكنات والبلجنات على الأنظمة المقفولة من غير ما تفتحها\n• بيلاقي كل الأنظمة اللي على الجهاز ويوريك صورة كل واحد\n• صورة من موبايلك، أو 10 مشاهد جاهزة عليها اسم النظام\n• بتشوفها قبل ما تتبعت\n• الصورة الأصلية مش بتتلمس، وترجع لها بزرار",
    "about_en": "All systems of the multiboot from the phone: start pictures, settings, and our skins and plug-ins.\n\n• Set up one system and carry its settings to the others; what was there is kept\n• Install skins and plug-ins on sleeping systems without starting them\n• Finds all systems in the receiver and shows the picture of each\n• A picture from your phone, or one of 10 ready scenes with the name of the system\n• You see it before it is sent\n• The original picture is not touched, and one tap brings it back",
-   "news_ar": "شكل جديد لشاشة التحديث: هرم بيتبني حجر حجر. ونقل الإعدادات بين الأنظمة، وتركيب السكنات والبلجنات على الأنظمة المقفولة. وبيانات الريسيفر بتتكتب مرة واحدة: البرنامج بياخدها من برامجنا التانية على الموبايل لوحده.",
-   "news_en": "A new look for updates: a pyramid built stone by stone. Move settings between systems, and install skins and plug-ins on the sleeping ones. The receiver is typed once: the app takes it from our other apps on the phone by itself.",
-   "version": "1.2",
+   "news_ar": "شكل التقدم بقى ساعة رملية، والرملة بتبني هرم.",
+   "news_en": "Progress is now an hourglass whose sand builds a pyramid.",
+   "version": "1.3",
    "package": "com.abuarslan.boot",
-   "code": 3,
+   "code": 4,
    "needs_ar": "أندرويد 5 أو أحدث، وريسيفر Enigma2 على نفس الشبكة.",
    "needs_en": "Android 5 or newer, and an Enigma2 receiver on the same network.",
-   "file": "files/MultiBoot_Studio_1.2.apk",
+   "file": "files/MultiBoot_Studio_1.3.apk",
    "size": 5285488,
-   "sha256": "a28964b6eb3330fcb7a2455a15b35d88308311f288fd77fd238a0e138646eb44",
+   "sha256": "44cec74583e34692a7b24408b0360effc25b515ab0fe8bd826c9c6a1623a6f9e",
    "older": [
+    {
+     "version": "1.2",
+     "size": 5285488,
+     "sha256": "a28964b6eb3330fcb7a2455a15b35d88308311f288fd77fd238a0e138646eb44",
+     "code": 3,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/a4b2dc472beb04be8a5ac86d9248686888c04f94/files/MultiBoot_Studio_1.2.apk"
+    },
     {
      "version": "1.1",
      "size": 5281392,
      "sha256": "e6a773e0c05d99caf6adce2595645e4f571f8738a2aa73c626deda9bbd42a7d6",
      "code": 2,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/a99e7dd31fead7d5b84e3f7cedef9ab3f399ca74/files/MultiBoot_Studio_1.1.apk"
-    },
-    {
-     "version": "1.0",
-     "size": 5248560,
-     "sha256": "292ef72ba991f3ae67debbd67fdcbef8339ab35b8ecb6bfa7a1caf5bcfd5b8c6",
-     "code": 1,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/33e59df31038e623a16b7caa92d5f6eeb1ad01cd/files/MultiBoot_Studio_1.0.apk"
     }
    ],
    "date": "2026-12-25",
@@ -1626,21 +1699,58 @@
    "en": "Daily Skin",
    "about_ar": "رتّب من الموبايل سكن كل يوم على الريسيفر.\n\n• بالدور: كل يوم اللي بعده\n• أو بأيام الأسبوع: كل يوم له سكنه\n• عجبك سكن؟ ثبّته بضغطة، وارجع للدور وقت ما تحب\n• شغّل أي سكن دلوقتي من مكانك\n• لو البلجن مش على الريسيفر، بيركّبه لوحده",
    "about_en": "Arrange from the phone which skin the receiver wears each day.\n\n• In turn: every day the next one\n• Or by weekday: each day its own\n• Keep the one you like with one tap, and let it change again whenever you want\n• Use any skin at once from where you are\n• Installs the plug-in on the receiver if it is missing",
-   "news_ar": "أول نسخة.",
-   "news_en": "First version.",
-   "version": "1.0",
+   "news_ar": "شكل التقدم بقى ساعة رملية، والرملة بتبني هرم.",
+   "news_en": "Progress is now an hourglass whose sand builds a pyramid.",
+   "version": "1.1",
    "package": "com.abuarslan.daily",
-   "code": 1,
+   "code": 2,
    "needs_ar": "أندرويد 5 أو أحدث، وريسيفر Enigma2 على نفس الشبكة.",
    "needs_en": "Android 5 or newer, and an Enigma2 receiver on the same network.",
-   "file": "files/Daily_Skin_1.0.apk",
-   "size": 754361,
-   "sha256": "caecaa27348baac8983c79bfb6e42f969b9e1f7f9f4628edfa04ce9a17a14c8f",
+   "file": "files/Daily_Skin_1.1.apk",
+   "size": 758457,
+   "sha256": "a39744e523e227bd3e0ea41eccb2b5c258181465388344de686d44d03c5a9f2c",
+   "older": [
+    {
+     "version": "1.0",
+     "size": 754361,
+     "sha256": "caecaa27348baac8983c79bfb6e42f969b9e1f7f9f4628edfa04ce9a17a14c8f",
+     "code": 1,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/a4b2dc472beb04be8a5ac86d9248686888c04f94/files/Daily_Skin_1.0.apk"
+    }
+   ],
    "date": "2026-12-25",
    "icon": "icons/daily-skin-app.png",
    "shots": [
     "shots/daily-skin-app/1.jpg",
     "shots/daily-skin-app/2.jpg"
+   ],
+   "shapes": [
+    1.7778,
+    1.7778
+   ]
+  },
+  {
+   "id": "adhkar-app",
+   "kind": "app",
+   "ar": "الأذكار والمؤذن",
+   "en": "Adhkar & Adhan",
+   "about_ar": "برنامج واحد للأذكار والمؤذن اللي على الريسيفر.\n\n• الأذكار: كل ربع أو نص ساعة أو ساعة، وتختار منهم اللي عايزه\n• المؤذن: لكل صلاة لوحدها، وتنبيه قبلها\n• الأذان بصوت تختاره من موبايلك، وواحد مخصوص للفجر لو حبيت\n• مفيش حاجة منهم بتدخل في التسجيل",
+   "about_en": "One app for the remembrances and the call to prayer on the receiver.\n\n• Remembrances every quarter, half or whole hour; choose which\n• The sign for each prayer by itself, and one before it\n• The call aloud, with a sound from your phone, and one of its own for Fajr if you like\n• Nothing of it gets into a recording",
+   "news_ar": "أول نسخة.",
+   "news_en": "First version.",
+   "version": "1.0",
+   "package": "com.abuarslan.adhkar",
+   "code": 1,
+   "needs_ar": "أندرويد 5 أو أحدث، وريسيفر Enigma2 على نفس الشبكة.",
+   "needs_en": "Android 5 or newer, and an Enigma2 receiver on the same network.",
+   "file": "files/Adhkar_and_Adhan_1.0.apk",
+   "size": 783033,
+   "sha256": "0c03ab20031e7a60b22e99eb0f5d14a7d307c8c0bb07edadadc6063451e616a3",
+   "date": "2026-12-25",
+   "icon": "icons/adhkar-app.png",
+   "shots": [
+    "shots/adhkar-app/1.jpg",
+    "shots/adhkar-app/2.jpg"
    ],
    "shapes": [
     1.7778,
@@ -1654,30 +1764,30 @@
    "en": "Enigma Info",
    "about_ar": "شاشة معلومات للموبايل أو التابلت أو Android TV: الإشارة والمواتير والساعة والصلاة والطقس من الريسيفر مباشرة.",
    "about_en": "An information screen for a phone, a tablet or Android TV: signal, motors, clock, prayers and weather straight from the receiver.",
-   "news_ar": "شكل جديد لشاشة التحديث: هرم بيتبني حجر حجر. وبيانات الريسيفر بتتكتب مرة واحدة: البرنامج بياخدها من برامجنا التانية على الموبايل لوحده.",
-   "news_en": "A new look for updates: a pyramid built stone by stone. The receiver is typed once: the app takes it from our other apps on the phone by itself.",
-   "version": "3.0",
+   "news_ar": "شكل التقدم بقى ساعة رملية، والرملة بتبني هرم.",
+   "news_en": "Progress is now an hourglass whose sand builds a pyramid.",
+   "version": "3.1",
    "package": "com.abuarslan.e2info",
-   "code": 20,
+   "code": 21,
    "needs_ar": "أندرويد 5 أو أحدث، وريسيفر Enigma2 على نفس الشبكة.",
    "needs_en": "Android 5 or newer, and an Enigma2 receiver on the same network.",
-   "file": "files/Enigma_Info_3.0.apk",
-   "size": 3512456,
-   "sha256": "3da9a3172e25ef2d842d7605e8e3a147e1b35a994495579d8b22555cb096ccd9",
+   "file": "files/Enigma_Info_3.1.apk",
+   "size": 3516552,
+   "sha256": "f10da4a9462c37736b06548d56e61dd01f15d36560db2b150877e3adb7bde8d3",
    "older": [
+    {
+     "version": "3.0",
+     "size": 3512456,
+     "sha256": "3da9a3172e25ef2d842d7605e8e3a147e1b35a994495579d8b22555cb096ccd9",
+     "code": 20,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/a4b2dc472beb04be8a5ac86d9248686888c04f94/files/Enigma_Info_3.0.apk"
+    },
     {
      "version": "2.9",
      "size": 3508360,
      "sha256": "a7a5e69af437cb61976e614dc824cdb710ac0ec2fcf543daa90a3b74c4f34d00",
      "code": 19,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/a99e7dd31fead7d5b84e3f7cedef9ab3f399ca74/files/Enigma_Info_2.9.apk"
-    },
-    {
-     "version": "2.8",
-     "size": 3504264,
-     "sha256": "7077725c9de129882bbae677038323070bdb810be6f06c29a3379695c5700fc9",
-     "code": 18,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/33e59df31038e623a16b7caa92d5f6eeb1ad01cd/files/Enigma_Info_2.8.apk"
     }
    ],
    "date": "2026-12-25",
@@ -1693,31 +1803,31 @@
   }
  ],
  "store": {
-  "version": "1.30",
-  "news_ar": "احفظ النسخ على هارد WD My Cloud Home أو أي فولدر مشترك على شبكة البيت، والبرنامج بيدوّر على الهارد لوحده.",
-  "news_en": "Keep copies on a WD My Cloud Home or any shared folder of your home network; the app finds the disk by itself.",
+  "version": "1.31",
+  "news_ar": "شكل التقدم بقى ساعة رملية، والرملة بتبني هرم.",
+  "news_en": "Progress is now an hourglass whose sand builds a pyramid.",
   "package": "com.abuarslan.store",
-  "code": 31,
-  "file": "files/Abo_Arslan_Store_1.30.apk",
+  "code": 32,
+  "file": "files/Abo_Arslan_Store_1.31.apk",
   "size": 1622873,
-  "sha256": "4b96355ee71fbe969048494c1c78a84458d8afc6dd888f0f3abfa3ba5884ec41",
+  "sha256": "604e227ce1cead59387045d510eabfbee708f3d4461a4e113714138d88e7b69b",
   "older": [
+   {
+    "version": "1.30",
+    "size": 1622873,
+    "sha256": "4b96355ee71fbe969048494c1c78a84458d8afc6dd888f0f3abfa3ba5884ec41",
+    "code": 31,
+    "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/a4b2dc472beb04be8a5ac86d9248686888c04f94/files/Abo_Arslan_Store_1.30.apk"
+   },
    {
     "version": "1.29",
     "size": 1618777,
     "sha256": "a0bdb3e51a04f48e1e749a71c90ccfb92740cf9f7e2cd6b1e5cefcd1d94ad4da",
     "code": 30,
     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/dc41a73320b5cea0c6dbfe1f94d3c617b0f80b0a/files/Abo_Arslan_Store_1.29.apk"
-   },
-   {
-    "version": "1.28",
-    "size": 1602393,
-    "sha256": "bfc6ba52e974f27cb1831ffb6bcc3538c28ef250ac12c9c72c1b8c7dc0c9cf99",
-    "code": 29,
-    "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/2dcaa72ad1b14239fc446bba324fd7b6e3a7f3a2/files/Abo_Arslan_Store_1.28.apk"
    }
   ],
   "date": "2026-12-25"
  },
- "updated": "2026-12-25 20:04"
+ "updated": "2026-12-25 20:26"
 }
