@@ -1623,30 +1623,30 @@
    "en": "Enigma Tools Ultimate",
    "about_ar": "كل أدوات الريسيفر من الموبايل. بيلاقي الريسيفر على الشبكة لوحده.\n\n• ريموت كامل، وتغيير القنوات بلمسة\n• مشاهدة قناة على الموبايل والتليفزيون على غيرها، وراديو\n• كاشف إشارة: كل ترددات القمر في صورة، ولوحة إشارة وانت بتظبط الطبق\n• تقرير PDF كامل عن أي قمر\n• محرر الباقات والقنوات، واقتراح لوجو لكل قناة\n• توحيد لوجوهات التليفزيون والشاشة الأمامية\n• مدير ملفات بين الموبايل والريسيفر\n• وسائط الهارد: فيديو وصوت وصور\n• تركيب وحذف البلجنات، وتبديل السكنات\n• نسخ احتياطي ونقل الإعدادات بين الصور\n• حالة الجهاز: المعالج والذاكرة والحرارة\n• التحكم في المواتير التلاتة، وسماعة بلوتوث بالليل\n• تصوير شاشة التليفزيون، وأوامر Telnet\n• أشكال وألوان كتير، وعربي وإنجليزي",
    "about_en": "All tools for the receiver on the phone. It finds the receiver on the network by itself.\n\n• A complete remote control, and channels at a touch\n• Watch one channel on the phone while the TV shows another, and radio\n• Signal finder: a whole satellite in one picture, and a live meter for aiming the dish\n• A full PDF report of any satellite\n• Editor for bouquets and channels, with a logo suggested for each\n• One tidy folder of logos for the TV and one for the front display\n• File manager between phone and receiver\n• Media on the hard disk: video, music and pictures\n• Install and remove plug-ins, change the skin\n• Backup, and settings carried from one image to another\n• State of the receiver: processor, memory, temperature\n• The three motors, and Bluetooth headphones at night\n• Screenshots of the TV, and Telnet commands\n• Many looks and colours, Arabic and English",
-   "news_ar": "البلجنات اللي بيركّبها على الريسيفر بقت أحدث نسخ.",
-   "news_en": "The plug-ins that it installs on the receiver are the newest versions now.",
-   "version": "19.2",
+   "news_ar": "أي نسخة بتحفظها بيسألك تحفظ فين: الموبايل، أو هارد الريسيفر، أو هارد الشبكة، أو Google Drive، أو كلهم مرة واحدة. والرجوع من أي مكان فيهم.",
+   "news_en": "Every copy asks where to go: the phone, the receiver's disk, the network disk, Google Drive, or all at once. And it comes back from any of them.",
+   "version": "19.3",
    "package": "com.abuarslan.e2remote",
-   "code": 115,
+   "code": 116,
    "needs_ar": "أندرويد 5 أو أحدث، وريسيفر Enigma2 على نفس الشبكة.",
    "needs_en": "Android 5 or newer, and an Enigma2 receiver on the same network.",
-   "file": "files/Enigma_Tools_Ultimate_19.2.apk",
-   "size": 11873032,
-   "sha256": "22b9147cbbfcd892d3a570be3ad18f67eb928e9247ac22070f9d1112438b5e70",
+   "file": "files/Enigma_Tools_Ultimate_19.3.apk",
+   "size": 11897608,
+   "sha256": "e03fe26bede9eea506625d0303ac9aa80ebe686dfa32d614954f1beace0835d6",
    "older": [
+    {
+     "version": "19.2",
+     "size": 11873032,
+     "sha256": "22b9147cbbfcd892d3a570be3ad18f67eb928e9247ac22070f9d1112438b5e70",
+     "code": 115,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/7cfdba525ee8d8335c0ebdd6a45e2ebf0b0f75e3/files/Enigma_Tools_Ultimate_19.2.apk"
+    },
     {
      "version": "19.1",
      "size": 11905800,
      "sha256": "bf365ac7afb225083b649690e3d33158675dc1e305d3d4f9912b92a60d55ba9a",
      "code": 114,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/b6e23dff78f089e4a82189e9eec7a08d9a07fefc/files/Enigma_Tools_Ultimate_19.1.apk"
-    },
-    {
-     "version": "19.0",
-     "size": 11905800,
-     "sha256": "ec2ee8ca105a39a20da43903cc3cfa1d691373d16a2a0c31a4774894d86b483c",
-     "code": 113,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/a4b2dc472beb04be8a5ac86d9248686888c04f94/files/Enigma_Tools_Ultimate_19.0.apk"
     }
    ],
    "date": "2026-12-25",
@@ -1727,30 +1727,30 @@
    "en": "MultiBoot Studio",
    "about_ar": "كل أنظمة المالتي بوت من الموبايل: صور البداية، ونقل الإعدادات، وتركيب السكنات والبلجنات.\n\n• اظبط نظام واحد وانقل إعداداته للباقي، والقديم بيتحفظ\n• ركّب السكنات والبلجنات على الأنظمة المقفولة من غير ما تفتحها\n• بيلاقي كل الأنظمة اللي على الجهاز ويوريك صورة كل واحد\n• صورة من موبايلك، أو 10 مشاهد جاهزة عليها اسم النظام\n• بتشوفها قبل ما تتبعت\n• الصورة الأصلية مش بتتلمس، وترجع لها بزرار",
    "about_en": "All systems of the multiboot from the phone: start pictures, settings, and our skins and plug-ins.\n\n• Set up one system and carry its settings to the others; what was there is kept\n• Install skins and plug-ins on sleeping systems without starting them\n• Finds all systems in the receiver and shows the picture of each\n• A picture from your phone, or one of 10 ready scenes with the name of the system\n• You see it before it is sent\n• The original picture is not touched, and one tap brings it back",
-   "news_ar": "الساعة الرملية: العمودين والرملة بلونهم الدهبي على كل الموبايلات.",
-   "news_en": "The hourglass: both columns and the sand in their gold on every phone.",
-   "version": "1.4",
+   "news_ar": "أي نسخة بتحفظها بيسألك تحفظ فين: الموبايل، أو هارد الريسيفر، أو هارد الشبكة، أو Google Drive، أو كلهم مرة واحدة. والرجوع من أي مكان فيهم.",
+   "news_en": "Every copy asks where to go: the phone, the receiver's disk, the network disk, Google Drive, or all at once. And it comes back from any of them.",
+   "version": "1.5",
    "package": "com.abuarslan.boot",
-   "code": 5,
+   "code": 6,
    "needs_ar": "أندرويد 5 أو أحدث، وريسيفر Enigma2 على نفس الشبكة.",
    "needs_en": "Android 5 or newer, and an Enigma2 receiver on the same network.",
-   "file": "files/MultiBoot_Studio_1.4.apk",
-   "size": 5285488,
-   "sha256": "42f523637d5e856cb2255c94034ea16c43a25682acbe600c65dc7bcfc844f536",
+   "file": "files/MultiBoot_Studio_1.5.apk",
+   "size": 5310064,
+   "sha256": "84d0f03e0ec771276117e25a95a5689cdd111ed29bbfaf9255f21692694bf785",
    "older": [
+    {
+     "version": "1.4",
+     "size": 5285488,
+     "sha256": "42f523637d5e856cb2255c94034ea16c43a25682acbe600c65dc7bcfc844f536",
+     "code": 5,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/7cfdba525ee8d8335c0ebdd6a45e2ebf0b0f75e3/files/MultiBoot_Studio_1.4.apk"
+    },
     {
      "version": "1.3",
      "size": 5285488,
      "sha256": "44cec74583e34692a7b24408b0360effc25b515ab0fe8bd826c9c6a1623a6f9e",
      "code": 4,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/b6e23dff78f089e4a82189e9eec7a08d9a07fefc/files/MultiBoot_Studio_1.3.apk"
-    },
-    {
-     "version": "1.2",
-     "size": 5285488,
-     "sha256": "a28964b6eb3330fcb7a2455a15b35d88308311f288fd77fd238a0e138646eb44",
-     "code": 3,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/a4b2dc472beb04be8a5ac86d9248686888c04f94/files/MultiBoot_Studio_1.2.apk"
     }
    ],
    "date": "2026-12-25",
@@ -1925,16 +1925,25 @@
    "en": "Channel Studio",
    "about_ar": "كل حاجة تخص القنوات في برنامج لوحده، ويفتح على المحرر على طول.\n\n• رتب الباقات والقنوات وانقلهم وغيّر أساميهم، تليفزيون وراديو\n• لوجو لكل قناة: من اقتراحات البرنامج أو صورة من عندك\n• نسخة من القنوات على الموبايل، وترجعها في أي وقت\n• اللوجوهات كلها في فولدر واحد، وتصدير واستيراد",
    "about_en": "Everything about channels in an app of its own that opens on the editor.\n\n• Order, move and rename bouquets and channels, television and radio\n• A logo for each channel: suggested by the app, or a picture of yours\n• A copy of the channels on the phone, to bring back at any time\n• All logos in one folder, with export and import",
-   "news_ar": "أول نسخة. نفس المحرر والنسخ اللي في Enigma Tools، في برنامج لوحدهم.",
-   "news_en": "First version. The editor and copies of Enigma Tools, in an app of their own.",
-   "version": "1.0",
+   "news_ar": "أي نسخة بتحفظها بيسألك تحفظ فين: الموبايل، أو هارد الريسيفر، أو هارد الشبكة، أو Google Drive، أو كلهم مرة واحدة. والرجوع من أي مكان فيهم.",
+   "news_en": "Every copy asks where to go: the phone, the receiver's disk, the network disk, Google Drive, or all at once. And it comes back from any of them.",
+   "version": "1.1",
    "package": "com.abuarslan.channels",
-   "code": 1,
+   "code": 2,
    "needs_ar": "أندرويد 5 أو أحدث، وريسيفر Enigma2 على نفس الشبكة.",
    "needs_en": "Android 5 or newer, and an Enigma2 receiver on the same network.",
-   "file": "files/Channel_Studio_1.0.apk",
-   "size": 4499786,
-   "sha256": "0f43f72e6b31c8a9aec4a36f83fc1d94a9663e126c6b82bd9dfc9619ebafad40",
+   "file": "files/Channel_Studio_1.1.apk",
+   "size": 4520266,
+   "sha256": "ced860e30c19530b0c0a6c414ce4772a511869629e1022498a4df34b0b071c71",
+   "older": [
+    {
+     "version": "1.0",
+     "size": 4499786,
+     "sha256": "0f43f72e6b31c8a9aec4a36f83fc1d94a9663e126c6b82bd9dfc9619ebafad40",
+     "code": 1,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/7cfdba525ee8d8335c0ebdd6a45e2ebf0b0f75e3/files/Channel_Studio_1.0.apk"
+    }
+   ],
    "date": "2026-12-25",
    "icon": "icons/channel-studio.png",
    "shots": [
@@ -2018,5 +2027,5 @@
   ],
   "date": "2026-12-25"
  },
- "updated": "2026-12-25 21:05"
+ "updated": "2026-12-25 21:10"
 }
