@@ -702,28 +702,28 @@
    "en": "Enigma Tools Ultimate",
    "about_ar": "كل أدوات الريسيفر من الموبايل. بيلاقي الريسيفر على الشبكة لوحده.\n\n• ريموت كامل، وتغيير القنوات بلمسة\n• مشاهدة قناة على الموبايل والتليفزيون على غيرها، وراديو\n• كاشف إشارة: كل ترددات القمر في صورة، ولوحة إشارة وانت بتظبط الطبق\n• تقرير PDF كامل عن أي قمر\n• محرر الباقات والقنوات، واقتراح لوجو لكل قناة\n• توحيد لوجوهات التليفزيون والشاشة الأمامية\n• مدير ملفات بين الموبايل والريسيفر\n• وسائط الهارد: فيديو وصوت وصور\n• تركيب وحذف البلجنات، وتبديل السكنات\n• نسخ احتياطي ونقل الإعدادات بين الصور\n• حالة الجهاز: المعالج والذاكرة والحرارة\n• التحكم في المواتير التلاتة، وسماعة بلوتوث بالليل\n• تصوير شاشة التليفزيون، وأوامر Telnet\n• أشكال وألوان كتير، وعربي وإنجليزي",
    "about_en": "All tools for the receiver on the phone. It finds the receiver on the network by itself.\n\n• A complete remote control, and channels at a touch\n• Watch one channel on the phone while the TV shows another, and radio\n• Signal finder: a whole satellite in one picture, and a live meter for aiming the dish\n• A full PDF report of any satellite\n• Editor for bouquets and channels, with a logo suggested for each\n• One tidy folder of logos for the TV and one for the front display\n• File manager between phone and receiver\n• Media on the hard disk: video, music and pictures\n• Install and remove plug-ins, change the skin\n• Backup, and settings carried from one image to another\n• State of the receiver: processor, memory, temperature\n• The three motors, and Bluetooth headphones at night\n• Screenshots of the TV, and Telnet commands\n• Many looks and colours, Arabic and English",
-   "news_ar": "أيقونة جديدة بتدل على شغل البرنامج.",
-   "news_en": "A new icon that tells what it does.",
-   "version": "18.0",
+   "news_ar": "أول ما تفتح البرنامج بيشوف لو فيه نسخة أحدث، ويعرض عليك تحدّث من مكانك.",
+   "news_en": "When the app is opened it looks for a newer version and offers to update on the spot.",
+   "version": "18.1",
    "package": "com.abuarslan.e2remote",
-   "code": 103,
-   "file": "files/Enigma_Tools_Ultimate_18.0.apk",
-   "size": 11885320,
-   "sha256": "2d394c015d409e8ee423402768036a7ad25e0ab92d583889074820deb4b801b9",
+   "code": 104,
+   "file": "files/Enigma_Tools_Ultimate_18.1.apk",
+   "size": 11889416,
+   "sha256": "88ba35bc0c793000164c93c9bed6713725f6dd694092f3cc06f99dcc0c10c85f",
    "older": [
+    {
+     "version": "18.0",
+     "size": 11885320,
+     "sha256": "2d394c015d409e8ee423402768036a7ad25e0ab92d583889074820deb4b801b9",
+     "code": 103,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/d58096055f4d9f763f547b6a389c894c4e16936d/files/Enigma_Tools_Ultimate_18.0.apk"
+    },
     {
      "version": "17.9",
      "size": 11938568,
      "sha256": "5773d6099ec044c19e2df840c3a1968f366b708f08ade3338f84d40e2a320913",
      "code": 102,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/08f0577c686d5b9283ebd41e05495434ea65c261/files/Enigma_Tools_Ultimate_17.9.apk"
-    },
-    {
-     "version": "17.8",
-     "size": 11938568,
-     "sha256": "0485be245584be31eba1c1584dea90d6085802933e485979c05c67bb57404cab",
-     "code": 101,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/ddcf03fe50d78b1b8bb4f18ddef590d4d5be646a/files/Enigma_Tools_Ultimate_17.8.apk"
     }
    ],
    "date": "2026-12-25",
@@ -760,28 +760,28 @@
    "en": "Picon LCD",
    "about_ar": "كل حاجة تخص الشاشة الأمامية من الموبايل: لوجوهات القنوات وإعدادات الشاشة.\n\n• بيسحب لوجوهات قنواتك من الريسيفر، والأصل مش بيتلمس\n• خلفية للكل بضغطة، أو لكل لوجو لوحده\n• الوضع الذكي: أبيض بس للوجوهات الغامقة اللي بتختفي على الأسود\n• بيقرا مقاس خانة اللوجو من سكنة شاشتك ويظبط عليه\n• يكبّر اللوجو الصغير ويوضّح حوافه، ويدوّر على نسخة أوضح، أو ياخد صورة من عندك\n• معاينة على شكل شاشتك قبل ما تبعت\n• زرار للقنوات الجديدة: يجهّز لوجوهاتها بس ويبعتها\n• لوجوهات من النت لقنوات الـIPTV، بيتعرف عليها من اسمها\n• صورة حية للشاشة، والسطوع، وصفحات المواتير والإشارة والطقس، والمدينة\n• رجوع زي الأول بضغطة\n\nللأجهزة اللي فيها شاشة أمامية ملونة زي Ultimo 4K.",
    "about_en": "Everything about the front display from the phone: the logos of the channels and the settings of the display.\n\n• Takes a copy of your channels' logos; the originals are not touched\n• One ground for all, or one for each logo\n• Smart: white only behind dark logos that would vanish on black\n• Reads the size of the logo's place from the display's skin\n• Enlarges small logos with crisp edges, looks for clearer ones, or takes a picture of yours\n• A preview of your display before anything is sent\n• One button for new channels: only their logos are made and sent\n• Logos from the internet for IPTV channels, found by their names\n• A live picture of the display, brightness, the pages of motors, signal and weather, and the town\n• One button brings everything back\n\nFor receivers with a colour front display such as the Ultimo 4K.",
-   "news_ar": "صفحة لإعدادات الشاشة كلها: صورة حية ليها، والسطوع، وصفحات المواتير والإشارة والطقس، والمدينة. ولوجوهات من النت لقنوات الـIPTV.",
-   "news_en": "A page for all settings of the display: a live picture of it, brightness, the pages of motors, signal and weather, and the town. And logos from the internet for IPTV channels.",
-   "version": "1.3",
+   "news_ar": "صورة الشاشة الحية والسطوع اشتغلوا بعد ما كانوا بيطلعوا رسالة خطأ. وأول ما تفتح البرنامج بيشوف لو فيه نسخة أحدث، ويعرض عليك تحدّث من مكانك.",
+   "news_en": "The live picture of the display and the brightness work now instead of an error. When the app is opened it looks for a newer version and offers to update on the spot.",
+   "version": "1.4",
    "package": "com.abuarslan.lcd",
-   "code": 4,
-   "file": "files/Picon_LCD_1.3.apk",
-   "size": 1344373,
-   "sha256": "3193d8608087eb2e590c110775320885d86802edb2dcd972d0f065e06b6930cf",
+   "code": 5,
+   "file": "files/Picon_LCD_1.4.apk",
+   "size": 1348469,
+   "sha256": "4042a09dead1c0a818464ba65697dab106f631a7d4dfd6b031b362ae07fee1b3",
    "older": [
+    {
+     "version": "1.3",
+     "size": 1344373,
+     "sha256": "3193d8608087eb2e590c110775320885d86802edb2dcd972d0f065e06b6930cf",
+     "code": 4,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/d58096055f4d9f763f547b6a389c894c4e16936d/files/Picon_LCD_1.3.apk"
+    },
     {
      "version": "1.2",
      "size": 1323893,
      "sha256": "d26f5d0934459881d01f0f3d9680647e57a8b15b2aed712afc3bf5b42f043b1b",
      "code": 3,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/f83d1012c07972ef604f946595f8a8c4611c225a/files/Picon_LCD_1.2.apk"
-    },
-    {
-     "version": "1.1",
-     "size": 1319797,
-     "sha256": "45ec368ffc43ae805e36c76ded3ea76ee8b65d7f1f2bfcd23769a0068dcd61c0",
-     "code": 2,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/7e5ca908e4d9468e5e6c83e19632ae1fb96ba5c6/files/LCD_Studio_1.1.apk"
     }
    ],
    "date": "2026-12-25",
@@ -802,28 +802,28 @@
    "en": "Enigma Info",
    "about_ar": "شاشة معلومات للموبايل أو التابلت أو Android TV: الإشارة والمواتير والساعة والصلاة والطقس من الريسيفر مباشرة.",
    "about_en": "An information screen for a phone, a tablet or Android TV: signal, motors, clock, prayers and weather straight from the receiver.",
-   "news_ar": "أيقونة جديدة بتدل على شغل البرنامج.",
-   "news_en": "A new icon that tells what it does.",
-   "version": "2.4",
+   "news_ar": "أول ما تفتح البرنامج بيشوف لو فيه نسخة أحدث، ويعرض عليك تحدّث من مكانك.",
+   "news_en": "When the app is opened it looks for a newer version and offers to update on the spot.",
+   "version": "2.5",
    "package": "com.abuarslan.e2info",
-   "code": 14,
-   "file": "files/Enigma_Info_2.4.apk",
-   "size": 3491976,
-   "sha256": "ea713b3dcd578551f053cebc75404b798a9b42bc903360317e2235187742ba3f",
+   "code": 15,
+   "file": "files/Enigma_Info_2.5.apk",
+   "size": 3496072,
+   "sha256": "610c5367221d4bb1f60a785d8795c781b950e301a84483460463767a74a1115e",
    "older": [
+    {
+     "version": "2.4",
+     "size": 3491976,
+     "sha256": "ea713b3dcd578551f053cebc75404b798a9b42bc903360317e2235187742ba3f",
+     "code": 14,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/d58096055f4d9f763f547b6a389c894c4e16936d/files/Enigma_Info_2.4.apk"
+    },
     {
      "version": "2.3",
      "size": 3631240,
      "sha256": "8974cf03716d0bffd6e943019d8bc1343508d22833e3f0ab0e79d00a72b9a14c",
      "code": 13,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/08f0577c686d5b9283ebd41e05495434ea65c261/files/Enigma_Info_2.3.apk"
-    },
-    {
-     "version": "2.2",
-     "size": 3631240,
-     "sha256": "4014d5a13661a9e3ea79405dcb0e9889be45849e2c0178bcda37f3b1a192055f",
-     "code": 12,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/634bb6c726728987aab9940f79b429a6c26f91c3/files/Enigma_Info_2.2.apk"
     }
    ],
    "date": "2026-12-25",
@@ -865,5 +865,5 @@
   ],
   "date": "2026-12-25"
  },
- "updated": "2026-12-25 18:06"
+ "updated": "2026-12-25 18:12"
 }
