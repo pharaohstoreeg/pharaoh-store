@@ -387,17 +387,26 @@
    "en": "Space",
    "about_ar": "مجرات وسديم وكواكب ونجوم، بخمس ألوان (أسود الفضاء وبنفسجي السديم ونبيتي وفيروزي وفاتح) وشفافية تختارها من بلجن Space Skin اللي معاه.\n\nمصممة على صورة EGAMI وشاشة Full HD. على الصور التانية ممكن حاجات بسيطة ماتظهرش.",
    "about_en": "Galaxies, nebulae, planets and stars, in five colours and with a clearness that you choose in its own plug-in.\n\nMade for the EGAMI image and Full HD. On other images small things may be missing.",
-   "news_ar": "سكنة جديدة: الفضاء.",
-   "news_en": "A new skin: Space.",
+   "news_ar": "بتأقلم نفسها على OpenATV وOpenPLi وOpenViX وOpenDroid وغيرهم.",
+   "news_en": "It fits itself to OpenATV, OpenPLi, OpenViX, OpenDroid and others.",
    "credits": "openDreamy by mmark, mod Madhouse",
    "restart": true,
-   "version": "1.0",
+   "version": "1.1",
    "package": "enigma2-plugin-skins-space-fhd",
    "installed": 42356736,
    "skin": "Space-FHD",
-   "file": "files/enigma2-plugin-skins-space-fhd_1.0_all.ipk",
-   "size": 29229502,
-   "sha256": "11ea7a48207a39267d5530b27c205da9441d5b56c6e8853e0fbe48c64e513534",
+   "anywhere": true,
+   "file": "files/enigma2-plugin-skins-space-fhd_1.1_all.ipk",
+   "size": 29231448,
+   "sha256": "d81bb293c69c16cdda86f1518699c5f7e589d65efbe7e706d707f9c752796b0a",
+   "older": [
+    {
+     "version": "1.0",
+     "size": 29229502,
+     "sha256": "11ea7a48207a39267d5530b27c205da9441d5b56c6e8853e0fbe48c64e513534",
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/39e439eded5a7e33285fb8402191a0950bc9129e/files/enigma2-plugin-skins-space-fhd_1.0_all.ipk"
+    }
+   ],
    "date": "2026-12-25",
    "icon": "",
    "shots": [
@@ -424,6 +433,7 @@
    "version": "2.6",
    "package": "enigma2-plugin-extensions-pharaohsignal",
    "installed": 2527232,
+   "anywhere": true,
    "file": "files/enigma2-plugin-extensions-pharaohsignal_2.6_all.ipk",
    "size": 1863244,
    "sha256": "b6bad1c0bd07dfa2bb5b4ec10a0cea2f3793aa047cab6d59e76ff9479f5f8ef8",
@@ -464,6 +474,7 @@
    "version": "5.3",
    "package": "enigma2-plugin-extensions-trimotor",
    "installed": 2256896,
+   "anywhere": true,
    "file": "files/enigma2-plugin-extensions-trimotor_5.3_all.ipk",
    "size": 2114396,
    "sha256": "9f98e03958a3b0db0142bb7372d6afed2e8c3357897a3df64a28a68e14ac3d30",
@@ -501,6 +512,7 @@
    "version": "2.4",
    "package": "enigma2-plugin-extensions-enigmainfo",
    "installed": 15429632,
+   "anywhere": true,
    "file": "files/enigma2-plugin-extensions-enigmainfo_2.4_all.ipk",
    "size": 11991574,
    "sha256": "b5fc32b60edb23b923a17e91d1d33ffd6e46bbd96e30be802bb57b647d58cbe2",
@@ -544,6 +556,7 @@
    "version": "3.0",
    "package": "enigma2-plugin-extensions-pharaohprayer",
    "installed": 5255168,
+   "anywhere": true,
    "file": "files/enigma2-plugin-extensions-pharaohprayer_3.0_all.ipk",
    "size": 4672970,
    "sha256": "b4e66e3d15a97386cb8ea1313feebdf587fa3a60a1131f6979d37704df251f09",
@@ -587,6 +600,7 @@
    "version": "1.9",
    "package": "enigma2-plugin-extensions-pharaohlcd",
    "installed": 4481024,
+   "anywhere": true,
    "file": "files/enigma2-plugin-extensions-pharaohlcd_1.9_all.ipk",
    "size": 3742646,
    "sha256": "25cbd1247c3e69423b3948ae2502390aba94ffa7e9671d5e457b4b612145016b",
@@ -626,6 +640,7 @@
    "version": "3.3",
    "package": "enigma2-plugin-extensions-pharaohpanel",
    "installed": 2473984,
+   "anywhere": true,
    "file": "files/enigma2-plugin-extensions-pharaohpanel_3.3_all.ipk",
    "size": 2046678,
    "sha256": "75e2268970ee7b428f99a76d718fdb3fa84351a706f6c105b4486b0c80aad9f8",
@@ -667,6 +682,7 @@
    "version": "2.3",
    "package": "enigma2-plugin-extensions-pharaohcleaner",
    "installed": 3919872,
+   "anywhere": true,
    "file": "files/enigma2-plugin-extensions-pharaohcleaner_2.3_all.ipk",
    "size": 3378688,
    "sha256": "5bd805ad096c1771abbd290ad419093de93bbed3abd8670d6d16d45172e7f56c",
@@ -839,31 +855,31 @@
   }
  ],
  "store": {
-  "version": "1.23",
-  "news_ar": "صور الصفحات الكاملة بتوصل لـ Claude أوضح.",
-  "news_en": "Pictures of whole pages reach Claude much clearer.",
+  "version": "1.24",
+  "news_ar": "ركّب على صوري: السكنات والبلجنات تتركّب على الصور التانية اللي على الجهاز وانت مكانك.",
+  "news_en": "Install on my other images: skins and plug-ins go into the other images of the receiver while you stay where you are.",
   "package": "com.abuarslan.store",
-  "code": 24,
-  "file": "files/Abo_Arslan_Store_1.23.apk",
-  "size": 1590105,
-  "sha256": "823f5a7b3f965697e9474f948a6fe914a277ad7764d5a6c2a423fc8ab7e70a45",
+  "code": 25,
+  "file": "files/Abo_Arslan_Store_1.24.apk",
+  "size": 1598297,
+  "sha256": "f66bc2c21197114e4eba0f7c9e6df6f2019e83959df9d4556519d61e974e708e",
   "older": [
+   {
+    "version": "1.23",
+    "size": 1590105,
+    "sha256": "823f5a7b3f965697e9474f948a6fe914a277ad7764d5a6c2a423fc8ab7e70a45",
+    "code": 24,
+    "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/39e439eded5a7e33285fb8402191a0950bc9129e/files/Abo_Arslan_Store_1.23.apk"
+   },
    {
     "version": "1.22",
     "size": 1581913,
     "sha256": "034031d70f5c1b45584c067bc77de9a6a4b5ac4246232bc3a969f1227ec468ce",
     "code": 23,
     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/321b768d1d3afa218eb96a9765c22a3d403b08d2/files/Abo_Arslan_Store_1.22.apk"
-   },
-   {
-    "version": "1.21",
-    "size": 1581913,
-    "sha256": "e73fdb74a205b17010d3173e320d770b05ea12fb57e226c3893a0b6ad41069aa",
-    "code": 22,
-    "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/81bc6710f6399cf72ff92da6d1b74cc329ba5f58/files/Abo_Arslan_Store_1.21.apk"
    }
   ],
   "date": "2026-12-25"
  },
- "updated": "2026-12-25 18:43"
+ "updated": "2026-12-25 18:59"
 }
