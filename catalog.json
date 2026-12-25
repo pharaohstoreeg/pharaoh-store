@@ -779,31 +779,31 @@
   }
  ],
  "store": {
-  "version": "1.19",
+  "version": "1.20",
   "news_ar": "السكنات بقت صور صغيرة جنب بعض، وترصّها زي ما تحب: ضغطة طويلة وحرّكها بصباعك.",
   "news_en": "The skins are small pictures side by side, in the order you like: press one for a moment and move it with your finger.",
   "package": "com.abuarslan.store",
-  "code": 20,
-  "file": "files/Abo_Arslan_Store_1.19.apk",
+  "code": 21,
+  "file": "files/Abo_Arslan_Store_1.20.apk",
   "size": 1581913,
-  "sha256": "e79b298c44aab3fa5f1f4e91a1ff501f4fb2d65dcf483c2167ffcbd60d1e6cd9",
+  "sha256": "66c1fd104833974b78b3afcb49092acc1cfc3d5c7ffb16be7dc1835d27ad86d2",
   "older": [
+   {
+    "version": "1.19",
+    "size": 1581913,
+    "sha256": "e79b298c44aab3fa5f1f4e91a1ff501f4fb2d65dcf483c2167ffcbd60d1e6cd9",
+    "code": 20,
+    "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/198a2bb4975356f99ec326a3ee68ddf4ca35b153/files/Abo_Arslan_Store_1.19.apk"
+   },
    {
     "version": "1.18",
     "size": 1581913,
     "sha256": "b1fc24707bb594cfbdb433de93139ebdf5f8112ec5a0654ad6653770c76ab15f",
     "code": 19,
     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/2f2d0ea5c0cbf0109a621c7455bf8696217a972f/files/Abo_Arslan_Store_1.18.apk"
-   },
-   {
-    "version": "1.17",
-    "size": 1581913,
-    "sha256": "b0c02a75fb3372f391937279cfc3a4cdc3530c35204e2cb3fa8d7ec338a6fc59",
-    "code": 18,
-    "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/481103358c77cd0846a18f58a8969eda57a6d11f/files/Abo_Arslan_Store_1.17.apk"
    }
   ],
   "date": "2026-12-25"
  },
- "updated": "2026-12-25 17:05"
+ "updated": "2026-12-25 17:09"
 }
