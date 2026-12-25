@@ -1398,30 +1398,30 @@
    "en": "Enigma Tools Ultimate",
    "about_ar": "كل أدوات الريسيفر من الموبايل. بيلاقي الريسيفر على الشبكة لوحده.\n\n• ريموت كامل، وتغيير القنوات بلمسة\n• مشاهدة قناة على الموبايل والتليفزيون على غيرها، وراديو\n• كاشف إشارة: كل ترددات القمر في صورة، ولوحة إشارة وانت بتظبط الطبق\n• تقرير PDF كامل عن أي قمر\n• محرر الباقات والقنوات، واقتراح لوجو لكل قناة\n• توحيد لوجوهات التليفزيون والشاشة الأمامية\n• مدير ملفات بين الموبايل والريسيفر\n• وسائط الهارد: فيديو وصوت وصور\n• تركيب وحذف البلجنات، وتبديل السكنات\n• نسخ احتياطي ونقل الإعدادات بين الصور\n• حالة الجهاز: المعالج والذاكرة والحرارة\n• التحكم في المواتير التلاتة، وسماعة بلوتوث بالليل\n• تصوير شاشة التليفزيون، وأوامر Telnet\n• أشكال وألوان كتير، وعربي وإنجليزي",
    "about_en": "All tools for the receiver on the phone. It finds the receiver on the network by itself.\n\n• A complete remote control, and channels at a touch\n• Watch one channel on the phone while the TV shows another, and radio\n• Signal finder: a whole satellite in one picture, and a live meter for aiming the dish\n• A full PDF report of any satellite\n• Editor for bouquets and channels, with a logo suggested for each\n• One tidy folder of logos for the TV and one for the front display\n• File manager between phone and receiver\n• Media on the hard disk: video, music and pictures\n• Install and remove plug-ins, change the skin\n• Backup, and settings carried from one image to another\n• State of the receiver: processor, memory, temperature\n• The three motors, and Bluetooth headphones at night\n• Screenshots of the TV, and Telnet commands\n• Many looks and colours, Arabic and English",
-   "news_ar": "صور بداية التشغيل: غيّر الصورة اللي كل نظام في المالتي بوت بيفتح عليها، بمشاهد جاهزة أو بصورة من موبايلك.",
-   "news_en": "Start pictures: change what every image of the multiboot shows while it starts, with ready scenes or a picture from your phone.",
-   "version": "18.7",
+   "news_ar": "صور بداية التشغيل بقت في برنامج لوحدها: MultiBoot Studio.",
+   "news_en": "The start pictures have an app of their own now: MultiBoot Studio.",
+   "version": "18.8",
    "package": "com.abuarslan.e2remote",
-   "code": 110,
+   "code": 111,
    "needs_ar": "أندرويد 5 أو أحدث، وريسيفر Enigma2 على نفس الشبكة.",
    "needs_en": "Android 5 or newer, and an Enigma2 receiver on the same network.",
-   "file": "files/Enigma_Tools_Ultimate_18.7.apk",
-   "size": 16321969,
-   "sha256": "cb8d26cc50188810910acaa6aae4bdf03d484a53f465eaf9dab667ebdada4617",
+   "file": "files/Enigma_Tools_Ultimate_18.8.apk",
+   "size": 11897608,
+   "sha256": "7ccc7cac09d031357d9cb0e5216062c5a56e47bb96e04e7fd1e46abcb2aa2cc7",
    "older": [
+    {
+     "version": "18.7",
+     "size": 16321969,
+     "sha256": "cb8d26cc50188810910acaa6aae4bdf03d484a53f465eaf9dab667ebdada4617",
+     "code": 110,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/275c52e6da195f398bd43383ff9d936b855de06c/files/Enigma_Tools_Ultimate_18.7.apk"
+    },
     {
      "version": "18.6",
      "size": 11897608,
      "sha256": "80e12339c4df0e71535d424485d404eec905bfdcb66c456de43754d6c5f83610",
      "code": 109,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/fe83c520adf68d1083c776a6c3116f86b2d806c3/files/Enigma_Tools_Ultimate_18.6.apk"
-    },
-    {
-     "version": "18.5",
-     "size": 11897608,
-     "sha256": "07ae11b97b3998045f9891aafce3648f5c6430d24e4ec4f54b740b134b95c581",
-     "code": 108,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/920aae605e5796d5bee416f68b555ea2fcd2b21e/files/Enigma_Tools_Ultimate_18.5.apk"
     }
    ],
    "date": "2026-12-25",
@@ -1496,6 +1496,42 @@
    ]
   },
   {
+   "id": "multiboot-studio",
+   "kind": "app",
+   "ar": "MultiBoot Studio",
+   "en": "MultiBoot Studio",
+   "about_ar": "غيّر الصورة اللي كل نظام في المالتي بوت بيفتح عليها، من الموبايل.\n\n• بيلاقي كل الأنظمة اللي على الجهاز ويوريك صورة كل واحد\n• صورة من موبايلك، أو 10 مشاهد جاهزة عليها اسم النظام\n• بتشوفها قبل ما تتبعت\n• الصورة الأصلية مش بتتلمس، وترجع لها بزرار",
+   "about_en": "Change the picture that every system of the multiboot shows while it starts, from the phone.\n\n• Finds all systems in the receiver and shows the picture of each\n• A picture from your phone, or one of 10 ready scenes with the name of the system\n• You see it before it is sent\n• The original picture is not touched, and one tap brings it back",
+   "news_ar": "أول نسخة.",
+   "news_en": "The first version.",
+   "version": "1.0",
+   "package": "com.abuarslan.boot",
+   "code": 1,
+   "needs_ar": "أندرويد 5 أو أحدث، وريسيفر Enigma2 على نفس الشبكة.",
+   "needs_en": "Android 5 or newer, and an Enigma2 receiver on the same network.",
+   "file": "files/MultiBoot_Studio_1.0.apk",
+   "size": 5248560,
+   "sha256": "292ef72ba991f3ae67debbd67fdcbef8339ab35b8ecb6bfa7a1caf5bcfd5b8c6",
+   "date": "2026-12-25",
+   "icon": "icons/multiboot-studio.png",
+   "shots": [
+    "shots/multiboot-studio/1.jpg",
+    "shots/multiboot-studio/2.jpg",
+    "shots/multiboot-studio/3.jpg",
+    "shots/multiboot-studio/4.jpg",
+    "shots/multiboot-studio/5.jpg",
+    "shots/multiboot-studio/6.jpg"
+   ],
+   "shapes": [
+    1.7778,
+    1.7778,
+    1.7778,
+    1.7778,
+    1.7778,
+    1.7778
+   ]
+  },
+  {
    "id": "enigma-info-app",
    "kind": "app",
    "ar": "Enigma Info",
@@ -1567,5 +1603,5 @@
   ],
   "date": "2026-12-25"
  },
- "updated": "2026-12-25 19:16"
+ "updated": "2026-12-25 19:20"
 }
