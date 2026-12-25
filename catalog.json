@@ -464,15 +464,24 @@
   }
  ],
  "store": {
-  "version": "1.0",
-  "news_ar": "أول نسخة من المتجر.",
-  "news_en": "The first version of the store.",
+  "version": "1.1",
+  "news_ar": "زرارين ثابتين في كل الصفحات: واحد يصور صفحة المتجر، والصفحة الطويلة كلها في صورة واحدة، وواحد يصور شاشة الريسيفر. وتبعت الصورة على طول.",
+  "news_en": "Two buttons on every page: one photographs the store, a long page as one tall picture, the other the television. The picture can be sent at once.",
   "package": "com.abuarslan.store",
-  "code": 1,
-  "file": "files/Pharaoh_Store_1.0.apk",
-  "size": 1581913,
-  "sha256": "202ae67ce4446bbd546d98176e61a8a79c13e10c6158375ee4878e69005cece0",
+  "code": 2,
+  "file": "files/Pharaoh_Store_1.1.apk",
+  "size": 1590105,
+  "sha256": "96e403eae38c9046c049367f4fdc4cb7a8b71ebaa7e30cdc551b892351d550bd",
+  "older": [
+   {
+    "version": "1.0",
+    "size": 1581913,
+    "sha256": "202ae67ce4446bbd546d98176e61a8a79c13e10c6158375ee4878e69005cece0",
+    "code": 1,
+    "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/5d87eb93764c0cac45f938cb7c677df915293878/files/Pharaoh_Store_1.0.apk"
+   }
+  ],
   "date": "2026-12-25"
  },
- "updated": "2026-12-25 11:49"
+ "updated": "2026-12-25 12:15"
 }
