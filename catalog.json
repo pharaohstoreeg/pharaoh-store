@@ -1873,30 +1873,30 @@
    "en": "Nile Player",
    "about_ar": "اختار من الموبايل، ويشتغل على التليفزيون أو على الموبايل نفسه.\n\n• تصفح هارد الريسيفر أو هارد الشبكة (WD)، وشغّل أفلام وأغاني وصور\n• قوايم M3U من لينك أو ملف، بالباقات والبحث\n• تقديم وترجيع وصوت ولغة وترجمة وعشوائي وتكرار\n• يقف لوحده بعد وقت تحدده\n• بيركّب المشغل على الريسيفر لوحده",
    "about_en": "Choose on the phone; it plays on the television or on the phone itself.\n\n• Browse the disk of the receiver or a network disk (WD): films, songs, pictures\n• M3U lists from a link or a file, with groups and search\n• Seeking, volume, sound language, subtitles, shuffle, repeat\n• Stops by itself when you say\n• Installs the player on the receiver by itself",
-   "news_ar": "قنوات الـIPTV كلها في قايمة واحدة تحت الفيديو، والباقات شريط فوقها. القناة بتشتغل فوق والقايمة مكانها.",
-   "news_en": "All IPTV channels in one list under the picture, with the groups as a line of keys above it. A channel plays above and the list stays.",
-   "version": "1.12",
+   "news_ar": "زرار واحد للباقات يفتحها كلها مربعات بعدد قنواتها، والباقات المركبة اتفصلت واتكتبت بالعربي. والقناة اللي بتفتح اسمها يظهر مكان صورة القناة القديمة.",
+   "news_en": "One key for the groups opens them all as tiles with their number of channels, and mixed groups are taken apart. The name of a channel that opens shows in place of the old picture.",
+   "version": "1.13",
    "package": "com.abuarslan.player",
-   "code": 13,
+   "code": 14,
    "needs_ar": "أندرويد 5 أو أحدث، وريسيفر Enigma2 على نفس الشبكة.",
    "needs_en": "Android 5 or newer, and an Enigma2 receiver on the same network.",
-   "file": "files/Nile_Player_1.12.apk",
-   "size": 942983,
-   "sha256": "960341987cf3523120a1427bfeeb52526b212695dec86da2b58b44fb6b250d76",
+   "file": "files/Nile_Player_1.13.apk",
+   "size": 947079,
+   "sha256": "233c0e3732cf344b109ed6a9a4c27c41969955bd825930f49eef5e93e7b4bdc6",
    "older": [
+    {
+     "version": "1.12",
+     "size": 942983,
+     "sha256": "960341987cf3523120a1427bfeeb52526b212695dec86da2b58b44fb6b250d76",
+     "code": 13,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/b2b569666a4547555a76990f5cff2ddfa040cd9c/files/Nile_Player_1.12.apk"
+    },
     {
      "version": "1.11",
      "size": 942983,
      "sha256": "d6cb9823d721f7988f553508a1ecda1566ef7ac1ece62b07f0e067860c2e051f",
      "code": 12,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/a4852f55d9f149cd00cb2c40c8cbc8ace815a0a7/files/Nile_Player_1.11.apk"
-    },
-    {
-     "version": "1.10",
-     "size": 930695,
-     "sha256": "ba75fa3174c7081d8ec6d13b5a34026a4b2f47fb2ab65001e30e539a13663abe",
-     "code": 11,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/9c922df4f2618785bf225960220f269c2d70b9c2/files/Nile_Player_1.10.apk"
     }
    ],
    "date": "2026-12-25",
@@ -2070,5 +2070,5 @@
   ],
   "date": "2026-12-25"
  },
- "updated": "2026-12-25 23:25"
+ "updated": "2026-12-25 23:30"
 }
