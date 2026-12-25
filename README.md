@@ -1,8 +1,8 @@
-# Pharaoh Store
+# Abo Arslan Store
 
 Skins and plug-ins for Enigma2 receivers, and the Android apps that go with them. By Abo Arslan.
 
-**[Pharaoh Store for Android](https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/main/Pharaoh_Store.apk)** installs them on a receiver and tells when there is something new.
+**[Abo Arslan Store for Android](https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/main/Abo_Arslan_Store.apk)** installs them on a receiver and tells when there is something new.
 
 `catalog.json` is the list that the app reads. The packages themselves are in `files/`.
 

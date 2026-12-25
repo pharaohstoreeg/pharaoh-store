@@ -728,31 +728,31 @@
   }
  ],
  "store": {
-  "version": "1.13",
-  "news_ar": "مابيفضلش مستني لو الاتصال بالريسيفر قطع.",
-  "news_en": "It no longer waits for ever when the connection to the receiver was cut.",
+  "version": "1.14",
+  "news_ar": "اسم جديد: Abo Arslan Store (كان Pharaoh Store). وفي صفحة الريسيفر: اسم الجهاز بحروف كبيرة، وآخر إصدار جنب كل حاجة.",
+  "news_en": "A new name: Abo Arslan Store (it was Pharaoh Store). On the Receiver page the model in capitals, and the newest beside everything.",
   "package": "com.abuarslan.store",
-  "code": 14,
-  "file": "files/Pharaoh_Store_1.13.apk",
+  "code": 15,
+  "file": "files/Abo_Arslan_Store_1.14.apk",
   "size": 1598297,
-  "sha256": "581c853615bbcdc0c087d14376f9f80c8cc7c23ae9f56e3a3dcbca2a435ccb1e",
+  "sha256": "ba91015cd1e1e7898894ca693a8c27eae5bc65647f88607b9477a369ac121c83",
   "older": [
+   {
+    "version": "1.13",
+    "size": 1598297,
+    "sha256": "581c853615bbcdc0c087d14376f9f80c8cc7c23ae9f56e3a3dcbca2a435ccb1e",
+    "code": 14,
+    "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/b07011d1b0370fe5ffb190aa435bc0b7aa998537/files/Pharaoh_Store_1.13.apk"
+   },
    {
     "version": "1.12",
     "size": 1598297,
     "sha256": "ea5359e18eb3b93fa6faa7862e77ec1dbd6fc2bc91457a3afb0072eafffa49ca",
     "code": 13,
     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/ddcf03fe50d78b1b8bb4f18ddef590d4d5be646a/files/Pharaoh_Store_1.12.apk"
-   },
-   {
-    "version": "1.11",
-    "size": 1598297,
-    "sha256": "35739d24af9f681df476b7aa3200b967cde5028fe5d33c8051a77c812c4ebaa6",
-    "code": 12,
-    "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/cdba8f879aa08fedc66ed45cd7800011e946ace5/files/Pharaoh_Store_1.11.apk"
    }
   ],
   "date": "2026-12-25"
  },
- "updated": "2026-12-25 15:18"
+ "updated": "2026-12-25 15:45"
 }
