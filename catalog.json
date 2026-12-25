@@ -700,8 +700,8 @@
    "kind": "app",
    "ar": "Enigma Tools Ultimate",
    "en": "Enigma Tools Ultimate",
-   "about_ar": "كل أدوات الريسيفر من الموبايل: ريموت، قنوات وبث، ملفات، محرر قنوات، كاشف إشارة وتقرير PDF، نسخ احتياطي وتلنت.",
-   "about_en": "All tools for the receiver on the phone: remote control, channels and live picture, files, channel editor, signal finder with PDF report, backup and Telnet.",
+   "about_ar": "كل أدوات الريسيفر من الموبايل. بيلاقي الريسيفر على الشبكة لوحده.\n\n• ريموت كامل، وتغيير القنوات بلمسة\n• مشاهدة قناة على الموبايل والتليفزيون على غيرها، وراديو\n• كاشف إشارة: كل ترددات القمر في صورة، ولوحة إشارة وانت بتظبط الطبق\n• تقرير PDF كامل عن أي قمر\n• محرر الباقات والقنوات، واقتراح لوجو لكل قناة\n• توحيد لوجوهات التليفزيون والشاشة الأمامية\n• مدير ملفات بين الموبايل والريسيفر\n• وسائط الهارد: فيديو وصوت وصور\n• تركيب وحذف البلجنات، وتبديل السكنات\n• نسخ احتياطي ونقل الإعدادات بين الصور\n• حالة الجهاز: المعالج والذاكرة والحرارة\n• التحكم في المواتير التلاتة، وسماعة بلوتوث بالليل\n• تصوير شاشة التليفزيون، وأوامر Telnet\n• أشكال وألوان كتير، وعربي وإنجليزي",
+   "about_en": "All tools for the receiver on the phone. It finds the receiver on the network by itself.\n\n• A complete remote control, and channels at a touch\n• Watch one channel on the phone while the TV shows another, and radio\n• Signal finder: a whole satellite in one picture, and a live meter for aiming the dish\n• A full PDF report of any satellite\n• Editor for bouquets and channels, with a logo suggested for each\n• One tidy folder of logos for the TV and one for the front display\n• File manager between phone and receiver\n• Media on the hard disk: video, music and pictures\n• Install and remove plug-ins, change the skin\n• Backup, and settings carried from one image to another\n• State of the receiver: processor, memory, temperature\n• The three motors, and Bluetooth headphones at night\n• Screenshots of the TV, and Telnet commands\n• Many looks and colours, Arabic and English",
    "news_ar": "أيقونة جديدة بتدل على شغل البرنامج.",
    "news_en": "A new icon that tells what it does.",
    "version": "18.0",
@@ -729,10 +729,28 @@
    "date": "2026-12-25",
    "icon": "icons/enigma-tools.png",
    "shots": [
-    "shots/enigma-tools/1.jpg"
+    "shots/enigma-tools/01.jpg",
+    "shots/enigma-tools/02.jpg",
+    "shots/enigma-tools/03.jpg",
+    "shots/enigma-tools/04.jpg",
+    "shots/enigma-tools/05.jpg",
+    "shots/enigma-tools/06.jpg",
+    "shots/enigma-tools/07.jpg",
+    "shots/enigma-tools/08.jpg",
+    "shots/enigma-tools/09.jpg",
+    "shots/enigma-tools/10.jpg"
    ],
    "shapes": [
-    0.5081
+    0.48,
+    0.48,
+    0.48,
+    0.48,
+    0.48,
+    0.48,
+    0.48,
+    0.48,
+    0.48,
+    0.48
    ]
   },
   {
@@ -805,5 +823,5 @@
   ],
   "date": "2026-12-25"
  },
- "updated": "2026-12-25 17:10"
+ "updated": "2026-12-25 17:18"
 }
