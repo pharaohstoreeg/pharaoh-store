@@ -16,6 +16,52 @@
    "package": "enigma2-plugin-skins-pharaoh-fhd",
    "installed": 38899712,
    "skin": "Ancient-Egypt-FHD",
+   "fits": [
+    [
+     "EGAMI",
+     "11.0",
+     "3.13",
+     "used"
+    ],
+    [
+     "OpenATV",
+     "8.0.1",
+     "3.14",
+     "soon"
+    ],
+    [
+     "OpenDroid",
+     "8.1.2",
+     "3.14",
+     "soon"
+    ],
+    [
+     "OpenViX",
+     "6.9",
+     "3.14",
+     "soon"
+    ],
+    [
+     "OpenPLi",
+     "scarthgap",
+     "3.12",
+     "soon"
+    ],
+    [
+     "PurE2",
+     "7.6",
+     "3.13",
+     "soon"
+    ],
+    [
+     "OpenSPA",
+     "8.7",
+     "3.14",
+     "soon"
+    ]
+   ],
+   "needs_ar": "محتاجة خرج صورة Full HD (1920×1080).",
+   "needs_en": "It needs Full HD output (1920x1080).",
    "file": "files/enigma2-plugin-skins-pharaoh-fhd_7.2_all.ipk",
    "size": 30640336,
    "sha256": "8b1fffe4849045e1d3d1bbaf73e303a04caf33d1ea8abca01bbe9cf8806b94cb",
@@ -65,6 +111,52 @@
    "package": "enigma2-plugin-skins-aqsa-fhd",
    "installed": 48132096,
    "skin": "Aqsa-FHD",
+   "fits": [
+    [
+     "EGAMI",
+     "11.0",
+     "3.13",
+     "used"
+    ],
+    [
+     "OpenATV",
+     "8.0.1",
+     "3.14",
+     "soon"
+    ],
+    [
+     "OpenDroid",
+     "8.1.2",
+     "3.14",
+     "soon"
+    ],
+    [
+     "OpenViX",
+     "6.9",
+     "3.14",
+     "soon"
+    ],
+    [
+     "OpenPLi",
+     "scarthgap",
+     "3.12",
+     "soon"
+    ],
+    [
+     "PurE2",
+     "7.6",
+     "3.13",
+     "soon"
+    ],
+    [
+     "OpenSPA",
+     "8.7",
+     "3.14",
+     "soon"
+    ]
+   ],
+   "needs_ar": "محتاجة خرج صورة Full HD (1920×1080).",
+   "needs_en": "It needs Full HD output (1920x1080).",
    "file": "files/enigma2-plugin-skins-aqsa-fhd_1.6_all.ipk",
    "size": 35250886,
    "sha256": "019095ff00a012b163445ce0d4b25a46329bb9c866a340ea2fbc96ab4e50a1aa",
@@ -120,6 +212,52 @@
    "package": "enigma2-plugin-skins-haram-fhd",
    "installed": 45735936,
    "skin": "Haram-FHD",
+   "fits": [
+    [
+     "EGAMI",
+     "11.0",
+     "3.13",
+     "used"
+    ],
+    [
+     "OpenATV",
+     "8.0.1",
+     "3.14",
+     "soon"
+    ],
+    [
+     "OpenDroid",
+     "8.1.2",
+     "3.14",
+     "soon"
+    ],
+    [
+     "OpenViX",
+     "6.9",
+     "3.14",
+     "soon"
+    ],
+    [
+     "OpenPLi",
+     "scarthgap",
+     "3.12",
+     "soon"
+    ],
+    [
+     "PurE2",
+     "7.6",
+     "3.13",
+     "soon"
+    ],
+    [
+     "OpenSPA",
+     "8.7",
+     "3.14",
+     "soon"
+    ]
+   ],
+   "needs_ar": "محتاجة خرج صورة Full HD (1920×1080).",
+   "needs_en": "It needs Full HD output (1920x1080).",
    "file": "files/enigma2-plugin-skins-haram-fhd_1.4_all.ipk",
    "size": 32752978,
    "sha256": "c204bae0a780fcb945eef44bc8b343b1f15d8b8066af1bb1055eeecd3278744f",
@@ -175,6 +313,52 @@
    "package": "enigma2-plugin-skins-nabawi-fhd",
    "installed": 47931392,
    "skin": "Nabawi-FHD",
+   "fits": [
+    [
+     "EGAMI",
+     "11.0",
+     "3.13",
+     "used"
+    ],
+    [
+     "OpenATV",
+     "8.0.1",
+     "3.14",
+     "soon"
+    ],
+    [
+     "OpenDroid",
+     "8.1.2",
+     "3.14",
+     "soon"
+    ],
+    [
+     "OpenViX",
+     "6.9",
+     "3.14",
+     "soon"
+    ],
+    [
+     "OpenPLi",
+     "scarthgap",
+     "3.12",
+     "soon"
+    ],
+    [
+     "PurE2",
+     "7.6",
+     "3.13",
+     "soon"
+    ],
+    [
+     "OpenSPA",
+     "8.7",
+     "3.14",
+     "soon"
+    ]
+   ],
+   "needs_ar": "محتاجة خرج صورة Full HD (1920×1080).",
+   "needs_en": "It needs Full HD output (1920x1080).",
    "file": "files/enigma2-plugin-skins-nabawi-fhd_1.4_all.ipk",
    "size": 34740278,
    "sha256": "9991627f636682c13945fd35703743ff176582a76155e7aea9a5c2c7c2100089",
@@ -230,6 +414,52 @@
    "package": "enigma2-plugin-skins-ocean-fhd",
    "installed": 44253184,
    "skin": "Ocean-FHD",
+   "fits": [
+    [
+     "EGAMI",
+     "11.0",
+     "3.13",
+     "used"
+    ],
+    [
+     "OpenATV",
+     "8.0.1",
+     "3.14",
+     "soon"
+    ],
+    [
+     "OpenDroid",
+     "8.1.2",
+     "3.14",
+     "soon"
+    ],
+    [
+     "OpenViX",
+     "6.9",
+     "3.14",
+     "soon"
+    ],
+    [
+     "OpenPLi",
+     "scarthgap",
+     "3.12",
+     "soon"
+    ],
+    [
+     "PurE2",
+     "7.6",
+     "3.13",
+     "soon"
+    ],
+    [
+     "OpenSPA",
+     "8.7",
+     "3.14",
+     "soon"
+    ]
+   ],
+   "needs_ar": "محتاجة خرج صورة Full HD (1920×1080).",
+   "needs_en": "It needs Full HD output (1920x1080).",
    "file": "files/enigma2-plugin-skins-ocean-fhd_1.4_all.ipk",
    "size": 31113804,
    "sha256": "24adf38005b6147787fc981a330764cf0d93cf6600a8f4d4dd79b4ef73e14bfb",
@@ -285,6 +515,52 @@
    "package": "enigma2-plugin-skins-wild-fhd",
    "installed": 44597248,
    "skin": "Wild-FHD",
+   "fits": [
+    [
+     "EGAMI",
+     "11.0",
+     "3.13",
+     "used"
+    ],
+    [
+     "OpenATV",
+     "8.0.1",
+     "3.14",
+     "soon"
+    ],
+    [
+     "OpenDroid",
+     "8.1.2",
+     "3.14",
+     "soon"
+    ],
+    [
+     "OpenViX",
+     "6.9",
+     "3.14",
+     "soon"
+    ],
+    [
+     "OpenPLi",
+     "scarthgap",
+     "3.12",
+     "soon"
+    ],
+    [
+     "PurE2",
+     "7.6",
+     "3.13",
+     "soon"
+    ],
+    [
+     "OpenSPA",
+     "8.7",
+     "3.14",
+     "soon"
+    ]
+   ],
+   "needs_ar": "محتاجة خرج صورة Full HD (1920×1080).",
+   "needs_en": "It needs Full HD output (1920x1080).",
    "file": "files/enigma2-plugin-skins-wild-fhd_1.4_all.ipk",
    "size": 31820590,
    "sha256": "4da8b10a45ffbe4ccd72cbea6f0abcc033dbf9d554a811acd21ec3e914daea54",
@@ -340,6 +616,52 @@
    "package": "enigma2-plugin-skins-birds-fhd",
    "installed": 44564480,
    "skin": "Birds-FHD",
+   "fits": [
+    [
+     "EGAMI",
+     "11.0",
+     "3.13",
+     "used"
+    ],
+    [
+     "OpenATV",
+     "8.0.1",
+     "3.14",
+     "soon"
+    ],
+    [
+     "OpenDroid",
+     "8.1.2",
+     "3.14",
+     "soon"
+    ],
+    [
+     "OpenViX",
+     "6.9",
+     "3.14",
+     "soon"
+    ],
+    [
+     "OpenPLi",
+     "scarthgap",
+     "3.12",
+     "soon"
+    ],
+    [
+     "PurE2",
+     "7.6",
+     "3.13",
+     "soon"
+    ],
+    [
+     "OpenSPA",
+     "8.7",
+     "3.14",
+     "soon"
+    ]
+   ],
+   "needs_ar": "محتاجة خرج صورة Full HD (1920×1080).",
+   "needs_en": "It needs Full HD output (1920x1080).",
    "file": "files/enigma2-plugin-skins-birds-fhd_1.4_all.ipk",
    "size": 31498322,
    "sha256": "52e8692621a93d31f346ae48800087d249cb3443b814e5294382d510c6cddddc",
@@ -396,6 +718,52 @@
    "installed": 42356736,
    "skin": "Space-FHD",
    "anywhere": true,
+   "fits": [
+    [
+     "EGAMI",
+     "11.0",
+     "3.13",
+     "used"
+    ],
+    [
+     "OpenATV",
+     "8.0.1",
+     "3.14",
+     "code"
+    ],
+    [
+     "OpenDroid",
+     "8.1.2",
+     "3.14",
+     "code"
+    ],
+    [
+     "OpenViX",
+     "6.9",
+     "3.14",
+     "code"
+    ],
+    [
+     "OpenPLi",
+     "scarthgap",
+     "3.12",
+     "code"
+    ],
+    [
+     "PurE2",
+     "7.6",
+     "3.13",
+     "new"
+    ],
+    [
+     "OpenSPA",
+     "8.7",
+     "3.14",
+     "new"
+    ]
+   ],
+   "needs_ar": "محتاجة خرج صورة Full HD (1920×1080).",
+   "needs_en": "It needs Full HD output (1920x1080).",
    "file": "files/enigma2-plugin-skins-space-fhd_1.1_all.ipk",
    "size": 29231448,
    "sha256": "d81bb293c69c16cdda86f1518699c5f7e589d65efbe7e706d707f9c752796b0a",
@@ -434,6 +802,50 @@
    "package": "enigma2-plugin-extensions-pharaohsignal",
    "installed": 2527232,
    "anywhere": true,
+   "fits": [
+    [
+     "EGAMI",
+     "11.0",
+     "3.13",
+     "used"
+    ],
+    [
+     "OpenATV",
+     "8.0.1",
+     "3.14",
+     "code"
+    ],
+    [
+     "OpenDroid",
+     "8.1.2",
+     "3.14",
+     "code"
+    ],
+    [
+     "OpenViX",
+     "6.9",
+     "3.14",
+     "code"
+    ],
+    [
+     "OpenPLi",
+     "scarthgap",
+     "3.12",
+     "code"
+    ],
+    [
+     "PurE2",
+     "7.6",
+     "3.13",
+     "new"
+    ],
+    [
+     "OpenSPA",
+     "8.7",
+     "3.14",
+     "new"
+    ]
+   ],
    "file": "files/enigma2-plugin-extensions-pharaohsignal_2.6_all.ipk",
    "size": 1863244,
    "sha256": "b6bad1c0bd07dfa2bb5b4ec10a0cea2f3793aa047cab6d59e76ff9479f5f8ef8",
@@ -475,6 +887,52 @@
    "package": "enigma2-plugin-extensions-trimotor",
    "installed": 2256896,
    "anywhere": true,
+   "fits": [
+    [
+     "EGAMI",
+     "11.0",
+     "3.13",
+     "used"
+    ],
+    [
+     "OpenATV",
+     "8.0.1",
+     "3.14",
+     "code"
+    ],
+    [
+     "OpenDroid",
+     "8.1.2",
+     "3.14",
+     "code"
+    ],
+    [
+     "OpenViX",
+     "6.9",
+     "3.14",
+     "code"
+    ],
+    [
+     "OpenPLi",
+     "scarthgap",
+     "3.12",
+     "code"
+    ],
+    [
+     "PurE2",
+     "7.6",
+     "3.13",
+     "new"
+    ],
+    [
+     "OpenSPA",
+     "8.7",
+     "3.14",
+     "new"
+    ]
+   ],
+   "needs_ar": "محتاج مواتير DiSEqC 1.2 متوصلة على سويتش.",
+   "needs_en": "It needs DiSEqC 1.2 motors behind a switch.",
    "file": "files/enigma2-plugin-extensions-trimotor_5.3_all.ipk",
    "size": 2114396,
    "sha256": "9f98e03958a3b0db0142bb7372d6afed2e8c3357897a3df64a28a68e14ac3d30",
@@ -513,6 +971,50 @@
    "package": "enigma2-plugin-extensions-enigmainfo",
    "installed": 15429632,
    "anywhere": true,
+   "fits": [
+    [
+     "EGAMI",
+     "11.0",
+     "3.13",
+     "used"
+    ],
+    [
+     "OpenATV",
+     "8.0.1",
+     "3.14",
+     "code"
+    ],
+    [
+     "OpenDroid",
+     "8.1.2",
+     "3.14",
+     "code"
+    ],
+    [
+     "OpenViX",
+     "6.9",
+     "3.14",
+     "code"
+    ],
+    [
+     "OpenPLi",
+     "scarthgap",
+     "3.12",
+     "code"
+    ],
+    [
+     "PurE2",
+     "7.6",
+     "3.13",
+     "new"
+    ],
+    [
+     "OpenSPA",
+     "8.7",
+     "3.14",
+     "new"
+    ]
+   ],
    "file": "files/enigma2-plugin-extensions-enigmainfo_2.4_all.ipk",
    "size": 11991574,
    "sha256": "b5fc32b60edb23b923a17e91d1d33ffd6e46bbd96e30be802bb57b647d58cbe2",
@@ -557,6 +1059,50 @@
    "package": "enigma2-plugin-extensions-pharaohprayer",
    "installed": 5255168,
    "anywhere": true,
+   "fits": [
+    [
+     "EGAMI",
+     "11.0",
+     "3.13",
+     "used"
+    ],
+    [
+     "OpenATV",
+     "8.0.1",
+     "3.14",
+     "code"
+    ],
+    [
+     "OpenDroid",
+     "8.1.2",
+     "3.14",
+     "code"
+    ],
+    [
+     "OpenViX",
+     "6.9",
+     "3.14",
+     "code"
+    ],
+    [
+     "OpenPLi",
+     "scarthgap",
+     "3.12",
+     "code"
+    ],
+    [
+     "PurE2",
+     "7.6",
+     "3.13",
+     "new"
+    ],
+    [
+     "OpenSPA",
+     "8.7",
+     "3.14",
+     "new"
+    ]
+   ],
    "file": "files/enigma2-plugin-extensions-pharaohprayer_3.0_all.ipk",
    "size": 4672970,
    "sha256": "b4e66e3d15a97386cb8ea1313feebdf587fa3a60a1131f6979d37704df251f09",
@@ -601,6 +1147,52 @@
    "package": "enigma2-plugin-extensions-pharaohlcd",
    "installed": 4481024,
    "anywhere": true,
+   "fits": [
+    [
+     "EGAMI",
+     "11.0",
+     "3.13",
+     "used"
+    ],
+    [
+     "OpenATV",
+     "8.0.1",
+     "3.14",
+     "code"
+    ],
+    [
+     "OpenDroid",
+     "8.1.2",
+     "3.14",
+     "code"
+    ],
+    [
+     "OpenViX",
+     "6.9",
+     "3.14",
+     "code"
+    ],
+    [
+     "OpenPLi",
+     "scarthgap",
+     "3.12",
+     "code"
+    ],
+    [
+     "PurE2",
+     "7.6",
+     "3.13",
+     "new"
+    ],
+    [
+     "OpenSPA",
+     "8.7",
+     "3.14",
+     "new"
+    ]
+   ],
+   "needs_ar": "محتاج جهاز بشاشة أمامية ملونة 800×480 زي Vu+ Ultimo 4K.",
+   "needs_en": "It needs a receiver with a colour front display of 800x480, such as the Vu+ Ultimo 4K.",
    "file": "files/enigma2-plugin-extensions-pharaohlcd_1.9_all.ipk",
    "size": 3742646,
    "sha256": "25cbd1247c3e69423b3948ae2502390aba94ffa7e9671d5e457b4b612145016b",
@@ -641,6 +1233,50 @@
    "package": "enigma2-plugin-extensions-pharaohpanel",
    "installed": 2473984,
    "anywhere": true,
+   "fits": [
+    [
+     "EGAMI",
+     "11.0",
+     "3.13",
+     "used"
+    ],
+    [
+     "OpenATV",
+     "8.0.1",
+     "3.14",
+     "code"
+    ],
+    [
+     "OpenDroid",
+     "8.1.2",
+     "3.14",
+     "code"
+    ],
+    [
+     "OpenViX",
+     "6.9",
+     "3.14",
+     "code"
+    ],
+    [
+     "OpenPLi",
+     "scarthgap",
+     "3.12",
+     "code"
+    ],
+    [
+     "PurE2",
+     "7.6",
+     "3.13",
+     "new"
+    ],
+    [
+     "OpenSPA",
+     "8.7",
+     "3.14",
+     "new"
+    ]
+   ],
    "file": "files/enigma2-plugin-extensions-pharaohpanel_3.3_all.ipk",
    "size": 2046678,
    "sha256": "75e2268970ee7b428f99a76d718fdb3fa84351a706f6c105b4486b0c80aad9f8",
@@ -683,6 +1319,50 @@
    "package": "enigma2-plugin-extensions-pharaohcleaner",
    "installed": 3919872,
    "anywhere": true,
+   "fits": [
+    [
+     "EGAMI",
+     "11.0",
+     "3.13",
+     "used"
+    ],
+    [
+     "OpenATV",
+     "8.0.1",
+     "3.14",
+     "code"
+    ],
+    [
+     "OpenDroid",
+     "8.1.2",
+     "3.14",
+     "code"
+    ],
+    [
+     "OpenViX",
+     "6.9",
+     "3.14",
+     "code"
+    ],
+    [
+     "OpenPLi",
+     "scarthgap",
+     "3.12",
+     "code"
+    ],
+    [
+     "PurE2",
+     "7.6",
+     "3.13",
+     "new"
+    ],
+    [
+     "OpenSPA",
+     "8.7",
+     "3.14",
+     "new"
+    ]
+   ],
    "file": "files/enigma2-plugin-extensions-pharaohcleaner_2.3_all.ipk",
    "size": 3378688,
    "sha256": "5bd805ad096c1771abbd290ad419093de93bbed3abd8670d6d16d45172e7f56c",
@@ -723,6 +1403,8 @@
    "version": "18.5",
    "package": "com.abuarslan.e2remote",
    "code": 108,
+   "needs_ar": "أندرويد 5 أو أحدث، وريسيفر Enigma2 على نفس الشبكة.",
+   "needs_en": "Android 5 or newer, and an Enigma2 receiver on the same network.",
    "file": "files/Enigma_Tools_Ultimate_18.5.apk",
    "size": 11897608,
    "sha256": "07ae11b97b3998045f9891aafce3648f5c6430d24e4ec4f54b740b134b95c581",
@@ -781,6 +1463,8 @@
    "version": "2.0",
    "package": "com.abuarslan.lcd",
    "code": 11,
+   "needs_ar": "أندرويد 5 أو أحدث، وريسيفر Enigma2 بشاشة أمامية ملونة على نفس الشبكة.",
+   "needs_en": "Android 5 or newer, and an Enigma2 receiver with a colour front display on the same network.",
    "file": "files/Picon_LCD_2.0.apk",
    "size": 1364853,
    "sha256": "65124e2263659c23f942f81acef8494134c6c7e75625e30f062dcc9977427fa8",
@@ -823,6 +1507,8 @@
    "version": "2.8",
    "package": "com.abuarslan.e2info",
    "code": 18,
+   "needs_ar": "أندرويد 5 أو أحدث، وريسيفر Enigma2 على نفس الشبكة.",
+   "needs_en": "Android 5 or newer, and an Enigma2 receiver on the same network.",
    "file": "files/Enigma_Info_2.8.apk",
    "size": 3504264,
    "sha256": "7077725c9de129882bbae677038323070bdb810be6f06c29a3379695c5700fc9",
@@ -855,31 +1541,31 @@
   }
  ],
  "store": {
-  "version": "1.24",
-  "news_ar": "ركّب على صوري: السكنات والبلجنات تتركّب على الصور التانية اللي على الجهاز وانت مكانك.",
-  "news_en": "Install on my other images: skins and plug-ins go into the other images of the receiver while you stay where you are.",
+  "version": "1.25",
+  "news_ar": "جوه صفحة كل سكنة وبلجن: متوافق مع أنهي صور وأنهي بايثون. وركّب على صوري التانية من صفحة الريسيفر.",
+  "news_en": "The page of every skin and plug-in tells which images and which Python it works with. And: install on my other images, on the Receiver page.",
   "package": "com.abuarslan.store",
-  "code": 25,
-  "file": "files/Abo_Arslan_Store_1.24.apk",
+  "code": 26,
+  "file": "files/Abo_Arslan_Store_1.25.apk",
   "size": 1598297,
-  "sha256": "f66bc2c21197114e4eba0f7c9e6df6f2019e83959df9d4556519d61e974e708e",
+  "sha256": "49dab0dcced98f70bee0fe62e8c2df2c6a5393103f5b74333b8a9a1e09440e40",
   "older": [
+   {
+    "version": "1.24",
+    "size": 1598297,
+    "sha256": "f66bc2c21197114e4eba0f7c9e6df6f2019e83959df9d4556519d61e974e708e",
+    "code": 25,
+    "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/8408505272ece60142a832a261b675c262a14602/files/Abo_Arslan_Store_1.24.apk"
+   },
    {
     "version": "1.23",
     "size": 1590105,
     "sha256": "823f5a7b3f965697e9474f948a6fe914a277ad7764d5a6c2a423fc8ab7e70a45",
     "code": 24,
     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/39e439eded5a7e33285fb8402191a0950bc9129e/files/Abo_Arslan_Store_1.23.apk"
-   },
-   {
-    "version": "1.22",
-    "size": 1581913,
-    "sha256": "034031d70f5c1b45584c067bc77de9a6a4b5ac4246232bc3a969f1227ec468ce",
-    "code": 23,
-    "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/321b768d1d3afa218eb96a9765c22a3d403b08d2/files/Abo_Arslan_Store_1.22.apk"
    }
   ],
   "date": "2026-12-25"
  },
- "updated": "2026-12-25 18:59"
+ "updated": "2026-12-25 19:03"
 }
