@@ -1665,31 +1665,31 @@
   }
  ],
  "store": {
-  "version": "1.28",
-  "news_ar": "التقدم بقى هرم بيتبني حجر حجر والشمس بتطلع وراه. وبيانات الريسيفر بتتكتب مرة واحدة: البرنامج بياخدها من برامجنا التانية على الموبايل لوحده.",
-  "news_en": "Progress is now a pyramid that is built stone by stone, with the sun rising behind it. The receiver is typed once: the app takes it from our other apps on the phone by itself.",
+  "version": "1.29",
+  "news_ar": "احفظ نسخة من كل حاجة عندك: على الموبايل، أو هارد الريسيفر، أو هارد الشبكة، أو Google Drive. ولو المتجر وقع، البرنامج بيركّب من نسختك.",
+  "news_en": "Keep a copy of everything: on the phone, the receiver's disk, a network disk or Google Drive. If the store is ever gone, the app installs from your copy.",
   "package": "com.abuarslan.store",
-  "code": 29,
-  "file": "files/Abo_Arslan_Store_1.28.apk",
-  "size": 1602393,
-  "sha256": "bfc6ba52e974f27cb1831ffb6bcc3538c28ef250ac12c9c72c1b8c7dc0c9cf99",
+  "code": 30,
+  "file": "files/Abo_Arslan_Store_1.29.apk",
+  "size": 1618777,
+  "sha256": "a0bdb3e51a04f48e1e749a71c90ccfb92740cf9f7e2cd6b1e5cefcd1d94ad4da",
   "older": [
+   {
+    "version": "1.28",
+    "size": 1602393,
+    "sha256": "bfc6ba52e974f27cb1831ffb6bcc3538c28ef250ac12c9c72c1b8c7dc0c9cf99",
+    "code": 29,
+    "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/2dcaa72ad1b14239fc446bba324fd7b6e3a7f3a2/files/Abo_Arslan_Store_1.28.apk"
+   },
    {
     "version": "1.27",
     "size": 1602393,
     "sha256": "54a3812e8646f411dc483cfb7d4074f9edd87eb3a0cac9777198e234d6c9e47c",
     "code": 28,
     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/a99e7dd31fead7d5b84e3f7cedef9ab3f399ca74/files/Abo_Arslan_Store_1.27.apk"
-   },
-   {
-    "version": "1.26",
-    "size": 1598297,
-    "sha256": "22d7932f0b170f9edc00e02a22e29a5f859a68b2439ea817c9ef26851b316c47",
-    "code": 27,
-    "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/33e59df31038e623a16b7caa92d5f6eeb1ad01cd/files/Abo_Arslan_Store_1.26.apk"
    }
   ],
   "date": "2026-12-25"
  },
- "updated": "2026-12-25 19:45"
+ "updated": "2026-12-25 19:49"
 }
