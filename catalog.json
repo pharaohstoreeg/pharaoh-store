@@ -756,19 +756,26 @@
   {
    "id": "lcd-studio",
    "kind": "app",
-   "ar": "LCD Studio",
-   "en": "LCD Studio",
-   "about_ar": "لوجوهات الشاشة الأمامية من الموبايل: خلفية بيضا أو شفافة أو لون، والمقاس المظبوط لشاشتك.\n\n• بيسحب لوجوهات قنواتك من الريسيفر، والأصل مش بيتلمس\n• خلفية للكل بضغطة، أو لكل لوجو لوحده\n• الوضع الذكي: أبيض بس للوجوهات الغامقة اللي بتختفي على الأسود\n• بيقرا مقاس خانة اللوجو من سكنة شاشتك ويظبط عليه\n• يكبّر اللوجو الصغير ويوضّح حوافه، ويدوّر على نسخة أوضح، أو ياخد صورة من عندك\n• معاينة على شكل شاشتك قبل ما تبعت\n• إعدادات صفحات LCD Pages\n• رجوع زي الأول بضغطة\n\nللأجهزة اللي فيها شاشة أمامية ملونة زي Ultimo 4K.",
-   "about_en": "The logos of the front display from the phone: a white, clear or coloured ground, and exactly the size your display needs.\n\n• Takes a copy of your channels' logos; the originals are not touched\n• One ground for all, or one for each logo\n• Smart: white only behind dark logos that would vanish on black\n• Reads the size of the logo's place from the display's skin\n• Enlarges small logos with crisp edges, looks for clearer ones, or takes a picture of yours\n• A preview of your display before anything is sent\n• The settings of LCD Pages\n• One button brings everything back\n\nFor receivers with a colour front display such as the Ultimo 4K.",
-   "news_ar": "مابقاش يعلّق عند «الشاشة بتطفي وترجع»: بيتابع التليفزيون لحد ما يرجع ويقولك. ولو الواجهة ماثبتتش، بيرجّع كل حاجة زي الأول لوحده.",
-   "news_en": "It no longer hangs while the screen goes off and comes back: it watches until the television is there, and puts everything back by itself if it does not stay.",
-   "version": "1.1",
+   "ar": "Picon LCD",
+   "en": "Picon LCD",
+   "about_ar": "لوجوهات الشاشة الأمامية من الموبايل: خلفية بيضا أو شفافة أو لون، والمقاس المظبوط لشاشتك.\n\n• بيسحب لوجوهات قنواتك من الريسيفر، والأصل مش بيتلمس\n• خلفية للكل بضغطة، أو لكل لوجو لوحده\n• الوضع الذكي: أبيض بس للوجوهات الغامقة اللي بتختفي على الأسود\n• بيقرا مقاس خانة اللوجو من سكنة شاشتك ويظبط عليه\n• يكبّر اللوجو الصغير ويوضّح حوافه، ويدوّر على نسخة أوضح، أو ياخد صورة من عندك\n• معاينة على شكل شاشتك قبل ما تبعت\n• زرار للقنوات الجديدة: يجهّز لوجوهاتها بس ويبعتها\n• سطوع الشاشة من الموبايل\n• رجوع زي الأول بضغطة\n\nللأجهزة اللي فيها شاشة أمامية ملونة زي Ultimo 4K.",
+   "about_en": "The logos of the front display from the phone: a white, clear or coloured ground, and exactly the size your display needs.\n\n• Takes a copy of your channels' logos; the originals are not touched\n• One ground for all, or one for each logo\n• Smart: white only behind dark logos that would vanish on black\n• Reads the size of the logo's place from the display's skin\n• Enlarges small logos with crisp edges, looks for clearer ones, or takes a picture of yours\n• A preview of your display before anything is sent\n• One button for new channels: only their logos are made and sent\n• The brightness of the display\n• One button brings everything back\n\nFor receivers with a colour front display such as the Ultimo 4K.",
+   "news_ar": "اسم جديد: Picon LCD (كان LCD Studio)، ومخصص للوجوهات القنوات بس. زرار للقنوات الجديدة، وسطوع الشاشة، والوضع الذكي أول اختيار.",
+   "news_en": "A new name: Picon LCD (it was LCD Studio), for channel logos only. A button for new channels, the brightness of the display, and Smart as the first choice.",
+   "version": "1.2",
    "package": "com.abuarslan.lcd",
-   "code": 2,
-   "file": "files/LCD_Studio_1.1.apk",
-   "size": 1319797,
-   "sha256": "45ec368ffc43ae805e36c76ded3ea76ee8b65d7f1f2bfcd23769a0068dcd61c0",
+   "code": 3,
+   "file": "files/Picon_LCD_1.2.apk",
+   "size": 1323893,
+   "sha256": "d26f5d0934459881d01f0f3d9680647e57a8b15b2aed712afc3bf5b42f043b1b",
    "older": [
+    {
+     "version": "1.1",
+     "size": 1319797,
+     "sha256": "45ec368ffc43ae805e36c76ded3ea76ee8b65d7f1f2bfcd23769a0068dcd61c0",
+     "code": 2,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/7e5ca908e4d9468e5e6c83e19632ae1fb96ba5c6/files/LCD_Studio_1.1.apk"
+    },
     {
      "version": "1.0",
      "size": 1319797,
@@ -858,5 +865,5 @@
   ],
   "date": "2026-12-25"
  },
- "updated": "2026-12-25 17:36"
+ "updated": "2026-12-25 17:56"
 }
