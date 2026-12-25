@@ -381,6 +381,37 @@
    ]
   },
   {
+   "id": "space-fhd",
+   "kind": "skin",
+   "ar": "الفضاء",
+   "en": "Space",
+   "about_ar": "مجرات وسديم وكواكب ونجوم، بخمس ألوان (أسود الفضاء وبنفسجي السديم ونبيتي وفيروزي وفاتح) وشفافية تختارها من بلجن Space Skin اللي معاه.\n\nمصممة على صورة EGAMI وشاشة Full HD. على الصور التانية ممكن حاجات بسيطة ماتظهرش.",
+   "about_en": "Galaxies, nebulae, planets and stars, in five colours and with a clearness that you choose in its own plug-in.\n\nMade for the EGAMI image and Full HD. On other images small things may be missing.",
+   "news_ar": "سكنة جديدة: الفضاء.",
+   "news_en": "A new skin: Space.",
+   "credits": "openDreamy by mmark, mod Madhouse",
+   "restart": true,
+   "version": "1.0",
+   "package": "enigma2-plugin-skins-space-fhd",
+   "installed": 42356736,
+   "skin": "Space-FHD",
+   "file": "files/enigma2-plugin-skins-space-fhd_1.0_all.ipk",
+   "size": 29229502,
+   "sha256": "11ea7a48207a39267d5530b27c205da9441d5b56c6e8853e0fbe48c64e513534",
+   "date": "2026-12-25",
+   "icon": "",
+   "shots": [
+    "shots/space-fhd/1.jpg",
+    "shots/space-fhd/2.jpg",
+    "shots/space-fhd/3.jpg"
+   ],
+   "shapes": [
+    1.7778,
+    1.7778,
+    1.7778
+   ]
+  },
+  {
    "id": "pharaoh-signal",
    "kind": "plugin",
    "ar": "محلل الإشارة",
@@ -589,27 +620,27 @@
    "en": "Abo Arslan Panel",
    "about_ar": "باب واحد لكل بلجناتنا، في معبد بالنهار وبالليل.\n\nاسمه على الريسيفر: Abo Arslan Panel",
    "about_en": "One door to all our plug-ins, in a temple by day and by night.",
-   "news_ar": "أيقونة جديدة بتدل على شغل البرنامج.",
-   "news_en": "A new icon that tells what it does.",
+   "news_ar": "بيعرف سكنة الفضاء ويفتح إعداداتها.",
+   "news_en": "It knows the Space skin and opens its settings.",
    "restart": true,
-   "version": "3.2",
+   "version": "3.3",
    "package": "enigma2-plugin-extensions-pharaohpanel",
    "installed": 2473984,
-   "file": "files/enigma2-plugin-extensions-pharaohpanel_3.2_all.ipk",
-   "size": 2046660,
-   "sha256": "85adce87a7e06f1027e3b3465e13d035a69a7b97abb2c5d334d8aef6b90c187d",
+   "file": "files/enigma2-plugin-extensions-pharaohpanel_3.3_all.ipk",
+   "size": 2046678,
+   "sha256": "75e2268970ee7b428f99a76d718fdb3fa84351a706f6c105b4486b0c80aad9f8",
    "older": [
+    {
+     "version": "3.2",
+     "size": 2046660,
+     "sha256": "85adce87a7e06f1027e3b3465e13d035a69a7b97abb2c5d334d8aef6b90c187d",
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/507974ce5dd5d143544a06e51094514234b5b92f/files/enigma2-plugin-extensions-pharaohpanel_3.2_all.ipk"
+    },
     {
      "version": "3.1",
      "size": 2057084,
      "sha256": "84c0da251890b99e5f67aa1f4b1169528a461cc1ef38912ac0dd428ce86bd3b5",
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/08f0577c686d5b9283ebd41e05495434ea65c261/files/enigma2-plugin-extensions-pharaohpanel_3.1_all.ipk"
-    },
-    {
-     "version": "3.0",
-     "size": 2021472,
-     "sha256": "05b99593d165415684676332aeeac4240a5c63aa8bb950bdb3dc36bd94515c50",
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/7a531777de8be64573a9826fadf9d251bb05344a/files/enigma2-plugin-extensions-pharaohpanel_3.0_all.ipk"
     }
    ],
    "date": "2026-12-25",
@@ -774,5 +805,5 @@
   ],
   "date": "2026-12-25"
  },
- "updated": "2026-12-25 16:11"
+ "updated": "2026-12-25 16:53"
 }
