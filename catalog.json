@@ -1866,30 +1866,30 @@
    "en": "Nile Player",
    "about_ar": "اختار من الموبايل، ويشتغل على التليفزيون أو على الموبايل نفسه.\n\n• تصفح هارد الريسيفر أو هارد الشبكة (WD)، وشغّل أفلام وأغاني وصور\n• قوايم M3U من لينك أو ملف، بالباقات والبحث\n• تقديم وترجيع وصوت ولغة وترجمة وعشوائي وتكرار\n• يقف لوحده بعد وقت تحدده\n• بيركّب المشغل على الريسيفر لوحده",
    "about_en": "Choose on the phone; it plays on the television or on the phone itself.\n\n• Browse the disk of the receiver or a network disk (WD): films, songs, pictures\n• M3U lists from a link or a file, with groups and search\n• Seeking, volume, sound language, subtitles, shuffle, repeat\n• Stops by itself when you say\n• Installs the player on the receiver by itself",
-   "news_ar": "زرار وقوف جنب التشغيل والتقديم، وعلى الفيديو نفسه كمان.",
-   "news_en": "A stop key beside play and seek, and on the film itself.",
-   "version": "1.7",
+   "news_ar": "زرار كاميرا جديد: يجمع شاشة التليفزيون وصفحة البرنامج والتفاصيل في صورة واحدة تبعتها لو فيه مشكلة.",
+   "news_en": "A new camera key: the television, the page and the details in one picture to send when something is wrong.",
+   "version": "1.8",
    "package": "com.abuarslan.player",
-   "code": 8,
+   "code": 9,
    "needs_ar": "أندرويد 5 أو أحدث، وريسيفر Enigma2 على نفس الشبكة.",
    "needs_en": "Android 5 or newer, and an Enigma2 receiver on the same network.",
-   "file": "files/Nile_Player_1.7.apk",
-   "size": 926599,
-   "sha256": "8cebbc1cf8847c1334c26b108c0329ccd828487e39c08c3580f81d72dc1b368b",
+   "file": "files/Nile_Player_1.8.apk",
+   "size": 930695,
+   "sha256": "329eba884e779924435dd7710fd3e59948b1aeede5599c4ddf212642a3e25542",
    "older": [
+    {
+     "version": "1.7",
+     "size": 926599,
+     "sha256": "8cebbc1cf8847c1334c26b108c0329ccd828487e39c08c3580f81d72dc1b368b",
+     "code": 8,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/069a53b537d2c4ba73af118c55cf6b21d767537d/files/Nile_Player_1.7.apk"
+    },
     {
      "version": "1.6",
      "size": 926599,
      "sha256": "699858107e937252e1639f530723ce75a784a4f1f56c4a21f75b571a2b664308",
      "code": 7,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/af0d7c8696e1d8246a27a8cdb8dbc037288ac947/files/Nile_Player_1.6.apk"
-    },
-    {
-     "version": "1.5",
-     "size": 926599,
-     "sha256": "3bb5348fa36535c7ff3bb44019bc7a38640c229746d8973b33f8d7445f468a90",
-     "code": 6,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/998222817551efa159751d593cf68d078006f276/files/Nile_Player_1.5.apk"
     }
    ],
    "date": "2026-12-25",
@@ -2040,5 +2040,5 @@
   ],
   "date": "2026-12-25"
  },
- "updated": "2026-12-25 22:21"
+ "updated": "2026-12-25 22:23"
 }
