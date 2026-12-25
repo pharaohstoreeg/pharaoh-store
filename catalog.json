@@ -635,15 +635,22 @@
   }
  ],
  "store": {
-  "version": "1.5",
-  "news_ar": "السكنة الشغالة بتتحدث كل ما تفتح المتجر، فاللي مكتوب هو اللي على التليفزيون فعلًا.",
-  "news_en": "The skin in use is asked for every time the store is opened, so that it is the one on the television.",
+  "version": "1.6",
+  "news_ar": "زرار تحديث فوق: دوس عليه يقولك فيه جديد ولا لأ في نفس اللحظة. والإشعارات بقت كل 3 ساعات.",
+  "news_en": "A button at the top tells at once whether there is something new. Notices come every three hours.",
   "package": "com.abuarslan.store",
-  "code": 6,
-  "file": "files/Pharaoh_Store_1.5.apk",
+  "code": 7,
+  "file": "files/Pharaoh_Store_1.6.apk",
   "size": 1590105,
-  "sha256": "8d97fdbabf7bbad586139d68ef503bb22b02d02a3438d3bee08741f609d3c07e",
+  "sha256": "efe0cec5caa3eeb85debac65519566717072db5d26facea6f99abec6e6852326",
   "older": [
+   {
+    "version": "1.5",
+    "size": 1590105,
+    "sha256": "8d97fdbabf7bbad586139d68ef503bb22b02d02a3438d3bee08741f609d3c07e",
+    "code": 6,
+    "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/3823304dfe364c1f8513861d2e863361626ce1ef/files/Pharaoh_Store_1.5.apk"
+   },
    {
     "version": "1.4",
     "size": 1590105,
@@ -664,16 +671,9 @@
     "sha256": "d8040294af982d8ba5a6cc4f13b6a23f8847aa76a1ef9a83861307e39938e94d",
     "code": 3,
     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/2c5e708ca53c6b8a1125599e4d67380b1cac5777/files/Pharaoh_Store_1.2.apk"
-   },
-   {
-    "version": "1.1",
-    "size": 1590105,
-    "sha256": "96e403eae38c9046c049367f4fdc4cb7a8b71ebaa7e30cdc551b892351d550bd",
-    "code": 2,
-    "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/8e7775d73d0059c4764974df49d58a09f02133e1/files/Pharaoh_Store_1.1.apk"
    }
   ],
   "date": "2026-12-25"
  },
- "updated": "2026-12-25 13:36"
+ "updated": "2026-12-25 13:41"
 }
