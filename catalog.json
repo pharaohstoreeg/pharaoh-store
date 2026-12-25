@@ -1620,6 +1620,34 @@
    ]
   },
   {
+   "id": "daily-skin-app",
+   "kind": "app",
+   "ar": "سكن اليوم",
+   "en": "Daily Skin",
+   "about_ar": "رتّب من الموبايل سكن كل يوم على الريسيفر.\n\n• بالدور: كل يوم اللي بعده\n• أو بأيام الأسبوع: كل يوم له سكنه\n• عجبك سكن؟ ثبّته بضغطة، وارجع للدور وقت ما تحب\n• شغّل أي سكن دلوقتي من مكانك\n• لو البلجن مش على الريسيفر، بيركّبه لوحده",
+   "about_en": "Arrange from the phone which skin the receiver wears each day.\n\n• In turn: every day the next one\n• Or by weekday: each day its own\n• Keep the one you like with one tap, and let it change again whenever you want\n• Use any skin at once from where you are\n• Installs the plug-in on the receiver if it is missing",
+   "news_ar": "أول نسخة.",
+   "news_en": "First version.",
+   "version": "1.0",
+   "package": "com.abuarslan.daily",
+   "code": 1,
+   "needs_ar": "أندرويد 5 أو أحدث، وريسيفر Enigma2 على نفس الشبكة.",
+   "needs_en": "Android 5 or newer, and an Enigma2 receiver on the same network.",
+   "file": "files/Daily_Skin_1.0.apk",
+   "size": 754361,
+   "sha256": "caecaa27348baac8983c79bfb6e42f969b9e1f7f9f4628edfa04ce9a17a14c8f",
+   "date": "2026-12-25",
+   "icon": "icons/daily-skin-app.png",
+   "shots": [
+    "shots/daily-skin-app/1.jpg",
+    "shots/daily-skin-app/2.jpg"
+   ],
+   "shapes": [
+    1.7778,
+    1.7778
+   ]
+  },
+  {
    "id": "enigma-info-app",
    "kind": "app",
    "ar": "Enigma Info",
@@ -1691,5 +1719,5 @@
   ],
   "date": "2026-12-25"
  },
- "updated": "2026-12-25 19:49"
+ "updated": "2026-12-25 19:51"
 }
