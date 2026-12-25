@@ -1902,6 +1902,34 @@
    ]
   },
   {
+   "id": "channel-studio",
+   "kind": "app",
+   "ar": "Channel Studio",
+   "en": "Channel Studio",
+   "about_ar": "كل حاجة تخص القنوات في برنامج لوحده، ويفتح على المحرر على طول.\n\n• رتب الباقات والقنوات وانقلهم وغيّر أساميهم، تليفزيون وراديو\n• لوجو لكل قناة: من اقتراحات البرنامج أو صورة من عندك\n• نسخة من القنوات على الموبايل، وترجعها في أي وقت\n• اللوجوهات كلها في فولدر واحد، وتصدير واستيراد",
+   "about_en": "Everything about channels in an app of its own that opens on the editor.\n\n• Order, move and rename bouquets and channels, television and radio\n• A logo for each channel: suggested by the app, or a picture of yours\n• A copy of the channels on the phone, to bring back at any time\n• All logos in one folder, with export and import",
+   "news_ar": "أول نسخة. نفس المحرر والنسخ اللي في Enigma Tools، في برنامج لوحدهم.",
+   "news_en": "First version. The editor and copies of Enigma Tools, in an app of their own.",
+   "version": "1.0",
+   "package": "com.abuarslan.channels",
+   "code": 1,
+   "needs_ar": "أندرويد 5 أو أحدث، وريسيفر Enigma2 على نفس الشبكة.",
+   "needs_en": "Android 5 or newer, and an Enigma2 receiver on the same network.",
+   "file": "files/Channel_Studio_1.0.apk",
+   "size": 4499786,
+   "sha256": "0f43f72e6b31c8a9aec4a36f83fc1d94a9663e126c6b82bd9dfc9619ebafad40",
+   "date": "2026-12-25",
+   "icon": "icons/channel-studio.png",
+   "shots": [
+    "shots/channel-studio/1.jpg",
+    "shots/channel-studio/2.jpg"
+   ],
+   "shapes": [
+    0.6223,
+    0.6255
+   ]
+  },
+  {
    "id": "enigma-info-app",
    "kind": "app",
    "ar": "Enigma Info",
@@ -1973,5 +2001,5 @@
   ],
   "date": "2026-12-25"
  },
- "updated": "2026-12-25 20:43"
+ "updated": "2026-12-25 20:47"
 }
