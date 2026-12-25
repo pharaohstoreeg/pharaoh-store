@@ -760,28 +760,28 @@
    "en": "Picon LCD",
    "about_ar": "كل حاجة تخص الشاشة الأمامية من الموبايل: لوجوهات القنوات وإعدادات الشاشة.\n\n• بيسحب لوجوهات قنواتك من الريسيفر، والأصل مش بيتلمس\n• خلفية للكل بضغطة، أو لكل لوجو لوحده\n• الوضع الذكي: أبيض بس للوجوهات الغامقة اللي بتختفي على الأسود\n• بيقرا مقاس خانة اللوجو من سكنة شاشتك ويظبط عليه\n• يكبّر اللوجو الصغير ويوضّح حوافه، ويدوّر على نسخة أوضح، أو ياخد صورة من عندك\n• معاينة على شكل شاشتك قبل ما تبعت\n• زرار للقنوات الجديدة: يجهّز لوجوهاتها بس ويبعتها\n• لوجوهات من النت لقنوات الـIPTV، بيتعرف عليها من اسمها\n• صورة حية للشاشة، والسطوع، وصفحات المواتير والإشارة والطقس، والمدينة\n• رجوع زي الأول بضغطة\n\nللأجهزة اللي فيها شاشة أمامية ملونة زي Ultimo 4K.",
    "about_en": "Everything about the front display from the phone: the logos of the channels and the settings of the display.\n\n• Takes a copy of your channels' logos; the originals are not touched\n• One ground for all, or one for each logo\n• Smart: white only behind dark logos that would vanish on black\n• Reads the size of the logo's place from the display's skin\n• Enlarges small logos with crisp edges, looks for clearer ones, or takes a picture of yours\n• A preview of your display before anything is sent\n• One button for new channels: only their logos are made and sent\n• Logos from the internet for IPTV channels, found by their names\n• A live picture of the display, brightness, the pages of motors, signal and weather, and the town\n• One button brings everything back\n\nFor receivers with a colour front display such as the Ultimo 4K.",
-   "news_ar": "الزراير الشغالة بلون مختلف عن المقفولة، وقايمة سكنات الشاشة أنضف. صور الصفحات الكاملة بتوصل لـ Claude أوضح.",
-   "news_en": "Switches that are on look different from those that are off, and a tidier list of display skins. Pictures of whole pages reach Claude much clearer.",
-   "version": "1.6",
+   "news_ar": "زائد وناقص جنب كل شريط، وصورة الشاشة تتبعت أو تتشارك على طول من غير حفظ الأول.",
+   "news_en": "Plus and minus beside every bar, and the picture of the display is sent or shared at once.",
+   "version": "1.7",
    "package": "com.abuarslan.lcd",
-   "code": 7,
-   "file": "files/Picon_LCD_1.6.apk",
+   "code": 8,
+   "file": "files/Picon_LCD_1.7.apk",
    "size": 1360757,
-   "sha256": "37ba7f1c6753ba41f254c446d7c637486801858d9c3638bca33b738add687ed1",
+   "sha256": "fba8c1cc9125c4659947642743bb025435b691c0b323d32eb767e8c060f40233",
    "older": [
+    {
+     "version": "1.6",
+     "size": 1360757,
+     "sha256": "37ba7f1c6753ba41f254c446d7c637486801858d9c3638bca33b738add687ed1",
+     "code": 7,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/93d9a3514c9809c8d76f1d8c2f3f0e85970e0daf/files/Picon_LCD_1.6.apk"
+    },
     {
      "version": "1.5",
      "size": 1360757,
      "sha256": "eaad9ec3b877effd623e539a1e45bc46e7f2cf0dd44e76dff5b8e660e9c18491",
      "code": 6,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/321b768d1d3afa218eb96a9765c22a3d403b08d2/files/Picon_LCD_1.5.apk"
-    },
-    {
-     "version": "1.4",
-     "size": 1348469,
-     "sha256": "4042a09dead1c0a818464ba65697dab106f631a7d4dfd6b031b362ae07fee1b3",
-     "code": 5,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/870009a643d94a684189b4a6d07258d6aad2be80/files/Picon_LCD_1.4.apk"
     }
    ],
    "date": "2026-12-25",
@@ -865,5 +865,5 @@
   ],
   "date": "2026-12-25"
  },
- "updated": "2026-12-25 18:27"
+ "updated": "2026-12-25 18:28"
 }
