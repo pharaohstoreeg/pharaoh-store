@@ -1,0 +1,12 @@
+# Pharaoh Store
+
+Skins and plug-ins for Enigma2 receivers, and the Android apps that go with them. By Abu Arslan.
+
+**[Pharaoh Store for Android](https://github.com/pharaohstoreeg/pharaoh-store/releases)** installs them on a receiver and tells when there is something new.
+
+`catalog.json` is the list that the app reads. The packages themselves are under *Releases*.
+
+## Credits
+- The skins are based on **openDreamy** by mmark, mod Madhouse.
+- Ultimate Signal 3X uses photographs from Wikimedia Commons by kallerna (CC BY-SA 4.0), Diego Delso (CC BY-SA 4.0), Marc Ryckaert (CC BY 3.0) and Vyacheslav Argenberg (CC BY 4.0). The backgrounds and icons made from the CC BY-SA photographs are under CC BY-SA 4.0 too.
+- Weather: Open-Meteo.com
