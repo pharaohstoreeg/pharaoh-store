@@ -1457,10 +1457,10 @@
    "en": "Nile Player",
    "about_ar": "مشغل أفلام وأغاني وصور وقوايم M3U على التليفزيون.\n\n• الأغاني: غلاف الألبوم وإيكولايزر بيتحرك مع الصوت\n• الأفلام: لغة الصوت والترجمة والتقديم\n• الصور: عرض لوحده\n• من هارد الريسيفر أو هارد الشبكة\n\nالتحكم من الريموت، والأحسن من برنامج Nile Player على الموبايل.\n\nاسمه على الريسيفر: Nile Player",
    "about_en": "Films, songs, pictures and M3U lists on the television.\n\n• Songs: the cover, and bars that move with the sound\n• Films: sound language, subtitles, seeking\n• Pictures: a show that runs by itself\n• From the disk of the receiver or a network disk\n\nUse the remote control, or better the app Nile Player on the phone.",
-   "news_ar": "أول نسخة على المتجر.",
-   "news_en": "First version in the store.",
+   "news_ar": "بياخد صور وأغاني من الموبايل ومن هارد الشبكة على طول.",
+   "news_en": "Takes pictures and songs straight from the phone and the network disk.",
    "restart": true,
-   "version": "1.0",
+   "version": "1.1",
    "package": "enigma2-plugin-extensions-nileplayer",
    "installed": 1593344,
    "anywhere": true,
@@ -1508,9 +1508,17 @@
      "new"
     ]
    ],
-   "file": "files/enigma2-plugin-extensions-nileplayer_1.0_all.ipk",
-   "size": 1101028,
-   "sha256": "cc33490eb27fa498bfa502fa16a7d3acb82a5828b6ac4f99b478b1b6d09b3960",
+   "file": "files/enigma2-plugin-extensions-nileplayer_1.1_all.ipk",
+   "size": 1101460,
+   "sha256": "69587c9e50d91753e3bc2cd312300753d232fa340409065609f38b7f55d147b1",
+   "older": [
+    {
+     "version": "1.0",
+     "size": 1101028,
+     "sha256": "cc33490eb27fa498bfa502fa16a7d3acb82a5828b6ac4f99b478b1b6d09b3960",
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/cac31c3c77b4907e46fe6e62e531908ba85c75c8/files/enigma2-plugin-extensions-nileplayer_1.0_all.ipk"
+    }
+   ],
    "date": "2026-12-25",
    "icon": "icons/nile-player.png",
    "shots": [
@@ -1850,18 +1858,27 @@
    "kind": "app",
    "ar": "Nile Player",
    "en": "Nile Player",
-   "about_ar": "اختار من الموبايل، ويشتغل على التليفزيون.\n\n• تصفح هارد الريسيفر أو هارد الشبكة (WD)، وشغّل أفلام وأغاني وصور\n• قوايم M3U من لينك أو ملف، بالباقات والبحث\n• تقديم وترجيع وصوت ولغة وترجمة وعشوائي وتكرار\n• يقف لوحده بعد وقت تحدده\n• بيركّب المشغل على الريسيفر لوحده",
-   "about_en": "Choose on the phone; it plays on the television.\n\n• Browse the disk of the receiver or a network disk (WD): films, songs, pictures\n• M3U lists from a link or a file, with groups and search\n• Seeking, volume, sound language, subtitles, shuffle, repeat\n• Stops by itself when you say\n• Installs the player on the receiver by itself",
-   "news_ar": "أول نسخة.",
-   "news_en": "First version.",
-   "version": "1.0",
+   "about_ar": "اختار من الموبايل، ويشتغل على التليفزيون أو على الموبايل نفسه.\n\n• تصفح هارد الريسيفر أو هارد الشبكة (WD)، وشغّل أفلام وأغاني وصور\n• قوايم M3U من لينك أو ملف، بالباقات والبحث\n• تقديم وترجيع وصوت ولغة وترجمة وعشوائي وتكرار\n• يقف لوحده بعد وقت تحدده\n• بيركّب المشغل على الريسيفر لوحده",
+   "about_en": "Choose on the phone; it plays on the television or on the phone itself.\n\n• Browse the disk of the receiver or a network disk (WD): films, songs, pictures\n• M3U lists from a link or a file, with groups and search\n• Seeking, volume, sound language, subtitles, shuffle, repeat\n• Stops by itself when you say\n• Installs the player on the receiver by itself",
+   "news_ar": "اختار يشتغل فين: التليفزيون أو الموبايل، وتنقله من واحد للتاني وهو شغال. هارد الشبكة بيوريك فولدراته لوحده. وملفات الموبايل نفسه بقت في المكتبة.",
+   "news_en": "Choose where it plays, the television or this phone, and move it across while it plays. The network disk shows its folders by itself. And the files of the phone are in the library.",
+   "version": "1.1",
    "package": "com.abuarslan.player",
-   "code": 1,
+   "code": 2,
    "needs_ar": "أندرويد 5 أو أحدث، وريسيفر Enigma2 على نفس الشبكة.",
    "needs_en": "Android 5 or newer, and an Enigma2 receiver on the same network.",
-   "file": "files/Nile_Player_1.0.apk",
-   "size": 770745,
-   "sha256": "df9960f3e4a20acd7c58c4494b4e95e594d6aec5b601844540780da7fdf05b21",
+   "file": "files/Nile_Player_1.1.apk",
+   "size": 922503,
+   "sha256": "3e8b88cfc1bf6186ae6233b1fae6c35325283134f3704a1f2a0ce423fbf41547",
+   "older": [
+    {
+     "version": "1.0",
+     "size": 770745,
+     "sha256": "df9960f3e4a20acd7c58c4494b4e95e594d6aec5b601844540780da7fdf05b21",
+     "code": 1,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/cac31c3c77b4907e46fe6e62e531908ba85c75c8/files/Nile_Player_1.0.apk"
+    }
+   ],
    "date": "2026-12-25",
    "icon": "icons/nile-player-app.png",
    "shots": [
@@ -1975,31 +1992,31 @@
   }
  ],
  "store": {
-  "version": "1.32",
-  "news_ar": "الساعة الرملية: العمودين والرملة بلونهم الدهبي على كل الموبايلات.",
-  "news_en": "The hourglass: both columns and the sand in their gold on every phone.",
+  "version": "1.33",
+  "news_ar": "بيانات هارد الشبكة اللي كتبتها هنا، Nile Player بياخدها لوحده.",
+  "news_en": "Nile Player takes the details of the network disk from here by itself.",
   "package": "com.abuarslan.store",
-  "code": 33,
-  "file": "files/Abo_Arslan_Store_1.32.apk",
+  "code": 34,
+  "file": "files/Abo_Arslan_Store_1.33.apk",
   "size": 1622873,
-  "sha256": "c3b4cf2b86b73c22e55216c13a0e9242f86dc405238f654b54364a1dc8a68117",
+  "sha256": "bcac1e9c8d2c02d86c336d4b8fbffc80b2eda053f06a13ab9b73e3978baf20b6",
   "older": [
+   {
+    "version": "1.32",
+    "size": 1622873,
+    "sha256": "c3b4cf2b86b73c22e55216c13a0e9242f86dc405238f654b54364a1dc8a68117",
+    "code": 33,
+    "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/cac31c3c77b4907e46fe6e62e531908ba85c75c8/files/Abo_Arslan_Store_1.32.apk"
+   },
    {
     "version": "1.31",
     "size": 1622873,
     "sha256": "604e227ce1cead59387045d510eabfbee708f3d4461a4e113714138d88e7b69b",
     "code": 32,
     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/b6e23dff78f089e4a82189e9eec7a08d9a07fefc/files/Abo_Arslan_Store_1.31.apk"
-   },
-   {
-    "version": "1.30",
-    "size": 1622873,
-    "sha256": "4b96355ee71fbe969048494c1c78a84458d8afc6dd888f0f3abfa3ba5884ec41",
-    "code": 31,
-    "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/a4b2dc472beb04be8a5ac86d9248686888c04f94/files/Abo_Arslan_Store_1.30.apk"
    }
   ],
   "date": "2026-12-25"
  },
- "updated": "2026-12-25 20:47"
+ "updated": "2026-12-25 21:05"
 }
