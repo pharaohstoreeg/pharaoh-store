@@ -651,28 +651,28 @@
    "en": "Enigma Tools Ultimate",
    "about_ar": "كل أدوات الريسيفر من الموبايل: ريموت، قنوات وبث، ملفات، محرر قنوات، كاشف إشارة وتقرير PDF، نسخ احتياطي وتلنت.",
    "about_en": "All tools for the receiver on the phone: remote control, channels and live picture, files, channel editor, signal finder with PDF report, backup and Telnet.",
-   "news_ar": "رقم الإصدار بقى فوق جنب اسم البرنامج على طول.",
-   "news_en": "The version stands beside the name at the top.",
-   "version": "17.7",
+   "news_ar": "زرار كاميرا في كل الصفحات اللي بتغطي البرنامج: السكنات والبلجنات واللوجوهات والبحث والمحرر. تقدر تحركه بصباعك.",
+   "news_en": "A camera button on every page that covers the app: skins, plug-ins, logos, search and editor. A finger can move it.",
+   "version": "17.8",
    "package": "com.abuarslan.e2remote",
-   "code": 100,
-   "file": "files/Enigma_Tools_Ultimate_17.7.apk",
+   "code": 101,
+   "file": "files/Enigma_Tools_Ultimate_17.8.apk",
    "size": 11938568,
-   "sha256": "1b2e9022f4d85d53670d4fd49e7ead36a05dacf1195b7326016c9a18465f6895",
+   "sha256": "0485be245584be31eba1c1584dea90d6085802933e485979c05c67bb57404cab",
    "older": [
+    {
+     "version": "17.7",
+     "size": 11938568,
+     "sha256": "1b2e9022f4d85d53670d4fd49e7ead36a05dacf1195b7326016c9a18465f6895",
+     "code": 100,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/cdba8f879aa08fedc66ed45cd7800011e946ace5/files/Enigma_Tools_Ultimate_17.7.apk"
+    },
     {
      "version": "17.6",
      "size": 11938568,
      "sha256": "6c1ce3d5703f897001da646f8d9b4dbd9b4c39469d79052af642591abfbe7a04",
      "code": 99,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/634bb6c726728987aab9940f79b429a6c26f91c3/files/Enigma_Tools_Ultimate_17.6.apk"
-    },
-    {
-     "version": "17.5",
-     "size": 11913925,
-     "sha256": "21addd74dd5ba924b0d64071a4a3b8977d89645492dfa5f8abc5503c7482021f",
-     "code": 98,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/d89b10b60c6b7e36fda8ff71f91c432a5712e2ef/files/Enigma_Tools_Ultimate_17.5.apk"
     }
    ],
    "date": "2026-12-25",
@@ -728,31 +728,31 @@
   }
  ],
  "store": {
-  "version": "1.11",
-  "news_ar": "رقم الإصدار بقى فوق جنب اسم البرنامج على طول.",
-  "news_en": "The version stands beside the name at the top.",
+  "version": "1.12",
+  "news_ar": "رقم الإصدار بيظهر كمان على السكنة الشغالة.",
+  "news_en": "The version is shown on the skin in use too.",
   "package": "com.abuarslan.store",
-  "code": 12,
-  "file": "files/Pharaoh_Store_1.11.apk",
+  "code": 13,
+  "file": "files/Pharaoh_Store_1.12.apk",
   "size": 1598297,
-  "sha256": "35739d24af9f681df476b7aa3200b967cde5028fe5d33c8051a77c812c4ebaa6",
+  "sha256": "ea5359e18eb3b93fa6faa7862e77ec1dbd6fc2bc91457a3afb0072eafffa49ca",
   "older": [
+   {
+    "version": "1.11",
+    "size": 1598297,
+    "sha256": "35739d24af9f681df476b7aa3200b967cde5028fe5d33c8051a77c812c4ebaa6",
+    "code": 12,
+    "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/cdba8f879aa08fedc66ed45cd7800011e946ace5/files/Pharaoh_Store_1.11.apk"
+   },
    {
     "version": "1.10",
     "size": 1598297,
     "sha256": "7b9b70789c598e5fc8b4bff35c872c9beaef996916ee852803503ba95ce6deb4",
     "code": 11,
     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/634bb6c726728987aab9940f79b429a6c26f91c3/files/Pharaoh_Store_1.10.apk"
-   },
-   {
-    "version": "1.9",
-    "size": 1590105,
-    "sha256": "6f0d16e8c39d00b76a975fb1e73cd8d7b0c80b509ed2f183d308cd5c4b67af84",
-    "code": 10,
-    "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/d89b10b60c6b7e36fda8ff71f91c432a5712e2ef/files/Pharaoh_Store_1.9.apk"
    }
   ],
   "date": "2026-12-25"
  },
- "updated": "2026-12-25 14:51"
+ "updated": "2026-12-25 15:08"
 }
