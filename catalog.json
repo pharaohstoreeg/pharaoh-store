@@ -8,30 +8,40 @@
    "en": "Pharaoh FHD",
    "about_ar": "سكن البردي والمعابد، بسبع ألوان وشفافية تختارها من بلجن Pharaoh Skin اللي معاه.\n\nمصممة على صورة EGAMI وشاشة Full HD. على الصور التانية ممكن حاجات بسيطة ماتظهرش.",
    "about_en": "Papyrus and temples, in seven colours and with a clearness that you choose in its own plug-in.\n\nMade for the EGAMI image and Full HD. On other images small things may be missing.",
-   "news_ar": "الطقس ومواقيت الصلاة بقوا حسب المدينة اللي تختارها من المتجر، والافتراضي القاهرة.",
-   "news_en": "Weather and prayer times now follow the town that you choose in the store; Cairo if none.",
+   "news_ar": "صفحة الإعدادات بقت فوق القناة: اللون والشفافية والخلفية وحجم الخط بيتغيروا قدامك قبل ما تحفظ.",
+   "news_en": "The settings stand over the channel now: colour, clearness, ground and letters change before your eyes, before anything is saved.",
    "credits": "openDreamy by mmark, mod Madhouse",
    "restart": true,
-   "version": "6.0",
+   "version": "6.1",
    "package": "enigma2-plugin-skins-pharaoh-fhd",
-   "installed": 38862848,
+   "installed": 38875136,
    "skin": "Pharaoh-FHD",
-   "file": "files/enigma2-plugin-skins-pharaoh-fhd_6.0_all.ipk",
-   "size": 30635436,
-   "sha256": "99c7e444f1093b95bc3e0bb8cb5f4cafd5d1a157af21db2f8bf96ff6ea2174f8",
+   "file": "files/enigma2-plugin-skins-pharaoh-fhd_6.1_all.ipk",
+   "size": 30637740,
+   "sha256": "5b58319438f28a5fc312e9487251aa81260dc893e385dcc0845938627f0e2a0c",
+   "older": [
+    {
+     "version": "6.0",
+     "size": 30635436,
+     "sha256": "99c7e444f1093b95bc3e0bb8cb5f4cafd5d1a157af21db2f8bf96ff6ea2174f8",
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/cd6e582ca17951eff715881620044d45fc78370b/files/enigma2-plugin-skins-pharaoh-fhd_6.0_all.ipk"
+    }
+   ],
    "date": "2026-12-25",
    "icon": "",
    "shots": [
     "shots/pharaoh-fhd/0.jpg",
     "shots/pharaoh-fhd/2.jpg",
     "shots/pharaoh-fhd/3.jpg",
-    "shots/pharaoh-fhd/4.jpg"
+    "shots/pharaoh-fhd/4.jpg",
+    "shots/pharaoh-fhd/5.jpg"
    ],
    "shapes": [
     1.7778,
     1.7778,
     1.7778,
-    1.5006
+    1.5006,
+    1.7778
    ]
   },
   {
@@ -39,27 +49,45 @@
    "kind": "skin",
    "ar": "المسجد الأقصى",
    "en": "Al-Aqsa",
-   "about_ar": "قبة الصخرة وقت الغروب، بزخارف زرقا ودهبي.\n\nمصممة على صورة EGAMI وشاشة Full HD. على الصور التانية ممكن حاجات بسيطة ماتظهرش.",
-   "about_en": "The Dome of the Rock at sunset, with blue and gold ornaments.\n\nMade for the EGAMI image and Full HD. On other images small things may be missing.",
-   "news_ar": "الطقس ومواقيت الصلاة بقوا حسب المدينة اللي تختارها من المتجر، والافتراضي القاهرة.",
-   "news_en": "Weather and prayer times now follow the town that you choose in the store; Cairo if none.",
+   "about_ar": "قبة الصخرة وقت الغروب، بخمس ألوان (فاتح وليلي وأزرق قاشاني ونبيتي وفيروزي) وشفافية تختارها من بلجن Aqsa Skin اللي معاه.\n\nمصممة على صورة EGAMI وشاشة Full HD. على الصور التانية ممكن حاجات بسيطة ماتظهرش.",
+   "about_en": "The Dome of the Rock at sunset, in five colours (light, night, tile blue, wine, turquoise) and with a clearness that you choose in its own plug-in.\n\nMade for the EGAMI image and Full HD. On other images small things may be missing.",
+   "news_ar": "خمس ألوان وست درجات شفافية وأربع أحجام خط، من صفحة إعدادات بتوريك كل حاجة في ساعتها. هتلاقيها في البلجنات باسم Aqsa Skin.",
+   "news_en": "Five colours, six degrees of clearness and four sizes of letters, on a page that shows each of them at once. It is among the plug-ins as Aqsa Skin.",
    "credits": "openDreamy by mmark, mod Madhouse",
    "restart": true,
-   "version": "1.1",
+   "version": "1.2",
    "package": "enigma2-plugin-skins-aqsa-fhd",
-   "installed": 15171584,
+   "installed": 48005120,
    "skin": "Aqsa-FHD",
-   "file": "files/enigma2-plugin-skins-aqsa-fhd_1.1_all.ipk",
-   "size": 10095846,
-   "sha256": "1c20e1be822b5b070781d7d40ae02f47c9606009c1a9d38f7f54c9d671f5478d",
+   "file": "files/enigma2-plugin-skins-aqsa-fhd_1.2_all.ipk",
+   "size": 35115864,
+   "sha256": "dfbb175a31df197c70e8476e09bb4dde8b3c920a304055e3c0b42fd557390efa",
+   "older": [
+    {
+     "version": "1.1",
+     "size": 10095846,
+     "sha256": "1c20e1be822b5b070781d7d40ae02f47c9606009c1a9d38f7f54c9d671f5478d",
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/cd6e582ca17951eff715881620044d45fc78370b/files/enigma2-plugin-skins-aqsa-fhd_1.1_all.ipk"
+    }
+   ],
    "date": "2026-12-25",
    "icon": "",
    "shots": [
     "shots/aqsa-fhd/1.jpg",
     "shots/aqsa-fhd/2.jpg",
-    "shots/aqsa-fhd/3.jpg"
+    "shots/aqsa-fhd/3.jpg",
+    "shots/aqsa-fhd/4.jpg",
+    "shots/aqsa-fhd/5.jpg",
+    "shots/aqsa-fhd/6.jpg",
+    "shots/aqsa-fhd/7.jpg",
+    "shots/aqsa-fhd/8.jpg"
    ],
    "shapes": [
+    1.7778,
+    1.7778,
+    1.7778,
+    1.7778,
+    1.7778,
     1.7778,
     1.7778,
     1.7778
@@ -497,5 +525,5 @@
   ],
   "date": "2026-12-25"
  },
- "updated": "2026-12-25 12:24"
+ "updated": "2026-12-25 12:39"
 }
