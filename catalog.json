@@ -1457,10 +1457,10 @@
    "en": "Nile Player",
    "about_ar": "مشغل أفلام وأغاني وصور وقوايم M3U على التليفزيون.\n\n• الأغاني: غلاف الألبوم وإيكولايزر بيتحرك مع الصوت\n• الأفلام: لغة الصوت والترجمة والتقديم\n• الصور: عرض لوحده\n• من هارد الريسيفر أو هارد الشبكة\n\nالتحكم من الريموت، والأحسن من برنامج Nile Player على الموبايل.\n\nاسمه على الريسيفر: Nile Player",
    "about_en": "Films, songs, pictures and M3U lists on the television.\n\n• Songs: the cover, and bars that move with the sound\n• Films: sound language, subtitles, seeking\n• Pictures: a show that runs by itself\n• From the disk of the receiver or a network disk\n\nUse the remote control, or better the app Nile Player on the phone.",
-   "news_ar": "بار الريسيفر اللي كان بيفضل على القناة بعد الفيديو بيختفي لوحده.",
-   "news_en": "The bar that the receiver left over the channel after a film goes by itself.",
+   "news_ar": "بار الريسيفر القديم مابقاش يطلع فوق الفيلم وهو شغال ولا بعده.",
+   "news_en": "The old bar of the receiver no longer comes up over a film, nor after it.",
    "restart": true,
-   "version": "1.6",
+   "version": "1.7",
    "package": "enigma2-plugin-extensions-nileplayer",
    "installed": 1609728,
    "anywhere": true,
@@ -1508,21 +1508,21 @@
      "new"
     ]
    ],
-   "file": "files/enigma2-plugin-extensions-nileplayer_1.6_all.ipk",
-   "size": 1105640,
-   "sha256": "27bbfa265a7fc64940ea31aca203fb17eee026527c6f33a363c02b179fee44b6",
+   "file": "files/enigma2-plugin-extensions-nileplayer_1.7_all.ipk",
+   "size": 1105870,
+   "sha256": "dfb6a323abbb3b3cb02e869b74db0ff96026324508546db1aa1af3a3c65ee1ab",
    "older": [
+    {
+     "version": "1.6",
+     "size": 1105640,
+     "sha256": "27bbfa265a7fc64940ea31aca203fb17eee026527c6f33a363c02b179fee44b6",
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/162f9e9ed5a42b4fa55546976fc607891083957e/files/enigma2-plugin-extensions-nileplayer_1.6_all.ipk"
+    },
     {
      "version": "1.5",
      "size": 1105632,
      "sha256": "1b5d6ebf19e21b91a1c060c03441032da3ac8629c5403ba8a709782cbef07884",
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/af0d7c8696e1d8246a27a8cdb8dbc037288ac947/files/enigma2-plugin-extensions-nileplayer_1.5_all.ipk"
-    },
-    {
-     "version": "1.4",
-     "size": 1105368,
-     "sha256": "97acd13a15681b60905118d6112e78790204edf566e69bb4e2f9f897474905de",
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/998222817551efa159751d593cf68d078006f276/files/enigma2-plugin-extensions-nileplayer_1.4_all.ipk"
     }
    ],
    "date": "2026-12-25",
@@ -1631,28 +1631,28 @@
    "about_en": "All tools for the receiver on the phone. It finds the receiver on the network by itself.\n\n• A complete remote control, and channels at a touch\n• Watch one channel on the phone while the TV shows another, and radio\n• Signal finder: a whole satellite in one picture, and a live meter for aiming the dish\n• A full PDF report of any satellite\n• Editor for bouquets and channels, with a logo suggested for each\n• One tidy folder of logos for the TV and one for the front display\n• File manager between phone and receiver\n• Media on the hard disk: video, music and pictures\n• Install and remove plug-ins, change the skin\n• Backup, and settings carried from one image to another\n• State of the receiver: processor, memory, temperature\n• The three motors, and Bluetooth headphones at night\n• Screenshots of the TV, and Telnet commands\n• Many looks and colours, Arabic and English",
    "news_ar": "زرار الكاميرا بقى واحد في كل البرامج: لو فيه مشكلة، يجمع شاشة التليفزيون والصفحة والتفاصيل في صورة واحدة تبعتها على طول.",
    "news_en": "One camera key in all apps: when something is wrong, the television, the page and the details go into one picture to send.",
-   "version": "19.4",
+   "version": "19.5",
    "package": "com.abuarslan.e2remote",
-   "code": 117,
+   "code": 118,
    "needs_ar": "أندرويد 5 أو أحدث، وريسيفر Enigma2 على نفس الشبكة.",
    "needs_en": "Android 5 or newer, and an Enigma2 receiver on the same network.",
-   "file": "files/Enigma_Tools_Ultimate_19.4.apk",
+   "file": "files/Enigma_Tools_Ultimate_19.5.apk",
    "size": 11901704,
-   "sha256": "ffce209e03aa7227d3aace0f72690512ad451bf8f2c08e7bd0d84ef8e3d01282",
+   "sha256": "144757ace6fa3110fc6fd85b919b80b7f824110914a7396bebeec05154f33013",
    "older": [
+    {
+     "version": "19.4",
+     "size": 11901704,
+     "sha256": "ffce209e03aa7227d3aace0f72690512ad451bf8f2c08e7bd0d84ef8e3d01282",
+     "code": 117,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/162f9e9ed5a42b4fa55546976fc607891083957e/files/Enigma_Tools_Ultimate_19.4.apk"
+    },
     {
      "version": "19.3",
      "size": 11897608,
      "sha256": "e03fe26bede9eea506625d0303ac9aa80ebe686dfa32d614954f1beace0835d6",
      "code": 116,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/f45e045d7a92f8ff1956a98ffb6dde3bca053c45/files/Enigma_Tools_Ultimate_19.3.apk"
-    },
-    {
-     "version": "19.2",
-     "size": 11873032,
-     "sha256": "22b9147cbbfcd892d3a570be3ad18f67eb928e9247ac22070f9d1112438b5e70",
-     "code": 115,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/7cfdba525ee8d8335c0ebdd6a45e2ebf0b0f75e3/files/Enigma_Tools_Ultimate_19.2.apk"
     }
    ],
    "date": "2026-12-25",
@@ -1691,28 +1691,28 @@
    "about_en": "Everything about the front display from the phone: the logos of the channels and the settings of the display.\n\n• Takes a copy of your channels' logos; the originals are not touched\n• One ground for all, or one for each logo\n• Smart: white only behind dark logos that would vanish on black\n• Reads the size of the logo's place from the display's skin\n• Enlarges small logos with crisp edges, looks for clearer ones, or takes a picture of yours\n• A preview of your display before anything is sent\n• One button for new channels: only their logos are made and sent\n• Logos from the internet for IPTV channels, found by their names\n• A live picture of the display, brightness, the pages of motors, signal and weather, and the town\n• One button brings everything back\n\nFor receivers with a colour front display such as the Ultimo 4K.",
    "news_ar": "زرار الكاميرا بقى واحد في كل البرامج: لو فيه مشكلة، يجمع شاشة التليفزيون والصفحة والتفاصيل في صورة واحدة تبعتها على طول.",
    "news_en": "One camera key in all apps: when something is wrong, the television, the page and the details go into one picture to send.",
-   "version": "2.6",
+   "version": "2.7",
    "package": "com.abuarslan.lcd",
-   "code": 17,
+   "code": 18,
    "needs_ar": "أندرويد 5 أو أحدث، وريسيفر Enigma2 بشاشة أمامية ملونة على نفس الشبكة.",
    "needs_en": "Android 5 or newer, and an Enigma2 receiver with a colour front display on the same network.",
-   "file": "files/Picon_LCD_2.6.apk",
+   "file": "files/Picon_LCD_2.7.apk",
    "size": 1385333,
-   "sha256": "7df190055938ff47f0f4e3c54b2d76a63c2cf4eca4a9f8604abefc38f834ab48",
+   "sha256": "1abe93d41974e27288e4638cd34c34f7bc03252240f3671144839902d601a4a5",
    "older": [
+    {
+     "version": "2.6",
+     "size": 1385333,
+     "sha256": "7df190055938ff47f0f4e3c54b2d76a63c2cf4eca4a9f8604abefc38f834ab48",
+     "code": 17,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/162f9e9ed5a42b4fa55546976fc607891083957e/files/Picon_LCD_2.6.apk"
+    },
     {
      "version": "2.5",
      "size": 1377141,
      "sha256": "e4d55c832efa0181c58c0df77604acb885b56b9b6d40c33c4cdeb1d66ae42b12",
      "code": 16,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/f45e045d7a92f8ff1956a98ffb6dde3bca053c45/files/Picon_LCD_2.5.apk"
-    },
-    {
-     "version": "2.4",
-     "size": 1377141,
-     "sha256": "4c1ce18b3b463cf78e068859c476f1b8e7063ac079ad0a37165b416dd2e3aa84",
-     "code": 15,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/b6e23dff78f089e4a82189e9eec7a08d9a07fefc/files/Picon_LCD_2.4.apk"
     }
    ],
    "date": "2026-12-25",
@@ -1735,28 +1735,28 @@
    "about_en": "All systems of the multiboot from the phone: start pictures, settings, and our skins and plug-ins.\n\n• Set up one system and carry its settings to the others; what was there is kept\n• Install skins and plug-ins on sleeping systems without starting them\n• Finds all systems in the receiver and shows the picture of each\n• A picture from your phone, or one of 10 ready scenes with the name of the system\n• You see it before it is sent\n• The original picture is not touched, and one tap brings it back",
    "news_ar": "زرار الكاميرا بقى واحد في كل البرامج: لو فيه مشكلة، يجمع شاشة التليفزيون والصفحة والتفاصيل في صورة واحدة تبعتها على طول.",
    "news_en": "One camera key in all apps: when something is wrong, the television, the page and the details go into one picture to send.",
-   "version": "1.6",
+   "version": "1.7",
    "package": "com.abuarslan.boot",
-   "code": 7,
+   "code": 8,
    "needs_ar": "أندرويد 5 أو أحدث، وريسيفر Enigma2 على نفس الشبكة.",
    "needs_en": "Android 5 or newer, and an Enigma2 receiver on the same network.",
-   "file": "files/MultiBoot_Studio_1.6.apk",
+   "file": "files/MultiBoot_Studio_1.7.apk",
    "size": 5314160,
-   "sha256": "79fccfeff8cd69971048e1551fdd41021d24383ffff5d1375b73367490b90bb4",
+   "sha256": "89cbc7a0ecfdc69517f78ca658441a65687e98557c537a4eafbba025a5b8ea4d",
    "older": [
+    {
+     "version": "1.6",
+     "size": 5314160,
+     "sha256": "79fccfeff8cd69971048e1551fdd41021d24383ffff5d1375b73367490b90bb4",
+     "code": 7,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/162f9e9ed5a42b4fa55546976fc607891083957e/files/MultiBoot_Studio_1.6.apk"
+    },
     {
      "version": "1.5",
      "size": 5310064,
      "sha256": "84d0f03e0ec771276117e25a95a5689cdd111ed29bbfaf9255f21692694bf785",
      "code": 6,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/f45e045d7a92f8ff1956a98ffb6dde3bca053c45/files/MultiBoot_Studio_1.5.apk"
-    },
-    {
-     "version": "1.4",
-     "size": 5285488,
-     "sha256": "42f523637d5e856cb2255c94034ea16c43a25682acbe600c65dc7bcfc844f536",
-     "code": 5,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/7cfdba525ee8d8335c0ebdd6a45e2ebf0b0f75e3/files/MultiBoot_Studio_1.4.apk"
     }
    ],
    "date": "2026-12-25",
@@ -1787,28 +1787,28 @@
    "about_en": "Arrange from the phone which skin the receiver wears each day.\n\n• In turn: every day the next one\n• Or by weekday: each day its own\n• Keep the one you like with one tap, and let it change again whenever you want\n• Use any skin at once from where you are\n• Installs the plug-in on the receiver if it is missing",
    "news_ar": "زرار الكاميرا بقى واحد في كل البرامج: لو فيه مشكلة، يجمع شاشة التليفزيون والصفحة والتفاصيل في صورة واحدة تبعتها على طول.",
    "news_en": "One camera key in all apps: when something is wrong, the television, the page and the details go into one picture to send.",
-   "version": "1.3",
+   "version": "1.4",
    "package": "com.abuarslan.daily",
-   "code": 4,
+   "code": 5,
    "needs_ar": "أندرويد 5 أو أحدث، وريسيفر Enigma2 على نفس الشبكة.",
    "needs_en": "Android 5 or newer, and an Enigma2 receiver on the same network.",
-   "file": "files/Daily_Skin_1.3.apk",
+   "file": "files/Daily_Skin_1.4.apk",
    "size": 762553,
-   "sha256": "ecf02e4a2ccc4a25f077bc356d0c2bf09966f557a5869e27b7a5027d91434a7a",
+   "sha256": "52df6caecd0f4e64a287c123f4c04f5ef259cf830bf0353246fcb37f6ae9bee0",
    "older": [
+    {
+     "version": "1.3",
+     "size": 762553,
+     "sha256": "ecf02e4a2ccc4a25f077bc356d0c2bf09966f557a5869e27b7a5027d91434a7a",
+     "code": 4,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/162f9e9ed5a42b4fa55546976fc607891083957e/files/Daily_Skin_1.3.apk"
+    },
     {
      "version": "1.2",
      "size": 758457,
      "sha256": "86c0a62d411dc1d2cde7ee113e23ffdb19cfc2f667560e72a23c892c8cbadcb4",
      "code": 3,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/f45e045d7a92f8ff1956a98ffb6dde3bca053c45/files/Daily_Skin_1.2.apk"
-    },
-    {
-     "version": "1.1",
-     "size": 758457,
-     "sha256": "a39744e523e227bd3e0ea41eccb2b5c258181465388344de686d44d03c5a9f2c",
-     "code": 2,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/b6e23dff78f089e4a82189e9eec7a08d9a07fefc/files/Daily_Skin_1.1.apk"
     }
    ],
    "date": "2026-12-25",
@@ -1831,28 +1831,28 @@
    "about_en": "One app for the remembrances and the call to prayer on the receiver.\n\n• Remembrances every quarter, half or whole hour; choose which\n• The sign for each prayer by itself, and one before it\n• The call aloud, with a sound from your phone, and one of its own for Fajr if you like\n• Nothing of it gets into a recording",
    "news_ar": "زرار الكاميرا بقى واحد في كل البرامج: لو فيه مشكلة، يجمع شاشة التليفزيون والصفحة والتفاصيل في صورة واحدة تبعتها على طول.",
    "news_en": "One camera key in all apps: when something is wrong, the television, the page and the details go into one picture to send.",
-   "version": "1.2",
+   "version": "1.3",
    "package": "com.abuarslan.adhkar",
-   "code": 3,
+   "code": 4,
    "needs_ar": "أندرويد 5 أو أحدث، وريسيفر Enigma2 على نفس الشبكة.",
    "needs_en": "Android 5 or newer, and an Enigma2 receiver on the same network.",
-   "file": "files/Adhkar_and_Adhan_1.2.apk",
+   "file": "files/Adhkar_and_Adhan_1.3.apk",
    "size": 791225,
-   "sha256": "7be2e4e40e4a86edbf507b43485613ead8aca32fb47503ed504941ba2eb90071",
+   "sha256": "e6b1f0f4bd1b08d85fabb9335be69433aa75be84ac83259d935315402db1884f",
    "older": [
+    {
+     "version": "1.2",
+     "size": 791225,
+     "sha256": "7be2e4e40e4a86edbf507b43485613ead8aca32fb47503ed504941ba2eb90071",
+     "code": 3,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/162f9e9ed5a42b4fa55546976fc607891083957e/files/Adhkar_and_Adhan_1.2.apk"
+    },
     {
      "version": "1.1",
      "size": 783033,
      "sha256": "32d0612ef49f52123f7f00ce9c55f40c08a93723d613bc9928931937a2181bfb",
      "code": 2,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/f45e045d7a92f8ff1956a98ffb6dde3bca053c45/files/Adhkar_and_Adhan_1.1.apk"
-    },
-    {
-     "version": "1.0",
-     "size": 783033,
-     "sha256": "0c03ab20031e7a60b22e99eb0f5d14a7d307c8c0bb07edadadc6063451e616a3",
-     "code": 1,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/b6e23dff78f089e4a82189e9eec7a08d9a07fefc/files/Adhkar_and_Adhan_1.0.apk"
     }
    ],
    "date": "2026-12-25",
@@ -1875,28 +1875,28 @@
    "about_en": "Choose on the phone; it plays on the television or on the phone itself.\n\n• Browse the disk of the receiver or a network disk (WD): films, songs, pictures\n• M3U lists from a link or a file, with groups and search\n• Seeking, volume, sound language, subtitles, shuffle, repeat\n• Stops by itself when you say\n• Installs the player on the receiver by itself",
    "news_ar": "زرار الكاميرا بقى واحد في كل البرامج: لو فيه مشكلة، يجمع شاشة التليفزيون والصفحة والتفاصيل في صورة واحدة تبعتها على طول.",
    "news_en": "One camera key in all apps: when something is wrong, the television, the page and the details go into one picture to send.",
-   "version": "1.9",
+   "version": "1.10",
    "package": "com.abuarslan.player",
-   "code": 10,
+   "code": 11,
    "needs_ar": "أندرويد 5 أو أحدث، وريسيفر Enigma2 على نفس الشبكة.",
    "needs_en": "Android 5 or newer, and an Enigma2 receiver on the same network.",
-   "file": "files/Nile_Player_1.9.apk",
+   "file": "files/Nile_Player_1.10.apk",
    "size": 930695,
-   "sha256": "f1fc1814e89e8ab8b8f1a231a8c9e09a68fb4a5096bf6f8606e09073b45c8c6b",
+   "sha256": "ba75fa3174c7081d8ec6d13b5a34026a4b2f47fb2ab65001e30e539a13663abe",
    "older": [
+    {
+     "version": "1.9",
+     "size": 930695,
+     "sha256": "f1fc1814e89e8ab8b8f1a231a8c9e09a68fb4a5096bf6f8606e09073b45c8c6b",
+     "code": 10,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/162f9e9ed5a42b4fa55546976fc607891083957e/files/Nile_Player_1.9.apk"
+    },
     {
      "version": "1.8",
      "size": 930695,
      "sha256": "329eba884e779924435dd7710fd3e59948b1aeede5599c4ddf212642a3e25542",
      "code": 9,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/f45e045d7a92f8ff1956a98ffb6dde3bca053c45/files/Nile_Player_1.8.apk"
-    },
-    {
-     "version": "1.7",
-     "size": 926599,
-     "sha256": "8cebbc1cf8847c1334c26b108c0329ccd828487e39c08c3580f81d72dc1b368b",
-     "code": 8,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/069a53b537d2c4ba73af118c55cf6b21d767537d/files/Nile_Player_1.7.apk"
     }
    ],
    "date": "2026-12-25",
@@ -1919,15 +1919,22 @@
    "about_en": "Everything about the dish in an app of its own that opens on the signal.\n\n• The signal moment by moment, with sound, and a roof mode for whoever stands at the dish\n• A scan of all frequencies of the satellite, and a PDF report\n• The three motors: skew, lens and feedhorn, with their saved positions",
    "news_ar": "زرار الكاميرا بقى واحد في كل البرامج: لو فيه مشكلة، يجمع شاشة التليفزيون والصفحة والتفاصيل في صورة واحدة تبعتها على طول.",
    "news_en": "One camera key in all apps: when something is wrong, the television, the page and the details go into one picture to send.",
-   "version": "1.1",
+   "version": "1.2",
    "package": "com.abuarslan.dish",
-   "code": 2,
+   "code": 3,
    "needs_ar": "أندرويد 5 أو أحدث، وريسيفر Enigma2 على نفس الشبكة.",
    "needs_en": "Android 5 or newer, and an Enigma2 receiver on the same network.",
-   "file": "files/Dish_Studio_1.1.apk",
+   "file": "files/Dish_Studio_1.2.apk",
    "size": 7928269,
-   "sha256": "3e9c3254b570814e8af252a9564432e16e7f027ccdf98e7f70fb268945009a77",
+   "sha256": "cf8daf72292b6de4915eda4e32a6bc5f9ee207880ccba5f88cb1396f60220d8d",
    "older": [
+    {
+     "version": "1.1",
+     "size": 7928269,
+     "sha256": "3e9c3254b570814e8af252a9564432e16e7f027ccdf98e7f70fb268945009a77",
+     "code": 2,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/162f9e9ed5a42b4fa55546976fc607891083957e/files/Dish_Studio_1.1.apk"
+    },
     {
      "version": "1.0",
      "size": 7903693,
@@ -1956,28 +1963,28 @@
    "about_en": "Everything about channels in an app of its own that opens on the editor.\n\n• Order, move and rename bouquets and channels, television and radio\n• A logo for each channel: suggested by the app, or a picture of yours\n• A copy of the channels on the phone, to bring back at any time\n• All logos in one folder, with export and import",
    "news_ar": "زرار الكاميرا بقى واحد في كل البرامج: لو فيه مشكلة، يجمع شاشة التليفزيون والصفحة والتفاصيل في صورة واحدة تبعتها على طول.",
    "news_en": "One camera key in all apps: when something is wrong, the television, the page and the details go into one picture to send.",
-   "version": "1.2",
+   "version": "1.3",
    "package": "com.abuarslan.channels",
-   "code": 3,
+   "code": 4,
    "needs_ar": "أندرويد 5 أو أحدث، وريسيفر Enigma2 على نفس الشبكة.",
    "needs_en": "Android 5 or newer, and an Enigma2 receiver on the same network.",
-   "file": "files/Channel_Studio_1.2.apk",
+   "file": "files/Channel_Studio_1.3.apk",
    "size": 4524362,
-   "sha256": "3f6e18e123ee08e9091a46e19903dd5a6f97505d3052b548ff089c799ca19efc",
+   "sha256": "d4c2fa82a409e93a45567a9166983dd56a10ae9da1354ac0c2625d2f4df37fdf",
    "older": [
+    {
+     "version": "1.2",
+     "size": 4524362,
+     "sha256": "3f6e18e123ee08e9091a46e19903dd5a6f97505d3052b548ff089c799ca19efc",
+     "code": 3,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/162f9e9ed5a42b4fa55546976fc607891083957e/files/Channel_Studio_1.2.apk"
+    },
     {
      "version": "1.1",
      "size": 4520266,
      "sha256": "ced860e30c19530b0c0a6c414ce4772a511869629e1022498a4df34b0b071c71",
      "code": 2,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/f45e045d7a92f8ff1956a98ffb6dde3bca053c45/files/Channel_Studio_1.1.apk"
-    },
-    {
-     "version": "1.0",
-     "size": 4499786,
-     "sha256": "0f43f72e6b31c8a9aec4a36f83fc1d94a9663e126c6b82bd9dfc9619ebafad40",
-     "code": 1,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/7cfdba525ee8d8335c0ebdd6a45e2ebf0b0f75e3/files/Channel_Studio_1.0.apk"
     }
    ],
    "date": "2026-12-25",
@@ -2000,28 +2007,28 @@
    "about_en": "An information screen for a phone, a tablet or Android TV: signal, motors, clock, prayers and weather straight from the receiver.",
    "news_ar": "زرار الكاميرا بقى واحد في كل البرامج: لو فيه مشكلة، يجمع شاشة التليفزيون والصفحة والتفاصيل في صورة واحدة تبعتها على طول.",
    "news_en": "One camera key in all apps: when something is wrong, the television, the page and the details go into one picture to send.",
-   "version": "3.3",
+   "version": "3.4",
    "package": "com.abuarslan.e2info",
-   "code": 23,
+   "code": 24,
    "needs_ar": "أندرويد 5 أو أحدث، وريسيفر Enigma2 على نفس الشبكة.",
    "needs_en": "Android 5 or newer, and an Enigma2 receiver on the same network.",
-   "file": "files/Enigma_Info_3.3.apk",
+   "file": "files/Enigma_Info_3.4.apk",
    "size": 3520648,
-   "sha256": "313b90bf7d5f02474079f0526b0f19242e192ecdeea35bc4b2635fa8254cca40",
+   "sha256": "a060532745a2798d29eaf5aa8f630252e9e306477376bac969b5a20b291357d4",
    "older": [
+    {
+     "version": "3.3",
+     "size": 3520648,
+     "sha256": "313b90bf7d5f02474079f0526b0f19242e192ecdeea35bc4b2635fa8254cca40",
+     "code": 23,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/162f9e9ed5a42b4fa55546976fc607891083957e/files/Enigma_Info_3.3.apk"
+    },
     {
      "version": "3.2",
      "size": 3516552,
      "sha256": "887bfb1842ae29a03bae8eae082def7bc9f2c037fad06e9f785b3b7bc6dd5d7d",
      "code": 22,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/f45e045d7a92f8ff1956a98ffb6dde3bca053c45/files/Enigma_Info_3.2.apk"
-    },
-    {
-     "version": "3.1",
-     "size": 3516552,
-     "sha256": "f10da4a9462c37736b06548d56e61dd01f15d36560db2b150877e3adb7bde8d3",
-     "code": 21,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/b6e23dff78f089e4a82189e9eec7a08d9a07fefc/files/Enigma_Info_3.1.apk"
     }
    ],
    "date": "2026-12-25",
@@ -2037,31 +2044,31 @@
   }
  ],
  "store": {
-  "version": "1.34",
+  "version": "1.35",
   "news_ar": "زرار الكاميرا بقى واحد في كل البرامج: لو فيه مشكلة، يجمع شاشة التليفزيون والصفحة والتفاصيل في صورة واحدة تبعتها على طول.",
   "news_en": "One camera key in all apps: when something is wrong, the television, the page and the details go into one picture to send.",
   "package": "com.abuarslan.store",
-  "code": 35,
-  "file": "files/Abo_Arslan_Store_1.34.apk",
+  "code": 36,
+  "file": "files/Abo_Arslan_Store_1.35.apk",
   "size": 1626969,
-  "sha256": "82febe921656ae86e608372dfd8eb0d7f2d7234ad36a5e00464a11787aae1c02",
+  "sha256": "9ff5ac003c1147339fd5c574738c7c6952d9f465ba09454a8064e51fdb6f0227",
   "older": [
+   {
+    "version": "1.34",
+    "size": 1626969,
+    "sha256": "82febe921656ae86e608372dfd8eb0d7f2d7234ad36a5e00464a11787aae1c02",
+    "code": 35,
+    "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/162f9e9ed5a42b4fa55546976fc607891083957e/files/Abo_Arslan_Store_1.34.apk"
+   },
    {
     "version": "1.33",
     "size": 1622873,
     "sha256": "bcac1e9c8d2c02d86c336d4b8fbffc80b2eda053f06a13ab9b73e3978baf20b6",
     "code": 34,
     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/f45e045d7a92f8ff1956a98ffb6dde3bca053c45/files/Abo_Arslan_Store_1.33.apk"
-   },
-   {
-    "version": "1.32",
-    "size": 1622873,
-    "sha256": "c3b4cf2b86b73c22e55216c13a0e9242f86dc405238f654b54364a1dc8a68117",
-    "code": 33,
-    "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/cac31c3c77b4907e46fe6e62e531908ba85c75c8/files/Abo_Arslan_Store_1.32.apk"
    }
   ],
   "date": "2026-12-25"
  },
- "updated": "2026-12-25 22:29"
+ "updated": "2026-12-25 22:34"
 }
