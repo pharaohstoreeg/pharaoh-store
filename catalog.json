@@ -964,12 +964,12 @@
    "en": "Enigma Info",
    "about_ar": "لوحة معلومات على التليفزيون: الإشارة والمواتير والساعة والطقس وحالة الجهاز، بألوان كتير وخمس أشكال للإشارة.",
    "about_en": "An information board on the TV: signal, motors, clock, weather and the state of the receiver.",
-   "news_ar": "أيقونة جديدة بتدل على شغل البرنامج.",
-   "news_en": "A new icon that tells what it does.",
+   "news_ar": "رصيد الإشارة ورقم GX ونوع البث والـ FEC. وتحت كل موتور: آخر حركة زودت أو قللت الإشارة كام، وأحسن مكان. والسكيو: Thoor على اليمين، وعلامة استفهام لما مكانه مش معروف.",
+   "news_en": "The signal credit, the GX number, the modulation and FEC. Under each motor: what its last move did to the signal, and its best place. Skew: Thoor on the right, and a question mark when its place is not known.",
    "restart": true,
-   "version": "2.4",
+   "version": "2.5",
    "package": "enigma2-plugin-extensions-enigmainfo",
-   "installed": 15429632,
+   "installed": 15585280,
    "anywhere": true,
    "fits": [
     [
@@ -1015,24 +1015,24 @@
      "new"
     ]
    ],
-   "file": "files/enigma2-plugin-extensions-enigmainfo_2.4_all.ipk",
-   "size": 11991574,
-   "sha256": "b5fc32b60edb23b923a17e91d1d33ffd6e46bbd96e30be802bb57b647d58cbe2",
+   "file": "files/enigma2-plugin-extensions-enigmainfo_2.5_all.ipk",
+   "size": 12095862,
+   "sha256": "f6dc1ff544ac5c1bd63872cc47b50adbaebd4864696b6837082bec94ac14beee",
    "older": [
+    {
+     "version": "2.4",
+     "size": 11991574,
+     "sha256": "b5fc32b60edb23b923a17e91d1d33ffd6e46bbd96e30be802bb57b647d58cbe2",
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/68908f458e88b96c0ae059b6d8a3ecdf73a6c16f/files/enigma2-plugin-extensions-enigmainfo_2.4_all.ipk"
+    },
     {
      "version": "2.3",
      "size": 11987614,
      "sha256": "bcc9120e8d0f5310ee5514954dcf56f07deb4635ba2a97348ec61486f4cd7564",
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/08f0577c686d5b9283ebd41e05495434ea65c261/files/enigma2-plugin-extensions-enigmainfo_2.3_all.ipk"
-    },
-    {
-     "version": "2.2",
-     "size": 11987606,
-     "sha256": "ecbd077ee602085669220b7c955d2b56710c01074375c1aa04ca9b2090babe6c",
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/7a531777de8be64573a9826fadf9d251bb05344a/files/enigma2-plugin-extensions-enigmainfo_2.2_all.ipk"
     }
    ],
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "icon": "icons/enigma-info.png",
    "shots": [
     "shots/enigma-info/1.jpg",
@@ -2108,5 +2108,5 @@
   ],
   "date": "2026-12-25"
  },
- "updated": "2026-12-26 13:42"
+ "updated": "2026-12-26 13:45"
 }
