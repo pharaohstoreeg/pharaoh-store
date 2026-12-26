@@ -2007,30 +2007,30 @@
    "en": "Quick Shot",
    "about_ar": "زرار عايم فوق كل البرامج، فيه أربع زراير: صورة أو فيديو للموبايل، وصورة أو فيديو لشاشة الريسيفر.\n\n• تسحبه لأي مكان، وتغير حجمه ووضوحه\n• كله بيتحفظ في المعرض\n• كذا صورة تتبعت مرة واحدة\n• مع كل فيديو ملخص في صورة واحدة تتبعت لـ Claude\n• فيديو الريسيفر صور ورا بعض من غير صوت، مناسب للقوايم",
    "about_en": "A floating key over every app with four keys in it: a picture or a film of the phone, a picture or a film of the television.\n\n• Draw it anywhere, change its size and clearness\n• Everything is kept in the gallery\n• Several pictures go out at once\n• Each film comes with one picture that sums it up, for Claude\n• The film of the television is a row of pictures without sound, good for menus",
-   "news_ar": "عمود جديد: صورة وفيديو للشاشة الصغيرة (LCD) اللي على وش الريسيفر.",
-   "news_en": "A new column: a picture or a film of the small display on the front of the receiver.",
-   "version": "1.3",
+   "news_ar": "تصوير الصفحات الثابتة والقوايم المفتوحة: مابقتش تطلع سودا.",
+   "news_en": "Pictures of pages that stand still and of open menus no longer come out black.",
+   "version": "1.4",
    "package": "com.abuarslan.snap",
-   "code": 4,
+   "code": 5,
    "needs_ar": "أندرويد 5 أو أحدث، وريسيفر Enigma2 على نفس الشبكة.",
    "needs_en": "Android 5 or newer, and an Enigma2 receiver on the same network.",
-   "file": "files/Quick_Shot_1.3.apk",
+   "file": "files/Quick_Shot_1.4.apk",
    "size": 778937,
-   "sha256": "bccb4bd83d8743c430ea770f9bcb26a5f339ef164b39ff727b40721c4aa13340",
+   "sha256": "038590330acd2935b0879878db60b5a8b169c03e93cd2e6b3242df2414ce3fb4",
    "older": [
+    {
+     "version": "1.3",
+     "size": 778937,
+     "sha256": "bccb4bd83d8743c430ea770f9bcb26a5f339ef164b39ff727b40721c4aa13340",
+     "code": 4,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/4d1357267a144e62db0da64bf1c862554ef5e67a/files/Quick_Shot_1.3.apk"
+    },
     {
      "version": "1.2",
      "size": 778937,
      "sha256": "c8314b70954eed759cc5f3ca63a5b0b9c26e571d2bae72abf0477bfe40b6bc43",
      "code": 3,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/f72ef12ab27edca749ea649185f3a61ab2477048/files/Quick_Shot_1.2.apk"
-    },
-    {
-     "version": "1.1",
-     "size": 774841,
-     "sha256": "217366d612e917cb0e4cae80e17b2b8854391484d4f3953303437b3c1e823b4e",
-     "code": 2,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/446dee9f1d4453a60b3289be1b260d9a8f6d94b0/files/Quick_Shot_1.1.apk"
     }
    ],
    "date": "2026-12-26",
@@ -2133,30 +2133,30 @@
    "en": "Channel Studio",
    "about_ar": "كل حاجة تخص القنوات في برنامج لوحده، ويفتح على المحرر على طول.\n\n• رتب الباقات والقنوات وانقلهم وغيّر أساميهم، تليفزيون وراديو\n• لوجو لكل قناة: من اقتراحات البرنامج أو صورة من عندك\n• نسخة من القنوات على الموبايل، وترجعها في أي وقت\n• اللوجوهات كلها في فولدر واحد، وتصدير واستيراد",
    "about_en": "Everything about channels in an app of its own that opens on the editor.\n\n• Order, move and rename bouquets and channels, television and radio\n• A logo for each channel: suggested by the app, or a picture of yours\n• A copy of the channels on the phone, to bring back at any time\n• All logos in one folder, with export and import",
-   "news_ar": "اسم الريسيفر بيظهر فوق على طول، والخانة خضرا وهو بيرد وحمرا لو مابيردش. واسم الباقة الطويل بيبان كامل على سطرين.",
-   "news_en": "The name of the receiver stands above at once, green while it answers and red when it does not. The long name of a list shows on two lines.",
-   "version": "2.2",
+   "news_ar": "ربط الباقة بالـ IPTV بقى أسرع كتير. ولوجوهات أكتر بتنزل لوحدها بالاسم، زي قنوات SuperSport. وقايمة النقط التلاتة بقت بأيقونات مرتبة. واسم الريسيفر بيظهر فوق على طول.",
+   "news_en": "Joining a list to IPTV is many times faster. More logos come by themselves by name, such as SuperSport. The menu of the three dots is now a sheet of keys with signs. The name of the receiver stands above at once.",
+   "version": "2.3",
    "package": "com.abuarslan.channels",
-   "code": 13,
+   "code": 14,
    "needs_ar": "أندرويد 5 أو أحدث، وريسيفر Enigma2 على نفس الشبكة.",
    "needs_en": "Android 5 or newer, and an Enigma2 receiver on the same network.",
-   "file": "files/Channel_Studio_2.2.apk",
-   "size": 5208456,
-   "sha256": "2d3d6ba01a234b46e773a1bbb387f458d68fbd85642214bd5d109d976edb8e87",
+   "file": "files/Channel_Studio_2.3.apk",
+   "size": 5212552,
+   "sha256": "d2a8da0c380f667c568511f50062e0272b1c885e40bd38d4fc3fbdf0f5c34c27",
    "older": [
+    {
+     "version": "2.2",
+     "size": 5208456,
+     "sha256": "2d3d6ba01a234b46e773a1bbb387f458d68fbd85642214bd5d109d976edb8e87",
+     "code": 13,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/4d1357267a144e62db0da64bf1c862554ef5e67a/files/Channel_Studio_2.2.apk"
+    },
     {
      "version": "2.1",
      "size": 5204360,
      "sha256": "403a226fcfb88ed9097ad3af9f4b3882ddcfd2e4e39686c55540e5d686f21279",
      "code": 12,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/95805bddfa595429a227d49270cf8a37b9651cf0/files/Channel_Studio_2.1.apk"
-    },
-    {
-     "version": "2.0",
-     "size": 5204360,
-     "sha256": "bcf7b6f56b52b2557bfdad63691b08159b4e21139f3a41e18688f9560fb6a7aa",
-     "code": 11,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/c1c505566da7ed5eb5ae660ac85bb608aaeb2016/files/Channel_Studio_2.0.apk"
     }
    ],
    "date": "2026-12-26",
@@ -2242,5 +2242,5 @@
   ],
   "date": "2026-12-25"
  },
- "updated": "2026-12-26 18:00"
+ "updated": "2026-12-26 18:10"
 }
