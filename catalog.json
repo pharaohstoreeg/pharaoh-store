@@ -1873,30 +1873,30 @@
    "en": "Quick Shot",
    "about_ar": "زرار عايم فوق كل البرامج، فيه أربع زراير: صورة أو فيديو للموبايل، وصورة أو فيديو لشاشة الريسيفر.\n\n• تسحبه لأي مكان، وتغير حجمه ووضوحه\n• كله بيتحفظ في المعرض\n• كذا صورة تتبعت مرة واحدة\n• مع كل فيديو ملخص في صورة واحدة تتبعت لـ Claude\n• فيديو الريسيفر صور ورا بعض من غير صوت، مناسب للقوايم",
    "about_en": "A floating key over every app with four keys in it: a picture or a film of the phone, a picture or a film of the television.\n\n• Draw it anywhere, change its size and clearness\n• Everything is kept in the gallery\n• Several pictures go out at once\n• Each film comes with one picture that sums it up, for Claude\n• The film of the television is a row of pictures without sound, good for menus",
-   "news_ar": "فيديو الموبايل لحد 30 فريم، وفيديو الريسيفر بأسرع حاجة يقدر عليها، والفيديو نفسه يتبعت لـ Claude.",
-   "news_en": "The phone is filmed at up to 30 pictures a second, the television as fast as the receiver can, and the film itself goes to Claude.",
-   "version": "1.2",
+   "news_ar": "عمود جديد: صورة وفيديو للشاشة الصغيرة (LCD) اللي على وش الريسيفر.",
+   "news_en": "A new column: a picture or a film of the small display on the front of the receiver.",
+   "version": "1.3",
    "package": "com.abuarslan.snap",
-   "code": 3,
+   "code": 4,
    "needs_ar": "أندرويد 5 أو أحدث، وريسيفر Enigma2 على نفس الشبكة.",
    "needs_en": "Android 5 or newer, and an Enigma2 receiver on the same network.",
-   "file": "files/Quick_Shot_1.2.apk",
+   "file": "files/Quick_Shot_1.3.apk",
    "size": 778937,
-   "sha256": "c8314b70954eed759cc5f3ca63a5b0b9c26e571d2bae72abf0477bfe40b6bc43",
+   "sha256": "bccb4bd83d8743c430ea770f9bcb26a5f339ef164b39ff727b40721c4aa13340",
    "older": [
+    {
+     "version": "1.2",
+     "size": 778937,
+     "sha256": "c8314b70954eed759cc5f3ca63a5b0b9c26e571d2bae72abf0477bfe40b6bc43",
+     "code": 3,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/f72ef12ab27edca749ea649185f3a61ab2477048/files/Quick_Shot_1.2.apk"
+    },
     {
      "version": "1.1",
      "size": 774841,
      "sha256": "217366d612e917cb0e4cae80e17b2b8854391484d4f3953303437b3c1e823b4e",
      "code": 2,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/446dee9f1d4453a60b3289be1b260d9a8f6d94b0/files/Quick_Shot_1.1.apk"
-    },
-    {
-     "version": "1.0",
-     "size": 783033,
-     "sha256": "f6c771839f9a4da67d3f87b30c9a608d69de4655497d20a89c3bc31999a5cd63",
-     "code": 1,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/42e55cd176dca8647cf38bef0216596a1dba8edb/files/Quick_Shot_1.0.apk"
     }
    ],
    "date": "2026-12-26",
@@ -2108,5 +2108,5 @@
   ],
   "date": "2026-12-25"
  },
- "updated": "2026-12-26 11:59"
+ "updated": "2026-12-26 12:05"
 }
