@@ -2095,30 +2095,30 @@
    "en": "Channel Studio",
    "about_ar": "كل حاجة تخص القنوات في برنامج لوحده، ويفتح على المحرر على طول.\n\n• رتب الباقات والقنوات وانقلهم وغيّر أساميهم، تليفزيون وراديو\n• لوجو لكل قناة: من اقتراحات البرنامج أو صورة من عندك\n• نسخة من القنوات على الموبايل، وترجعها في أي وقت\n• اللوجوهات كلها في فولدر واحد، وتصدير واستيراد",
    "about_en": "Everything about channels in an app of its own that opens on the editor.\n\n• Order, move and rename bouquets and channels, television and radio\n• A logo for each channel: suggested by the app, or a picture of yours\n• A copy of the channels on the phone, to bring back at any time\n• All logos in one folder, with export and import",
-   "news_ar": "راجع الترددات مع LyngSat: بيقارن كل ترددات ملف القنوات بقايمة LyngSat اليومية، ويصلح نوع البث (DVB-S / S2) والتعديل والـ FEC ومعدل الترميز أوتوماتيك، وبياخد نسخة الأول.",
-   "news_en": "Check frequencies against LyngSat: compares every frequency of the channel file with the daily LyngSat list and corrects the system, modulation, FEC and symbol rate by itself, after keeping a copy.",
-   "version": "1.6",
+   "news_ar": "ضيف قنوات أي قمر من LyngSat: افتح صفحة القمر من جوه البرنامج، ودوس خد قنوات الصفحة دي، والناقص عندك يتضاف في باقة لوحدها، حتى لو القمر مش واصلك. وتربطها بعد كده بالـ IPTV من Nile Player.",
+   "news_en": "Add the channels of any satellite from LyngSat: open its page inside the app and take the channels; those you lack go into a bouquet of their own, even if you cannot receive the satellite. Join them to IPTV in Nile Player afterwards.",
+   "version": "1.7",
    "package": "com.abuarslan.channels",
-   "code": 7,
+   "code": 8,
    "needs_ar": "أندرويد 5 أو أحدث، وريسيفر Enigma2 على نفس الشبكة.",
    "needs_en": "Android 5 or newer, and an Enigma2 receiver on the same network.",
-   "file": "files/Channel_Studio_1.6.apk",
-   "size": 4561226,
-   "sha256": "e575fad8b197485176c3f0c3d5c1c2fb100ec72f8de397777cdffd2154a8d453",
+   "file": "files/Channel_Studio_1.7.apk",
+   "size": 4573514,
+   "sha256": "95457ceb21b23de395c07c29e7302cec9cad040a727c246c599772bef3062943",
    "older": [
+    {
+     "version": "1.6",
+     "size": 4561226,
+     "sha256": "e575fad8b197485176c3f0c3d5c1c2fb100ec72f8de397777cdffd2154a8d453",
+     "code": 7,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/6183b40d0935884e4b78375247fe09b74325b0ea/files/Channel_Studio_1.6.apk"
+    },
     {
      "version": "1.5",
      "size": 4548938,
      "sha256": "cbc66e30a9a84721a5726a8f0d14e1f191fd1f0b48ffe3435cfe72ef954a8c96",
      "code": 6,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/2a75530b71233ce04fb706c14e7c47d2d67344c7/files/Channel_Studio_1.5.apk"
-    },
-    {
-     "version": "1.4",
-     "size": 4532554,
-     "sha256": "1f2ec2e67895721baa1ff1a5a7c077e6c8c6e3df4bbd423cb65566fc6b488c6b",
-     "code": 5,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/075fc6a304a1331475402c48b5dd676c54769338/files/Channel_Studio_1.4.apk"
     }
    ],
    "date": "2026-12-26",
@@ -2204,5 +2204,5 @@
   ],
   "date": "2026-12-25"
  },
- "updated": "2026-12-26 14:02"
+ "updated": "2026-12-26 14:13"
 }
