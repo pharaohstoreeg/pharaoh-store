@@ -1008,10 +1008,10 @@
    "en": "Enigma Info",
    "about_ar": "لوحة معلومات على التليفزيون: الإشارة والمواتير والساعة والطقس وحالة الجهاز، بألوان كتير وخمس أشكال للإشارة.",
    "about_en": "An information board on the TV: signal, motors, clock, weather and the state of the receiver.",
-   "news_ar": "اسم القناة الطويل بقى يصغر لوحده بدل ما يتقص، وسطر الأزرار بقى كامل في صفحة الساعة، ورصيد الإشارة مابقاش داخل في الرقم.",
-   "news_en": "A long channel name gets smaller instead of being cut, the line of keys fits on the clock page, and the signal credit has room of its own.",
+   "news_ar": "الساعة في الشريط كانت مقصوصة لما الساعة تبقى رقمين، اتظبطت.",
+   "news_en": "The clock of the strip was cut when the hour has two digits. Mended.",
    "restart": true,
-   "version": "2.6",
+   "version": "2.7",
    "package": "enigma2-plugin-extensions-enigmainfo",
    "installed": 15585280,
    "anywhere": true,
@@ -1059,21 +1059,21 @@
      "new"
     ]
    ],
-   "file": "files/enigma2-plugin-extensions-enigmainfo_2.6_all.ipk",
-   "size": 12096002,
-   "sha256": "bce448a67fd1ece6845c38709661fc2cd44eda1d90a8746dafe8ceeace6139f3",
+   "file": "files/enigma2-plugin-extensions-enigmainfo_2.7_all.ipk",
+   "size": 12096054,
+   "sha256": "a4a87fe306c47290e5a2403b49e400bd1ba7d7b3f65d2021c75aa66c467d4696",
    "older": [
+    {
+     "version": "2.6",
+     "size": 12096002,
+     "sha256": "bce448a67fd1ece6845c38709661fc2cd44eda1d90a8746dafe8ceeace6139f3",
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/b37a679c7c05c5d7fa3f86a1302e85c08f0f297b/files/enigma2-plugin-extensions-enigmainfo_2.6_all.ipk"
+    },
     {
      "version": "2.5",
      "size": 12095862,
      "sha256": "f6dc1ff544ac5c1bd63872cc47b50adbaebd4864696b6837082bec94ac14beee",
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/55f1940d193087fbc272e51a4bfe27902b274d1f/files/enigma2-plugin-extensions-enigmainfo_2.5_all.ipk"
-    },
-    {
-     "version": "2.4",
-     "size": 11991574,
-     "sha256": "b5fc32b60edb23b923a17e91d1d33ffd6e46bbd96e30be802bb57b647d58cbe2",
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/68908f458e88b96c0ae059b6d8a3ecdf73a6c16f/files/enigma2-plugin-extensions-enigmainfo_2.4_all.ipk"
     }
    ],
    "date": "2026-12-26",
@@ -1100,10 +1100,10 @@
    "en": "Prayer Times",
    "about_ar": "مواقيت الصلاة بحساب الهيئة المصرية، وتنبيه هادي على الشاشة وقت كل صلاة، وعداد للصلاة الجاية.\n\nاسمه على الريسيفر: Prayer Times",
    "about_en": "Prayer times after the Egyptian authority, a quiet sign on the screen at each one, and a countdown to the next.",
-   "news_ar": "وقت الأذان الصورة بتظهر الأول وبعدها الصوت يبدأ، فالشاشة مابقتش تسودّ. وفي الآخر الصورة بتفضل لحد ما القناة ترجع.",
-   "news_en": "At the call the picture comes first and the sound after it, so the screen no longer goes black; at the end it stays until the channel is back.",
+   "news_ar": "صفحة الإعدادات كانت مابتفتحش في الإصدار اللي فات، اتصلحت.",
+   "news_en": "The settings page did not open in the last version. Mended.",
    "restart": true,
-   "version": "3.7",
+   "version": "3.8",
    "package": "enigma2-plugin-extensions-pharaohprayer",
    "installed": 9277440,
    "anywhere": true,
@@ -1151,21 +1151,21 @@
      "new"
     ]
    ],
-   "file": "files/enigma2-plugin-extensions-pharaohprayer_3.7_all.ipk",
-   "size": 8587288,
-   "sha256": "e58858fc1634e7a2ab242918ef2762fc8a1091e1105f8cf72848caaceba5c662",
+   "file": "files/enigma2-plugin-extensions-pharaohprayer_3.8_all.ipk",
+   "size": 8587292,
+   "sha256": "877fcd545ce961be2a4ac3f91e5dd2f8f82fbdb1f6fa65f64a7e9cd374c54f3e",
    "older": [
+    {
+     "version": "3.7",
+     "size": 8587288,
+     "sha256": "e58858fc1634e7a2ab242918ef2762fc8a1091e1105f8cf72848caaceba5c662",
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/b37a679c7c05c5d7fa3f86a1302e85c08f0f297b/files/enigma2-plugin-extensions-pharaohprayer_3.7_all.ipk"
+    },
     {
      "version": "3.6",
      "size": 8586984,
      "sha256": "cd526ef995aacd25deadf33ae09d3b32c2f35cf5111b8840b208d7f2e5d4af74",
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/cb834469080b4e90bbb75efee18ffaadae720133/files/enigma2-plugin-extensions-pharaohprayer_3.6_all.ipk"
-    },
-    {
-     "version": "3.5",
-     "size": 8276150,
-     "sha256": "5c7a81e1b632333559a1dbcf528b7d069c0aafe0581bc667de84f2475ebde301",
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/59bb80bbc9138794afad1d838c2a5f73a8cc3f41/files/enigma2-plugin-extensions-pharaohprayer_3.5_all.ipk"
     }
    ],
    "date": "2026-12-26",
@@ -1949,12 +1949,12 @@
    "en": "Inspector",
    "about_ar": "المفتش: وانت مش بتتفرج، بيلف لوحده على كل بلجنات أبو أرسلان وصفحات الشاشة الصغيرة والسكن الشغال، ويصور كل صفحة، ويقيس الكلام المقصوص والأخطاء والبطء.\n\nالتقرير بيطلع من برنامج Inspector على الموبايل. وأي زرار في الريموت بيوقفه.",
    "about_en": "While nobody watches it goes by itself through all plug-ins of Abo Arslan, the pages of the front display and the skin in use, photographs every page and measures cut words, errors and slowness.\n\nThe app Inspector on the phone makes the report. Any key of the remote stops it.",
-   "news_ar": "المفتش بقى يجرّب كل سكناتنا واحدة ورا التانية لوحده ويصورها، ويرجّع سكنتك في الآخر. ولو سكنة ماقامتش، سكنتك بترجع والمراجعة بتكمل. وبيصور شريط الصوت كمان.",
-   "news_en": "The Inspector now tries all our skins one after the other by itself, photographs them and puts your own back at the end. If one does not start, yours returns and the review goes on. The volume bar is photographed too.",
+   "news_ar": "لفّة كل السكنات كانت بتقف بعد أول سكنة، اتصلحت. ولو صفحة عملت مشكلة بيعدّيها ويكمل.",
+   "news_en": "The round through all the skins stopped after the first. Mended. A page that makes trouble is passed over.",
    "restart": true,
-   "version": "1.2",
+   "version": "1.3",
    "package": "enigma2-plugin-extensions-inspector",
-   "installed": 905216,
+   "installed": 909312,
    "anywhere": true,
    "fits": [
     [
@@ -2000,21 +2000,21 @@
      "new"
     ]
    ],
-   "file": "files/enigma2-plugin-extensions-inspector_1.2_all.ipk",
-   "size": 859916,
-   "sha256": "3823ff60eb53bb1b3df88a696b24721ac4e32993a3632108b9983f617906b251",
+   "file": "files/enigma2-plugin-extensions-inspector_1.3_all.ipk",
+   "size": 860226,
+   "sha256": "ed8c29b3406f71570f16ce45e829e4aa3d7d1560804db5e38514fb72593a8766",
    "older": [
+    {
+     "version": "1.2",
+     "size": 859916,
+     "sha256": "3823ff60eb53bb1b3df88a696b24721ac4e32993a3632108b9983f617906b251",
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/b37a679c7c05c5d7fa3f86a1302e85c08f0f297b/files/enigma2-plugin-extensions-inspector_1.2_all.ipk"
+    },
     {
      "version": "1.1",
      "size": 856524,
      "sha256": "b7bfadd8fea7350248364c693bb411e9cbbcd1d1bc6782e11514609f5a26365c",
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/a9d2c99287476014ee309bba7d1d40eb3f726a9a/files/enigma2-plugin-extensions-inspector_1.1_all.ipk"
-    },
-    {
-     "version": "1.0",
-     "size": 856462,
-     "sha256": "da47125eff87e6069aaf55b45b90b8b85d65f8f5c05c00e4b71f78c3d0004543",
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/55f1940d193087fbc272e51a4bfe27902b274d1f/files/enigma2-plugin-extensions-inspector_1.0_all.ipk"
     }
    ],
    "date": "2026-12-26",
@@ -2035,17 +2035,24 @@
    "en": "Inspector",
    "about_ar": "دوس ابدأ وسيب الريسيفر: بيلف لوحده على كل شغل أبو أرسلان ويصوره، وانت تاخد تقرير PDF واحد تبعته لـ Claude.\n\n• البلجنات، والشاشة الصغيرة، وصفحات السكن\n• الكلام المقصوص، والأخطاء، والصفحات البطيئة، والإصدارات القديمة\n• بيكمل حتى لو قفلت البرنامج\n• بيركّب بلجنه على الريسيفر لوحده",
    "about_en": "Press start and leave the receiver: it goes by itself through all the work of Abo Arslan and photographs it, and you get one PDF for Claude.\n\n• Plug-ins, front display and the pages of the skin\n• Cut words, errors, slow pages and old versions\n• Goes on when the app is closed\n• Installs its plug-in on the receiver by itself",
-   "news_ar": "المفتش بقى يجرّب كل سكناتنا واحدة ورا التانية لوحده ويصورها، ويرجّع سكنتك في الآخر. ولو سكنة ماقامتش، سكنتك بترجع والمراجعة بتكمل. وبيصور شريط الصوت كمان.",
-   "news_en": "The Inspector now tries all our skins one after the other by itself, photographs them and puts your own back at the end. If one does not start, yours returns and the review goes on. The volume bar is photographed too.",
-   "version": "1.1",
+   "news_ar": "لفّة كل السكنات كانت بتقف بعد أول سكنة، اتصلحت. ولو صفحة عملت مشكلة بيعدّيها ويكمل.",
+   "news_en": "The round through all the skins stopped after the first. Mended. A page that makes trouble is passed over.",
+   "version": "1.2",
    "package": "com.abuarslan.inspector",
-   "code": 2,
+   "code": 3,
    "needs_ar": "أندرويد 5 أو أحدث، وريسيفر Enigma2 على نفس الشبكة.",
    "needs_en": "Android 5 or newer, and an Enigma2 receiver on the same network.",
-   "file": "files/Inspector_1.1.apk",
+   "file": "files/Inspector_1.2.apk",
    "size": 807609,
-   "sha256": "b278b438fedfbcb37e694f55406a67f929965188eafd85e2c60b3e9a74972e25",
+   "sha256": "900e8c9473c9d3b2f3c6d22fb19fa344cedc32c15bd3e1fc449ed9973414e9b9",
    "older": [
+    {
+     "version": "1.1",
+     "size": 807609,
+     "sha256": "b278b438fedfbcb37e694f55406a67f929965188eafd85e2c60b3e9a74972e25",
+     "code": 2,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/b37a679c7c05c5d7fa3f86a1302e85c08f0f297b/files/Inspector_1.1.apk"
+    },
     {
      "version": "1.0",
      "size": 807609,
@@ -2323,5 +2330,5 @@
   ],
   "date": "2026-12-25"
  },
- "updated": "2026-12-26 22:49"
+ "updated": "2026-12-26 22:56"
 }
