@@ -1052,10 +1052,10 @@
    "en": "Prayer Times",
    "about_ar": "مواقيت الصلاة بحساب الهيئة المصرية، وتنبيه هادي على الشاشة وقت كل صلاة، وعداد للصلاة الجاية.\n\nاسمه على الريسيفر: Prayer Times",
    "about_en": "Prayer times after the Egyptian authority, a quiet sign on the screen at each one, and a countdown to the next.",
-   "news_ar": "لكل أذان صوته: الفجر والظهر والعصر والمغرب والعشاء والجمعة.",
-   "news_en": "Each call has its own sound: Fajr, Dhuhr, Asr, Maghrib, Isha and Friday.",
+   "news_ar": "لكل أذان صوته: الفجر والظهر والعصر والمغرب والعشاء والجمعة. وبعد الأذان بتفضل واقف على قناتك في القايمة.",
+   "news_en": "Each call has its own sound: Fajr, Dhuhr, Asr, Maghrib, Isha and Friday. After it you still stand on your channel in the list.",
    "restart": true,
-   "version": "3.2",
+   "version": "3.3",
    "package": "enigma2-plugin-extensions-pharaohprayer",
    "installed": 5263360,
    "anywhere": true,
@@ -1103,21 +1103,21 @@
      "new"
     ]
    ],
-   "file": "files/enigma2-plugin-extensions-pharaohprayer_3.2_all.ipk",
-   "size": 4675014,
-   "sha256": "74f521606cc5685422cc68a300ac3cc125fb9023b672f0990857ccee774024ae",
+   "file": "files/enigma2-plugin-extensions-pharaohprayer_3.3_all.ipk",
+   "size": 4675108,
+   "sha256": "021cb07418c2ab040744a8cf4f3d8ff1e38ed0ac8eb31bc6a60dbe787a407b90",
    "older": [
+    {
+     "version": "3.2",
+     "size": 4675014,
+     "sha256": "74f521606cc5685422cc68a300ac3cc125fb9023b672f0990857ccee774024ae",
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/dfac04c104ee2ac5cc368140490b1aa97aa57e9c/files/enigma2-plugin-extensions-pharaohprayer_3.2_all.ipk"
+    },
     {
      "version": "3.1",
      "size": 4674744,
      "sha256": "2b9fe7f110d9e68bd28ac2b2c5655697f0cf4f86ca9b6a2327e53693ffb9fa62",
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/8166ffb2f391b46d49f60aab36599c21b56d8e83/files/enigma2-plugin-extensions-pharaohprayer_3.1_all.ipk"
-    },
-    {
-     "version": "3.0",
-     "size": 4672970,
-     "sha256": "b4e66e3d15a97386cb8ea1313feebdf587fa3a60a1131f6979d37704df251f09",
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/a4b2dc472beb04be8a5ac86d9248686888c04f94/files/enigma2-plugin-extensions-pharaohprayer_3.0_all.ipk"
     }
    ],
    "date": "2026-12-26",
@@ -1457,12 +1457,12 @@
    "en": "Nile Player",
    "about_ar": "مشغل أفلام وأغاني وصور وقوايم M3U على التليفزيون.\n\n• الأغاني: غلاف الألبوم وإيكولايزر بيتحرك مع الصوت\n• الأفلام: لغة الصوت والترجمة والتقديم\n• الصور: عرض لوحده\n• من هارد الريسيفر أو هارد الشبكة\n\nالتحكم من الريموت، والأحسن من برنامج Nile Player على الموبايل.\n\nاسمه على الريسيفر: Nile Player",
    "about_en": "Films, songs, pictures and M3U lists on the television.\n\n• Songs: the cover, and bars that move with the sound\n• Films: sound language, subtitles, seeking\n• Pictures: a show that runs by itself\n• From the disk of the receiver or a network disk\n\nUse the remote control, or better the app Nile Player on the phone.",
-   "news_ar": "بيدي التطبيق قايمة قنواتك من القمر، عشان تختار منها وتربط من غير ما تقلب على التليفزيون.",
-   "news_en": "It gives the app the list of your own channels, to choose and join without turning the television.",
+   "news_ar": "اتصلح: التقليب بزرار CH بين القنوات المربوطة بيمشي بالترتيب، ومابقاش يرجع لأول القايمة.",
+   "news_en": "Mended: turning through joined channels with CH goes on in order and no longer jumps to the top of the list.",
    "restart": true,
-   "version": "2.3",
+   "version": "2.4",
    "package": "enigma2-plugin-extensions-nileplayer",
-   "installed": 1638400,
+   "installed": 1642496,
    "anywhere": true,
    "fits": [
     [
@@ -1508,21 +1508,21 @@
      "new"
     ]
    ],
-   "file": "files/enigma2-plugin-extensions-nileplayer_2.3_all.ipk",
-   "size": 1114422,
-   "sha256": "f69a43ecd4830a0c6b272bc6fecd77c572fe315d54bce922fedd925b965a4e2c",
+   "file": "files/enigma2-plugin-extensions-nileplayer_2.4_all.ipk",
+   "size": 1114864,
+   "sha256": "50ff29955195aabad5efc821adbc8d66b1306ee29fe8f3e558fbd9357b9dae1b",
    "older": [
+    {
+     "version": "2.3",
+     "size": 1114422,
+     "sha256": "f69a43ecd4830a0c6b272bc6fecd77c572fe315d54bce922fedd925b965a4e2c",
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/dfac04c104ee2ac5cc368140490b1aa97aa57e9c/files/enigma2-plugin-extensions-nileplayer_2.3_all.ipk"
+    },
     {
      "version": "2.2",
      "size": 1113808,
      "sha256": "b2ba724d40289137b3e191185e0087f110a3d3ac90aa98178c279b47eec8c730",
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/7407adc2d4fd211bed3a48ff4f45e874f1fa453a/files/enigma2-plugin-extensions-nileplayer_2.2_all.ipk"
-    },
-    {
-     "version": "2.1",
-     "size": 1111884,
-     "sha256": "ba1165676d34aaf4c2d08d3c6a92c1b5605591ac8d87f8bd403cd824f34e98b3",
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/383c761f9399ae97a67ba6e164eb6c36e495b2fc/files/enigma2-plugin-extensions-nileplayer_2.1_all.ipk"
     }
    ],
    "date": "2026-12-26",
@@ -2070,5 +2070,5 @@
   ],
   "date": "2026-12-25"
  },
- "updated": "2026-12-26 11:09"
+ "updated": "2026-12-26 11:12"
 }
