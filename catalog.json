@@ -8,13 +8,13 @@
    "en": "Ancient Egypt",
    "about_ar": "سكن البردي والمعابد، بسبع ألوان وشفافية تختارها من بلجن Ancient Egypt Skin اللي معاه.\n\nمصممة على صورة EGAMI وشاشة Full HD. على الصور التانية ممكن حاجات بسيطة ماتظهرش.",
    "about_en": "Papyrus and temples, in seven colours and with a clearness that you choose in its own plug-in.\n\nMade for the EGAMI image and Full HD. On other images small things may be missing.",
-   "news_ar": "تصليحات من تقرير المفتش: أسامي القنوات في الدليل بقت تاخد حروف أكتر، وقايمة الصوت جوه الصفحة، ونعم ولا بعيد عن حرف الشباك، وكتابة الزرار الأصفر بقت غامقة وواضحة، وسطور القايمة الطويلة مش بتتقص.",
-   "news_en": "Corrections from the Inspector report: more letters for channel names in the guide, the sound list stays inside its page, Yes and No stand off the edge, dark writing on the yellow key, and long menu lines are no longer cut.",
+   "news_ar": "شريط المعلومات بقى وراه الأهرامات وأبو الهول والمركب على النيل، مرسومين على البردي بلون كل سكنة. والصوت بقى أعمدة لوتس بتعلى معاه، وسماعة دهب منقوشة.",
+   "news_en": "The pyramids, the Sphinx and a boat on the Nile are drawn on the papyrus of the information bar, in every colour. The volume rises in lotus columns, with a loudspeaker of carved gold.",
    "credits": "openDreamy by mmark, mod Madhouse",
    "restart": true,
-   "version": "7.3",
+   "version": "7.4",
    "package": "enigma2-plugin-skins-pharaoh-fhd",
-   "installed": 38899712,
+   "installed": 39182336,
    "skin": "Ancient-Egypt-FHD",
    "fits": [
     [
@@ -62,37 +62,41 @@
    ],
    "needs_ar": "محتاجة خرج صورة Full HD (1920×1080).",
    "needs_en": "It needs Full HD output (1920x1080).",
-   "file": "files/enigma2-plugin-skins-pharaoh-fhd_7.3_all.ipk",
-   "size": 30640296,
-   "sha256": "72f33b437ec9d9b92c29c698b77d20a96796258656372decf5d67ad740cd501a",
+   "file": "files/enigma2-plugin-skins-pharaoh-fhd_7.4_all.ipk",
+   "size": 30915986,
+   "sha256": "7b6b65c1c402b736cc29c5a7f4137e36592d40aac0083a9bc8726c34c8da3345",
    "older": [
+    {
+     "version": "7.3",
+     "size": 30640296,
+     "sha256": "72f33b437ec9d9b92c29c698b77d20a96796258656372decf5d67ad740cd501a",
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/0dbd7df7c87cb10d305856c04967eb9fc3f66ade/files/enigma2-plugin-skins-pharaoh-fhd_7.3_all.ipk"
+    },
     {
      "version": "7.2",
      "size": 30640336,
      "sha256": "8b1fffe4849045e1d3d1bbaf73e303a04caf33d1ea8abca01bbe9cf8806b94cb",
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/33f6955dcfbfb6c13c2f4dc44d82e99994b705cd/files/enigma2-plugin-skins-pharaoh-fhd_7.2_all.ipk"
-    },
-    {
-     "version": "7.1",
-     "size": 30639686,
-     "sha256": "6c18b425397480de1b6e39a780bbc56942a531149c8182a94e95ecd9d5504172",
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/08f0577c686d5b9283ebd41e05495434ea65c261/files/enigma2-plugin-skins-pharaoh-fhd_7.1_all.ipk"
     }
    ],
    "date": "2026-12-26",
    "icon": "",
    "shots": [
     "shots/pharaoh-fhd/0.jpg",
+    "shots/pharaoh-fhd/1.jpg",
     "shots/pharaoh-fhd/2.jpg",
     "shots/pharaoh-fhd/3.jpg",
     "shots/pharaoh-fhd/4.jpg",
+    "shots/pharaoh-fhd/5.jpg",
     "shots/pharaoh-fhd/6.jpg"
    ],
    "shapes": [
     1.7778,
     1.7778,
     1.7778,
-    1.5006,
+    1.7778,
+    1.5,
+    0.6114,
     1.7778
    ]
   },
@@ -2242,5 +2246,5 @@
   ],
   "date": "2026-12-25"
  },
- "updated": "2026-12-26 22:14"
+ "updated": "2026-12-26 22:29"
 }
