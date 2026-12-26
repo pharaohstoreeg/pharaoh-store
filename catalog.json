@@ -8,11 +8,11 @@
    "en": "Ancient Egypt",
    "about_ar": "سكن البردي والمعابد، بسبع ألوان وشفافية تختارها من بلجن Ancient Egypt Skin اللي معاه.\n\nمصممة على صورة EGAMI وشاشة Full HD. على الصور التانية ممكن حاجات بسيطة ماتظهرش.",
    "about_en": "Papyrus and temples, in seven colours and with a clearness that you choose in its own plug-in.\n\nMade for the EGAMI image and Full HD. On other images small things may be missing.",
-   "news_ar": "تظبيطات صغيرة.",
-   "news_en": "Small corrections.",
+   "news_ar": "تصليحات من تقرير المفتش: أسامي القنوات في الدليل بقت تاخد حروف أكتر، وقايمة الصوت جوه الصفحة، ونعم ولا بعيد عن حرف الشباك، وكتابة الزرار الأصفر بقت غامقة وواضحة، وسطور القايمة الطويلة مش بتتقص.",
+   "news_en": "Corrections from the Inspector report: more letters for channel names in the guide, the sound list stays inside its page, Yes and No stand off the edge, dark writing on the yellow key, and long menu lines are no longer cut.",
    "credits": "openDreamy by mmark, mod Madhouse",
    "restart": true,
-   "version": "7.2",
+   "version": "7.3",
    "package": "enigma2-plugin-skins-pharaoh-fhd",
    "installed": 38899712,
    "skin": "Ancient-Egypt-FHD",
@@ -62,24 +62,24 @@
    ],
    "needs_ar": "محتاجة خرج صورة Full HD (1920×1080).",
    "needs_en": "It needs Full HD output (1920x1080).",
-   "file": "files/enigma2-plugin-skins-pharaoh-fhd_7.2_all.ipk",
-   "size": 30640336,
-   "sha256": "8b1fffe4849045e1d3d1bbaf73e303a04caf33d1ea8abca01bbe9cf8806b94cb",
+   "file": "files/enigma2-plugin-skins-pharaoh-fhd_7.3_all.ipk",
+   "size": 30640296,
+   "sha256": "72f33b437ec9d9b92c29c698b77d20a96796258656372decf5d67ad740cd501a",
    "older": [
+    {
+     "version": "7.2",
+     "size": 30640336,
+     "sha256": "8b1fffe4849045e1d3d1bbaf73e303a04caf33d1ea8abca01bbe9cf8806b94cb",
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/33f6955dcfbfb6c13c2f4dc44d82e99994b705cd/files/enigma2-plugin-skins-pharaoh-fhd_7.2_all.ipk"
+    },
     {
      "version": "7.1",
      "size": 30639686,
      "sha256": "6c18b425397480de1b6e39a780bbc56942a531149c8182a94e95ecd9d5504172",
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/08f0577c686d5b9283ebd41e05495434ea65c261/files/enigma2-plugin-skins-pharaoh-fhd_7.1_all.ipk"
-    },
-    {
-     "version": "7.0",
-     "size": 30639602,
-     "sha256": "2195d570a8307be59767391d2c2bb0dadb27d1bb3db0c6e30b374a9e1e92c720",
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/634bb6c726728987aab9940f79b429a6c26f91c3/files/enigma2-plugin-skins-pharaoh-fhd_7.0_all.ipk"
     }
    ],
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "icon": "",
    "shots": [
     "shots/pharaoh-fhd/0.jpg",
@@ -103,11 +103,11 @@
    "en": "Al-Aqsa",
    "about_ar": "قبة الصخرة وقت الغروب، بخمس ألوان (فاتح وليلي وأزرق قاشاني ونبيتي وفيروزي) وشفافية تختارها من بلجن Aqsa Skin اللي معاه.\n\nمصممة على صورة EGAMI وشاشة Full HD. على الصور التانية ممكن حاجات بسيطة ماتظهرش.",
    "about_en": "The Dome of the Rock at sunset, in five colours (light, night, tile blue, wine, turquoise) and with a clearness that you choose in its own plug-in.\n\nMade for the EGAMI image and Full HD. On other images small things may be missing.",
-   "news_ar": "القناة المختارة في دليل البرامج بلون السكنة، وصفحة التسجيلات أوضح في اللون الفاتح.",
-   "news_en": "The chosen channel in the programme guide has the colour of the skin, and the page of recordings is clearer on the light sheet.",
+   "news_ar": "تصليحات من تقرير المفتش: أسامي القنوات في الدليل بقت تاخد حروف أكتر، وقايمة الصوت جوه الصفحة، ونعم ولا بعيد عن حرف الشباك، وكتابة الزرار الأصفر بقت غامقة وواضحة، وسطور القايمة الطويلة مش بتتقص.",
+   "news_en": "Corrections from the Inspector report: more letters for channel names in the guide, the sound list stays inside its page, Yes and No stand off the edge, dark writing on the yellow key, and long menu lines are no longer cut.",
    "credits": "openDreamy by mmark, mod Madhouse",
    "restart": true,
-   "version": "1.6",
+   "version": "1.7",
    "package": "enigma2-plugin-skins-aqsa-fhd",
    "installed": 48132096,
    "skin": "Aqsa-FHD",
@@ -157,24 +157,24 @@
    ],
    "needs_ar": "محتاجة خرج صورة Full HD (1920×1080).",
    "needs_en": "It needs Full HD output (1920x1080).",
-   "file": "files/enigma2-plugin-skins-aqsa-fhd_1.6_all.ipk",
-   "size": 35250886,
-   "sha256": "019095ff00a012b163445ce0d4b25a46329bb9c866a340ea2fbc96ab4e50a1aa",
+   "file": "files/enigma2-plugin-skins-aqsa-fhd_1.7_all.ipk",
+   "size": 35251602,
+   "sha256": "a496ff297d651b121ab532690d4ae79b4c61483ad00f99321c71dff16e1de578",
    "older": [
+    {
+     "version": "1.6",
+     "size": 35250886,
+     "sha256": "019095ff00a012b163445ce0d4b25a46329bb9c866a340ea2fbc96ab4e50a1aa",
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/33f6955dcfbfb6c13c2f4dc44d82e99994b705cd/files/enigma2-plugin-skins-aqsa-fhd_1.6_all.ipk"
+    },
     {
      "version": "1.5",
      "size": 35171388,
      "sha256": "bc78a1e61905c653ab469814c3098e14e9709cd51415d32f59e8c1864c271939",
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/08f0577c686d5b9283ebd41e05495434ea65c261/files/enigma2-plugin-skins-aqsa-fhd_1.5_all.ipk"
-    },
-    {
-     "version": "1.4",
-     "size": 35116062,
-     "sha256": "4b8b119ea5e08486a38a5e92948810c266a271593dc134141600dfdbc8a1afd0",
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/634bb6c726728987aab9940f79b429a6c26f91c3/files/enigma2-plugin-skins-aqsa-fhd_1.4_all.ipk"
     }
    ],
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "icon": "",
    "shots": [
     "shots/aqsa-fhd/1.jpg",
@@ -204,11 +204,11 @@
    "en": "Al-Haram",
    "about_ar": "مآذن الحرم المكي وزخارف الرخام، بخمس ألوان (فاتح وأسود دهبي ونبيتي وفيروزي وبني) وشفافية تختارها من بلجن Haram Skin اللي معاه.\n\nمصممة على صورة EGAMI وشاشة Full HD. على الصور التانية ممكن حاجات بسيطة ماتظهرش.",
    "about_en": "The minarets of the Holy Mosque in Mecca, with marble ornaments.\n\nMade for the EGAMI image and Full HD. On other images small things may be missing.",
-   "news_ar": "القناة المختارة في دليل البرامج بلون السكنة، وصفحة التسجيلات أوضح في اللون الفاتح.",
-   "news_en": "The chosen channel in the programme guide has the colour of the skin, and the page of recordings is clearer on the light sheet.",
+   "news_ar": "تصليحات من تقرير المفتش: أسامي القنوات في الدليل بقت تاخد حروف أكتر، وقايمة الصوت جوه الصفحة، ونعم ولا بعيد عن حرف الشباك، وكتابة الزرار الأصفر بقت غامقة وواضحة، وسطور القايمة الطويلة مش بتتقص.",
+   "news_en": "Corrections from the Inspector report: more letters for channel names in the guide, the sound list stays inside its page, Yes and No stand off the edge, dark writing on the yellow key, and long menu lines are no longer cut.",
    "credits": "openDreamy by mmark, mod Madhouse",
    "restart": true,
-   "version": "1.4",
+   "version": "1.5",
    "package": "enigma2-plugin-skins-haram-fhd",
    "installed": 45735936,
    "skin": "Haram-FHD",
@@ -258,24 +258,24 @@
    ],
    "needs_ar": "محتاجة خرج صورة Full HD (1920×1080).",
    "needs_en": "It needs Full HD output (1920x1080).",
-   "file": "files/enigma2-plugin-skins-haram-fhd_1.4_all.ipk",
-   "size": 32752978,
-   "sha256": "c204bae0a780fcb945eef44bc8b343b1f15d8b8066af1bb1055eeecd3278744f",
+   "file": "files/enigma2-plugin-skins-haram-fhd_1.5_all.ipk",
+   "size": 32754846,
+   "sha256": "34f342cc7bf2a1cb8b0e4f0c6bacb50494a921a2784bb6265d465a1447eeb247",
    "older": [
+    {
+     "version": "1.4",
+     "size": 32752978,
+     "sha256": "c204bae0a780fcb945eef44bc8b343b1f15d8b8066af1bb1055eeecd3278744f",
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/33f6955dcfbfb6c13c2f4dc44d82e99994b705cd/files/enigma2-plugin-skins-haram-fhd_1.4_all.ipk"
+    },
     {
      "version": "1.3",
      "size": 32675102,
      "sha256": "3ca981039a82ce39ffb357d3232f49724a2ab1d4df571bc2d8b25b469f1004f8",
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/08f0577c686d5b9283ebd41e05495434ea65c261/files/enigma2-plugin-skins-haram-fhd_1.3_all.ipk"
-    },
-    {
-     "version": "1.2",
-     "size": 32623616,
-     "sha256": "9c5579b21c705b2de5194db9b3b86083c07770c767858e615b959e20b2fa2823",
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/634bb6c726728987aab9940f79b429a6c26f91c3/files/enigma2-plugin-skins-haram-fhd_1.2_all.ipk"
     }
    ],
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "icon": "",
    "shots": [
     "shots/haram-fhd/1.jpg",
@@ -305,11 +305,11 @@
    "en": "An-Nabawi",
    "about_ar": "القبة الخضراء والأقواس، بخمس ألوان (فاتح وليلي ونبيتي وفيروزي وأخضر غامق) وشفافية تختارها من بلجن Nabawi Skin اللي معاه.\n\nمصممة على صورة EGAMI وشاشة Full HD. على الصور التانية ممكن حاجات بسيطة ماتظهرش.",
    "about_en": "The Green Dome and the arches, in green and ivory.\n\nMade for the EGAMI image and Full HD. On other images small things may be missing.",
-   "news_ar": "القناة المختارة في دليل البرامج بلون السكنة، وصفحة التسجيلات أوضح في اللون الفاتح.",
-   "news_en": "The chosen channel in the programme guide has the colour of the skin, and the page of recordings is clearer on the light sheet.",
+   "news_ar": "تصليحات من تقرير المفتش: أسامي القنوات في الدليل بقت تاخد حروف أكتر، وقايمة الصوت جوه الصفحة، ونعم ولا بعيد عن حرف الشباك، وكتابة الزرار الأصفر بقت غامقة وواضحة، وسطور القايمة الطويلة مش بتتقص.",
+   "news_en": "Corrections from the Inspector report: more letters for channel names in the guide, the sound list stays inside its page, Yes and No stand off the edge, dark writing on the yellow key, and long menu lines are no longer cut.",
    "credits": "openDreamy by mmark, mod Madhouse",
    "restart": true,
-   "version": "1.4",
+   "version": "1.5",
    "package": "enigma2-plugin-skins-nabawi-fhd",
    "installed": 47931392,
    "skin": "Nabawi-FHD",
@@ -359,24 +359,24 @@
    ],
    "needs_ar": "محتاجة خرج صورة Full HD (1920×1080).",
    "needs_en": "It needs Full HD output (1920x1080).",
-   "file": "files/enigma2-plugin-skins-nabawi-fhd_1.4_all.ipk",
-   "size": 34740278,
-   "sha256": "9991627f636682c13945fd35703743ff176582a76155e7aea9a5c2c7c2100089",
+   "file": "files/enigma2-plugin-skins-nabawi-fhd_1.5_all.ipk",
+   "size": 34741378,
+   "sha256": "b100d26b13aecab9ee6d893fc386ca090a06d16851cb0330cdd424e5db451a85",
    "older": [
+    {
+     "version": "1.4",
+     "size": 34740278,
+     "sha256": "9991627f636682c13945fd35703743ff176582a76155e7aea9a5c2c7c2100089",
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/33f6955dcfbfb6c13c2f4dc44d82e99994b705cd/files/enigma2-plugin-skins-nabawi-fhd_1.4_all.ipk"
+    },
     {
      "version": "1.3",
      "size": 34667032,
      "sha256": "927afcb576c0eba26ff202bfbbccda2cf2cea1f992a024587811f47c07ffb97e",
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/08f0577c686d5b9283ebd41e05495434ea65c261/files/enigma2-plugin-skins-nabawi-fhd_1.3_all.ipk"
-    },
-    {
-     "version": "1.2",
-     "size": 34612752,
-     "sha256": "8d1a1babcf5ad2192396f512fd89d5020701586c7e49c9bf264aa16bd2f95e0b",
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/634bb6c726728987aab9940f79b429a6c26f91c3/files/enigma2-plugin-skins-nabawi-fhd_1.2_all.ipk"
     }
    ],
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "icon": "",
    "shots": [
     "shots/nabawi-fhd/1.jpg",
@@ -406,11 +406,11 @@
    "en": "Ocean",
    "about_ar": "السلحفاة والشعاب المرجانية تحت المية، بخمس ألوان (فاتح وليلي ونبيتي وفيروزي وكحلي) وشفافية تختارها من بلجن Ocean Skin اللي معاه.\n\nمصممة على صورة EGAMI وشاشة Full HD. على الصور التانية ممكن حاجات بسيطة ماتظهرش.",
    "about_en": "A turtle over the coral reef.\n\nMade for the EGAMI image and Full HD. On other images small things may be missing.",
-   "news_ar": "القناة المختارة في دليل البرامج بلون السكنة، وصفحة التسجيلات أوضح في اللون الفاتح.",
-   "news_en": "The chosen channel in the programme guide has the colour of the skin, and the page of recordings is clearer on the light sheet.",
+   "news_ar": "تصليحات من تقرير المفتش: أسامي القنوات في الدليل بقت تاخد حروف أكتر، وقايمة الصوت جوه الصفحة، ونعم ولا بعيد عن حرف الشباك، وكتابة الزرار الأصفر بقت غامقة وواضحة، وسطور القايمة الطويلة مش بتتقص.",
+   "news_en": "Corrections from the Inspector report: more letters for channel names in the guide, the sound list stays inside its page, Yes and No stand off the edge, dark writing on the yellow key, and long menu lines are no longer cut.",
    "credits": "openDreamy by mmark, mod Madhouse",
    "restart": true,
-   "version": "1.4",
+   "version": "1.5",
    "package": "enigma2-plugin-skins-ocean-fhd",
    "installed": 44253184,
    "skin": "Ocean-FHD",
@@ -460,24 +460,24 @@
    ],
    "needs_ar": "محتاجة خرج صورة Full HD (1920×1080).",
    "needs_en": "It needs Full HD output (1920x1080).",
-   "file": "files/enigma2-plugin-skins-ocean-fhd_1.4_all.ipk",
-   "size": 31113804,
-   "sha256": "24adf38005b6147787fc981a330764cf0d93cf6600a8f4d4dd79b4ef73e14bfb",
+   "file": "files/enigma2-plugin-skins-ocean-fhd_1.5_all.ipk",
+   "size": 31115754,
+   "sha256": "8b31ca113764c2fc1d9c77a86d18399501962d5f43d6f2c1255e6d39411fb0c3",
    "older": [
+    {
+     "version": "1.4",
+     "size": 31113804,
+     "sha256": "24adf38005b6147787fc981a330764cf0d93cf6600a8f4d4dd79b4ef73e14bfb",
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/33f6955dcfbfb6c13c2f4dc44d82e99994b705cd/files/enigma2-plugin-skins-ocean-fhd_1.4_all.ipk"
+    },
     {
      "version": "1.3",
      "size": 31035930,
      "sha256": "a58973ffa08e4c4eae0dc68c340403f3d259902f8e181f69546ff85c9a86c92f",
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/08f0577c686d5b9283ebd41e05495434ea65c261/files/enigma2-plugin-skins-ocean-fhd_1.3_all.ipk"
-    },
-    {
-     "version": "1.2",
-     "size": 30969786,
-     "sha256": "69d77a2a4be3872443d524f2a440ae6fde7e6822f2b4a1fdc5a9e7c18941b8de",
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/634bb6c726728987aab9940f79b429a6c26f91c3/files/enigma2-plugin-skins-ocean-fhd_1.2_all.ipk"
     }
    ],
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "icon": "",
    "shots": [
     "shots/ocean-fhd/1.jpg",
@@ -507,11 +507,11 @@
    "en": "Wild",
    "about_ar": "الأسد وقت غروب السافانا، بخمس ألوان (فاتح وليلي ونبيتي وفيروزي وزيتوني) وشفافية تختارها من بلجن Wild Skin اللي معاه.\n\nمصممة على صورة EGAMI وشاشة Full HD. على الصور التانية ممكن حاجات بسيطة ماتظهرش.",
    "about_en": "The lion in the evening of the savanna.\n\nMade for the EGAMI image and Full HD. On other images small things may be missing.",
-   "news_ar": "القناة المختارة في دليل البرامج بلون السكنة، وصفحة التسجيلات أوضح في اللون الفاتح.",
-   "news_en": "The chosen channel in the programme guide has the colour of the skin, and the page of recordings is clearer on the light sheet.",
+   "news_ar": "تصليحات من تقرير المفتش: أسامي القنوات في الدليل بقت تاخد حروف أكتر، وقايمة الصوت جوه الصفحة، ونعم ولا بعيد عن حرف الشباك، وكتابة الزرار الأصفر بقت غامقة وواضحة، وسطور القايمة الطويلة مش بتتقص.",
+   "news_en": "Corrections from the Inspector report: more letters for channel names in the guide, the sound list stays inside its page, Yes and No stand off the edge, dark writing on the yellow key, and long menu lines are no longer cut.",
    "credits": "openDreamy by mmark, mod Madhouse",
    "restart": true,
-   "version": "1.4",
+   "version": "1.5",
    "package": "enigma2-plugin-skins-wild-fhd",
    "installed": 44597248,
    "skin": "Wild-FHD",
@@ -561,24 +561,24 @@
    ],
    "needs_ar": "محتاجة خرج صورة Full HD (1920×1080).",
    "needs_en": "It needs Full HD output (1920x1080).",
-   "file": "files/enigma2-plugin-skins-wild-fhd_1.4_all.ipk",
-   "size": 31820590,
-   "sha256": "4da8b10a45ffbe4ccd72cbea6f0abcc033dbf9d554a811acd21ec3e914daea54",
+   "file": "files/enigma2-plugin-skins-wild-fhd_1.5_all.ipk",
+   "size": 31822364,
+   "sha256": "150e348e410a4f9be5be793701f73788b50960b9644404511808b63fbb79bf9a",
    "older": [
+    {
+     "version": "1.4",
+     "size": 31820590,
+     "sha256": "4da8b10a45ffbe4ccd72cbea6f0abcc033dbf9d554a811acd21ec3e914daea54",
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/33f6955dcfbfb6c13c2f4dc44d82e99994b705cd/files/enigma2-plugin-skins-wild-fhd_1.4_all.ipk"
+    },
     {
      "version": "1.3",
      "size": 31738884,
      "sha256": "14117c2e1cb87cc9b86458135ddf473ef3d00bcc11b5f29cfd98ecd6653057ff",
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/08f0577c686d5b9283ebd41e05495434ea65c261/files/enigma2-plugin-skins-wild-fhd_1.3_all.ipk"
-    },
-    {
-     "version": "1.2",
-     "size": 31680056,
-     "sha256": "2ed65864de4c9affc2aa7a9d4c972004509319e25ef74f3b940cbfd503fd1a96",
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/634bb6c726728987aab9940f79b429a6c26f91c3/files/enigma2-plugin-skins-wild-fhd_1.2_all.ipk"
     }
    ],
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "icon": "",
    "shots": [
     "shots/wild-fhd/1.jpg",
@@ -608,11 +608,11 @@
    "en": "Birds",
    "about_ar": "بغبغانات الغابة بألوانها، بخمس ألوان (فاتح وليلي ونبيتي وفيروزي وأخضر الغابة) وشفافية تختارها من بلجن Birds Skin اللي معاه.\n\nمصممة على صورة EGAMI وشاشة Full HD. على الصور التانية ممكن حاجات بسيطة ماتظهرش.",
    "about_en": "Macaws of the rain forest in all their colours.\n\nMade for the EGAMI image and Full HD. On other images small things may be missing.",
-   "news_ar": "القناة المختارة في دليل البرامج بلون السكنة، وصفحة التسجيلات أوضح في اللون الفاتح.",
-   "news_en": "The chosen channel in the programme guide has the colour of the skin, and the page of recordings is clearer on the light sheet.",
+   "news_ar": "تصليحات من تقرير المفتش: أسامي القنوات في الدليل بقت تاخد حروف أكتر، وقايمة الصوت جوه الصفحة، ونعم ولا بعيد عن حرف الشباك، وكتابة الزرار الأصفر بقت غامقة وواضحة، وسطور القايمة الطويلة مش بتتقص.",
+   "news_en": "Corrections from the Inspector report: more letters for channel names in the guide, the sound list stays inside its page, Yes and No stand off the edge, dark writing on the yellow key, and long menu lines are no longer cut.",
    "credits": "openDreamy by mmark, mod Madhouse",
    "restart": true,
-   "version": "1.4",
+   "version": "1.5",
    "package": "enigma2-plugin-skins-birds-fhd",
    "installed": 44564480,
    "skin": "Birds-FHD",
@@ -662,24 +662,24 @@
    ],
    "needs_ar": "محتاجة خرج صورة Full HD (1920×1080).",
    "needs_en": "It needs Full HD output (1920x1080).",
-   "file": "files/enigma2-plugin-skins-birds-fhd_1.4_all.ipk",
-   "size": 31498322,
-   "sha256": "52e8692621a93d31f346ae48800087d249cb3443b814e5294382d510c6cddddc",
+   "file": "files/enigma2-plugin-skins-birds-fhd_1.5_all.ipk",
+   "size": 31499792,
+   "sha256": "c9c57cc04345fc65d63e615884dc87284c600a67e17f3b2b914f75ee145876fc",
    "older": [
+    {
+     "version": "1.4",
+     "size": 31498322,
+     "sha256": "52e8692621a93d31f346ae48800087d249cb3443b814e5294382d510c6cddddc",
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/33f6955dcfbfb6c13c2f4dc44d82e99994b705cd/files/enigma2-plugin-skins-birds-fhd_1.4_all.ipk"
+    },
     {
      "version": "1.3",
      "size": 31425766,
      "sha256": "b09fe346ee44bf059737cd999f5c6017eb1a09532fea1aa877b555b3838818e8",
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/08f0577c686d5b9283ebd41e05495434ea65c261/files/enigma2-plugin-skins-birds-fhd_1.3_all.ipk"
-    },
-    {
-     "version": "1.2",
-     "size": 31358754,
-     "sha256": "1033fbde57ebf49ad94bfa334fcf79ae722acadd0cf3808ae80c484878d3b43e",
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/634bb6c726728987aab9940f79b429a6c26f91c3/files/enigma2-plugin-skins-birds-fhd_1.2_all.ipk"
     }
    ],
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "icon": "",
    "shots": [
     "shots/birds-fhd/1.jpg",
@@ -709,11 +709,11 @@
    "en": "Space",
    "about_ar": "مجرات وسديم وكواكب ونجوم، بخمس ألوان (أسود الفضاء وبنفسجي السديم ونبيتي وفيروزي وفاتح) وشفافية تختارها من بلجن Space Skin اللي معاه.\n\nمصممة على صورة EGAMI وشاشة Full HD. على الصور التانية ممكن حاجات بسيطة ماتظهرش.",
    "about_en": "Galaxies, nebulae, planets and stars, in five colours and with a clearness that you choose in its own plug-in.\n\nMade for the EGAMI image and Full HD. On other images small things may be missing.",
-   "news_ar": "بتأقلم نفسها على OpenATV وOpenPLi وOpenViX وOpenDroid وغيرهم.",
-   "news_en": "It fits itself to OpenATV, OpenPLi, OpenViX, OpenDroid and others.",
+   "news_ar": "تصليحات من تقرير المفتش: أسامي القنوات في الدليل بقت تاخد حروف أكتر، وقايمة الصوت جوه الصفحة، ونعم ولا بعيد عن حرف الشباك، وكتابة الزرار الأصفر بقت غامقة وواضحة، وسطور القايمة الطويلة مش بتتقص.",
+   "news_en": "Corrections from the Inspector report: more letters for channel names in the guide, the sound list stays inside its page, Yes and No stand off the edge, dark writing on the yellow key, and long menu lines are no longer cut.",
    "credits": "openDreamy by mmark, mod Madhouse",
    "restart": true,
-   "version": "1.1",
+   "version": "1.2",
    "package": "enigma2-plugin-skins-space-fhd",
    "installed": 42356736,
    "skin": "Space-FHD",
@@ -764,10 +764,16 @@
    ],
    "needs_ar": "محتاجة خرج صورة Full HD (1920×1080).",
    "needs_en": "It needs Full HD output (1920x1080).",
-   "file": "files/enigma2-plugin-skins-space-fhd_1.1_all.ipk",
-   "size": 29231448,
-   "sha256": "d81bb293c69c16cdda86f1518699c5f7e589d65efbe7e706d707f9c752796b0a",
+   "file": "files/enigma2-plugin-skins-space-fhd_1.2_all.ipk",
+   "size": 29231580,
+   "sha256": "970c3fc355b98079b0667fe9c4cf80c57740b8aec708ed41832a2d4b342b37ab",
    "older": [
+    {
+     "version": "1.1",
+     "size": 29231448,
+     "sha256": "d81bb293c69c16cdda86f1518699c5f7e589d65efbe7e706d707f9c752796b0a",
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/33f6955dcfbfb6c13c2f4dc44d82e99994b705cd/files/enigma2-plugin-skins-space-fhd_1.1_all.ipk"
+    },
     {
      "version": "1.0",
      "size": 29229502,
@@ -775,7 +781,7 @@
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/39e439eded5a7e33285fb8402191a0950bc9129e/files/enigma2-plugin-skins-space-fhd_1.0_all.ipk"
     }
    ],
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "icon": "",
    "shots": [
     "shots/space-fhd/1.jpg",
@@ -1058,10 +1064,10 @@
    "en": "Prayer Times",
    "about_ar": "مواقيت الصلاة بحساب الهيئة المصرية، وتنبيه هادي على الشاشة وقت كل صلاة، وعداد للصلاة الجاية.\n\nاسمه على الريسيفر: Prayer Times",
    "about_en": "Prayer times after the Egyptian authority, a quiet sign on the screen at each one, and a countdown to the next.",
-   "news_ar": "وقت الأذان الشاشة كلها صورة مسجد بنور الساعة: الحرم والمسجد النبوي والأقصى، والجمعة ليها صورتها. من غير شريط القناة ولا شاشة سودا.",
-   "news_en": "During the call the whole screen shows a mosque in the light of the hour: Makkah, Madinah or Al-Aqsa, with one of its own for Friday. No black screen and no channel bar.",
+   "news_ar": "عنوان صفحة الإعدادات بقى كامل.",
+   "news_en": "The title of the settings page is whole.",
    "restart": true,
-   "version": "3.4",
+   "version": "3.5",
    "package": "enigma2-plugin-extensions-pharaohprayer",
    "installed": 8966144,
    "anywhere": true,
@@ -1109,21 +1115,21 @@
      "new"
     ]
    ],
-   "file": "files/enigma2-plugin-extensions-pharaohprayer_3.4_all.ipk",
-   "size": 8276160,
-   "sha256": "f62227dc98215b3d74b6b9750e17aff4015f53bfd98c4d7c42c3f7c26483e071",
+   "file": "files/enigma2-plugin-extensions-pharaohprayer_3.5_all.ipk",
+   "size": 8276150,
+   "sha256": "5c7a81e1b632333559a1dbcf528b7d069c0aafe0581bc667de84f2475ebde301",
    "older": [
+    {
+     "version": "3.4",
+     "size": 8276160,
+     "sha256": "f62227dc98215b3d74b6b9750e17aff4015f53bfd98c4d7c42c3f7c26483e071",
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/33f6955dcfbfb6c13c2f4dc44d82e99994b705cd/files/enigma2-plugin-extensions-pharaohprayer_3.4_all.ipk"
+    },
     {
      "version": "3.3",
      "size": 4675108,
      "sha256": "021cb07418c2ab040744a8cf4f3d8ff1e38ed0ac8eb31bc6a60dbe787a407b90",
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/2507b89f83284e5136fd0c643200ed1514bed2cb/files/enigma2-plugin-extensions-pharaohprayer_3.3_all.ipk"
-    },
-    {
-     "version": "3.2",
-     "size": 4675014,
-     "sha256": "74f521606cc5685422cc68a300ac3cc125fb9023b672f0990857ccee774024ae",
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/dfac04c104ee2ac5cc368140490b1aa97aa57e9c/files/enigma2-plugin-extensions-pharaohprayer_3.2_all.ipk"
     }
    ],
    "date": "2026-12-26",
@@ -1318,10 +1324,10 @@
    "en": "Daily Skin",
    "about_ar": "كل يوم سكن جديد: بالدور، أو كل يوم من أيام الأسبوع له سكنه. وتثبّت اللي يعجبك أو تغيره في أي وقت.\n\nاسمه على الريسيفر: Daily Skin",
    "about_en": "Another skin every day: in turn, or one for each day of the week. Keep the one you like or change it whenever you want.",
-   "news_ar": "أول نسخة على المتجر.",
-   "news_en": "First version in the store.",
+   "news_ar": "تصليح داخلي، والتحديثات بقت توصله من البانل.",
+   "news_en": "An inner correction; updates now reach it from the panel.",
    "restart": true,
-   "version": "1.0",
+   "version": "1.1",
    "package": "enigma2-plugin-extensions-dailyskin",
    "installed": 1863680,
    "anywhere": true,
@@ -1369,10 +1375,18 @@
      "new"
     ]
    ],
-   "file": "files/enigma2-plugin-extensions-dailyskin_1.0_all.ipk",
-   "size": 1433590,
-   "sha256": "67e0a6601750a553f493af8ffa29417bae1d030098a5857bab5ae6d4ce203337",
-   "date": "2026-12-25",
+   "file": "files/enigma2-plugin-extensions-dailyskin_1.1_all.ipk",
+   "size": 1433602,
+   "sha256": "93547ed708af6efecbfdfb442dfc3e23e50e669993ac007483150df7605843a9",
+   "older": [
+    {
+     "version": "1.0",
+     "size": 1433590,
+     "sha256": "67e0a6601750a553f493af8ffa29417bae1d030098a5857bab5ae6d4ce203337",
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/33f6955dcfbfb6c13c2f4dc44d82e99994b705cd/files/enigma2-plugin-extensions-dailyskin_1.0_all.ipk"
+    }
+   ],
+   "date": "2026-12-26",
    "icon": "icons/daily-skin.png",
    "shots": [
     "shots/daily-skin/1.jpg",
@@ -2218,5 +2232,5 @@
   ],
   "date": "2026-12-25"
  },
- "updated": "2026-12-26 15:59"
+ "updated": "2026-12-26 16:17"
 }
