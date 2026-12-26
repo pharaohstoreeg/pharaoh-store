@@ -879,11 +879,11 @@
    "en": "Ultimate Signal 3X",
    "about_ar": "تحكم في 3 مواتير على الطبق (السكيو واللينس والفيد هورن) من تيونر واحد، بوضع محفوظ لكل تردد. اختراع أبو أرسلان.\n\nمحتاج المواتير والدايزك متركبين.",
    "about_en": "Moves three motors on the dish (skew, lens and feedhorn) from one tuner, with a stored place for every frequency. Invented by Abo Arslan.\n\nNeeds the motors and the DiSEqC switch.",
-   "news_ar": "أيقونة جديدة بتدل على شغل البرنامج.",
-   "news_en": "A new icon that tells what it does.",
+   "news_ar": "رقم الـ dB بقى كامل جنب الـ SNR.",
+   "news_en": "The dB value beside SNR is shown whole.",
    "restart": true,
    "credits": "Wikimedia Commons: kallerna (CC BY-SA 4.0), Diego Delso (CC BY-SA 4.0), Marc Ryckaert (CC BY 3.0), Vyacheslav Argenberg (CC BY 4.0)",
-   "version": "5.3",
+   "version": "5.4",
    "package": "enigma2-plugin-extensions-trimotor",
    "installed": 2256896,
    "anywhere": true,
@@ -933,10 +933,16 @@
    ],
    "needs_ar": "محتاج مواتير DiSEqC 1.2 متوصلة على سويتش.",
    "needs_en": "It needs DiSEqC 1.2 motors behind a switch.",
-   "file": "files/enigma2-plugin-extensions-trimotor_5.3_all.ipk",
-   "size": 2114396,
-   "sha256": "9f98e03958a3b0db0142bb7372d6afed2e8c3357897a3df64a28a68e14ac3d30",
+   "file": "files/enigma2-plugin-extensions-trimotor_5.4_all.ipk",
+   "size": 2114392,
+   "sha256": "56925c7e8c2311130ad54cf8c239f7a48543a97a80ad9b354e53e8dd2d29449e",
    "older": [
+    {
+     "version": "5.3",
+     "size": 2114396,
+     "sha256": "9f98e03958a3b0db0142bb7372d6afed2e8c3357897a3df64a28a68e14ac3d30",
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/55f1940d193087fbc272e51a4bfe27902b274d1f/files/enigma2-plugin-extensions-trimotor_5.3_all.ipk"
+    },
     {
      "version": "5.2",
      "size": 2135622,
@@ -944,7 +950,7 @@
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/08f0577c686d5b9283ebd41e05495434ea65c261/files/enigma2-plugin-extensions-trimotor_5.2_all.ipk"
     }
    ],
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "icon": "icons/ultimate-signal.png",
    "shots": [
     "shots/ultimate-signal/1.jpg",
@@ -964,10 +970,10 @@
    "en": "Enigma Info",
    "about_ar": "لوحة معلومات على التليفزيون: الإشارة والمواتير والساعة والطقس وحالة الجهاز، بألوان كتير وخمس أشكال للإشارة.",
    "about_en": "An information board on the TV: signal, motors, clock, weather and the state of the receiver.",
-   "news_ar": "رصيد الإشارة ورقم GX ونوع البث والـ FEC. وتحت كل موتور: آخر حركة زودت أو قللت الإشارة كام، وأحسن مكان. والسكيو: Thoor على اليمين، وعلامة استفهام لما مكانه مش معروف.",
-   "news_en": "The signal credit, the GX number, the modulation and FEC. Under each motor: what its last move did to the signal, and its best place. Skew: Thoor on the right, and a question mark when its place is not known.",
+   "news_ar": "اسم القناة الطويل بقى يصغر لوحده بدل ما يتقص، وسطر الأزرار بقى كامل في صفحة الساعة، ورصيد الإشارة مابقاش داخل في الرقم.",
+   "news_en": "A long channel name gets smaller instead of being cut, the line of keys fits on the clock page, and the signal credit has room of its own.",
    "restart": true,
-   "version": "2.5",
+   "version": "2.6",
    "package": "enigma2-plugin-extensions-enigmainfo",
    "installed": 15585280,
    "anywhere": true,
@@ -1015,21 +1021,21 @@
      "new"
     ]
    ],
-   "file": "files/enigma2-plugin-extensions-enigmainfo_2.5_all.ipk",
-   "size": 12095862,
-   "sha256": "f6dc1ff544ac5c1bd63872cc47b50adbaebd4864696b6837082bec94ac14beee",
+   "file": "files/enigma2-plugin-extensions-enigmainfo_2.6_all.ipk",
+   "size": 12096002,
+   "sha256": "bce448a67fd1ece6845c38709661fc2cd44eda1d90a8746dafe8ceeace6139f3",
    "older": [
+    {
+     "version": "2.5",
+     "size": 12095862,
+     "sha256": "f6dc1ff544ac5c1bd63872cc47b50adbaebd4864696b6837082bec94ac14beee",
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/55f1940d193087fbc272e51a4bfe27902b274d1f/files/enigma2-plugin-extensions-enigmainfo_2.5_all.ipk"
+    },
     {
      "version": "2.4",
      "size": 11991574,
      "sha256": "b5fc32b60edb23b923a17e91d1d33ffd6e46bbd96e30be802bb57b647d58cbe2",
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/68908f458e88b96c0ae059b6d8a3ecdf73a6c16f/files/enigma2-plugin-extensions-enigmainfo_2.4_all.ipk"
-    },
-    {
-     "version": "2.3",
-     "size": 11987614,
-     "sha256": "bcc9120e8d0f5310ee5514954dcf56f07deb4635ba2a97348ec61486f4cd7564",
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/08f0577c686d5b9283ebd41e05495434ea65c261/files/enigma2-plugin-extensions-enigmainfo_2.3_all.ipk"
     }
    ],
    "date": "2026-12-26",
@@ -1226,10 +1232,10 @@
    "en": "Abo Arslan Panel",
    "about_ar": "باب واحد لكل بلجناتنا، في معبد بالنهار وبالليل.\n\nاسمه على الريسيفر: Abo Arslan Panel",
    "about_en": "One door to all our plug-ins, in a temple by day and by night.",
-   "news_ar": "المفتش بقى في القايمة.",
-   "news_en": "Inspector is on the list.",
+   "news_ar": "Daily Skin بقى يظهر إصداره في البانل ويوصله التحديث زي باقي البلجنات.",
+   "news_en": "Daily Skin now shows its version in the panel and gets updates like the others.",
    "restart": true,
-   "version": "4.1",
+   "version": "4.2",
    "package": "enigma2-plugin-extensions-pharaohpanel",
    "installed": 2752512,
    "anywhere": true,
@@ -1277,21 +1283,21 @@
      "new"
     ]
    ],
-   "file": "files/enigma2-plugin-extensions-pharaohpanel_4.1_all.ipk",
-   "size": 2216396,
-   "sha256": "297100763f54855b9b70741b03821f23e0fcee21fbbd6d0fbe13d419becb1ab2",
+   "file": "files/enigma2-plugin-extensions-pharaohpanel_4.2_all.ipk",
+   "size": 2216398,
+   "sha256": "87b92fd7f1d3a465ed2bf1e16608fbf88bbc14860c2bdd707ae03586e0f8751e",
    "older": [
+    {
+     "version": "4.1",
+     "size": 2216396,
+     "sha256": "297100763f54855b9b70741b03821f23e0fcee21fbbd6d0fbe13d419becb1ab2",
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/55f1940d193087fbc272e51a4bfe27902b274d1f/files/enigma2-plugin-extensions-pharaohpanel_4.1_all.ipk"
+    },
     {
      "version": "4.0",
      "size": 2196002,
      "sha256": "ac5abd7ef145b92ec8ce3c590b4c249a5c4d1830cafc77b9e7342f1deb31e4c0",
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/05d9032d82c2a2902bd6f68f78bae4d636015a71/files/enigma2-plugin-extensions-pharaohpanel_4.0_all.ipk"
-    },
-    {
-     "version": "3.7",
-     "size": 2118968,
-     "sha256": "28d538020c75086b5c7196d76013fe71f2ef1a0a97f4cc5fac6e669a07b50a05",
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/8f4f89e451ef73d182996f5710ed05f524363997/files/enigma2-plugin-extensions-pharaohpanel_3.7_all.ipk"
     }
    ],
    "date": "2026-12-26",
@@ -1873,10 +1879,10 @@
    "en": "Inspector",
    "about_ar": "المفتش: وانت مش بتتفرج، بيلف لوحده على كل بلجنات أبو أرسلان وصفحات الشاشة الصغيرة والسكن الشغال، ويصور كل صفحة، ويقيس الكلام المقصوص والأخطاء والبطء.\n\nالتقرير بيطلع من برنامج Inspector على الموبايل. وأي زرار في الريموت بيوقفه.",
    "about_en": "While nobody watches it goes by itself through all plug-ins of Abo Arslan, the pages of the front display and the skin in use, photographs every page and measures cut words, errors and slowness.\n\nThe app Inspector on the phone makes the report. Any key of the remote stops it.",
-   "news_ar": "أول نسخة.",
-   "news_en": "First version.",
+   "news_ar": "التقرير بقى فيه نص الأعطال نفسه، والرام الفاضية ومدة التشغيل بأرقامهم الصح.",
+   "news_en": "The report now holds the text of the crashes, and the true free memory and uptime.",
    "restart": true,
-   "version": "1.0",
+   "version": "1.1",
    "package": "enigma2-plugin-extensions-inspector",
    "installed": 892928,
    "anywhere": true,
@@ -1924,9 +1930,17 @@
      "new"
     ]
    ],
-   "file": "files/enigma2-plugin-extensions-inspector_1.0_all.ipk",
-   "size": 856462,
-   "sha256": "da47125eff87e6069aaf55b45b90b8b85d65f8f5c05c00e4b71f78c3d0004543",
+   "file": "files/enigma2-plugin-extensions-inspector_1.1_all.ipk",
+   "size": 856524,
+   "sha256": "b7bfadd8fea7350248364c693bb411e9cbbcd1d1bc6782e11514609f5a26365c",
+   "older": [
+    {
+     "version": "1.0",
+     "size": 856462,
+     "sha256": "da47125eff87e6069aaf55b45b90b8b85d65f8f5c05c00e4b71f78c3d0004543",
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/55f1940d193087fbc272e51a4bfe27902b274d1f/files/enigma2-plugin-extensions-inspector_1.0_all.ipk"
+    }
+   ],
    "date": "2026-12-26",
    "icon": "icons/inspector.png",
    "shots": [
@@ -2204,5 +2218,5 @@
   ],
   "date": "2026-12-25"
  },
- "updated": "2026-12-26 15:29"
+ "updated": "2026-12-26 15:59"
 }
