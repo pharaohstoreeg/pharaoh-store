@@ -1457,12 +1457,12 @@
    "en": "Nile Player",
    "about_ar": "مشغل أفلام وأغاني وصور وقوايم M3U على التليفزيون.\n\n• الأغاني: غلاف الألبوم وإيكولايزر بيتحرك مع الصوت\n• الأفلام: لغة الصوت والترجمة والتقديم\n• الصور: عرض لوحده\n• من هارد الريسيفر أو هارد الشبكة\n\nالتحكم من الريموت، والأحسن من برنامج Nile Player على الموبايل.\n\nاسمه على الريسيفر: Nile Player",
    "about_en": "Films, songs, pictures and M3U lists on the television.\n\n• Songs: the cover, and bars that move with the sound\n• Films: sound language, subtitles, seeking\n• Pictures: a show that runs by itself\n• From the disk of the receiver or a network disk\n\nUse the remote control, or better the app Nile Player on the phone.",
-   "news_ar": "بيقول للموبايل إنت واقف على أنهي قناة، عشان يقترح عليك البديلة.",
-   "news_en": "It tells the phone which channel you are on, so that the likely stream is offered.",
+   "news_ar": "بيقرا باقات الـIPTV اللي جوه قايمة قنوات الريسيفر، فتربط منها. ولو الباقة اتجددت ولينكاتها اتغيرت، بيلاقي القناة بالاسم.",
+   "news_en": "It reads the IPTV lists inside the receiver's own channels, to join from them. When a list is brought anew with other addresses, the channel is found again by its name.",
    "restart": true,
-   "version": "2.1",
+   "version": "2.2",
    "package": "enigma2-plugin-extensions-nileplayer",
-   "installed": 1630208,
+   "installed": 1638400,
    "anywhere": true,
    "fits": [
     [
@@ -1508,21 +1508,21 @@
      "new"
     ]
    ],
-   "file": "files/enigma2-plugin-extensions-nileplayer_2.1_all.ipk",
-   "size": 1111884,
-   "sha256": "ba1165676d34aaf4c2d08d3c6a92c1b5605591ac8d87f8bd403cd824f34e98b3",
+   "file": "files/enigma2-plugin-extensions-nileplayer_2.2_all.ipk",
+   "size": 1113808,
+   "sha256": "b2ba724d40289137b3e191185e0087f110a3d3ac90aa98178c279b47eec8c730",
    "older": [
+    {
+     "version": "2.1",
+     "size": 1111884,
+     "sha256": "ba1165676d34aaf4c2d08d3c6a92c1b5605591ac8d87f8bd403cd824f34e98b3",
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/383c761f9399ae97a67ba6e164eb6c36e495b2fc/files/enigma2-plugin-extensions-nileplayer_2.1_all.ipk"
+    },
     {
      "version": "2.0",
      "size": 1111792,
      "sha256": "9b5c32b6a88e35e421cd75c662991ff5dda47983bc9dac3590994af8c826255d",
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/ff00c02bf057c030f3b6ecdcb270bedf2824d63a/files/enigma2-plugin-extensions-nileplayer_2.0_all.ipk"
-    },
-    {
-     "version": "1.9",
-     "size": 1109760,
-     "sha256": "6cc78cf7a636624f65e4e7e30b46bbd9ba2eb960426f15f51f65f00741df9b75",
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/90fe7956b0134408344de1afce268227de3cb792/files/enigma2-plugin-extensions-nileplayer_1.9_all.ipk"
     }
    ],
    "date": "2026-12-26",
@@ -1873,30 +1873,30 @@
    "en": "Nile Player",
    "about_ar": "اختار من الموبايل، ويشتغل على التليفزيون أو على الموبايل نفسه.\n\n• تصفح هارد الريسيفر أو هارد الشبكة (WD)، وشغّل أفلام وأغاني وصور\n• قوايم M3U من لينك أو ملف، بالباقات والبحث\n• تقديم وترجيع وصوت ولغة وترجمة وعشوائي وتكرار\n• يقف لوحده بعد وقت تحدده\n• بيركّب المشغل على الريسيفر لوحده",
    "about_en": "Choose on the phone; it plays on the television or on the phone itself.\n\n• Browse the disk of the receiver or a network disk (WD): films, songs, pictures\n• M3U lists from a link or a file, with groups and search\n• Seeking, volume, sound language, subtitles, shuffle, repeat\n• Stops by itself when you say\n• Installs the player on the receiver by itself",
-   "news_ar": "اقتراحات: اقف على القناة في التليفزيون، وصفحة المربوطة تعرض أقرب 12 قناة من قوايم الـIPTV بتاعتك، تجرّبها وتربطها بدوسة.",
-   "news_en": "Suggestions: stand on a channel on the television, and the page Joined shows the 12 likeliest of your IPTV lists, to try and to join with a tap.",
-   "version": "1.17",
+   "news_ar": "IPTV اللي على الريسيفر بقى قسم لوحده، منفصل عن قوايم الموبايل. والاقتراحات والربط من باقات الريسيفر نفسه.",
+   "news_en": "The IPTV on the receiver has a part of its own, apart from the lists on the phone. Suggestions and joining work from the receiver's own lists.",
+   "version": "1.18",
    "package": "com.abuarslan.player",
-   "code": 18,
+   "code": 19,
    "needs_ar": "أندرويد 5 أو أحدث، وريسيفر Enigma2 على نفس الشبكة.",
    "needs_en": "Android 5 or newer, and an Enigma2 receiver on the same network.",
-   "file": "files/Nile_Player_1.17.apk",
-   "size": 975751,
-   "sha256": "376931cc9edb9b043fa47d454d6fc0ed9f3d8f068e6eff58733b0fd2c3394d13",
+   "file": "files/Nile_Player_1.18.apk",
+   "size": 979847,
+   "sha256": "e114ce6d4700883a7d133475830eccb2554c0cfc90cfea3b3cd6a53b7f6e105d",
    "older": [
+    {
+     "version": "1.17",
+     "size": 975751,
+     "sha256": "376931cc9edb9b043fa47d454d6fc0ed9f3d8f068e6eff58733b0fd2c3394d13",
+     "code": 18,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/383c761f9399ae97a67ba6e164eb6c36e495b2fc/files/Nile_Player_1.17.apk"
+    },
     {
      "version": "1.16",
      "size": 971655,
      "sha256": "27cff6827461a4117ee40e017a58816debcc535fe88b1f146af097c714876225",
      "code": 17,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/ff00c02bf057c030f3b6ecdcb270bedf2824d63a/files/Nile_Player_1.16.apk"
-    },
-    {
-     "version": "1.15",
-     "size": 971655,
-     "sha256": "70a6cef5da0d5762f41430513a2b272a310f31d5aa0f9a0c58c61e17b943b1ed",
-     "code": 16,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/90fe7956b0134408344de1afce268227de3cb792/files/Nile_Player_1.15.apk"
     }
    ],
    "date": "2026-12-26",
@@ -2070,5 +2070,5 @@
   ],
   "date": "2026-12-25"
  },
- "updated": "2026-12-26 09:29"
+ "updated": "2026-12-26 09:46"
 }
