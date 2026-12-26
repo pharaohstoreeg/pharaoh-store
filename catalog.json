@@ -1052,12 +1052,12 @@
    "en": "Prayer Times",
    "about_ar": "مواقيت الصلاة بحساب الهيئة المصرية، وتنبيه هادي على الشاشة وقت كل صلاة، وعداد للصلاة الجاية.\n\nاسمه على الريسيفر: Prayer Times",
    "about_en": "Prayer times after the Egyptian authority, a quiet sign on the screen at each one, and a countdown to the next.",
-   "news_ar": "أذان بصوت: ملف تختاره من موبايلك يشتغل وقت الصلاة، والقناة ترجع بعده. والتحكم من برنامج الأذكار والمؤذن.",
-   "news_en": "The call aloud: a sound from your phone at prayer time, and the channel comes back after it. Set it from the Adhkar & Adhan app.",
+   "news_ar": "لكل أذان صوته: الفجر والظهر والعصر والمغرب والعشاء والجمعة.",
+   "news_en": "Each call has its own sound: Fajr, Dhuhr, Asr, Maghrib, Isha and Friday.",
    "restart": true,
-   "version": "3.1",
+   "version": "3.2",
    "package": "enigma2-plugin-extensions-pharaohprayer",
-   "installed": 5259264,
+   "installed": 5263360,
    "anywhere": true,
    "fits": [
     [
@@ -1103,24 +1103,24 @@
      "new"
     ]
    ],
-   "file": "files/enigma2-plugin-extensions-pharaohprayer_3.1_all.ipk",
-   "size": 4674744,
-   "sha256": "2b9fe7f110d9e68bd28ac2b2c5655697f0cf4f86ca9b6a2327e53693ffb9fa62",
+   "file": "files/enigma2-plugin-extensions-pharaohprayer_3.2_all.ipk",
+   "size": 4675014,
+   "sha256": "74f521606cc5685422cc68a300ac3cc125fb9023b672f0990857ccee774024ae",
    "older": [
+    {
+     "version": "3.1",
+     "size": 4674744,
+     "sha256": "2b9fe7f110d9e68bd28ac2b2c5655697f0cf4f86ca9b6a2327e53693ffb9fa62",
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/8166ffb2f391b46d49f60aab36599c21b56d8e83/files/enigma2-plugin-extensions-pharaohprayer_3.1_all.ipk"
+    },
     {
      "version": "3.0",
      "size": 4672970,
      "sha256": "b4e66e3d15a97386cb8ea1313feebdf587fa3a60a1131f6979d37704df251f09",
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/a4b2dc472beb04be8a5ac86d9248686888c04f94/files/enigma2-plugin-extensions-pharaohprayer_3.0_all.ipk"
-    },
-    {
-     "version": "2.9",
-     "size": 4675216,
-     "sha256": "fdff240583f940f302686893d8e71f8db366f01accecca1823b616b25dbdf83b",
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/08f0577c686d5b9283ebd41e05495434ea65c261/files/enigma2-plugin-extensions-pharaohprayer_2.9_all.ipk"
     }
    ],
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "icon": "icons/pharaoh-prayer.png",
    "shots": [
     "shots/pharaoh-prayer/1.jpg",
@@ -1827,35 +1827,35 @@
    "kind": "app",
    "ar": "الأذكار والمؤذن",
    "en": "Adhkar & Adhan",
-   "about_ar": "برنامج واحد للأذكار والمؤذن اللي على الريسيفر.\n\n• الأذكار: كل ربع أو نص ساعة أو ساعة، وتختار منهم اللي عايزه\n• المؤذن: لكل صلاة لوحدها، وتنبيه قبلها\n• الأذان بصوت تختاره من موبايلك، وواحد مخصوص للفجر لو حبيت\n• مفيش حاجة منهم بتدخل في التسجيل",
-   "about_en": "One app for the remembrances and the call to prayer on the receiver.\n\n• Remembrances every quarter, half or whole hour; choose which\n• The sign for each prayer by itself, and one before it\n• The call aloud, with a sound from your phone, and one of its own for Fajr if you like\n• Nothing of it gets into a recording",
-   "news_ar": "البرنامج بيراجع نفسه: من زرار الكاميرا، يمشي على صفحاته لوحده ويصوّرها ويفحصها، ويطلّع ملف PDF. مابيغيّرش حاجة على الريسيفر.",
-   "news_en": "The app reviews itself: from the camera key it goes through its pages, photographs and measures them, and makes a PDF. It changes nothing on the receiver.",
-   "version": "1.5",
+   "about_ar": "برنامج واحد للأذكار والمؤذن اللي على الريسيفر.\n\n• الأذكار: كل ربع أو نص ساعة أو ساعة، وتختار منهم اللي عايزه\n• المؤذن: لكل صلاة لوحدها، وتنبيه قبلها\n• ستة أذانات، لكل واحد صوته من موبايلك: الفجر والظهر والعصر والمغرب والعشاء والجمعة\n• مفيش حاجة منهم بتدخل في التسجيل",
+   "about_en": "One app for the remembrances and the call to prayer on the receiver.\n\n• Remembrances every quarter, half or whole hour; choose which\n• The sign for each prayer by itself, and one before it\n• Six calls aloud, each with its own sound from your phone: Fajr, Dhuhr, Asr, Maghrib, Isha and Friday\n• Nothing of it gets into a recording",
+   "news_ar": "ستة أذانات، لكل واحد صوت من موبايلك، تختارهم واحد واحد أو كلهم مرة واحدة، وتجرّب أي أذان على التليفزيون في أي وقت.",
+   "news_en": "Six calls, each with a sound from your phone, chosen one by one or all at once, and any of them can be tried on the television at any time.",
+   "version": "1.6",
    "package": "com.abuarslan.adhkar",
-   "code": 6,
+   "code": 7,
    "needs_ar": "أندرويد 5 أو أحدث، وريسيفر Enigma2 على نفس الشبكة.",
    "needs_en": "Android 5 or newer, and an Enigma2 receiver on the same network.",
-   "file": "files/Adhkar_and_Adhan_1.5.apk",
-   "size": 815801,
-   "sha256": "42e2fa533595f75189bd76cd1902eeca3c841460c4e894c151145e88988649fd",
+   "file": "files/Adhkar_and_Adhan_1.6.apk",
+   "size": 819897,
+   "sha256": "140391db41a7eeae05c18ef94b64ae59bae38321abb22aab4c89f7789d0503ad",
    "older": [
+    {
+     "version": "1.5",
+     "size": 815801,
+     "sha256": "42e2fa533595f75189bd76cd1902eeca3c841460c4e894c151145e88988649fd",
+     "code": 6,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/8166ffb2f391b46d49f60aab36599c21b56d8e83/files/Adhkar_and_Adhan_1.5.apk"
+    },
     {
      "version": "1.4",
      "size": 799417,
      "sha256": "9f4bd80d141f81d25c558d7715822dc2a1486d45d0a4dcaa51e74674816b7684",
      "code": 5,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/075fc6a304a1331475402c48b5dd676c54769338/files/Adhkar_and_Adhan_1.4.apk"
-    },
-    {
-     "version": "1.3",
-     "size": 791225,
-     "sha256": "e6b1f0f4bd1b08d85fabb9335be69433aa75be84ac83259d935315402db1884f",
-     "code": 4,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/9c922df4f2618785bf225960220f269c2d70b9c2/files/Adhkar_and_Adhan_1.3.apk"
     }
    ],
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "icon": "icons/adhkar-app.png",
    "shots": [
     "shots/adhkar-app/1.jpg",
@@ -2070,5 +2070,5 @@
   ],
   "date": "2026-12-25"
  },
- "updated": "2026-12-26 10:56"
+ "updated": "2026-12-26 11:09"
 }
