@@ -204,13 +204,13 @@
    "en": "Al-Haram",
    "about_ar": "مآذن الحرم المكي وزخارف الرخام، بخمس ألوان (فاتح وأسود دهبي ونبيتي وفيروزي وبني) وشفافية تختارها من بلجن Haram Skin اللي معاه.\n\nمصممة على صورة EGAMI وشاشة Full HD. على الصور التانية ممكن حاجات بسيطة ماتظهرش.",
    "about_en": "The minarets of the Holy Mosque in Mecca, with marble ornaments.\n\nMade for the EGAMI image and Full HD. On other images small things may be missing.",
-   "news_ar": "تصليحات من تقرير المفتش: أسامي القنوات في الدليل بقت تاخد حروف أكتر، وقايمة الصوت جوه الصفحة، ونعم ولا بعيد عن حرف الشباك، وكتابة الزرار الأصفر بقت غامقة وواضحة، وسطور القايمة الطويلة مش بتتقص.",
-   "news_en": "Corrections from the Inspector report: more letters for channel names in the guide, the sound list stays inside its page, Yes and No stand off the edge, dark writing on the yellow key, and long menu lines are no longer cut.",
+   "news_ar": "الحرم ومآذنه بقوا ورا الكلام في شريط المعلومات، وشريط الصوت بقى أعمدة وقناديل دهبي، وصورة الحرم بالمصلين ساعة المغرب بقت خلفية الصفحات، بالألوان الخمسة.",
+   "news_en": "Al-Masjid Al-Haram and its minarets behind the information bar, a volume bar of golden columns with lamps, and the Haram at the sunset prayer behind the pages, in all five colours.",
    "credits": "openDreamy by mmark, mod Madhouse",
    "restart": true,
-   "version": "1.5",
+   "version": "1.6",
    "package": "enigma2-plugin-skins-haram-fhd",
-   "installed": 45735936,
+   "installed": 48193536,
    "skin": "Haram-FHD",
    "fits": [
     [
@@ -258,21 +258,21 @@
    ],
    "needs_ar": "محتاجة خرج صورة Full HD (1920×1080).",
    "needs_en": "It needs Full HD output (1920x1080).",
-   "file": "files/enigma2-plugin-skins-haram-fhd_1.5_all.ipk",
-   "size": 32754846,
-   "sha256": "34f342cc7bf2a1cb8b0e4f0c6bacb50494a921a2784bb6265d465a1447eeb247",
+   "file": "files/enigma2-plugin-skins-haram-fhd_1.6_all.ipk",
+   "size": 35187176,
+   "sha256": "b05de97be87da4cb25949971d267b2f65b4174585482fe8eaf0c8498f5df890f",
    "older": [
+    {
+     "version": "1.5",
+     "size": 32754846,
+     "sha256": "34f342cc7bf2a1cb8b0e4f0c6bacb50494a921a2784bb6265d465a1447eeb247",
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/8a2eb35a548f80b03da288b9b38cd653b7251555/files/enigma2-plugin-skins-haram-fhd_1.5_all.ipk"
+    },
     {
      "version": "1.4",
      "size": 32752978,
      "sha256": "c204bae0a780fcb945eef44bc8b343b1f15d8b8066af1bb1055eeecd3278744f",
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/33f6955dcfbfb6c13c2f4dc44d82e99994b705cd/files/enigma2-plugin-skins-haram-fhd_1.4_all.ipk"
-    },
-    {
-     "version": "1.3",
-     "size": 32675102,
-     "sha256": "3ca981039a82ce39ffb357d3232f49724a2ab1d4df571bc2d8b25b469f1004f8",
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/08f0577c686d5b9283ebd41e05495434ea65c261/files/enigma2-plugin-skins-haram-fhd_1.3_all.ipk"
     }
    ],
    "date": "2026-12-26",
@@ -2242,5 +2242,5 @@
   ],
   "date": "2026-12-25"
  },
- "updated": "2026-12-26 17:49"
+ "updated": "2026-12-26 17:56"
 }
