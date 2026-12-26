@@ -1248,12 +1248,12 @@
    "en": "Abo Arslan Panel",
    "about_ar": "باب واحد لكل بلجناتنا، في معبد بالنهار وبالليل.\n\nاسمه على الريسيفر: Abo Arslan Panel",
    "about_en": "One door to all our plug-ins, in a temple by day and by night.",
-   "news_ar": "Daily Skin بقى يظهر إصداره في البانل ويوصله التحديث زي باقي البلجنات.",
-   "news_en": "Daily Skin now shows its version in the panel and gets updates like the others.",
+   "news_ar": "القناة المشفرة أو اللي من غير صورة: بدل الشاشة السودا تظهر صورة السكنة الشغالة، وتختفي لوحدها أول ما الصورة تيجي. من زرار MENU جوه البانل تشغّلها أو تقفلها.",
+   "news_en": "A locked channel or one without a picture: the scene of the skin in use stands in place of the black and goes by itself when the picture comes. MENU inside the panel switches it on or off.",
    "restart": true,
-   "version": "4.2",
+   "version": "4.3",
    "package": "enigma2-plugin-extensions-pharaohpanel",
-   "installed": 2752512,
+   "installed": 2756608,
    "anywhere": true,
    "fits": [
     [
@@ -1299,21 +1299,21 @@
      "new"
     ]
    ],
-   "file": "files/enigma2-plugin-extensions-pharaohpanel_4.2_all.ipk",
-   "size": 2216398,
-   "sha256": "87b92fd7f1d3a465ed2bf1e16608fbf88bbc14860c2bdd707ae03586e0f8751e",
+   "file": "files/enigma2-plugin-extensions-pharaohpanel_4.3_all.ipk",
+   "size": 2217542,
+   "sha256": "b4b103d88364b4b51ab5a034dc31fedbce2331afc0658fe2f3b1557c7b881723",
    "older": [
+    {
+     "version": "4.2",
+     "size": 2216398,
+     "sha256": "87b92fd7f1d3a465ed2bf1e16608fbf88bbc14860c2bdd707ae03586e0f8751e",
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/8c07ee7cf1073f1c1bfa9a0665d2708867f4b161/files/enigma2-plugin-extensions-pharaohpanel_4.2_all.ipk"
+    },
     {
      "version": "4.1",
      "size": 2216396,
      "sha256": "297100763f54855b9b70741b03821f23e0fcee21fbbd6d0fbe13d419becb1ab2",
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/55f1940d193087fbc272e51a4bfe27902b274d1f/files/enigma2-plugin-extensions-pharaohpanel_4.1_all.ipk"
-    },
-    {
-     "version": "4.0",
-     "size": 2196002,
-     "sha256": "ac5abd7ef145b92ec8ce3c590b4c249a5c4d1830cafc77b9e7342f1deb31e4c0",
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/05d9032d82c2a2902bd6f68f78bae4d636015a71/files/enigma2-plugin-extensions-pharaohpanel_4.0_all.ipk"
     }
    ],
    "date": "2026-12-26",
@@ -2242,5 +2242,5 @@
   ],
   "date": "2026-12-25"
  },
- "updated": "2026-12-26 17:45"
+ "updated": "2026-12-26 17:49"
 }
