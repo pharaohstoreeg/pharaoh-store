@@ -103,13 +103,13 @@
    "en": "Al-Aqsa",
    "about_ar": "قبة الصخرة وقت الغروب، بخمس ألوان (فاتح وليلي وأزرق قاشاني ونبيتي وفيروزي) وشفافية تختارها من بلجن Aqsa Skin اللي معاه.\n\nمصممة على صورة EGAMI وشاشة Full HD. على الصور التانية ممكن حاجات بسيطة ماتظهرش.",
    "about_en": "The Dome of the Rock at sunset, in five colours (light, night, tile blue, wine, turquoise) and with a clearness that you choose in its own plug-in.\n\nMade for the EGAMI image and Full HD. On other images small things may be missing.",
-   "news_ar": "تصليحات من تقرير المفتش: أسامي القنوات في الدليل بقت تاخد حروف أكتر، وقايمة الصوت جوه الصفحة، ونعم ولا بعيد عن حرف الشباك، وكتابة الزرار الأصفر بقت غامقة وواضحة، وسطور القايمة الطويلة مش بتتقص.",
-   "news_en": "Corrections from the Inspector report: more letters for channel names in the guide, the sound list stays inside its page, Yes and No stand off the edge, dark writing on the yellow key, and long menu lines are no longer cut.",
+   "news_ar": "شريط المعلومات بقى فيه القدس وقبة الصخرة وغصن زيتون ورا الكلام، وشريط الصوت بقى أعمدة وقناديل دهبي بتكبر مع الصوت، بالألوان الخمسة.",
+   "news_en": "Jerusalem with the Dome of the Rock and an olive branch behind the information bar, and a volume bar of golden columns with lamps that grow with the sound, in all five colours.",
    "credits": "openDreamy by mmark, mod Madhouse",
    "restart": true,
-   "version": "1.7",
+   "version": "1.8",
    "package": "enigma2-plugin-skins-aqsa-fhd",
-   "installed": 48132096,
+   "installed": 50286592,
    "skin": "Aqsa-FHD",
    "fits": [
     [
@@ -157,21 +157,21 @@
    ],
    "needs_ar": "محتاجة خرج صورة Full HD (1920×1080).",
    "needs_en": "It needs Full HD output (1920x1080).",
-   "file": "files/enigma2-plugin-skins-aqsa-fhd_1.7_all.ipk",
-   "size": 35251602,
-   "sha256": "a496ff297d651b121ab532690d4ae79b4c61483ad00f99321c71dff16e1de578",
+   "file": "files/enigma2-plugin-skins-aqsa-fhd_1.8_all.ipk",
+   "size": 37387910,
+   "sha256": "f037e326db39fab9dd956fe1aabfbdf05613e0671f22902b0cd74f5783942e1e",
    "older": [
+    {
+     "version": "1.7",
+     "size": 35251602,
+     "sha256": "a496ff297d651b121ab532690d4ae79b4c61483ad00f99321c71dff16e1de578",
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/22de1f3bbcab4251fa1433b30186d11af60af90c/files/enigma2-plugin-skins-aqsa-fhd_1.7_all.ipk"
+    },
     {
      "version": "1.6",
      "size": 35250886,
      "sha256": "019095ff00a012b163445ce0d4b25a46329bb9c866a340ea2fbc96ab4e50a1aa",
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/33f6955dcfbfb6c13c2f4dc44d82e99994b705cd/files/enigma2-plugin-skins-aqsa-fhd_1.6_all.ipk"
-    },
-    {
-     "version": "1.5",
-     "size": 35171388,
-     "sha256": "bc78a1e61905c653ab469814c3098e14e9709cd51415d32f59e8c1864c271939",
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/08f0577c686d5b9283ebd41e05495434ea65c261/files/enigma2-plugin-skins-aqsa-fhd_1.5_all.ipk"
     }
    ],
    "date": "2026-12-26",
@@ -786,9 +786,19 @@
    "shots": [
     "shots/space-fhd/1.jpg",
     "shots/space-fhd/2.jpg",
-    "shots/space-fhd/3.jpg"
+    "shots/space-fhd/3.jpg",
+    "shots/space-fhd/4.jpg",
+    "shots/space-fhd/5.jpg",
+    "shots/space-fhd/6.jpg",
+    "shots/space-fhd/7.jpg",
+    "shots/space-fhd/8.jpg"
    ],
    "shapes": [
+    1.7778,
+    1.7778,
+    1.7778,
+    1.7778,
+    1.7778,
     1.7778,
     1.7778,
     1.7778
@@ -2232,5 +2242,5 @@
   ],
   "date": "2026-12-25"
  },
- "updated": "2026-12-26 17:13"
+ "updated": "2026-12-26 17:27"
 }
