@@ -2089,30 +2089,30 @@
    "en": "Dish Studio",
    "about_ar": "كل حاجة تخص الطبق في برنامج لوحده، ويفتح على الإشارة على طول.\n\n• كاشف الإشارة لحظة بلحظة، بصوت، وبوضع السطح للي فوق جنب الطبق\n• مسح كل ترددات القمر، وتقرير PDF\n• المواتير التلاتة: السكيو واللينس والفيد هورن، والأوضاع المحفوظة",
    "about_en": "Everything about the dish in an app of its own that opens on the signal.\n\n• The signal moment by moment, with sound, and a roof mode for whoever stands at the dish\n• A scan of all frequencies of the satellite, and a PDF report\n• The three motors: skew, lens and feedhorn, with their saved positions",
-   "news_ar": "رصيد الإشارة: فاضل كام dB قبل ما القناة تقطع، ومعاه نوع البث والـ FEC. وفي صفحة المواتير: كل حركة زودت أو قللت الإشارة كام، وأحسن مكان لكل موتور (محتاجة LCD Pages 3.1 على الريسيفر).",
-   "news_en": "Signal credit: how many dB are left before the channel breaks, with its modulation and FEC. On the motors page: what each move gained or lost, and the best place of each motor (needs LCD Pages 3.1 on the receiver).",
-   "version": "1.6",
+   "news_ar": "اسم الريسيفر وحالته بيظهروا أول ما تفتح البرنامج، ورقم الإصدار باين كامل فوق. ولو الريسيفر مابيردش وانت بره البيت، البرنامج يقولك تعمل إيه.",
+   "news_en": "The name of the receiver and its state stand there as soon as the app opens, and the version is shown whole at the top. When the receiver does not answer away from home, the app tells what to do.",
+   "version": "1.7",
    "package": "com.abuarslan.dish",
-   "code": 7,
+   "code": 8,
    "needs_ar": "أندرويد 5 أو أحدث، وريسيفر Enigma2 على نفس الشبكة.",
    "needs_en": "Android 5 or newer, and an Enigma2 receiver on the same network.",
-   "file": "files/Dish_Studio_1.6.apk",
-   "size": 7956941,
-   "sha256": "5f23b519f6e4550db549ce7c669a3c739002ffa2cfb4228d67a814a5b555b0c6",
+   "file": "files/Dish_Studio_1.7.apk",
+   "size": 8010189,
+   "sha256": "8cb8316cad1513ba364cf7be0c729fa2d9133b2eed3f2c22a682e9c2887d6c9e",
    "older": [
+    {
+     "version": "1.6",
+     "size": 7956941,
+     "sha256": "5f23b519f6e4550db549ce7c669a3c739002ffa2cfb4228d67a814a5b555b0c6",
+     "code": 7,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/222ca328bcc2adc6ebc3b57a35f3c6fb1d4cd500/files/Dish_Studio_1.6.apk"
+    },
     {
      "version": "1.5",
      "size": 7952845,
      "sha256": "3e2c9ed626c2fc7c365f052c70ee35cc4f8dd13dd510ae355f6a86834f3c344e",
      "code": 6,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/3355b041696c355954cbfb3c1137d7757fd8daf2/files/Dish_Studio_1.5.apk"
-    },
-    {
-     "version": "1.4",
-     "size": 7952845,
-     "sha256": "5bd4acbcf22f5aa6d0a676bcedbba13f9ba2a490c18490237bcb8e1ed4288bb7",
-     "code": 5,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/e9c821f06ea99508784529e0143e5d07c010009a/files/Dish_Studio_1.4.apk"
     }
    ],
    "date": "2026-12-26",
@@ -2242,5 +2242,5 @@
   ],
   "date": "2026-12-25"
  },
- "updated": "2026-12-26 21:54"
+ "updated": "2026-12-26 22:14"
 }
