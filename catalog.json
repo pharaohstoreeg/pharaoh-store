@@ -1955,33 +1955,33 @@
    "en": "Dish Studio",
    "about_ar": "كل حاجة تخص الطبق في برنامج لوحده، ويفتح على الإشارة على طول.\n\n• كاشف الإشارة لحظة بلحظة، بصوت، وبوضع السطح للي فوق جنب الطبق\n• مسح كل ترددات القمر، وتقرير PDF\n• المواتير التلاتة: السكيو واللينس والفيد هورن، والأوضاع المحفوظة",
    "about_en": "Everything about the dish in an app of its own that opens on the signal.\n\n• The signal moment by moment, with sound, and a roof mode for whoever stands at the dish\n• A scan of all frequencies of the satellite, and a PDF report\n• The three motors: skew, lens and feedhorn, with their saved positions",
-   "news_ar": "البرنامج بيراجع نفسه: من زرار الكاميرا، يمشي على صفحاته لوحده ويصوّرها ويفحصها، ويطلّع ملف PDF. مابيغيّرش حاجة على الريسيفر.",
-   "news_en": "The app reviews itself: from the camera key it goes through its pages, photographs and measures them, and makes a PDF. It changes nothing on the receiver.",
-   "version": "1.4",
+   "news_ar": "الإشارة بطريقة GX جنب الـ dB في الكاشف والمواتير. وزرار GX فوق بيفتح جدول أبو أرسلان كله، وسطر إشارتك منوّر.",
+   "news_en": "The signal in GX numbers beside the dB, in the finder and with the motors. The GX key at the top opens the whole table of Abo Arslan with your line lit.",
+   "version": "1.5",
    "package": "com.abuarslan.dish",
-   "code": 5,
+   "code": 6,
    "needs_ar": "أندرويد 5 أو أحدث، وريسيفر Enigma2 على نفس الشبكة.",
    "needs_en": "Android 5 or newer, and an Enigma2 receiver on the same network.",
-   "file": "files/Dish_Studio_1.4.apk",
+   "file": "files/Dish_Studio_1.5.apk",
    "size": 7952845,
-   "sha256": "5bd4acbcf22f5aa6d0a676bcedbba13f9ba2a490c18490237bcb8e1ed4288bb7",
+   "sha256": "3e2c9ed626c2fc7c365f052c70ee35cc4f8dd13dd510ae355f6a86834f3c344e",
    "older": [
+    {
+     "version": "1.4",
+     "size": 7952845,
+     "sha256": "5bd4acbcf22f5aa6d0a676bcedbba13f9ba2a490c18490237bcb8e1ed4288bb7",
+     "code": 5,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/e9c821f06ea99508784529e0143e5d07c010009a/files/Dish_Studio_1.4.apk"
+    },
     {
      "version": "1.3",
      "size": 7936461,
      "sha256": "3697844936aad78f31a5d908e67c4fde329ad36f971285460826b0966ac9f737",
      "code": 4,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/075fc6a304a1331475402c48b5dd676c54769338/files/Dish_Studio_1.3.apk"
-    },
-    {
-     "version": "1.2",
-     "size": 7928269,
-     "sha256": "cf8daf72292b6de4915eda4e32a6bc5f9ee207880ccba5f88cb1396f60220d8d",
-     "code": 3,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/9c922df4f2618785bf225960220f269c2d70b9c2/files/Dish_Studio_1.2.apk"
     }
    ],
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "icon": "icons/dish-studio.png",
    "shots": [
     "shots/dish-studio/1.jpg",
@@ -2108,5 +2108,5 @@
   ],
   "date": "2026-12-25"
  },
- "updated": "2026-12-26 13:07"
+ "updated": "2026-12-26 13:13"
 }
