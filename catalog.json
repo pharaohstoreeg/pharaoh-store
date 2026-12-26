@@ -2133,30 +2133,30 @@
    "en": "Channel Studio",
    "about_ar": "كل حاجة تخص القنوات في برنامج لوحده، ويفتح على المحرر على طول.\n\n• رتب الباقات والقنوات وانقلهم وغيّر أساميهم، تليفزيون وراديو\n• لوجو لكل قناة: من اقتراحات البرنامج أو صورة من عندك\n• نسخة من القنوات على الموبايل، وترجعها في أي وقت\n• اللوجوهات كلها في فولدر واحد، وتصدير واستيراد",
    "about_en": "Everything about channels in an app of its own that opens on the editor.\n\n• Order, move and rename bouquets and channels, television and radio\n• A logo for each channel: suggested by the app, or a picture of yours\n• A copy of the channels on the phone, to bring back at any time\n• All logos in one folder, with export and import",
-   "news_ar": "ربط الباقة بالـ IPTV بقى أسرع كتير. ولوجوهات أكتر بتنزل لوحدها بالاسم، زي قنوات SuperSport. وقايمة النقط التلاتة بقت بأيقونات مرتبة. واسم الريسيفر بيظهر فوق على طول.",
-   "news_en": "Joining a list to IPTV is many times faster. More logos come by themselves by name, such as SuperSport. The menu of the three dots is now a sheet of keys with signs. The name of the receiver stands above at once.",
-   "version": "2.3",
+   "news_ar": "صور اللوجوهات بتظهر أسرع كتير لما تدوس على قناة من غير صورة، ولوجوهات أكتر بتتلاقى لوحدها للقنوات الفرنسية والأفريقية.",
+   "news_en": "The pictures for a channel without a logo come many times faster, and more logos of French and African channels are found by themselves.",
+   "version": "2.4",
    "package": "com.abuarslan.channels",
-   "code": 14,
+   "code": 15,
    "needs_ar": "أندرويد 5 أو أحدث، وريسيفر Enigma2 على نفس الشبكة.",
    "needs_en": "Android 5 or newer, and an Enigma2 receiver on the same network.",
-   "file": "files/Channel_Studio_2.3.apk",
+   "file": "files/Channel_Studio_2.4.apk",
    "size": 5212552,
-   "sha256": "d2a8da0c380f667c568511f50062e0272b1c885e40bd38d4fc3fbdf0f5c34c27",
+   "sha256": "683d490c172eaf883d57dab4f72cdc4b333bb36049050b2f8a8be62d9c81b675",
    "older": [
+    {
+     "version": "2.3",
+     "size": 5212552,
+     "sha256": "d2a8da0c380f667c568511f50062e0272b1c885e40bd38d4fc3fbdf0f5c34c27",
+     "code": 14,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/9472f2676d27a498813b4067c4fdad68c1a92a57/files/Channel_Studio_2.3.apk"
+    },
     {
      "version": "2.2",
      "size": 5208456,
      "sha256": "2d3d6ba01a234b46e773a1bbb387f458d68fbd85642214bd5d109d976edb8e87",
      "code": 13,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/4d1357267a144e62db0da64bf1c862554ef5e67a/files/Channel_Studio_2.2.apk"
-    },
-    {
-     "version": "2.1",
-     "size": 5204360,
-     "sha256": "403a226fcfb88ed9097ad3af9f4b3882ddcfd2e4e39686c55540e5d686f21279",
-     "code": 12,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/95805bddfa595429a227d49270cf8a37b9651cf0/files/Channel_Studio_2.1.apk"
     }
    ],
    "date": "2026-12-26",
@@ -2242,5 +2242,5 @@
   ],
   "date": "2026-12-25"
  },
- "updated": "2026-12-26 18:10"
+ "updated": "2026-12-26 18:24"
 }
