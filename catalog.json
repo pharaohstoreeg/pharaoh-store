@@ -1140,10 +1140,10 @@
    "en": "LCD Pages",
    "about_ar": "صفحات على شاشة الـ LCD الأمامية بعد تغيير القناة: المواتير والإشارة والطقس والصلاة.\n\nللأجهزة اللي فيها شاشة أمامية ملونة زي Ultimo4K.\n\nاسمه على الريسيفر: LCD Pages",
    "about_en": "Pages on the front display after each channel: motors, signal, weather and prayers.\n\nFor receivers with a colour front display such as the Ultimo4K.",
-   "news_ar": "اللوجو في الصفحة الرئيسية بيكبر على قد مكانه: الفراغ الشفاف اللي حواليه مابيتحسبش، وملفاتك مابتتلمسش.",
-   "news_en": "The logo on the main page fills its place: the empty edge around it no longer counts, and your files stay as they are.",
+   "news_ar": "أول ما الريسيفر يفتح، الصفحة الرئيسية هي اللي تظهر، مش السكيو.",
+   "news_en": "When the receiver starts, the main page comes first, not the skew.",
    "restart": true,
-   "version": "2.7",
+   "version": "2.8",
    "package": "enigma2-plugin-extensions-pharaohlcd",
    "installed": 7237632,
    "anywhere": true,
@@ -1193,21 +1193,21 @@
    ],
    "needs_ar": "محتاج جهاز بشاشة أمامية ملونة 800×480 زي Vu+ Ultimo 4K.",
    "needs_en": "It needs a receiver with a colour front display of 800x480, such as the Vu+ Ultimo 4K.",
-   "file": "files/enigma2-plugin-extensions-pharaohlcd_2.7_all.ipk",
-   "size": 6198962,
-   "sha256": "fa15e0bde0c95e858dd289ec8b5969e6e44db37e1e0f9f295b529da7da9b8cd2",
+   "file": "files/enigma2-plugin-extensions-pharaohlcd_2.8_all.ipk",
+   "size": 6198972,
+   "sha256": "ddf1c9f71d0904fd70510d1cc9bfb71f73807bd67bac1098a600cbf82dc6fd38",
    "older": [
+    {
+     "version": "2.7",
+     "size": 6198962,
+     "sha256": "fa15e0bde0c95e858dd289ec8b5969e6e44db37e1e0f9f295b529da7da9b8cd2",
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/70e84d70ba3bec183725c4ac41c3e9dd6d7b056b/files/enigma2-plugin-extensions-pharaohlcd_2.7_all.ipk"
+    },
     {
      "version": "2.6",
      "size": 6197662,
      "sha256": "7c3fbcdb28a6b56e95624a6bd6a7f87478842682dc19e7d7e0f569c1eabf0976",
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/2d3a431330f7b6058e5f1f35b7614332877404d9/files/enigma2-plugin-extensions-pharaohlcd_2.6_all.ipk"
-    },
-    {
-     "version": "2.5",
-     "size": 6208544,
-     "sha256": "eabe5eb5fd89968a6b12cceb8010793732bf670a2e4c56a7ea9ccffde868b3bc",
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/006a7933020d8dc17351f689b1989c2c1c78aab5/files/enigma2-plugin-extensions-pharaohlcd_2.5_all.ipk"
     }
    ],
    "date": "2026-12-26",
@@ -2108,5 +2108,5 @@
   ],
   "date": "2026-12-25"
  },
- "updated": "2026-12-26 12:50"
+ "updated": "2026-12-26 12:53"
 }
