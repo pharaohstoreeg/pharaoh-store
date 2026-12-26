@@ -1226,12 +1226,12 @@
    "en": "Abo Arslan Panel",
    "about_ar": "باب واحد لكل بلجناتنا، في معبد بالنهار وبالليل.\n\nاسمه على الريسيفر: Abo Arslan Panel",
    "about_en": "One door to all our plug-ins, in a temple by day and by night.",
-   "news_ar": "بيعرف بلجن Nile Player.",
-   "news_en": "It knows Nile Player.",
+   "news_ar": "قايمة التحديثات واختيار البلجنات: كل السطور بنفس المقاس، ومفيش كلام مقصوص بعد السطر 14.",
+   "news_en": "The list of updates and the choice of plug-ins: all lines have one size, and none is cut off after line 14.",
    "restart": true,
-   "version": "3.6",
+   "version": "3.7",
    "package": "enigma2-plugin-extensions-pharaohpanel",
-   "installed": 2560000,
+   "installed": 2564096,
    "anywhere": true,
    "fits": [
     [
@@ -1277,24 +1277,24 @@
      "new"
     ]
    ],
-   "file": "files/enigma2-plugin-extensions-pharaohpanel_3.6_all.ipk",
-   "size": 2118784,
-   "sha256": "6dc357d59d40fdfd0aec322e026fe7feb1d990269e81558a3ff1835c95f27d63",
+   "file": "files/enigma2-plugin-extensions-pharaohpanel_3.7_all.ipk",
+   "size": 2118968,
+   "sha256": "28d538020c75086b5c7196d76013fe71f2ef1a0a97f4cc5fac6e669a07b50a05",
    "older": [
+    {
+     "version": "3.6",
+     "size": 2118784,
+     "sha256": "6dc357d59d40fdfd0aec322e026fe7feb1d990269e81558a3ff1835c95f27d63",
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/fa80b3a3d74afd7f620a1590171dcbe6f8a3ad54/files/enigma2-plugin-extensions-pharaohpanel_3.6_all.ipk"
+    },
     {
      "version": "3.5",
      "size": 2096756,
      "sha256": "02b1fb48a20277b6b94b86a16e840291cb384ba93f734500632a6fa7c7c152bc",
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/0c67d4a2079e2572cc7093f8ac41c8d359ef5362/files/enigma2-plugin-extensions-pharaohpanel_3.5_all.ipk"
-    },
-    {
-     "version": "3.4",
-     "size": 2070232,
-     "sha256": "6d26c7396e152d287fe7e22f957f1d39a4bbbcc12b3dd515a56c7a52edddcd55",
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/a4b2dc472beb04be8a5ac86d9248686888c04f94/files/enigma2-plugin-extensions-pharaohpanel_3.4_all.ipk"
     }
    ],
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "icon": "icons/pharaoh-panel.png",
    "shots": [
     "shots/pharaoh-panel/3.jpg",
@@ -2070,5 +2070,5 @@
   ],
   "date": "2026-12-25"
  },
- "updated": "2026-12-25 23:48"
+ "updated": "2026-12-26 08:35"
 }
