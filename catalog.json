@@ -406,13 +406,13 @@
    "en": "Ocean",
    "about_ar": "السلحفاة والشعاب المرجانية تحت المية، بخمس ألوان (فاتح وليلي ونبيتي وفيروزي وكحلي) وشفافية تختارها من بلجن Ocean Skin اللي معاه.\n\nمصممة على صورة EGAMI وشاشة Full HD. على الصور التانية ممكن حاجات بسيطة ماتظهرش.",
    "about_en": "A turtle over the coral reef.\n\nMade for the EGAMI image and Full HD. On other images small things may be missing.",
-   "news_ar": "تصليحات من تقرير المفتش: أسامي القنوات في الدليل بقت تاخد حروف أكتر، وقايمة الصوت جوه الصفحة، ونعم ولا بعيد عن حرف الشباك، وكتابة الزرار الأصفر بقت غامقة وواضحة، وسطور القايمة الطويلة مش بتتقص.",
-   "news_en": "Corrections from the Inspector report: more letters for channel names in the guide, the sound list stays inside its page, Yes and No stand off the edge, dark writing on the yellow key, and long menu lines are no longer cut.",
+   "news_ar": "شريط المعلومات بقى فيه قاع البحر وسلحفاة وقنديل وسمك ورا الكلام، وشريط الصوت بقى مرجان دهبي بيكبر مع الصوت، بالألوان الخمسة.",
+   "news_en": "The sea floor with a turtle, a jellyfish and small fish behind the information bar, and a volume bar of golden coral that grows with the sound, in all five colours.",
    "credits": "openDreamy by mmark, mod Madhouse",
    "restart": true,
-   "version": "1.5",
+   "version": "1.6",
    "package": "enigma2-plugin-skins-ocean-fhd",
-   "installed": 44253184,
+   "installed": 46514176,
    "skin": "Ocean-FHD",
    "fits": [
     [
@@ -460,21 +460,21 @@
    ],
    "needs_ar": "محتاجة خرج صورة Full HD (1920×1080).",
    "needs_en": "It needs Full HD output (1920x1080).",
-   "file": "files/enigma2-plugin-skins-ocean-fhd_1.5_all.ipk",
-   "size": 31115754,
-   "sha256": "8b31ca113764c2fc1d9c77a86d18399501962d5f43d6f2c1255e6d39411fb0c3",
+   "file": "files/enigma2-plugin-skins-ocean-fhd_1.6_all.ipk",
+   "size": 33390130,
+   "sha256": "5c7d1ed3ab97b603d6091259e6c705d2df63ad1d92fb11936e2963769a6209ce",
    "older": [
+    {
+     "version": "1.5",
+     "size": 31115754,
+     "sha256": "8b31ca113764c2fc1d9c77a86d18399501962d5f43d6f2c1255e6d39411fb0c3",
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/cb834469080b4e90bbb75efee18ffaadae720133/files/enigma2-plugin-skins-ocean-fhd_1.5_all.ipk"
+    },
     {
      "version": "1.4",
      "size": 31113804,
      "sha256": "24adf38005b6147787fc981a330764cf0d93cf6600a8f4d4dd79b4ef73e14bfb",
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/33f6955dcfbfb6c13c2f4dc44d82e99994b705cd/files/enigma2-plugin-skins-ocean-fhd_1.4_all.ipk"
-    },
-    {
-     "version": "1.3",
-     "size": 31035930,
-     "sha256": "a58973ffa08e4c4eae0dc68c340403f3d259902f8e181f69546ff85c9a86c92f",
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/08f0577c686d5b9283ebd41e05495434ea65c261/files/enigma2-plugin-skins-ocean-fhd_1.3_all.ipk"
     }
    ],
    "date": "2026-12-26",
@@ -1064,10 +1064,10 @@
    "en": "Prayer Times",
    "about_ar": "مواقيت الصلاة بحساب الهيئة المصرية، وتنبيه هادي على الشاشة وقت كل صلاة، وعداد للصلاة الجاية.\n\nاسمه على الريسيفر: Prayer Times",
    "about_en": "Prayer times after the Egyptian authority, a quiet sign on the screen at each one, and a countdown to the next.",
-   "news_ar": "صورة جديدة لأذان المغرب: صلاة المغرب في الحرم المكي.",
-   "news_en": "A new picture for the Maghrib call: the evening prayer in Makkah.",
+   "news_ar": "وقت الأذان الصورة بتظهر الأول وبعدها الصوت يبدأ، فالشاشة مابقتش تسودّ. وفي الآخر الصورة بتفضل لحد ما القناة ترجع.",
+   "news_en": "At the call the picture comes first and the sound after it, so the screen no longer goes black; at the end it stays until the channel is back.",
    "restart": true,
-   "version": "3.6",
+   "version": "3.7",
    "package": "enigma2-plugin-extensions-pharaohprayer",
    "installed": 9277440,
    "anywhere": true,
@@ -1115,21 +1115,21 @@
      "new"
     ]
    ],
-   "file": "files/enigma2-plugin-extensions-pharaohprayer_3.6_all.ipk",
-   "size": 8586984,
-   "sha256": "cd526ef995aacd25deadf33ae09d3b32c2f35cf5111b8840b208d7f2e5d4af74",
+   "file": "files/enigma2-plugin-extensions-pharaohprayer_3.7_all.ipk",
+   "size": 8587288,
+   "sha256": "e58858fc1634e7a2ab242918ef2762fc8a1091e1105f8cf72848caaceba5c662",
    "older": [
+    {
+     "version": "3.6",
+     "size": 8586984,
+     "sha256": "cd526ef995aacd25deadf33ae09d3b32c2f35cf5111b8840b208d7f2e5d4af74",
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/cb834469080b4e90bbb75efee18ffaadae720133/files/enigma2-plugin-extensions-pharaohprayer_3.6_all.ipk"
+    },
     {
      "version": "3.5",
      "size": 8276150,
      "sha256": "5c7a81e1b632333559a1dbcf528b7d069c0aafe0581bc667de84f2475ebde301",
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/59bb80bbc9138794afad1d838c2a5f73a8cc3f41/files/enigma2-plugin-extensions-pharaohprayer_3.5_all.ipk"
-    },
-    {
-     "version": "3.4",
-     "size": 8276160,
-     "sha256": "f62227dc98215b3d74b6b9750e17aff4015f53bfd98c4d7c42c3f7c26483e071",
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/33f6955dcfbfb6c13c2f4dc44d82e99994b705cd/files/enigma2-plugin-extensions-pharaohprayer_3.4_all.ipk"
     }
    ],
    "date": "2026-12-26",
@@ -2232,5 +2232,5 @@
   ],
   "date": "2026-12-25"
  },
- "updated": "2026-12-26 16:58"
+ "updated": "2026-12-26 17:09"
 }
