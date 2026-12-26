@@ -1659,33 +1659,33 @@
    "en": "Enigma Tools Ultimate",
    "about_ar": "كل أدوات الريسيفر من الموبايل. بيلاقي الريسيفر على الشبكة لوحده.\n\n• ريموت كامل، وتغيير القنوات بلمسة\n• مشاهدة قناة على الموبايل والتليفزيون على غيرها، وراديو\n• كاشف إشارة: كل ترددات القمر في صورة، ولوحة إشارة وانت بتظبط الطبق\n• تقرير PDF كامل عن أي قمر\n• محرر الباقات والقنوات، واقتراح لوجو لكل قناة\n• توحيد لوجوهات التليفزيون والشاشة الأمامية\n• مدير ملفات بين الموبايل والريسيفر\n• وسائط الهارد: فيديو وصوت وصور\n• تركيب وحذف البلجنات، وتبديل السكنات\n• نسخ احتياطي ونقل الإعدادات بين الصور\n• حالة الجهاز: المعالج والذاكرة والحرارة\n• التحكم في المواتير التلاتة، وسماعة بلوتوث بالليل\n• تصوير شاشة التليفزيون، وأوامر Telnet\n• أشكال وألوان كتير، وعربي وإنجليزي",
    "about_en": "All tools for the receiver on the phone. It finds the receiver on the network by itself.\n\n• A complete remote control, and channels at a touch\n• Watch one channel on the phone while the TV shows another, and radio\n• Signal finder: a whole satellite in one picture, and a live meter for aiming the dish\n• A full PDF report of any satellite\n• Editor for bouquets and channels, with a logo suggested for each\n• One tidy folder of logos for the TV and one for the front display\n• File manager between phone and receiver\n• Media on the hard disk: video, music and pictures\n• Install and remove plug-ins, change the skin\n• Backup, and settings carried from one image to another\n• State of the receiver: processor, memory, temperature\n• The three motors, and Bluetooth headphones at night\n• Screenshots of the TV, and Telnet commands\n• Many looks and colours, Arabic and English",
-   "news_ar": "البرنامج بيراجع نفسه: من زرار الكاميرا، يمشي على صفحاته لوحده ويصوّرها ويفحصها، ويطلّع ملف PDF. مابيغيّرش حاجة على الريسيفر.",
-   "news_en": "The app reviews itself: from the camera key it goes through its pages, photographs and measures them, and makes a PDF. It changes nothing on the receiver.",
-   "version": "19.7",
+   "news_ar": "زرار يصحّي الكمبيوتر من أي مكان عن طريق الريسيفر، وزرار لشاشته ولـ Tailscale. ولو الريسيفر مابيردش يقولك تعمل إيه وانت بره البيت. ورقم الإصدار بقى باين كامل، واسم الريسيفر بيظهر أول ما تفتح.",
+   "news_en": "A key that wakes the computer from anywhere by way of the receiver, and keys for its screen and for Tailscale. When the receiver does not answer it tells what to do away from home. The version is shown whole, and the name of the receiver stands there at once.",
+   "version": "19.8",
    "package": "com.abuarslan.e2remote",
-   "code": 120,
+   "code": 121,
    "needs_ar": "أندرويد 5 أو أحدث، وريسيفر Enigma2 على نفس الشبكة.",
    "needs_en": "Android 5 or newer, and an Enigma2 receiver on the same network.",
-   "file": "files/Enigma_Tools_Ultimate_19.7.apk",
-   "size": 11922184,
-   "sha256": "60088e98c3012a3927217f0be588774d0ac638803f856cb7a10955b43c0575b3",
+   "file": "files/Enigma_Tools_Ultimate_19.8.apk",
+   "size": 12593990,
+   "sha256": "6fb0adc52817db190b7d1e2b12050bf24667e90996efa80ae5f27b5dad41e21b",
    "older": [
+    {
+     "version": "19.7",
+     "size": 11922184,
+     "sha256": "60088e98c3012a3927217f0be588774d0ac638803f856cb7a10955b43c0575b3",
+     "code": 120,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/086e76da4d7d67d0987193c3eebbf7088c614751/files/Enigma_Tools_Ultimate_19.7.apk"
+    },
     {
      "version": "19.6",
      "size": 11909896,
      "sha256": "f1405c0583213e36829c7200ff1978d96f34e7ae9f55b8ba316ce9933b573ed1",
      "code": 119,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/075fc6a304a1331475402c48b5dd676c54769338/files/Enigma_Tools_Ultimate_19.6.apk"
-    },
-    {
-     "version": "19.5",
-     "size": 11901704,
-     "sha256": "144757ace6fa3110fc6fd85b919b80b7f824110914a7396bebeec05154f33013",
-     "code": 118,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/9c922df4f2618785bf225960220f269c2d70b9c2/files/Enigma_Tools_Ultimate_19.5.apk"
     }
    ],
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "icon": "icons/enigma-tools.png",
    "shots": [
     "shots/enigma-tools/01.jpg",
@@ -2242,5 +2242,5 @@
   ],
   "date": "2026-12-25"
  },
- "updated": "2026-12-26 21:29"
+ "updated": "2026-12-26 21:38"
 }
