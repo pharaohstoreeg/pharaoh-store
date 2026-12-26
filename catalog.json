@@ -507,13 +507,13 @@
    "en": "Wild",
    "about_ar": "الأسد وقت غروب السافانا، بخمس ألوان (فاتح وليلي ونبيتي وفيروزي وزيتوني) وشفافية تختارها من بلجن Wild Skin اللي معاه.\n\nمصممة على صورة EGAMI وشاشة Full HD. على الصور التانية ممكن حاجات بسيطة ماتظهرش.",
    "about_en": "The lion in the evening of the savanna.\n\nMade for the EGAMI image and Full HD. On other images small things may be missing.",
-   "news_ar": "تصليحات من تقرير المفتش: أسامي القنوات في الدليل بقت تاخد حروف أكتر، وقايمة الصوت جوه الصفحة، ونعم ولا بعيد عن حرف الشباك، وكتابة الزرار الأصفر بقت غامقة وواضحة، وسطور القايمة الطويلة مش بتتقص.",
-   "news_en": "Corrections from the Inspector report: more letters for channel names in the guide, the sound list stays inside its page, Yes and No stand off the edge, dark writing on the yellow key, and long menu lines are no longer cut.",
+   "news_ar": "شريط المعلومات بقى فيه السافانا والأسد والفيلة ورا الكلام، وشريط الصوت بقى سنابل دهبي بتكبر مع الصوت، بالألوان الخمسة.",
+   "news_en": "The savanna with a lion and elephants behind the information bar, and a volume bar of golden ears that grow with the sound, in all five colours.",
    "credits": "openDreamy by mmark, mod Madhouse",
    "restart": true,
-   "version": "1.5",
+   "version": "1.6",
    "package": "enigma2-plugin-skins-wild-fhd",
-   "installed": 44597248,
+   "installed": 46653440,
    "skin": "Wild-FHD",
    "fits": [
     [
@@ -561,21 +561,21 @@
    ],
    "needs_ar": "محتاجة خرج صورة Full HD (1920×1080).",
    "needs_en": "It needs Full HD output (1920x1080).",
-   "file": "files/enigma2-plugin-skins-wild-fhd_1.5_all.ipk",
-   "size": 31822364,
-   "sha256": "150e348e410a4f9be5be793701f73788b50960b9644404511808b63fbb79bf9a",
+   "file": "files/enigma2-plugin-skins-wild-fhd_1.6_all.ipk",
+   "size": 33868520,
+   "sha256": "6483efac5fdee3d78b059fdb9340a415285af089eea1c0faf3347d7ed29442f5",
    "older": [
+    {
+     "version": "1.5",
+     "size": 31822364,
+     "sha256": "150e348e410a4f9be5be793701f73788b50960b9644404511808b63fbb79bf9a",
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/1cba3db0c9f480fb887eab7bd8baa5e16e8b3153/files/enigma2-plugin-skins-wild-fhd_1.5_all.ipk"
+    },
     {
      "version": "1.4",
      "size": 31820590,
      "sha256": "4da8b10a45ffbe4ccd72cbea6f0abcc033dbf9d554a811acd21ec3e914daea54",
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/33f6955dcfbfb6c13c2f4dc44d82e99994b705cd/files/enigma2-plugin-skins-wild-fhd_1.4_all.ipk"
-    },
-    {
-     "version": "1.3",
-     "size": 31738884,
-     "sha256": "14117c2e1cb87cc9b86458135ddf473ef3d00bcc11b5f29cfd98ecd6653057ff",
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/08f0577c686d5b9283ebd41e05495434ea65c261/files/enigma2-plugin-skins-wild-fhd_1.3_all.ipk"
     }
    ],
    "date": "2026-12-26",
@@ -2232,5 +2232,5 @@
   ],
   "date": "2026-12-25"
  },
- "updated": "2026-12-26 17:09"
+ "updated": "2026-12-26 17:13"
 }
