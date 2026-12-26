@@ -1140,12 +1140,12 @@
    "en": "LCD Pages",
    "about_ar": "صفحات على شاشة الـ LCD الأمامية بعد تغيير القناة: المواتير والإشارة والطقس والصلاة.\n\nللأجهزة اللي فيها شاشة أمامية ملونة زي Ultimo4K.\n\nاسمه على الريسيفر: LCD Pages",
    "about_en": "Pages on the front display after each channel: motors, signal, weather and prayers.\n\nFor receivers with a colour front display such as the Ultimo4K.",
-   "news_ar": "الاحتياطي: فاضل كام dB قبل ما القناة تقطع، ومعاه نوع التعديل والـ FEC، في صفحة الإشارة.",
-   "news_en": "The reserve: how many dB are left before the channel breaks, with its modulation and FEC, on the signal page.",
+   "news_ar": "شريط إشارة في صفحة كل موتور: الإشارة، ورصيدها، وآخر حركة زودت أو قللت كام، وأحسن مكان. وصفحة الموتور بتفضل مفتوحة وانت بتظبطه من التليفزيون.",
+   "news_en": "A signal line on the page of each motor: the signal, its credit, what the last move gained or lost, and the best place. The page stays while a motor is set on the television.",
    "restart": true,
-   "version": "3.0",
+   "version": "3.1",
    "package": "enigma2-plugin-extensions-pharaohlcd",
-   "installed": 7249920,
+   "installed": 7364608,
    "anywhere": true,
    "fits": [
     [
@@ -1193,21 +1193,21 @@
    ],
    "needs_ar": "محتاج جهاز بشاشة أمامية ملونة 800×480 زي Vu+ Ultimo 4K.",
    "needs_en": "It needs a receiver with a colour front display of 800x480, such as the Vu+ Ultimo 4K.",
-   "file": "files/enigma2-plugin-extensions-pharaohlcd_3.0_all.ipk",
-   "size": 6208150,
-   "sha256": "b99d5e77a82540878d258f257a80b9d0274edae9853fe052e1c58d7b631d0da4",
+   "file": "files/enigma2-plugin-extensions-pharaohlcd_3.1_all.ipk",
+   "size": 6221152,
+   "sha256": "a93e2eaaba66ab9617fad969b83cc389ff95aed7ff6bfb9763c921711301a3bb",
    "older": [
+    {
+     "version": "3.0",
+     "size": 6208150,
+     "sha256": "b99d5e77a82540878d258f257a80b9d0274edae9853fe052e1c58d7b631d0da4",
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/3355b041696c355954cbfb3c1137d7757fd8daf2/files/enigma2-plugin-extensions-pharaohlcd_3.0_all.ipk"
+    },
     {
      "version": "2.9",
      "size": 6207088,
      "sha256": "c36f077738a6a8e3393324d254d9b77c352a0e5de8d0555346197f59fd697768",
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/032ea42cfd644a82dd1ef82e6de76a67129d9cd8/files/enigma2-plugin-extensions-pharaohlcd_2.9_all.ipk"
-    },
-    {
-     "version": "2.8",
-     "size": 6198972,
-     "sha256": "ddf1c9f71d0904fd70510d1cc9bfb71f73807bd67bac1098a600cbf82dc6fd38",
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/0a485e16c0a4fa714352a3b2256a08dee1d627ca/files/enigma2-plugin-extensions-pharaohlcd_2.8_all.ipk"
     }
    ],
    "date": "2026-12-26",
@@ -1955,30 +1955,30 @@
    "en": "Dish Studio",
    "about_ar": "كل حاجة تخص الطبق في برنامج لوحده، ويفتح على الإشارة على طول.\n\n• كاشف الإشارة لحظة بلحظة، بصوت، وبوضع السطح للي فوق جنب الطبق\n• مسح كل ترددات القمر، وتقرير PDF\n• المواتير التلاتة: السكيو واللينس والفيد هورن، والأوضاع المحفوظة",
    "about_en": "Everything about the dish in an app of its own that opens on the signal.\n\n• The signal moment by moment, with sound, and a roof mode for whoever stands at the dish\n• A scan of all frequencies of the satellite, and a PDF report\n• The three motors: skew, lens and feedhorn, with their saved positions",
-   "news_ar": "الإشارة بطريقة GX جنب الـ dB في الكاشف والمواتير. وزرار GX فوق بيفتح جدول أبو أرسلان كله، وسطر إشارتك منوّر.",
-   "news_en": "The signal in GX numbers beside the dB, in the finder and with the motors. The GX key at the top opens the whole table of Abo Arslan with your line lit.",
-   "version": "1.5",
+   "news_ar": "رصيد الإشارة: فاضل كام dB قبل ما القناة تقطع، ومعاه نوع البث والـ FEC. وفي صفحة المواتير: كل حركة زودت أو قللت الإشارة كام، وأحسن مكان لكل موتور (محتاجة LCD Pages 3.1 على الريسيفر).",
+   "news_en": "Signal credit: how many dB are left before the channel breaks, with its modulation and FEC. On the motors page: what each move gained or lost, and the best place of each motor (needs LCD Pages 3.1 on the receiver).",
+   "version": "1.6",
    "package": "com.abuarslan.dish",
-   "code": 6,
+   "code": 7,
    "needs_ar": "أندرويد 5 أو أحدث، وريسيفر Enigma2 على نفس الشبكة.",
    "needs_en": "Android 5 or newer, and an Enigma2 receiver on the same network.",
-   "file": "files/Dish_Studio_1.5.apk",
-   "size": 7952845,
-   "sha256": "3e2c9ed626c2fc7c365f052c70ee35cc4f8dd13dd510ae355f6a86834f3c344e",
+   "file": "files/Dish_Studio_1.6.apk",
+   "size": 7956941,
+   "sha256": "5f23b519f6e4550db549ce7c669a3c739002ffa2cfb4228d67a814a5b555b0c6",
    "older": [
+    {
+     "version": "1.5",
+     "size": 7952845,
+     "sha256": "3e2c9ed626c2fc7c365f052c70ee35cc4f8dd13dd510ae355f6a86834f3c344e",
+     "code": 6,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/3355b041696c355954cbfb3c1137d7757fd8daf2/files/Dish_Studio_1.5.apk"
+    },
     {
      "version": "1.4",
      "size": 7952845,
      "sha256": "5bd4acbcf22f5aa6d0a676bcedbba13f9ba2a490c18490237bcb8e1ed4288bb7",
      "code": 5,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/e9c821f06ea99508784529e0143e5d07c010009a/files/Dish_Studio_1.4.apk"
-    },
-    {
-     "version": "1.3",
-     "size": 7936461,
-     "sha256": "3697844936aad78f31a5d908e67c4fde329ad36f971285460826b0966ac9f737",
-     "code": 4,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/075fc6a304a1331475402c48b5dd676c54769338/files/Dish_Studio_1.3.apk"
     }
    ],
    "date": "2026-12-26",
@@ -2108,5 +2108,5 @@
   ],
   "date": "2026-12-25"
  },
- "updated": "2026-12-26 13:18"
+ "updated": "2026-12-26 13:32"
 }
