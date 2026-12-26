@@ -2133,30 +2133,30 @@
    "en": "Channel Studio",
    "about_ar": "كل حاجة تخص القنوات في برنامج لوحده، ويفتح على المحرر على طول.\n\n• رتب الباقات والقنوات وانقلهم وغيّر أساميهم، تليفزيون وراديو\n• لوجو لكل قناة: من اقتراحات البرنامج أو صورة من عندك\n• نسخة من القنوات على الموبايل، وترجعها في أي وقت\n• اللوجوهات كلها في فولدر واحد، وتصدير واستيراد",
    "about_en": "Everything about channels in an app of its own that opens on the editor.\n\n• Order, move and rename bouquets and channels, television and radio\n• A logo for each channel: suggested by the app, or a picture of yours\n• A copy of the channels on the phone, to bring back at any time\n• All logos in one folder, with export and import",
-   "news_ar": "إصلاح «فشل التوليف»: مراجعة الترددات بقت تسيب الـ FEC تلقائي، فالتيونر بيقفل على القناة من أول مرة. لو كنت صلّحت الترددات بنسخة أقدم: من ⋮ راجع الترددات مع LyngSat تاني، ودوس صلّح. وكمان: اربط باقة كاملة بالـ IPTV من جوه البرنامج.",
-   "news_en": "Fixes \"Tune failed\": the frequency check now leaves the FEC on automatic, so the tuner locks at once. If you corrected frequencies with an older version, run the check again and press Correct. Also: join a whole bouquet to IPTV inside the app.",
-   "version": "2.1",
+   "news_ar": "اسم الريسيفر بيظهر فوق على طول، والخانة خضرا وهو بيرد وحمرا لو مابيردش. واسم الباقة الطويل بيبان كامل على سطرين.",
+   "news_en": "The name of the receiver stands above at once, green while it answers and red when it does not. The long name of a list shows on two lines.",
+   "version": "2.2",
    "package": "com.abuarslan.channels",
-   "code": 12,
+   "code": 13,
    "needs_ar": "أندرويد 5 أو أحدث، وريسيفر Enigma2 على نفس الشبكة.",
    "needs_en": "Android 5 or newer, and an Enigma2 receiver on the same network.",
-   "file": "files/Channel_Studio_2.1.apk",
-   "size": 5204360,
-   "sha256": "403a226fcfb88ed9097ad3af9f4b3882ddcfd2e4e39686c55540e5d686f21279",
+   "file": "files/Channel_Studio_2.2.apk",
+   "size": 5208456,
+   "sha256": "2d3d6ba01a234b46e773a1bbb387f458d68fbd85642214bd5d109d976edb8e87",
    "older": [
+    {
+     "version": "2.1",
+     "size": 5204360,
+     "sha256": "403a226fcfb88ed9097ad3af9f4b3882ddcfd2e4e39686c55540e5d686f21279",
+     "code": 12,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/95805bddfa595429a227d49270cf8a37b9651cf0/files/Channel_Studio_2.1.apk"
+    },
     {
      "version": "2.0",
      "size": 5204360,
      "sha256": "bcf7b6f56b52b2557bfdad63691b08159b4e21139f3a41e18688f9560fb6a7aa",
      "code": 11,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/c1c505566da7ed5eb5ae660ac85bb608aaeb2016/files/Channel_Studio_2.0.apk"
-    },
-    {
-     "version": "1.9",
-     "size": 5192072,
-     "sha256": "bcbf46793a29ec0d7447fd1d1ec89162ae24db33cf900f09e457893dbb208d76",
-     "code": 10,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/92dc0d6f9dc897c7737d8c98bfc45df4d988db28/files/Channel_Studio_1.9.apk"
     }
    ],
    "date": "2026-12-26",
@@ -2242,5 +2242,5 @@
   ],
   "date": "2026-12-25"
  },
- "updated": "2026-12-26 17:56"
+ "updated": "2026-12-26 18:00"
 }
