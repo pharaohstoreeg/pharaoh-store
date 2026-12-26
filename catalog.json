@@ -188,9 +188,11 @@
     "shots/aqsa-fhd/5.jpg",
     "shots/aqsa-fhd/6.jpg",
     "shots/aqsa-fhd/7.jpg",
-    "shots/aqsa-fhd/9.jpg"
+    "shots/aqsa-fhd/9.jpg",
+    "shots/aqsa-fhd/91.jpg"
    ],
    "shapes": [
+    1.7778,
     1.7778,
     1.7778,
     1.7778,
@@ -1359,11 +1361,9 @@
    "shots": [
     "shots/pharaoh-panel/1.jpg",
     "shots/pharaoh-panel/2.jpg",
-    "shots/pharaoh-panel/3.jpg",
     "shots/pharaoh-panel/4.jpg"
    ],
    "shapes": [
-    1.7778,
     1.7778,
     1.7778,
     1.7778
