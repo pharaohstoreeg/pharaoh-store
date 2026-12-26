@@ -1052,12 +1052,12 @@
    "en": "Prayer Times",
    "about_ar": "مواقيت الصلاة بحساب الهيئة المصرية، وتنبيه هادي على الشاشة وقت كل صلاة، وعداد للصلاة الجاية.\n\nاسمه على الريسيفر: Prayer Times",
    "about_en": "Prayer times after the Egyptian authority, a quiet sign on the screen at each one, and a countdown to the next.",
-   "news_ar": "لكل أذان صوته: الفجر والظهر والعصر والمغرب والعشاء والجمعة. وبعد الأذان بتفضل واقف على قناتك في القايمة.",
-   "news_en": "Each call has its own sound: Fajr, Dhuhr, Asr, Maghrib, Isha and Friday. After it you still stand on your channel in the list.",
+   "news_ar": "وقت الأذان الشاشة كلها صورة مسجد بنور الساعة: الحرم والمسجد النبوي والأقصى، والجمعة ليها صورتها. من غير شريط القناة ولا شاشة سودا.",
+   "news_en": "During the call the whole screen shows a mosque in the light of the hour: Makkah, Madinah or Al-Aqsa, with one of its own for Friday. No black screen and no channel bar.",
    "restart": true,
-   "version": "3.3",
+   "version": "3.4",
    "package": "enigma2-plugin-extensions-pharaohprayer",
-   "installed": 5263360,
+   "installed": 8966144,
    "anywhere": true,
    "fits": [
     [
@@ -1103,21 +1103,21 @@
      "new"
     ]
    ],
-   "file": "files/enigma2-plugin-extensions-pharaohprayer_3.3_all.ipk",
-   "size": 4675108,
-   "sha256": "021cb07418c2ab040744a8cf4f3d8ff1e38ed0ac8eb31bc6a60dbe787a407b90",
+   "file": "files/enigma2-plugin-extensions-pharaohprayer_3.4_all.ipk",
+   "size": 8276160,
+   "sha256": "f62227dc98215b3d74b6b9750e17aff4015f53bfd98c4d7c42c3f7c26483e071",
    "older": [
+    {
+     "version": "3.3",
+     "size": 4675108,
+     "sha256": "021cb07418c2ab040744a8cf4f3d8ff1e38ed0ac8eb31bc6a60dbe787a407b90",
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/2507b89f83284e5136fd0c643200ed1514bed2cb/files/enigma2-plugin-extensions-pharaohprayer_3.3_all.ipk"
+    },
     {
      "version": "3.2",
      "size": 4675014,
      "sha256": "74f521606cc5685422cc68a300ac3cc125fb9023b672f0990857ccee774024ae",
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/dfac04c104ee2ac5cc368140490b1aa97aa57e9c/files/enigma2-plugin-extensions-pharaohprayer_3.2_all.ipk"
-    },
-    {
-     "version": "3.1",
-     "size": 4674744,
-     "sha256": "2b9fe7f110d9e68bd28ac2b2c5655697f0cf4f86ca9b6a2327e53693ffb9fa62",
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/8166ffb2f391b46d49f60aab36599c21b56d8e83/files/enigma2-plugin-extensions-pharaohprayer_3.1_all.ipk"
     }
    ],
    "date": "2026-12-26",
@@ -2108,5 +2108,5 @@
   ],
   "date": "2026-12-25"
  },
- "updated": "2026-12-26 12:05"
+ "updated": "2026-12-26 12:08"
 }
