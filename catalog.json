@@ -1907,12 +1907,12 @@
    "en": "Inspector",
    "about_ar": "المفتش: وانت مش بتتفرج، بيلف لوحده على كل بلجنات أبو أرسلان وصفحات الشاشة الصغيرة والسكن الشغال، ويصور كل صفحة، ويقيس الكلام المقصوص والأخطاء والبطء.\n\nالتقرير بيطلع من برنامج Inspector على الموبايل. وأي زرار في الريموت بيوقفه.",
    "about_en": "While nobody watches it goes by itself through all plug-ins of Abo Arslan, the pages of the front display and the skin in use, photographs every page and measures cut words, errors and slowness.\n\nThe app Inspector on the phone makes the report. Any key of the remote stops it.",
-   "news_ar": "التقرير بقى فيه نص الأعطال نفسه، والرام الفاضية ومدة التشغيل بأرقامهم الصح.",
-   "news_en": "The report now holds the text of the crashes, and the true free memory and uptime.",
+   "news_ar": "المفتش بقى يجرّب كل سكناتنا واحدة ورا التانية لوحده ويصورها، ويرجّع سكنتك في الآخر. ولو سكنة ماقامتش، سكنتك بترجع والمراجعة بتكمل. وبيصور شريط الصوت كمان.",
+   "news_en": "The Inspector now tries all our skins one after the other by itself, photographs them and puts your own back at the end. If one does not start, yours returns and the review goes on. The volume bar is photographed too.",
    "restart": true,
-   "version": "1.1",
+   "version": "1.2",
    "package": "enigma2-plugin-extensions-inspector",
-   "installed": 892928,
+   "installed": 905216,
    "anywhere": true,
    "fits": [
     [
@@ -1958,10 +1958,16 @@
      "new"
     ]
    ],
-   "file": "files/enigma2-plugin-extensions-inspector_1.1_all.ipk",
-   "size": 856524,
-   "sha256": "b7bfadd8fea7350248364c693bb411e9cbbcd1d1bc6782e11514609f5a26365c",
+   "file": "files/enigma2-plugin-extensions-inspector_1.2_all.ipk",
+   "size": 859916,
+   "sha256": "3823ff60eb53bb1b3df88a696b24721ac4e32993a3632108b9983f617906b251",
    "older": [
+    {
+     "version": "1.1",
+     "size": 856524,
+     "sha256": "b7bfadd8fea7350248364c693bb411e9cbbcd1d1bc6782e11514609f5a26365c",
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/a9d2c99287476014ee309bba7d1d40eb3f726a9a/files/enigma2-plugin-extensions-inspector_1.1_all.ipk"
+    },
     {
      "version": "1.0",
      "size": 856462,
@@ -1985,16 +1991,25 @@
    "en": "Inspector",
    "about_ar": "دوس ابدأ وسيب الريسيفر: بيلف لوحده على كل شغل أبو أرسلان ويصوره، وانت تاخد تقرير PDF واحد تبعته لـ Claude.\n\n• البلجنات، والشاشة الصغيرة، وصفحات السكن\n• الكلام المقصوص، والأخطاء، والصفحات البطيئة، والإصدارات القديمة\n• بيكمل حتى لو قفلت البرنامج\n• بيركّب بلجنه على الريسيفر لوحده",
    "about_en": "Press start and leave the receiver: it goes by itself through all the work of Abo Arslan and photographs it, and you get one PDF for Claude.\n\n• Plug-ins, front display and the pages of the skin\n• Cut words, errors, slow pages and old versions\n• Goes on when the app is closed\n• Installs its plug-in on the receiver by itself",
-   "news_ar": "أول نسخة.",
-   "news_en": "First version.",
-   "version": "1.0",
+   "news_ar": "المفتش بقى يجرّب كل سكناتنا واحدة ورا التانية لوحده ويصورها، ويرجّع سكنتك في الآخر. ولو سكنة ماقامتش، سكنتك بترجع والمراجعة بتكمل. وبيصور شريط الصوت كمان.",
+   "news_en": "The Inspector now tries all our skins one after the other by itself, photographs them and puts your own back at the end. If one does not start, yours returns and the review goes on. The volume bar is photographed too.",
+   "version": "1.1",
    "package": "com.abuarslan.inspector",
-   "code": 1,
+   "code": 2,
    "needs_ar": "أندرويد 5 أو أحدث، وريسيفر Enigma2 على نفس الشبكة.",
    "needs_en": "Android 5 or newer, and an Enigma2 receiver on the same network.",
-   "file": "files/Inspector_1.0.apk",
+   "file": "files/Inspector_1.1.apk",
    "size": 807609,
-   "sha256": "2cda7f90fd8a07f4376db65c90dbfc5b95ce571c54b29022968b4dba9c54c547",
+   "sha256": "b278b438fedfbcb37e694f55406a67f929965188eafd85e2c60b3e9a74972e25",
+   "older": [
+    {
+     "version": "1.0",
+     "size": 807609,
+     "sha256": "2cda7f90fd8a07f4376db65c90dbfc5b95ce571c54b29022968b4dba9c54c547",
+     "code": 1,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/a9d2c99287476014ee309bba7d1d40eb3f726a9a/files/Inspector_1.0.apk"
+    }
+   ],
    "date": "2026-12-26",
    "icon": "icons/inspector-app.png",
    "shots": [
@@ -2246,5 +2261,5 @@
   ],
   "date": "2026-12-25"
  },
- "updated": "2026-12-26 22:29"
+ "updated": "2026-12-26 22:40"
 }
