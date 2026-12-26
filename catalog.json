@@ -289,9 +289,11 @@
     "shots/haram-fhd/5.jpg",
     "shots/haram-fhd/6.jpg",
     "shots/haram-fhd/7.jpg",
-    "shots/haram-fhd/8.jpg"
+    "shots/haram-fhd/8.jpg",
+    "shots/haram-fhd/9.jpg"
    ],
    "shapes": [
+    1.7778,
     1.7778,
     1.7778,
     1.7778,
@@ -390,9 +392,11 @@
     "shots/nabawi-fhd/5.jpg",
     "shots/nabawi-fhd/6.jpg",
     "shots/nabawi-fhd/7.jpg",
-    "shots/nabawi-fhd/8.jpg"
+    "shots/nabawi-fhd/8.jpg",
+    "shots/nabawi-fhd/9.jpg"
    ],
    "shapes": [
+    1.7778,
     1.7778,
     1.7778,
     1.7778,
@@ -491,9 +495,11 @@
     "shots/ocean-fhd/5.jpg",
     "shots/ocean-fhd/6.jpg",
     "shots/ocean-fhd/7.jpg",
-    "shots/ocean-fhd/8.jpg"
+    "shots/ocean-fhd/8.jpg",
+    "shots/ocean-fhd/9.jpg"
    ],
    "shapes": [
+    1.7778,
     1.7778,
     1.7778,
     1.7778,
@@ -592,9 +598,11 @@
     "shots/wild-fhd/5.jpg",
     "shots/wild-fhd/6.jpg",
     "shots/wild-fhd/7.jpg",
-    "shots/wild-fhd/8.jpg"
+    "shots/wild-fhd/8.jpg",
+    "shots/wild-fhd/9.jpg"
    ],
    "shapes": [
+    1.7778,
     1.7778,
     1.7778,
     1.7778,
@@ -693,9 +701,11 @@
     "shots/birds-fhd/5.jpg",
     "shots/birds-fhd/6.jpg",
     "shots/birds-fhd/7.jpg",
-    "shots/birds-fhd/8.jpg"
+    "shots/birds-fhd/8.jpg",
+    "shots/birds-fhd/9.jpg"
    ],
    "shapes": [
+    1.7778,
     1.7778,
     1.7778,
     1.7778,
@@ -795,9 +805,11 @@
     "shots/space-fhd/5.jpg",
     "shots/space-fhd/6.jpg",
     "shots/space-fhd/7.jpg",
-    "shots/space-fhd/8.jpg"
+    "shots/space-fhd/8.jpg",
+    "shots/space-fhd/9.jpg"
    ],
    "shapes": [
+    1.7778,
     1.7778,
     1.7778,
     1.7778,
@@ -886,9 +898,13 @@
    "date": "2026-12-25",
    "icon": "icons/pharaoh-signal.png",
    "shots": [
-    "shots/pharaoh-signal/1.jpg"
+    "shots/pharaoh-signal/1.jpg",
+    "shots/pharaoh-signal/2.jpg",
+    "shots/pharaoh-signal/3.jpg"
    ],
    "shapes": [
+    1.7778,
+    1.7778,
     1.7778
    ]
   },
@@ -1063,12 +1079,16 @@
    "shots": [
     "shots/enigma-info/1.jpg",
     "shots/enigma-info/2.jpg",
-    "shots/enigma-info/3.jpg"
+    "shots/enigma-info/3.jpg",
+    "shots/enigma-info/4.jpg",
+    "shots/enigma-info/5.jpg"
    ],
    "shapes": [
     1.7778,
     1.25,
-    1.7462
+    1.7462,
+    1.7778,
+    1.7778
    ]
   },
   {
@@ -1151,9 +1171,11 @@
    "shots": [
     "shots/pharaoh-prayer/1.jpg",
     "shots/pharaoh-prayer/2.jpg",
-    "shots/pharaoh-prayer/3.jpg"
+    "shots/pharaoh-prayer/3.jpg",
+    "shots/pharaoh-prayer/4.jpg"
    ],
    "shapes": [
+    1.7778,
     1.7778,
     1.7778,
     1.7778
@@ -1239,10 +1261,22 @@
    "date": "2026-12-26",
    "icon": "icons/pharaoh-lcd.png",
    "shots": [
-    "shots/pharaoh-lcd/1.jpg"
+    "shots/pharaoh-lcd/1.jpg",
+    "shots/pharaoh-lcd/2.jpg",
+    "shots/pharaoh-lcd/3.jpg",
+    "shots/pharaoh-lcd/4.jpg",
+    "shots/pharaoh-lcd/5.jpg",
+    "shots/pharaoh-lcd/6.jpg",
+    "shots/pharaoh-lcd/7.jpg"
    ],
    "shapes": [
-    0.5599
+    1.6667,
+    1.6667,
+    1.6667,
+    1.6667,
+    1.6667,
+    1.6667,
+    1.6667
    ]
   },
   {
@@ -1323,10 +1357,14 @@
    "date": "2026-12-26",
    "icon": "icons/pharaoh-panel.png",
    "shots": [
+    "shots/pharaoh-panel/1.jpg",
+    "shots/pharaoh-panel/2.jpg",
     "shots/pharaoh-panel/3.jpg",
     "shots/pharaoh-panel/4.jpg"
    ],
    "shapes": [
+    1.7778,
+    1.7778,
     1.7778,
     1.7778
    ]
@@ -1649,9 +1687,11 @@
    "icon": "icons/pharaoh-cleaner.png",
    "shots": [
     "shots/pharaoh-cleaner/1.jpg",
-    "shots/pharaoh-cleaner/2.jpg"
+    "shots/pharaoh-cleaner/2.jpg",
+    "shots/pharaoh-cleaner/3.jpg"
    ],
    "shapes": [
+    1.7778,
     1.7778,
     1.7778
    ]
@@ -1752,12 +1792,14 @@
    "date": "2026-12-25",
    "icon": "icons/lcd-studio.png",
    "shots": [
-    "shots/lcd-studio/01.jpg",
-    "shots/lcd-studio/02.jpg"
+    "shots/lcd-studio/1.jpg",
+    "shots/lcd-studio/2.jpg",
+    "shots/lcd-studio/3.jpg"
    ],
    "shapes": [
-    1.0375,
-    1.5091
+    1.0373,
+    1.5094,
+    0.506
    ]
   },
   {
@@ -1978,10 +2020,12 @@
    "date": "2026-12-26",
    "icon": "icons/inspector.png",
    "shots": [
-    "shots/inspector/1.jpg"
+    "shots/inspector/1.jpg",
+    "shots/inspector/2.jpg"
    ],
    "shapes": [
-    1.7778
+    1.7778,
+    0.7676
    ]
   },
   {
@@ -2013,9 +2057,11 @@
    "date": "2026-12-26",
    "icon": "icons/inspector-app.png",
    "shots": [
-    "shots/inspector-app/1.jpg"
+    "shots/inspector-app/1.jpg",
+    "shots/inspector-app/2.jpg"
    ],
    "shapes": [
+    1.7778,
     1.7778
    ]
   },
@@ -2054,8 +2100,12 @@
    ],
    "date": "2026-12-26",
    "icon": "icons/quick-shot.png",
-   "shots": [],
-   "shapes": []
+   "shots": [
+    "shots/quick-shot/1.jpg"
+   ],
+   "shapes": [
+    1.7778
+   ]
   },
   {
    "id": "nile-player-app",
@@ -2094,9 +2144,15 @@
    "icon": "icons/nile-player-app.png",
    "shots": [
     "shots/nile-player-app/1.jpg",
-    "shots/nile-player-app/2.jpg"
+    "shots/nile-player-app/2.jpg",
+    "shots/nile-player-app/3.jpg",
+    "shots/nile-player-app/4.jpg",
+    "shots/nile-player-app/5.jpg"
    ],
    "shapes": [
+    0.7982,
+    0.5081,
+    0.5081,
     1.7778,
     1.7778
    ]
@@ -2138,11 +2194,13 @@
    "icon": "icons/dish-studio.png",
    "shots": [
     "shots/dish-studio/1.jpg",
-    "shots/dish-studio/2.jpg"
+    "shots/dish-studio/2.jpg",
+    "shots/dish-studio/3.jpg"
    ],
    "shapes": [
     0.6299,
-    0.48
+    0.48,
+    0.6389
    ]
   },
   {
@@ -2182,11 +2240,15 @@
    "icon": "icons/channel-studio.png",
    "shots": [
     "shots/channel-studio/1.jpg",
-    "shots/channel-studio/2.jpg"
+    "shots/channel-studio/2.jpg",
+    "shots/channel-studio/3.jpg",
+    "shots/channel-studio/4.jpg"
    ],
    "shapes": [
     0.6223,
-    0.6255
+    0.6255,
+    0.6086,
+    0.6545
    ]
   },
   {
@@ -2261,5 +2323,5 @@
   ],
   "date": "2026-12-25"
  },
- "updated": "2026-12-26 22:40"
+ "updated": "2026-12-26 22:49"
 }
