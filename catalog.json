@@ -305,13 +305,13 @@
    "en": "An-Nabawi",
    "about_ar": "القبة الخضراء والأقواس، بخمس ألوان (فاتح وليلي ونبيتي وفيروزي وأخضر غامق) وشفافية تختارها من بلجن Nabawi Skin اللي معاه.\n\nمصممة على صورة EGAMI وشاشة Full HD. على الصور التانية ممكن حاجات بسيطة ماتظهرش.",
    "about_en": "The Green Dome and the arches, in green and ivory.\n\nMade for the EGAMI image and Full HD. On other images small things may be missing.",
-   "news_ar": "تصليحات من تقرير المفتش: أسامي القنوات في الدليل بقت تاخد حروف أكتر، وقايمة الصوت جوه الصفحة، ونعم ولا بعيد عن حرف الشباك، وكتابة الزرار الأصفر بقت غامقة وواضحة، وسطور القايمة الطويلة مش بتتقص.",
-   "news_en": "Corrections from the Inspector report: more letters for channel names in the guide, the sound list stays inside its page, Yes and No stand off the edge, dark writing on the yellow key, and long menu lines are no longer cut.",
+   "news_ar": "القبة الخضرا ومآذن المسجد النبوي بقوا ورا الكلام في شريط المعلومات، وشريط الصوت بقى أعمدة وقناديل دهبي بتكبر مع الصوت، بالألوان الخمسة.",
+   "news_en": "The green dome and the minarets of the Prophet's Mosque behind the information bar, and a volume bar of golden columns with lamps that grow with the sound, in all five colours.",
    "credits": "openDreamy by mmark, mod Madhouse",
    "restart": true,
-   "version": "1.5",
+   "version": "1.6",
    "package": "enigma2-plugin-skins-nabawi-fhd",
-   "installed": 47931392,
+   "installed": 49946624,
    "skin": "Nabawi-FHD",
    "fits": [
     [
@@ -359,21 +359,21 @@
    ],
    "needs_ar": "محتاجة خرج صورة Full HD (1920×1080).",
    "needs_en": "It needs Full HD output (1920x1080).",
-   "file": "files/enigma2-plugin-skins-nabawi-fhd_1.5_all.ipk",
-   "size": 34741378,
-   "sha256": "b100d26b13aecab9ee6d893fc386ca090a06d16851cb0330cdd424e5db451a85",
+   "file": "files/enigma2-plugin-skins-nabawi-fhd_1.6_all.ipk",
+   "size": 36757130,
+   "sha256": "763d9ad0dfdb5a6b3f05712f371c5d57fbde77998f4bf30beb90fbc2ed2b9f99",
    "older": [
+    {
+     "version": "1.5",
+     "size": 34741378,
+     "sha256": "b100d26b13aecab9ee6d893fc386ca090a06d16851cb0330cdd424e5db451a85",
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/f29cdc4329940c5da70184a07a8a4cf87e6ac999/files/enigma2-plugin-skins-nabawi-fhd_1.5_all.ipk"
+    },
     {
      "version": "1.4",
      "size": 34740278,
      "sha256": "9991627f636682c13945fd35703743ff176582a76155e7aea9a5c2c7c2100089",
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/33f6955dcfbfb6c13c2f4dc44d82e99994b705cd/files/enigma2-plugin-skins-nabawi-fhd_1.4_all.ipk"
-    },
-    {
-     "version": "1.3",
-     "size": 34667032,
-     "sha256": "927afcb576c0eba26ff202bfbbccda2cf2cea1f992a024587811f47c07ffb97e",
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/08f0577c686d5b9283ebd41e05495434ea65c261/files/enigma2-plugin-skins-nabawi-fhd_1.3_all.ipk"
     }
    ],
    "date": "2026-12-26",
@@ -2242,5 +2242,5 @@
   ],
   "date": "2026-12-25"
  },
- "updated": "2026-12-26 17:33"
+ "updated": "2026-12-26 17:37"
 }
