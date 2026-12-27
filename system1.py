@@ -522,6 +522,10 @@ def make(kind):
 
     say("3/7  بجهّز سكناتنا وبلجناتنا")
     items = [i for i in json.loads(ask(STORE + "catalog.json").decode("utf-8"))["items"] if i["kind"] in ("skin", "plugin")]
+    global VERSION
+    VERSION = ([i["version"] for i in items if i["package"] == "enigma2-plugin-extensions-abosystem"] or [VERSION])[0]
+    with io.open(root + "/etc/abo_system", "w", encoding="utf-8") as f:      # the package of the system asks for it
+        f.write(u"name=Abo Arslan System\nversion=%s\n" % VERSION)
     here = 0
     for i in items:
         to = os.path.join(packs, i["package"] + ".ipk")
@@ -596,15 +600,16 @@ def make(kind):
     had = re.search(r"^config\.(?:misc\.locale|osd\.language)=([a-z]{2}_[A-Z]{2})", read(R + "/etc/enigma2/settings") or "", re.M) if kind == "build" else None
     if had and os.path.isdir(root + "/usr/share/enigma2/po/" + had.group(1)[:2]):
         tongue = had.group(1)
-    lines_in(root + "/etc/enigma2/settings", {"config.misc.locale": tongue, "config.misc.language": tongue[:2], "config.osd.language": tongue})
+    lines_in(root + "/etc/enigma2/settings", {"config.usage.service_icon_enable": "true", "config.misc.locale": tongue, "config.misc.language": tongue[:2], "config.osd.language": tongue})
     if os.path.isfile(root + "/usr/share/enigma2/" + SKIN):
         lines_in(root + "/etc/enigma2/settings", {"config.skin.primary_skin": SKIN})
     film = ask(STORE + "system_boot.mvi")
     for n in ("bootlogo.mvi", "backdrop.mvi"):
         with open(root + "/etc/enigma2/" + n, "wb") as f:
             f.write(film)
-    with open(root + "/usr/bin/abo_system_guard.sh", "w") as f:
-        f.write(GUARD)
+    if not os.path.exists(root + "/usr/bin/abo_system_guard.sh"):      # the package of the system brings a newer one
+        with open(root + "/usr/bin/abo_system_guard.sh", "w") as f:
+            f.write(GUARD)
     os.chmod(root + "/usr/bin/abo_system_guard.sh", 0o755)
     hook = root + "/usr/bin/enigma2_pre_start.sh"
     text = read(hook) or "#!/bin/sh\n"
