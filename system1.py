@@ -420,7 +420,8 @@ if [ "$N" -ge 4 ]; then
 fi
 # a fixed address and only a name server of IPv6 without its card: no name would be found
 I=/etc/network/interfaces; D=/etc/resolv.conf
-if grep -q '^iface eth0 inet static' $I 2>/dev/null && ! grep -q '^nameserver [0-9]*[.]' $D 2>/dev/null; then
+if grep -q '^iface eth0 inet static' $I 2>/dev/null && { ! grep -q '^nameserver [0-9]*[.]' $D 2>/dev/null || [ -x /etc/network/if-up.d/odhcp6c ]; }; then
+  chmod -x /etc/network/if-up.d/odhcp6c /etc/network/if-down.d/odhcp6c 2>/dev/null; killall odhcp6c 2>/dev/null      # it writes that server again every few minutes
   W=$(sed -n '/^iface eth0 inet static/,/^auto/s/^[[:space:]]*gateway[[:space:]]*//p' $I | head -n1)
   sed -i 's/^iface eth0 inet6 dhcp/# &/' $I; { [ -n "$W" ] && echo "nameserver $W"; echo "nameserver 8.8.8.8"; } > $D
 fi
