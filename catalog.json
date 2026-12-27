@@ -3944,30 +3944,30 @@
    "en": "Enigma Tools Ultimate",
    "about_ar": "مركز التحكم الكامل في الريسيفر من هاتفك: الريموت والقنوات والإشارة والملفات والنسخ الاحتياطي في تطبيق واحد.\n\nالمميزات:\n• ريموت ومشاهدة: ريموت كامل، وقائمة قنوات تغيّرها بلمسة، ومشاهدة قناة على الهاتف والتلفزيون على غيرها.\n• الإشارة والطبق: كاشف إشارة حي لضبط الطبق من السطح، ومسح للقمر مع تقرير PDF.\n• القنوات واللوجوهات: ترتيب الباقات، واقتراح لوجو لكل قناة، وتوحيد لوجوهات التلفزيون والشاشة الأمامية.\n• الملفات والوسائط: مدير ملفات بين الهاتف والريسيفر، وتشغيل ما على القرص من فيديو وصوت وصور.\n• الصيانة: تركيب الإضافات وحذفها، وتبديل السكنات، ونسخ احتياطي، وحالة المعالج والذاكرة والحرارة.\n• للمحترفين: أوامر Telnet، والتحكم في المواتير الثلاثة، وتصوير شاشة التلفزيون.\n\nطريقة الاستخدام:\n1. ثبّت التطبيق وافتحه والهاتف على شبكة الريسيفر نفسها.\n2. افتح التطبيق، وسيجد الريسيفر على الشبكة وحده، ثم اكتب كلمة السر إن وُجدت.\n3. تنقّل بين الصفحات من الشريط السفلي.\n4. قبل أي تعديل كبير خذ نسخة احتياطية من صفحة الصيانة.\n\nمعلومات مهمة:\n• للاستخدام من خارج المنزل شغّل Tailscale على الهاتف والريسيفر.",
    "about_en": "The complete control centre of your receiver on the phone: remote, channels, signal, files and backup in one app.\n\nFeatures:\n• Remote and watching: A full remote control, channels at a touch, and one channel on the phone while the television shows another.\n• Signal and dish: A live sat finder for the roof, and a scan of the satellite with a PDF report.\n• Channels and logos: Bouquets in order, a logo suggested for every channel, and the same logos on television and front display.\n• Files and media: A file manager between phone and receiver, and the films, music and pictures of the hard disk.\n• Upkeep: Install and remove plug-ins, change skins, make backups, and see processor, memory and temperature.\n• For experts: Telnet commands, the three motors, and pictures of the television screen.\n\nHow to use:\n1. Install the app and open it with the phone on the receiver's network.\n2. Open the app; it finds the receiver on the network by itself. Type its password if it has one.\n3. Move between the pages with the bar at the foot.\n4. Make a backup before any large change.\n\nGood to know:\n• From outside your home, run Tailscale on the phone and on the receiver.",
-   "news_ar": "نفس تأمين كلمة السر، بطريقة أبسط.",
-   "news_en": "The same care for the password, in a simpler way.",
-   "version": "20.2",
+   "news_ar": "زرار جديد جنب التحديث: الفحص الذاتي، بعلامة عين حورس. البرنامج يمشي على صفحاته لوحده ويطلّع تقرير PDF.",
+   "news_en": "A new key beside the update: the self-check, with the Eye of Horus. The app goes through its pages by itself and makes a PDF report.",
+   "version": "20.3",
    "package": "com.abuarslan.e2remote",
-   "code": 125,
+   "code": 126,
    "needs_ar": "أندرويد 5 أو أحدث، وريسيفر Enigma2 على نفس الشبكة.",
    "needs_en": "Android 5 or newer, and an Enigma2 receiver on the same network.",
-   "file": "files/Enigma_Tools_Ultimate_20.2.apk",
-   "size": 12593990,
-   "sha256": "f879b24b1dc4b272bbc1c6bda73bf5e21b119725f5c76ec3f3ad20978f2eb244",
+   "file": "files/Enigma_Tools_Ultimate_20.3.apk",
+   "size": 12598086,
+   "sha256": "7e5087bd28baf5f8d8bc3fd5d94571ec25ef765f6a0b323e16f3e07e94e44c24",
    "older": [
+    {
+     "version": "20.2",
+     "size": 12593990,
+     "sha256": "f879b24b1dc4b272bbc1c6bda73bf5e21b119725f5c76ec3f3ad20978f2eb244",
+     "code": 125,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/320e7239cdb565d2a5ceffd3b92ba4881be42286/files/Enigma_Tools_Ultimate_20.2.apk"
+    },
     {
      "version": "20.1",
      "size": 12598086,
      "sha256": "12d0436ee7e20afd3d2adbfe0789ab95049cd2f743f2987db298b3bf20621726",
      "code": 124,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/832a12fbeb3a607a98c5dd2890bc1928febda260/files/Enigma_Tools_Ultimate_20.1.apk"
-    },
-    {
-     "version": "20.0",
-     "size": 12593990,
-     "sha256": "f690d28aaa20ce85cd0c6daad4b42c07b401bc7f732cab6f54ae56ea7a67ed5e",
-     "code": 123,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/3c0258c88ee6c6a3c09b9af7c581c7d721225dd9/files/Enigma_Tools_Ultimate_20.0.apk"
     }
    ],
    "date": "2026-12-27",
@@ -4124,30 +4124,30 @@
    "en": "Picon LCD",
    "about_ar": "استوديو كامل للشاشة الأمامية للريسيفر: لوجوهات واضحة بالمقاس الصحيح، وتحكم في كل ما يظهر عليها.\n\nالمميزات:\n• لوجوهات بالمقاس: يقرأ مساحة اللوجو من سكن شاشتك، ويكبّر الصغير ويوضّح حوافه.\n• الوضع الذكي: خلفية بيضاء فقط خلف اللوجوهات الداكنة التي تختفي على الأسود.\n• لوجوهات IPTV: يتعرف على القناة من اسمها ويجد لها لوجو.\n• معاينة قبل الإرسال: ترى النتيجة على شكل شاشتك أولًا.\n• الشاشة من الهاتف: صورة حية لها، والسطوع، وصفحات المواتير والإشارة والطقس.\n\nطريقة الاستخدام:\n1. افتح التطبيق، وسيجد الريسيفر على الشبكة وحده، ثم اكتب كلمة السر إن وُجدت.\n2. اختر الوضع الذكي أو خلفية واحدة للكل.\n3. راجع المعاينة ثم أرسل إلى الريسيفر.\n4. عند إضافة قنوات جديدة استخدم زر القنوات الجديدة فقط.\n\nمعلومات مهمة:\n• اللوجوهات الأصلية لا تُمس، ويمكن الرجوع بضغطة.\n• يحتاج إلى ريسيفر بشاشة أمامية ملونة، مثل Vu+ Ultimo 4K.",
    "about_en": "A complete studio for the display at the front of the receiver: clear logos in the right size, and control over all that it shows.\n\nFeatures:\n• Logos that fit: Reads the place of the logo from the skin of your display, enlarges small ones and sharpens their edges.\n• Smart mode: White only behind dark logos that would vanish on black.\n• Logos for IPTV: Knows a channel by its name and finds a logo for it.\n• See it first: The result on a picture of your display, before it is sent.\n• The display on the phone: A live picture of it, its brightness, and the pages for motors, signal and weather.\n\nHow to use:\n1. Open the app; it finds the receiver on the network by itself. Type its password if it has one.\n2. Choose the smart mode, or one background for all.\n3. Look at the preview, then send it to the receiver.\n4. After adding channels use the key for new channels only.\n\nGood to know:\n• The original logos are not touched, and one key brings them back.\n• It needs a receiver with a colour front display, such as the Vu+ Ultimo 4K.",
-   "news_ar": "نفس تأمين كلمة السر، بطريقة أبسط.",
-   "news_en": "The same care for the password, in a simpler way.",
-   "version": "2.11",
+   "news_ar": "زرار جديد جنب التحديث: الفحص الذاتي، بعلامة عين حورس. البرنامج يمشي على صفحاته لوحده ويطلّع تقرير PDF.",
+   "news_en": "A new key beside the update: the self-check, with the Eye of Horus. The app goes through its pages by itself and makes a PDF report.",
+   "version": "2.12",
    "package": "com.abuarslan.lcd",
-   "code": 22,
+   "code": 23,
    "needs_ar": "أندرويد 5 أو أحدث، وريسيفر Enigma2 بشاشة أمامية ملونة على نفس الشبكة.",
    "needs_en": "Android 5 or newer, and an Enigma2 receiver with a colour front display on the same network.",
-   "file": "files/Picon_LCD_2.11.apk",
+   "file": "files/Picon_LCD_2.12.apk",
    "size": 1409909,
-   "sha256": "556883b4afc02c504b801d6328345f49c615f8e3a9f813f4f7aa02fef2dbb5de",
+   "sha256": "34e70dc38f2fc9df35101c4aefa420d4abf59c12c3f633d54d5dab54ad2a516f",
    "older": [
+    {
+     "version": "2.11",
+     "size": 1409909,
+     "sha256": "556883b4afc02c504b801d6328345f49c615f8e3a9f813f4f7aa02fef2dbb5de",
+     "code": 22,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/320e7239cdb565d2a5ceffd3b92ba4881be42286/files/Picon_LCD_2.11.apk"
+    },
     {
      "version": "2.10",
      "size": 1409909,
      "sha256": "73c55d1508e6d77993755a7ec6bb6645d48d192e36f4943145078ba0cbeae124",
      "code": 21,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/832a12fbeb3a607a98c5dd2890bc1928febda260/files/Picon_LCD_2.10.apk"
-    },
-    {
-     "version": "2.9",
-     "size": 1409909,
-     "sha256": "3a8058cbec355406cacc1ac3ca8128176faa78522ed42010db3cda0b0f847670",
-     "code": 20,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/3c0258c88ee6c6a3c09b9af7c581c7d721225dd9/files/Picon_LCD_2.9.apk"
     }
    ],
    "date": "2026-12-27",
@@ -4284,30 +4284,30 @@
    "en": "MultiBoot Studio",
    "about_ar": "إدارة كل أنظمة المالتي بوت على الريسيفر من الهاتف، دون الدخول إلى كل نظام على حدة.\n\nالمميزات:\n• كل الأنظمة أمامك: يكتشف الأنظمة المركّبة ويعرض صورة كل واحد.\n• نقل الإعدادات: اضبط نظامًا واحدًا وانقل إعداداته إلى الباقي، مع حفظ القديم.\n• تركيب على المغلق: ثبّت السكنات والإضافات على نظام غير مشغّل من مكانك.\n• صور البداية: عشرة مشاهد جاهزة باسم النظام، أو صورة من هاتفك.\n\nطريقة الاستخدام:\n1. افتح التطبيق، وسيجد الريسيفر على الشبكة وحده، ثم اكتب كلمة السر إن وُجدت.\n2. اختر النظام من القائمة.\n3. اختر صورة البداية وشاهدها، ثم أرسلها.\n4. لنقل الإعدادات اختر النظام المصدر ثم الأنظمة المستقبلة.\n\nمعلومات مهمة:\n• الصورة الأصلية محفوظة ويمكن استرجاعها بزر.\n• يحتاج إلى أكثر من نظام على الجهاز.",
    "about_en": "All multiboot systems of the receiver managed from the phone, without starting each of them.\n\nFeatures:\n• Every system in view: Finds the installed systems and shows the picture of each.\n• Settings carried over: Set up one system and copy its settings to the others; the old ones are kept.\n• Install while asleep: Put skins and plug-ins on a system that is not running.\n• Start pictures: Ten ready scenes with the name of the system, or a picture from your phone.\n\nHow to use:\n1. Open the app; it finds the receiver on the network by itself. Type its password if it has one.\n2. Choose a system in the list.\n3. Choose a start picture, look at it, and send it.\n4. For the settings choose where they come from and where they go.\n\nGood to know:\n• The original picture is kept, and one key brings it back.\n• It needs more than one system in the receiver.",
-   "news_ar": "نفس تأمين كلمة السر، بطريقة أبسط.",
-   "news_en": "The same care for the password, in a simpler way.",
-   "version": "1.11",
+   "news_ar": "زرار جديد جنب التحديث: الفحص الذاتي، بعلامة عين حورس. البرنامج يمشي على صفحاته لوحده ويطلّع تقرير PDF.",
+   "news_en": "A new key beside the update: the self-check, with the Eye of Horus. The app goes through its pages by itself and makes a PDF report.",
+   "version": "1.12",
    "package": "com.abuarslan.boot",
-   "code": 12,
+   "code": 13,
    "needs_ar": "أندرويد 5 أو أحدث، وريسيفر Enigma2 على نفس الشبكة.",
    "needs_en": "Android 5 or newer, and an Enigma2 receiver on the same network.",
-   "file": "files/MultiBoot_Studio_1.11.apk",
-   "size": 5338736,
-   "sha256": "1be1768c5308b5368c064587188632ba320719f928dc41c1c0e2273913ba8b17",
+   "file": "files/MultiBoot_Studio_1.12.apk",
+   "size": 5342832,
+   "sha256": "602bf9a8ce6d0d815c168822c0acb9793832db819bab5c6057d48f5585b75493",
    "older": [
+    {
+     "version": "1.11",
+     "size": 5338736,
+     "sha256": "1be1768c5308b5368c064587188632ba320719f928dc41c1c0e2273913ba8b17",
+     "code": 12,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/320e7239cdb565d2a5ceffd3b92ba4881be42286/files/MultiBoot_Studio_1.11.apk"
+    },
     {
      "version": "1.10",
      "size": 5338736,
      "sha256": "90966563c2d8bd884b3ac7ba34d8738b4fa12a48ac0d6b148802e8e6bc2a8393",
      "code": 11,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/832a12fbeb3a607a98c5dd2890bc1928febda260/files/MultiBoot_Studio_1.10.apk"
-    },
-    {
-     "version": "1.9",
-     "size": 5338736,
-     "sha256": "b06145249b64d21f4cc7da9f170b5e01d41dc05fd85c5470fcb427d211a1d670",
-     "code": 10,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/3c0258c88ee6c6a3c09b9af7c581c7d721225dd9/files/MultiBoot_Studio_1.9.apk"
     }
    ],
    "date": "2026-12-27",
@@ -4442,30 +4442,30 @@
    "en": "Daily Skin",
    "about_ar": "جدول سكنات الأسبوع من هاتفك: رتّب ما يظهر على الريسيفر كل يوم بلمسات قليلة.\n\nالمميزات:\n• بالدور أو بالأيام: سكن بعد سكن، أو سكن ثابت لكل يوم من الأسبوع.\n• تثبيت بضغطة: أوقف التبديل على سكن أعجبك، وعد إلى الدور متى شئت.\n• تشغيل فوري: غيّر السكن الآن وأنت في مكانك.\n• يجهّز نفسه: يثبّت الإضافة على الريسيفر إن لم تكن موجودة.\n\nطريقة الاستخدام:\n1. افتح التطبيق، وسيجد الريسيفر على الشبكة وحده، ثم اكتب كلمة السر إن وُجدت.\n2. اختر «بالدور» أو «بأيام الأسبوع».\n3. حدد السكنات وترتيبها ثم احفظ.\n\nمعلومات مهمة:\n• ثبّت سكنين على الأقل من المتجر أولًا.",
    "about_en": "The skins of your week on the phone: arrange what the receiver wears each day with a few touches.\n\nFeatures:\n• In turn or by weekday: One after another, or a certain skin for every day.\n• Hold with one touch: Stay with a skin you like, and go back to the turn whenever you want.\n• At once: Change the skin now, from where you sit.\n• Prepares itself: Installs its plug-in on the receiver when it is missing.\n\nHow to use:\n1. Open the app; it finds the receiver on the network by itself. Type its password if it has one.\n2. Choose “in turn” or “by weekday”.\n3. Pick the skins and their order, then save.\n\nGood to know:\n• Install at least two skins from the store first.",
-   "news_ar": "نفس تأمين كلمة السر، بطريقة أبسط.",
-   "news_en": "The same care for the password, in a simpler way.",
-   "version": "1.8",
+   "news_ar": "زرار جديد جنب التحديث: الفحص الذاتي، بعلامة عين حورس. البرنامج يمشي على صفحاته لوحده ويطلّع تقرير PDF.",
+   "news_en": "A new key beside the update: the self-check, with the Eye of Horus. The app goes through its pages by itself and makes a PDF report.",
+   "version": "1.9",
    "package": "com.abuarslan.daily",
-   "code": 9,
+   "code": 10,
    "needs_ar": "أندرويد 5 أو أحدث، وريسيفر Enigma2 على نفس الشبكة.",
    "needs_en": "Android 5 or newer, and an Enigma2 receiver on the same network.",
-   "file": "files/Daily_Skin_1.8.apk",
+   "file": "files/Daily_Skin_1.9.apk",
    "size": 791225,
-   "sha256": "7ea6a6ac3b7fc6dac3619e70ba3b9f3f85bd22e9a1d35e2bfdd137c73db9535a",
+   "sha256": "89f3eb04e03b2c4c5b9fe7e8d57362728f3f152d20189b63fec9559a27f2abc5",
    "older": [
+    {
+     "version": "1.8",
+     "size": 791225,
+     "sha256": "7ea6a6ac3b7fc6dac3619e70ba3b9f3f85bd22e9a1d35e2bfdd137c73db9535a",
+     "code": 9,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/320e7239cdb565d2a5ceffd3b92ba4881be42286/files/Daily_Skin_1.8.apk"
+    },
     {
      "version": "1.7",
      "size": 791225,
      "sha256": "280da1f58a1d734e2319a31fd5c143ddbfe4a36f2274d5c79a737a0dd1b9a559",
      "code": 8,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/c6a32a2fac5b8758f7a1c4cde8674ec3e7a46adb/files/Daily_Skin_1.7.apk"
-    },
-    {
-     "version": "1.6",
-     "size": 787129,
-     "sha256": "13c6cb78ce9c14d5094a6c950ba88a24a49c98fb6e8f4f4bf840c04b6a97773f",
-     "code": 7,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/3c0258c88ee6c6a3c09b9af7c581c7d721225dd9/files/Daily_Skin_1.6.apk"
     }
    ],
    "date": "2026-12-27",
@@ -4588,30 +4588,30 @@
    "en": "Adhkar & Adhan",
    "about_ar": "تطبيق واحد للأذكار والمؤذن على الريسيفر: اختر الأذكار، وحدد التنبيهات، وأضف أذانًا بصوت تحبه.\n\nالمميزات:\n• الأذكار: تختار ما يظهر، وكل كم من الوقت.\n• المؤذن: تشغيل أو إيقاف كل صلاة وحدها، مع تنبيه قبلها.\n• ستة أصوات للأذان: ملف لكل من الفجر والظهر والعصر والمغرب والعشاء والجمعة.\n• بعيدًا عن التسجيل: لا تدخل الصورة ولا الصوت في تسجيلاتك.\n\nطريقة الاستخدام:\n1. افتح التطبيق، وسيجد الريسيفر على الشبكة وحده، ثم اكتب كلمة السر إن وُجدت.\n2. من صفحة الأذكار اختر الأذكار والمدة.\n3. من صفحة المؤذن اختر الصلوات، ثم اختر ملف الصوت من هاتفك.\n4. استخدم التجربة لتسمع وترى النتيجة على التلفزيون.\n\nمعلومات مهمة:\n• حجم ملف الأذان حتى 20 ميجابايت.\n• ملفات الأذان من اختيارك، ولا يأتي التطبيق بأصوات.",
    "about_en": "One app for the remembrances and the adhan on the receiver: choose, set the signs, and add a call in a voice you love.\n\nFeatures:\n• Remembrances: Which ones appear, and how often.\n• The adhan: Each prayer on or off by itself, with a sign before it.\n• Six voices: A file for dawn, noon, afternoon, sunset, night and Friday.\n• Out of recordings: Neither picture nor sound gets into what you record.\n\nHow to use:\n1. Open the app; it finds the receiver on the network by itself. Type its password if it has one.\n2. On the page of the remembrances choose which and how often.\n3. On the page of the adhan choose the prayers, then a sound file from your phone.\n4. Use the trial to see and hear it on the television.\n\nGood to know:\n• A sound file may have up to 20 MB.\n• The files are your own; the app brings no voices.",
-   "news_ar": "نفس تأمين كلمة السر، بطريقة أبسط.",
-   "news_en": "The same care for the password, in a simpler way.",
-   "version": "1.8",
+   "news_ar": "زرار جديد جنب التحديث: الفحص الذاتي، بعلامة عين حورس. البرنامج يمشي على صفحاته لوحده ويطلّع تقرير PDF.",
+   "news_en": "A new key beside the update: the self-check, with the Eye of Horus. The app goes through its pages by itself and makes a PDF report.",
+   "version": "1.9",
    "package": "com.abuarslan.adhkar",
-   "code": 9,
+   "code": 10,
    "needs_ar": "أندرويد 5 أو أحدث، وريسيفر Enigma2 على نفس الشبكة.",
    "needs_en": "Android 5 or newer, and an Enigma2 receiver on the same network.",
-   "file": "files/Adhkar_and_Adhan_1.8.apk",
-   "size": 819897,
-   "sha256": "e960a2fdbd4f9cada536b64d0acf6fda3f4d00d9c34af8ed6f554bb03ff74315",
+   "file": "files/Adhkar_and_Adhan_1.9.apk",
+   "size": 823993,
+   "sha256": "76a81c8119794c72e5883e08f932ce6b22d21fdd298d6efe1d322ea0d4ac0554",
    "older": [
+    {
+     "version": "1.8",
+     "size": 819897,
+     "sha256": "e960a2fdbd4f9cada536b64d0acf6fda3f4d00d9c34af8ed6f554bb03ff74315",
+     "code": 9,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/320e7239cdb565d2a5ceffd3b92ba4881be42286/files/Adhkar_and_Adhan_1.8.apk"
+    },
     {
      "version": "1.7",
      "size": 819897,
      "sha256": "32b404521910eae62c354eb30f23de86e166c2434109cccb2ffa28531d06088a",
      "code": 8,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/832a12fbeb3a607a98c5dd2890bc1928febda260/files/Adhkar_and_Adhan_1.7.apk"
-    },
-    {
-     "version": "1.6",
-     "size": 819897,
-     "sha256": "140391db41a7eeae05c18ef94b64ae59bae38321abb22aab4c89f7789d0503ad",
-     "code": 7,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/3c0258c88ee6c6a3c09b9af7c581c7d721225dd9/files/Adhkar_and_Adhan_1.6.apk"
     }
    ],
    "date": "2026-12-27",
@@ -4928,30 +4928,30 @@
    "en": "Receiver Live",
    "about_ar": "شاشة الريسيفر بين يديك أينما كنت: ترى ما يظهر على التلفزيون بصوته وقوائمه، وتتحكم فيه مباشرة.\n\nالمميزات:\n• بث حي بالقوائم: صورة القناة وصوتها، وفوقها قوائم الريسيفر كما تظهر على التلفزيون.\n• ريموت كامل: أزرار تحت الصورة، أو على جانبيها في الشاشة الكاملة.\n• تحكم باللمس: اسحب للتنقل، واضغط للاختيار، وضغطة طويلة للخروج.\n• جودة تناسب باقتك: من صور متتابعة إلى الجودة الأصلية، مع عداد للاستهلاك.\n• كتابة من الهاتف: اكتب بلوحة مفاتيح هاتفك في خانات الريسيفر.\n\nطريقة الاستخدام:\n1. افتح التطبيق، وسيجد الريسيفر على الشبكة وحده، ثم اكتب كلمة السر إن وُجدت.\n2. اختر الجودة: «وسط» مناسبة خارج المنزل، و«الأصلي» داخله.\n3. اضغط «كبّر» للشاشة الكاملة.\n4. من خارج المنزل: شغّل Tailscale على الهاتف قبل فتح التطبيق.\n\nمعلومات مهمة:\n• الشاشة هي شاشة التلفزيون نفسه، فما تغيّره يتغير أمام من في المنزل.\n• القنوات التي لا يصل بثها وقنوات IPTV تظهر صورًا متتابعة دون صوت.\n• اترك الريسيفر في وضع الاستعداد لا مغلقًا تمامًا إن أردت تشغيله من بعيد.",
    "about_en": "The screen of the receiver in your hand wherever you are: see what the television shows, with sound and menus, and control it.\n\nFeatures:\n• Live, with the menus: The channel with its sound, and the receiver's menus over it as on the television.\n• A full remote: Keys under the picture, or at its sides in full screen.\n• By touch: Swipe to move, tap to choose, press long to leave.\n• Quality for your data plan: From single pictures to the original, with a counter of what was used.\n• Type on the phone: Write into the fields of the receiver with the keyboard of the phone.\n\nHow to use:\n1. Open the app; it finds the receiver on the network by itself. Type its password if it has one.\n2. Choose the quality: Middle suits outside, Original suits home.\n3. Press Full for the whole screen.\n4. From outside: switch Tailscale on before you open the app.\n\nGood to know:\n• It is the screen of the television itself, so what you change also changes for those at home.\n• Channels whose stream does not come, and IPTV, show as single pictures without sound.\n• Leave the receiver in standby, not off, if you want to wake it from afar.",
-   "news_ar": "نفس تأمين كلمة السر، بطريقة أبسط.",
-   "news_en": "The same care for the password, in a simpler way.",
-   "version": "1.6",
+   "news_ar": "زرار جديد جنب التحديث: الفحص الذاتي، بعلامة عين حورس. البرنامج يمشي على صفحاته لوحده ويطلّع تقرير PDF.",
+   "news_en": "A new key beside the update: the self-check, with the Eye of Horus. The app goes through its pages by itself and makes a PDF report.",
+   "version": "1.7",
    "package": "com.abuarslan.live",
-   "code": 7,
+   "code": 8,
    "needs_ar": "أندرويد 5 أو أحدث، وريسيفر Enigma2 على نفس الشبكة.",
    "needs_en": "Android 5 or newer, and an Enigma2 receiver on the same network.",
-   "file": "files/Receiver_Live_1.6.apk",
+   "file": "files/Receiver_Live_1.7.apk",
    "size": 918407,
-   "sha256": "cc63c34bd18ede21825cb42132fffbc49fcfed9f85c26deac288cc20e989e29b",
+   "sha256": "891a2daf6b328153a0cac980c1051b8af14aeeb79646169f421818e018e53754",
    "older": [
+    {
+     "version": "1.6",
+     "size": 918407,
+     "sha256": "cc63c34bd18ede21825cb42132fffbc49fcfed9f85c26deac288cc20e989e29b",
+     "code": 7,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/320e7239cdb565d2a5ceffd3b92ba4881be42286/files/Receiver_Live_1.6.apk"
+    },
     {
      "version": "1.5",
      "size": 918407,
      "sha256": "0ff0907d05b9307d03d2ee62ee3831cb14ded720a91d15a1418668b3c7b098c7",
      "code": 6,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/832a12fbeb3a607a98c5dd2890bc1928febda260/files/Receiver_Live_1.5.apk"
-    },
-    {
-     "version": "1.4",
-     "size": 918407,
-     "sha256": "766d1e283751663e6787b409521bf50a4f9735f619f289c4788313da7692ea20",
-     "code": 5,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/3c0258c88ee6c6a3c09b9af7c581c7d721225dd9/files/Receiver_Live_1.4.apk"
     }
    ],
    "date": "2026-12-27",
@@ -5086,30 +5086,30 @@
    "en": "Inspector",
    "about_ar": "اضغط «ابدأ» واترك الريسيفر: جولة كاملة على أعمال أبو أرسلان، وتقرير PDF مصوّر جاهز للإرسال.\n\nالمميزات:\n• تقرير واحد: كل الصفحات بصورها وملاحظاتها في ملف PDF.\n• يكتشف العيوب: كلام مقصوص، وأخطاء، وبطء، وإصدارات قديمة.\n• يكمل وحده: تستمر الجولة حتى لو أغلقت التطبيق.\n\nطريقة الاستخدام:\n1. افتح التطبيق، وسيجد الريسيفر على الشبكة وحده، ثم اكتب كلمة السر إن وُجدت.\n2. حدد ما تريد مراجعته واضغط «ابدأ».\n3. بعد انتهاء الجولة افتح التقرير وشاركه.\n\nمعلومات مهمة:\n• اختر وقتًا لا يشاهد فيه أحد التلفزيون.",
    "about_en": "Press start and leave the receiver: a whole tour of Abo Arslan's work, and an illustrated PDF report ready to send.\n\nFeatures:\n• One report: Every page with its picture and remarks in a PDF.\n• Finds faults: Words cut off, errors, slowness and old versions.\n• Goes on alone: The tour continues even when you close the app.\n\nHow to use:\n1. Open the app; it finds the receiver on the network by itself. Type its password if it has one.\n2. Choose what to review and press start.\n3. When the tour is over, open the report and share it.\n\nGood to know:\n• Choose a time when nobody is watching.",
-   "news_ar": "نفس تأمين كلمة السر، بطريقة أبسط.",
-   "news_en": "The same care for the password, in a simpler way.",
-   "version": "1.4",
+   "news_ar": "زرار جديد جنب التحديث: الفحص الذاتي، بعلامة عين حورس. البرنامج يمشي على صفحاته لوحده ويطلّع تقرير PDF.",
+   "news_en": "A new key beside the update: the self-check, with the Eye of Horus. The app goes through its pages by itself and makes a PDF report.",
+   "version": "1.5",
    "package": "com.abuarslan.inspector",
-   "code": 5,
+   "code": 6,
    "needs_ar": "أندرويد 5 أو أحدث، وريسيفر Enigma2 على نفس الشبكة.",
    "needs_en": "Android 5 or newer, and an Enigma2 receiver on the same network.",
-   "file": "files/Inspector_1.4.apk",
-   "size": 807609,
-   "sha256": "aadbed0ef900ebf48853f3197759af87704a9757c825974c16055018697ffa27",
+   "file": "files/Inspector_1.5.apk",
+   "size": 811705,
+   "sha256": "74302e10cac4a34edbe554d577789535a58d2fcd19101735ac59a0dc689ce7e7",
    "older": [
+    {
+     "version": "1.4",
+     "size": 807609,
+     "sha256": "aadbed0ef900ebf48853f3197759af87704a9757c825974c16055018697ffa27",
+     "code": 5,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/320e7239cdb565d2a5ceffd3b92ba4881be42286/files/Inspector_1.4.apk"
+    },
     {
      "version": "1.3",
      "size": 811705,
      "sha256": "fa3032b9f965a727d60bef0c136c96207232fbf8a4753fb44f6bffb9b27c68fb",
      "code": 4,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/832a12fbeb3a607a98c5dd2890bc1928febda260/files/Inspector_1.3.apk"
-    },
-    {
-     "version": "1.2",
-     "size": 807609,
-     "sha256": "900e8c9473c9d3b2f3c6d22fb19fa344cedc32c15bd3e1fc449ed9973414e9b9",
-     "code": 3,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/3c0258c88ee6c6a3c09b9af7c581c7d721225dd9/files/Inspector_1.2.apk"
     }
    ],
    "date": "2026-12-27",
@@ -5224,30 +5224,30 @@
    "en": "Quick Shot",
    "about_ar": "زر عائم فوق كل التطبيقات يصوّر شاشة هاتفك أو شاشة الريسيفر، صورة أو فيديو، بلمسة واحدة.\n\nالمميزات:\n• أربع لمسات: صورة للهاتف، وفيديو للهاتف، وصورة للريسيفر، وفيديو للريسيفر.\n• يتبعك أينما كنت: اسحبه إلى أي مكان، وغيّر حجمه وشفافيته.\n• مشاركة سريعة: عدة صور في مرة واحدة، ومع كل فيديو ملخص في صورة.\n• محفوظ في المعرض: كل ما تلتقطه تجده في معرض الهاتف.\n\nطريقة الاستخدام:\n1. افتح التطبيق ووافق على الظهور فوق التطبيقات الأخرى.\n2. اضغط الزر العائم ثم اختر ما تريد تصويره.\n3. شارك مباشرة، أو ارجع إليه لاحقًا في المعرض.\n\nمعلومات مهمة:\n• فيديو الريسيفر صور متتابعة دون صوت، ومناسب لتصوير القوائم.\n• فيديو الهاتف يحتاج إلى موافقتك على تصوير الشاشة.",
    "about_en": "A floating button over all apps that takes the screen of your phone or of the receiver, as a picture or a video, with one touch.\n\nFeatures:\n• Four touches: A picture or a video of the phone, a picture or a video of the receiver.\n• Always there: Drag it anywhere, and change its size and transparency.\n• Quick to share: Several pictures at once, and a summary picture with every video.\n• In the gallery: All that you take is found in the gallery of the phone.\n\nHow to use:\n1. Open the app and allow it to appear over other apps.\n2. Touch the floating button and choose what to take.\n3. Share at once, or find it later in the gallery.\n\nGood to know:\n• The receiver's video is a row of pictures without sound, made for menus.\n• A video of the phone needs your consent to record the screen.",
-   "news_ar": "نفس تأمين كلمة السر، بطريقة أبسط.",
-   "news_en": "The same care for the password, in a simpler way.",
-   "version": "1.6",
+   "news_ar": "زرار جديد جنب التحديث: الفحص الذاتي، بعلامة عين حورس. البرنامج يمشي على صفحاته لوحده ويطلّع تقرير PDF.",
+   "news_en": "A new key beside the update: the self-check, with the Eye of Horus. The app goes through its pages by itself and makes a PDF report.",
+   "version": "1.7",
    "package": "com.abuarslan.snap",
-   "code": 7,
+   "code": 8,
    "needs_ar": "أندرويد 5 أو أحدث، وريسيفر Enigma2 على نفس الشبكة.",
    "needs_en": "Android 5 or newer, and an Enigma2 receiver on the same network.",
-   "file": "files/Quick_Shot_1.6.apk",
-   "size": 778937,
-   "sha256": "d326bc3b8fdd6a9810820727d3191659dc9bb7f334d5819e333b0f5cd65979d5",
+   "file": "files/Quick_Shot_1.7.apk",
+   "size": 783033,
+   "sha256": "7c12c3d1fad6507f8b5659f17f115625db634397f713c3d2a068bf49d33ee70c",
    "older": [
+    {
+     "version": "1.6",
+     "size": 778937,
+     "sha256": "d326bc3b8fdd6a9810820727d3191659dc9bb7f334d5819e333b0f5cd65979d5",
+     "code": 7,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/320e7239cdb565d2a5ceffd3b92ba4881be42286/files/Quick_Shot_1.6.apk"
+    },
     {
      "version": "1.5",
      "size": 783033,
      "sha256": "c9168f3961ed2437ca75aa9a688d557bcb3190e50b5ec27d36b9af2fcf407a4f",
      "code": 6,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/832a12fbeb3a607a98c5dd2890bc1928febda260/files/Quick_Shot_1.5.apk"
-    },
-    {
-     "version": "1.4",
-     "size": 778937,
-     "sha256": "038590330acd2935b0879878db60b5a8b169c03e93cd2e6b3242df2414ce3fb4",
-     "code": 5,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/3c0258c88ee6c6a3c09b9af7c581c7d721225dd9/files/Quick_Shot_1.4.apk"
     }
    ],
    "date": "2026-12-27",
@@ -5370,30 +5370,30 @@
    "en": "Nile Player",
    "about_ar": "مكتبتك كلها على هاتفك: اختر الفيلم أو الأغنية أو القناة، وشغّلها على التلفزيون أو على الهاتف نفسه.\n\nالمميزات:\n• أين تشغّل؟: على التلفزيون أو على الهاتف، والاختيار لك كل مرة.\n• كل أماكن ملفاتك: قرص الريسيفر، وقرص الشبكة، وذاكرة الهاتف.\n• قوائم M3U: من رابط أو ملف، بالباقات والبحث السريع.\n• تحكم كامل: تقديم وترجيع، ولغة وترجمة، وعشوائي وتكرار، ومؤقت للنوم.\n• قنوات بديلة: اربط قناة على القمر بقناة IPTV تحل محلها.\n\nطريقة الاستخدام:\n1. افتح التطبيق، وسيجد الريسيفر على الشبكة وحده، ثم اكتب كلمة السر إن وُجدت.\n2. تصفح المجلدات أو افتح قائمة M3U من عندك.\n3. اختر التلفزيون أو الهاتف ثم اضغط على الملف.\n\nمعلومات مهمة:\n• يثبّت المشغل على الريسيفر وحده إن لم يكن موجودًا.\n• القوائم والاشتراكات من عندك، ولا يأتي التطبيق بأي قنوات.",
    "about_en": "Your whole library on the phone: choose a film, a song or a channel, and play it on the television or on the phone itself.\n\nFeatures:\n• Where to?: On the television or on the phone, as you choose each time.\n• Wherever your files are: The receiver's disk, a network disk, or the phone.\n• M3U lists: From a link or a file, with groups and a quick search.\n• Full control: Forward and back, language and subtitles, shuffle and repeat, and a sleep timer.\n• Stand-in channels: Join a satellite channel to an IPTV channel that takes its place.\n\nHow to use:\n1. Open the app; it finds the receiver on the network by itself. Type its password if it has one.\n2. Browse the folders, or open an M3U list of your own.\n3. Choose television or phone, then touch a file.\n\nGood to know:\n• It installs its player on the receiver when it is missing.\n• Lists and subscriptions are your own; the app brings no channels.",
-   "news_ar": "نفس تأمين كلمة السر، بطريقة أبسط.",
-   "news_en": "The same care for the password, in a simpler way.",
-   "version": "1.24",
+   "news_ar": "زرار جديد جنب التحديث: الفحص الذاتي، بعلامة عين حورس. البرنامج يمشي على صفحاته لوحده ويطلّع تقرير PDF.",
+   "news_en": "A new key beside the update: the self-check, with the Eye of Horus. The app goes through its pages by itself and makes a PDF report.",
+   "version": "1.25",
    "package": "com.abuarslan.player",
-   "code": 25,
+   "code": 26,
    "needs_ar": "أندرويد 5 أو أحدث، وريسيفر Enigma2 على نفس الشبكة.",
    "needs_en": "Android 5 or newer, and an Enigma2 receiver on the same network.",
-   "file": "files/Nile_Player_1.24.apk",
+   "file": "files/Nile_Player_1.25.apk",
    "size": 992135,
-   "sha256": "457c3cc5914dbcee0fccadb96e173ef2273ca7a918aaff8f84d12fb62052a756",
+   "sha256": "576ab28d9001a823762400800f9d1fb96eddbb5a0d50a20285f2d9864f4f03be",
    "older": [
+    {
+     "version": "1.24",
+     "size": 992135,
+     "sha256": "457c3cc5914dbcee0fccadb96e173ef2273ca7a918aaff8f84d12fb62052a756",
+     "code": 25,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/320e7239cdb565d2a5ceffd3b92ba4881be42286/files/Nile_Player_1.24.apk"
+    },
     {
      "version": "1.23",
      "size": 992135,
      "sha256": "c29237ea152b93ea6d53c241eeb1800bec38e1b93bba093e6e88c5615269fd46",
      "code": 24,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/832a12fbeb3a607a98c5dd2890bc1928febda260/files/Nile_Player_1.23.apk"
-    },
-    {
-     "version": "1.22",
-     "size": 988039,
-     "sha256": "2b584a7ad54eb09680c76a7592446f66ff36aec7ef9643ceea70ace420df5a15",
-     "code": 23,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/3c0258c88ee6c6a3c09b9af7c581c7d721225dd9/files/Nile_Player_1.22.apk"
     }
    ],
    "date": "2026-12-27",
@@ -5532,30 +5532,30 @@
    "en": "Dish Studio",
    "about_ar": "رفيقك فوق السطح: قياس الإشارة لحظة بلحظة وأنت تضبط الطبق، ومسح كامل للقمر، وتحكم في المواتير.\n\nالمميزات:\n• كاشف إشارة حي: أرقام كبيرة وصوت يتغير مع الإشارة، فلا تحتاج إلى النظر للشاشة.\n• وضع السطح: عرض واضح مناسب للعمل بجانب الطبق.\n• مسح القمر: كل الترددات في صورة واحدة، مع تقرير PDF.\n• رصيد الإشارة وGX: كم يتبقى قبل التقطيع، وما يقابله على أجهزة GX.\n• المواتير الثلاثة: تحريك وحفظ أوضاع السكيو واللينس والفيد هورن.\n\nطريقة الاستخدام:\n1. افتح التطبيق، وسيجد الريسيفر على الشبكة وحده، ثم اكتب كلمة السر إن وُجدت.\n2. اختر قناة أو ترددًا على القمر المطلوب.\n3. حرّك الطبق ببطء حتى أعلى رقم، ثم ثبّته.\n4. أجرِ مسحًا كاملًا للتأكد من كل الترددات.\n\nمعلومات مهمة:\n• المواتير تحتاج إلى إضافة Ultimate Signal 3X على الريسيفر.",
    "about_en": "Your companion on the roof: the signal live while you align the dish, a scan of the whole satellite, and control of the motors.\n\nFeatures:\n• A live sat finder: Large numbers and a sound that follows the signal, so you need not look.\n• Roof mode: A clear display for working beside the dish.\n• Scan of a satellite: Every frequency in one picture, with a PDF report.\n• Signal credit and GX: How much is left before it breaks up, and what a GX receiver would tell.\n• The three motors: Move skew, lens and feedhorn, and save their places.\n\nHow to use:\n1. Open the app; it finds the receiver on the network by itself. Type its password if it has one.\n2. Choose a channel or a frequency of the satellite.\n3. Move the dish slowly to the highest number, then fix it.\n4. Scan the whole satellite to check every frequency.\n\nGood to know:\n• The motors need the plug-in Ultimate Signal 3X on the receiver.",
-   "news_ar": "نفس تأمين كلمة السر، بطريقة أبسط.",
-   "news_en": "The same care for the password, in a simpler way.",
-   "version": "1.9",
+   "news_ar": "زرار جديد جنب التحديث: الفحص الذاتي، بعلامة عين حورس. البرنامج يمشي على صفحاته لوحده ويطلّع تقرير PDF.",
+   "news_en": "A new key beside the update: the self-check, with the Eye of Horus. The app goes through its pages by itself and makes a PDF report.",
+   "version": "1.10",
    "package": "com.abuarslan.dish",
-   "code": 10,
+   "code": 11,
    "needs_ar": "أندرويد 5 أو أحدث، وريسيفر Enigma2 على نفس الشبكة.",
    "needs_en": "Android 5 or newer, and an Enigma2 receiver on the same network.",
-   "file": "files/Dish_Studio_1.9.apk",
-   "size": 8010189,
-   "sha256": "e664d7376367071e9e16ec29428f0694d1f7386afd584161b2466ec0050cde7f",
+   "file": "files/Dish_Studio_1.10.apk",
+   "size": 8014285,
+   "sha256": "1853ae3c6453800f67f25c80f4e1b050e570c8aa4bf4d29cec44feaaf473a295",
    "older": [
+    {
+     "version": "1.9",
+     "size": 8010189,
+     "sha256": "e664d7376367071e9e16ec29428f0694d1f7386afd584161b2466ec0050cde7f",
+     "code": 10,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/320e7239cdb565d2a5ceffd3b92ba4881be42286/files/Dish_Studio_1.9.apk"
+    },
     {
      "version": "1.8",
      "size": 8014285,
      "sha256": "de967479231ae5f938259f026dbe98fadbd6a5f8965549a4576e7d2d47fa9ae5",
      "code": 9,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/832a12fbeb3a607a98c5dd2890bc1928febda260/files/Dish_Studio_1.8.apk"
-    },
-    {
-     "version": "1.7",
-     "size": 8010189,
-     "sha256": "8cb8316cad1513ba364cf7be0c729fa2d9133b2eed3f2c22a682e9c2887d6c9e",
-     "code": 8,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/3c0258c88ee6c6a3c09b9af7c581c7d721225dd9/files/Dish_Studio_1.7.apk"
     }
    ],
    "date": "2026-12-27",
@@ -5690,30 +5690,30 @@
    "en": "Channel Studio",
    "about_ar": "محرر قنوات احترافي على الهاتف: رتّب باقاتك، وأضف أقمارًا كاملة، وامنح كل قناة لوجوها الصحيح.\n\nالمميزات:\n• محرر كامل: ترتيب ونقل وإعادة تسمية الباقات والقنوات، تلفزيون وراديو.\n• إضافة أقمار كاملة: افتح صفحة القمر على LyngSat من داخل التطبيق، وأضف قنواته بباقاته أو اختر منها.\n• مراجعة الترددات: يقارن ملفك بصفحة LyngSat ويقترح تصحيح ما تغيّر.\n• لوجو لكل قناة: اقتراحات جاهزة، أو صورة من هاتفك.\n• ربط بـ IPTV: بديل يعمل عندما لا تصل إشارة القناة.\n\nطريقة الاستخدام:\n1. افتح التطبيق، وسيجد الريسيفر على الشبكة وحده، ثم اكتب كلمة السر إن وُجدت.\n2. خذ نسخة احتياطية من قنواتك أولًا.\n3. عدّل كما تريد، فلا يتغير شيء على الريسيفر حتى تحفظ.\n4. اضغط حفظ لإرسال التعديلات.\n\nمعلومات مهمة:\n• النسخة الاحتياطية تُحفظ على الهاتف أو الريسيفر أو قرص الشبكة أو Google Drive.",
    "about_en": "A professional channel editor on the phone: arrange your bouquets, add whole satellites, and give every channel its proper logo.\n\nFeatures:\n• A complete editor: Order, move and rename bouquets and channels, television and radio.\n• Whole satellites: Open the page of a satellite on LyngSat inside the app, and add its channels with their packages, or some of them.\n• Frequencies checked: Compares your file with the page of LyngSat and proposes corrections.\n• A logo for every channel: Ready suggestions, or a picture from your phone.\n• Joined to IPTV: A stand-in that plays when a channel does not come in.\n\nHow to use:\n1. Open the app; it finds the receiver on the network by itself. Type its password if it has one.\n2. Make a backup of your channels first.\n3. Edit as you like; nothing changes on the receiver until you save.\n4. Press save to send your changes.\n\nGood to know:\n• A backup can be kept on the phone, the receiver, a network disk or Google Drive.",
-   "news_ar": "نفس تأمين كلمة السر، بطريقة أبسط.",
-   "news_en": "The same care for the password, in a simpler way.",
-   "version": "2.8",
+   "news_ar": "زرار جديد جنب التحديث: الفحص الذاتي، بعلامة عين حورس. البرنامج يمشي على صفحاته لوحده ويطلّع تقرير PDF.",
+   "news_en": "A new key beside the update: the self-check, with the Eye of Horus. The app goes through its pages by itself and makes a PDF report.",
+   "version": "2.9",
    "package": "com.abuarslan.channels",
-   "code": 19,
+   "code": 20,
    "needs_ar": "أندرويد 5 أو أحدث، وريسيفر Enigma2 على نفس الشبكة.",
    "needs_en": "Android 5 or newer, and an Enigma2 receiver on the same network.",
-   "file": "files/Channel_Studio_2.8.apk",
+   "file": "files/Channel_Studio_2.9.apk",
    "size": 5220744,
-   "sha256": "d6f00b9b27eae41d064c8d75c7056c0ffa08460ff9c02782b4467b27f369aaa7",
+   "sha256": "8a6475da52c8c661fcae67e749d01935972fd276f87f044619abbd9c620c5173",
    "older": [
+    {
+     "version": "2.8",
+     "size": 5220744,
+     "sha256": "d6f00b9b27eae41d064c8d75c7056c0ffa08460ff9c02782b4467b27f369aaa7",
+     "code": 19,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/320e7239cdb565d2a5ceffd3b92ba4881be42286/files/Channel_Studio_2.8.apk"
+    },
     {
      "version": "2.7",
      "size": 5220744,
      "sha256": "a59b3b161d9aa8ba83c464be29062e3ee85661d2efcb187b457466f297e51fa6",
      "code": 18,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/832a12fbeb3a607a98c5dd2890bc1928febda260/files/Channel_Studio_2.7.apk"
-    },
-    {
-     "version": "2.6",
-     "size": 5216648,
-     "sha256": "c8d819c28b679dbc76eaf08b63e11d595d0f52031d4bdf475759f134e1f60e1e",
-     "code": 17,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/3c0258c88ee6c6a3c09b9af7c581c7d721225dd9/files/Channel_Studio_2.6.apk"
     }
    ],
    "date": "2026-12-27",
@@ -5850,30 +5850,30 @@
    "en": "Enigma Info",
    "about_ar": "شاشة معلومات أنيقة لهاتفك أو التابلت أو Android TV، تعرض ما يحدث على الريسيفر لحظة بلحظة.\n\nالمميزات:\n• كل شيء في لمحة: الإشارة والمواتير والساعة والطقس ومواقيت الصلاة.\n• شاشة دائمة: تعمل كلوحة بجانب التلفزيون، وتتقلب صفحاتها وحدها إن أردت.\n• أشكال وألوان: قاعة المعبد أو الشكل الكلاسيكي، مع ألوان وأشكال متعددة للإشارة.\n• إضاءة هادئة: درجات خافتة تناسب الليل.\n\nطريقة الاستخدام:\n1. افتح التطبيق، وسيجد الريسيفر على الشبكة وحده، ثم اكتب كلمة السر إن وُجدت.\n2. اسحب للتنقل بين الصفحات.\n3. من الإعدادات اختر الشكل واللون وتقليب الصفحات التلقائي.\n\nمعلومات مهمة:\n• صفحة المواتير تحتاج إلى Ultimate Signal 3X على الريسيفر.",
    "about_en": "An elegant information screen for your phone, tablet or Android TV that shows what happens on the receiver as it happens.\n\nFeatures:\n• All at a glance: Signal, motors, clock, weather and prayer times.\n• Always on: A board beside the television, whose pages can turn by themselves.\n• Shapes and colours: The hall of the temple or the classic look, with many colours and shapes for the signal.\n• Gentle light: Dim levels for the night.\n\nHow to use:\n1. Open the app; it finds the receiver on the network by itself. Type its password if it has one.\n2. Swipe to move between the pages.\n3. In the settings choose look, colour and automatic turning.\n\nGood to know:\n• The page of the motors needs Ultimate Signal 3X on the receiver.",
-   "news_ar": "نفس تأمين كلمة السر، بطريقة أبسط.",
-   "news_en": "The same care for the password, in a simpler way.",
-   "version": "3.9",
+   "news_ar": "زرار جديد جنب التحديث: الفحص الذاتي، بعلامة عين حورس. البرنامج يمشي على صفحاته لوحده ويطلّع تقرير PDF.",
+   "news_en": "A new key beside the update: the self-check, with the Eye of Horus. The app goes through its pages by itself and makes a PDF report.",
+   "version": "3.10",
    "package": "com.abuarslan.e2info",
-   "code": 29,
+   "code": 30,
    "needs_ar": "أندرويد 5 أو أحدث، وريسيفر Enigma2 على نفس الشبكة.",
    "needs_en": "Android 5 or newer, and an Enigma2 receiver on the same network.",
-   "file": "files/Enigma_Info_3.9.apk",
+   "file": "files/Enigma_Info_3.10.apk",
    "size": 3545224,
-   "sha256": "6b348a900fa1ee639ea33a9db4a8c5f489ae7563329961fd477c9f16751e5458",
+   "sha256": "0143db2084f8a61be7ceb7dff8d0b734d8fa4d9abc3ebad9d77091699e3c19f6",
    "older": [
+    {
+     "version": "3.9",
+     "size": 3545224,
+     "sha256": "6b348a900fa1ee639ea33a9db4a8c5f489ae7563329961fd477c9f16751e5458",
+     "code": 29,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/320e7239cdb565d2a5ceffd3b92ba4881be42286/files/Enigma_Info_3.9.apk"
+    },
     {
      "version": "3.8",
      "size": 3549320,
      "sha256": "1509222d91e5cf06f305bef10a8e3b4ed67461287306d1d8914573d8616323fe",
      "code": 28,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/4e49f0fee9495666a4b40f5864968e4e602d3280/files/Enigma_Info_3.8.apk"
-    },
-    {
-     "version": "3.7",
-     "size": 3549320,
-     "sha256": "49f006501e5e6f82fb18571fa342534d729bab9c57874d997334d70d5c24bce4",
-     "code": 27,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/832a12fbeb3a607a98c5dd2890bc1928febda260/files/Enigma_Info_3.7.apk"
     }
    ],
    "date": "2026-12-27",
@@ -5991,31 +5991,31 @@
   }
  ],
  "store": {
-  "version": "1.40",
-  "news_ar": "صفحة كاملة لكل برنامج وسكن وبلجن: نبذة، ومميزات، وطريقة استخدام خطوة بخطوة، ومعلومات تقنية عن أندرويد وبايثون والأجهزة المتوافقة.",
-  "news_en": "A complete page for every app, skin and plug-in: what it is, its features, how to use it step by step, and the technical facts on Android, Python and receivers.",
+  "version": "1.41",
+  "news_ar": "زرار جديد جنب التحديث: الفحص الذاتي، بعلامة عين حورس. البرنامج يمشي على صفحاته لوحده ويطلّع تقرير PDF. وزرار «ابعت المتجر لصاحبك» بقى تحت جنب الكاميرا.",
+  "news_en": "A new key beside the update: the self-check, with the Eye of Horus. The app goes through its pages by itself and makes a PDF report. Sharing the store has moved to the foot, beside the camera.",
   "package": "com.abuarslan.store",
-  "code": 41,
-  "file": "files/Abo_Arslan_Store_1.40.apk",
+  "code": 42,
+  "file": "files/Abo_Arslan_Store_1.41.apk",
   "size": 1655641,
-  "sha256": "7d73786c7fa9d2fdc8f7576c9fde28eb0bfcc84fcfa528c319befc01f9ef931f",
+  "sha256": "1e23a1633e5a35b40f50f9fc79f182c3dc28da4b977d188ca7934d7eb6d605a2",
   "older": [
+   {
+    "version": "1.40",
+    "size": 1655641,
+    "sha256": "7d73786c7fa9d2fdc8f7576c9fde28eb0bfcc84fcfa528c319befc01f9ef931f",
+    "code": 41,
+    "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/320e7239cdb565d2a5ceffd3b92ba4881be42286/files/Abo_Arslan_Store_1.40.apk"
+   },
    {
     "version": "1.39",
     "size": 1655641,
     "sha256": "3036a83a8bf7cf8a8c35f6f0a93a453ce8c618b8570af4480e792099bab7b452",
     "code": 40,
     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/e96c2d6bbbcdaa2161440123e9fe9a99c47c60de/files/Abo_Arslan_Store_1.39.apk"
-   },
-   {
-    "version": "1.38",
-    "size": 1655641,
-    "sha256": "0c179c09ef09bbda25d85f740b679a4a98bbbd2be7460d57d208860996172526",
-    "code": 39,
-    "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/832a12fbeb3a607a98c5dd2890bc1928febda260/files/Abo_Arslan_Store_1.38.apk"
    }
   ],
   "date": "2026-12-27"
  },
- "updated": "2026-12-27 14:28"
+ "updated": "2026-12-27 14:45"
 }
