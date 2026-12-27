@@ -1868,30 +1868,30 @@
    "en": "Daily Skin",
    "about_ar": "رتّب من الموبايل سكن كل يوم على الريسيفر.\n\n• بالدور: كل يوم اللي بعده\n• أو بأيام الأسبوع: كل يوم له سكنه\n• عجبك سكن؟ ثبّته بضغطة، وارجع للدور وقت ما تحب\n• شغّل أي سكن دلوقتي من مكانك\n• لو البلجن مش على الريسيفر، بيركّبه لوحده",
    "about_en": "Arrange from the phone which skin the receiver wears each day.\n\n• In turn: every day the next one\n• Or by weekday: each day its own\n• Keep the one you like with one tap, and let it change again whenever you want\n• Use any skin at once from where you are\n• Installs the plug-in on the receiver if it is missing",
-   "news_ar": "أمان: قبل ما يبعت الباسورد بيتأكد إن اللي رد هو الريسيفر فعلًا، مش جهاز غريب على واي فاي تاني.",
-   "news_en": "Security: before the password is sent, it is made sure that the receiver itself answers, not another device on a strange Wi-Fi.",
-   "version": "1.7",
+   "news_ar": "نفس تأمين كلمة السر، بطريقة أبسط.",
+   "news_en": "The same care for the password, in a simpler way.",
+   "version": "1.8",
    "package": "com.abuarslan.daily",
-   "code": 8,
+   "code": 9,
    "needs_ar": "أندرويد 5 أو أحدث، وريسيفر Enigma2 على نفس الشبكة.",
    "needs_en": "Android 5 or newer, and an Enigma2 receiver on the same network.",
-   "file": "files/Daily_Skin_1.7.apk",
+   "file": "files/Daily_Skin_1.8.apk",
    "size": 791225,
-   "sha256": "280da1f58a1d734e2319a31fd5c143ddbfe4a36f2274d5c79a737a0dd1b9a559",
+   "sha256": "7ea6a6ac3b7fc6dac3619e70ba3b9f3f85bd22e9a1d35e2bfdd137c73db9535a",
    "older": [
+    {
+     "version": "1.7",
+     "size": 791225,
+     "sha256": "280da1f58a1d734e2319a31fd5c143ddbfe4a36f2274d5c79a737a0dd1b9a559",
+     "code": 8,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/c6a32a2fac5b8758f7a1c4cde8674ec3e7a46adb/files/Daily_Skin_1.7.apk"
+    },
     {
      "version": "1.6",
      "size": 787129,
      "sha256": "13c6cb78ce9c14d5094a6c950ba88a24a49c98fb6e8f4f4bf840c04b6a97773f",
      "code": 7,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/3c0258c88ee6c6a3c09b9af7c581c7d721225dd9/files/Daily_Skin_1.6.apk"
-    },
-    {
-     "version": "1.5",
-     "size": 774841,
-     "sha256": "7a78c6c4369be5b57ec99852e607a85c56391a00e50dd373e963bff5695c8a3d",
-     "code": 6,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/075fc6a304a1331475402c48b5dd676c54769338/files/Daily_Skin_1.5.apk"
     }
    ],
    "date": "2026-12-27",
@@ -2379,5 +2379,5 @@
   ],
   "date": "2026-12-27"
  },
- "updated": "2026-12-27 13:34"
+ "updated": "2026-12-27 13:58"
 }
