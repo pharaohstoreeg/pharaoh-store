@@ -584,6 +584,12 @@ def make(kind):
             say("   Tailscale معاه")
     if not free(root):
         raise Stop("ماقدرتش أقفل النظام الجديد")
+    # without this OpenATV starts in German
+    tongue = "ar_AE" if os.path.isdir(root + "/usr/share/enigma2/po/ar") else "en_US"
+    had = re.search(r"^config\.(?:misc\.locale|osd\.language)=([a-z]{2}_[A-Z]{2})", read(R + "/etc/enigma2/settings") or "", re.M) if kind == "build" else None
+    if had and os.path.isdir(root + "/usr/share/enigma2/po/" + had.group(1)[:2]):
+        tongue = had.group(1)
+    lines_in(root + "/etc/enigma2/settings", {"config.misc.locale": tongue, "config.misc.language": tongue[:2], "config.osd.language": tongue})
     if os.path.isfile(root + "/usr/share/enigma2/" + SKIN):
         lines_in(root + "/etc/enigma2/settings", {"config.skin.primary_skin": SKIN})
     film = ask(STORE + "system_boot.mvi")
