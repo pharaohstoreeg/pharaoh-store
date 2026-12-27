@@ -2316,28 +2316,28 @@
    "about_en": "An information screen for a phone, a tablet or Android TV: signal, motors, clock, prayers and weather straight from the receiver.",
    "news_ar": "نفس تأمين كلمة السر، بطريقة أبسط.",
    "news_en": "The same care for the password, in a simpler way.",
-   "version": "3.8",
+   "version": "3.9",
    "package": "com.abuarslan.e2info",
-   "code": 28,
+   "code": 29,
    "needs_ar": "أندرويد 5 أو أحدث، وريسيفر Enigma2 على نفس الشبكة.",
    "needs_en": "Android 5 or newer, and an Enigma2 receiver on the same network.",
-   "file": "files/Enigma_Info_3.8.apk",
-   "size": 3549320,
-   "sha256": "1509222d91e5cf06f305bef10a8e3b4ed67461287306d1d8914573d8616323fe",
+   "file": "files/Enigma_Info_3.9.apk",
+   "size": 3545224,
+   "sha256": "6b348a900fa1ee639ea33a9db4a8c5f489ae7563329961fd477c9f16751e5458",
    "older": [
+    {
+     "version": "3.8",
+     "size": 3549320,
+     "sha256": "1509222d91e5cf06f305bef10a8e3b4ed67461287306d1d8914573d8616323fe",
+     "code": 28,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/4e49f0fee9495666a4b40f5864968e4e602d3280/files/Enigma_Info_3.8.apk"
+    },
     {
      "version": "3.7",
      "size": 3549320,
      "sha256": "49f006501e5e6f82fb18571fa342534d729bab9c57874d997334d70d5c24bce4",
      "code": 27,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/832a12fbeb3a607a98c5dd2890bc1928febda260/files/Enigma_Info_3.7.apk"
-    },
-    {
-     "version": "3.6",
-     "size": 3549320,
-     "sha256": "e7c5c203af2038a881dfc6583f3924814523dcb20ee11adb725c5fc6219a575a",
-     "code": 26,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/3c0258c88ee6c6a3c09b9af7c581c7d721225dd9/files/Enigma_Info_3.6.apk"
     }
    ],
    "date": "2026-12-27",
@@ -2379,5 +2379,5 @@
   ],
   "date": "2026-12-27"
  },
- "updated": "2026-12-27 14:02"
+ "updated": "2026-12-27 14:03"
 }
