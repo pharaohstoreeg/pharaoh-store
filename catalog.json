@@ -2042,16 +2042,25 @@
    "en": "Receiver Live",
    "about_ar": "شاشة الريسيفر على موبايلك لايف بقوايمها، وتتحكم فيه بالريموت، في البيت أو من برا.\n\n• صورة القناة وصوتها، وفوقها قوايم الريسيفر\n• شاشة كاملة والزراير على الجنب، والسحب واللمس بدل الأسهم وOK\n• تختار الجودة على قد باقتك، وعداد بيقولك استهلكت كام\n• القنوات المشفرة والـ IPTV بتظهر صور متتابعة\n• تكتب من كيبورد الموبايل على شاشة الريسيفر\n• من برا البيت: محتاج Tailscale على الريسيفر والموبايل",
    "about_en": "The screen of the receiver live on your phone, menus included, with its remote control, at home or away.\n\n• The channel with sound, and the menus of the receiver over it\n• Full screen with keys at the sides; swipes and taps instead of arrows and OK\n• The quality fits your data plan, and a counter tells what was used\n• Locked and IPTV channels are shown as single pictures\n• Type on the receiver with the keyboard of the phone\n• From outside: needs Tailscale on the receiver and on the phone",
-   "news_ar": "أول نسخة.",
-   "news_en": "First version.",
-   "version": "1.0",
+   "news_ar": "بيفرّق صح بين في البيت ومن برا: برا البيت بيبدأ بالجودة الوسط عشان الباقة، حتى لو Tailscale موصّلك بعنوان البيت.",
+   "news_en": "Home and outside are told apart properly: outside it begins with the middle quality to save data, even when Tailscale reaches the address of the house.",
+   "version": "1.1",
    "package": "com.abuarslan.live",
-   "code": 1,
+   "code": 2,
    "needs_ar": "أندرويد 5 أو أحدث، وريسيفر Enigma2 على نفس الشبكة.",
    "needs_en": "Android 5 or newer, and an Enigma2 receiver on the same network.",
-   "file": "files/Receiver_Live_1.0.apk",
-   "size": 914311,
-   "sha256": "658455ed050a54d29272dd6d88961dd22c0559a92f3eea5d3a5825bd0e910dbc",
+   "file": "files/Receiver_Live_1.1.apk",
+   "size": 918407,
+   "sha256": "28c4b2c8df39fe2fd23c6e4652998fef1e38e06a0bf5fbb23ec3f0f4ebba7f1a",
+   "older": [
+    {
+     "version": "1.0",
+     "size": 914311,
+     "sha256": "658455ed050a54d29272dd6d88961dd22c0559a92f3eea5d3a5825bd0e910dbc",
+     "code": 1,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/00702da35e343ff894cbb1f6b6115a7444c3fce3/files/Receiver_Live_1.0.apk"
+    }
+   ],
    "date": "2026-12-27",
    "icon": "icons/receiver-live.png",
    "shots": [
@@ -2363,5 +2372,5 @@
   ],
   "date": "2026-12-25"
  },
- "updated": "2026-12-27 08:05"
+ "updated": "2026-12-27 08:26"
 }
