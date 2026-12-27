@@ -418,6 +418,12 @@ N=$((N+1)); echo "$N $U" > $F
 if [ "$N" -ge 4 ]; then
   sed -i '/^config.skin.primary_skin=/d' $S; echo "the skin was put away after $N short starts" >> /etc/enigma2/abo_system_guard.txt; rm -f $F
 fi
+# a fixed address and only a name server of IPv6 without its card: no name would be found
+I=/etc/network/interfaces; D=/etc/resolv.conf
+if grep -q '^iface eth0 inet static' $I 2>/dev/null && ! grep -q '^nameserver [0-9]*[.]' $D 2>/dev/null; then
+  W=$(sed -n '/^iface eth0 inet static/,/^auto/s/^[[:space:]]*gateway[[:space:]]*//p' $I | head -n1)
+  sed -i 's/^iface eth0 inet6 dhcp/# &/' $I; { [ -n "$W" ] && echo "nameserver $W"; echo "nameserver 8.8.8.8"; } > $D
+fi
 exit 0
 """
 
