@@ -10,7 +10,7 @@
    "about_en": "Turns your receiver into an ancient Egyptian temple: papyrus, carvings, columns and the winged scarab.\n\nFeatures:\n• A complete info bar: The channel and its programme, signal strength and quality, satellite and frequency, sound and picture formats, processor temperature, memory and free space.\n• Weather and prayer on the screen: Temperature, humidity and wind in your town, and the time left until the next prayer.\n• A rich channel list: Small picture, signal, three days of weather and the details of the broadcast on one page.\n• Colours and transparency of your choice: Seven ready colours (papyrus, turquoise, wine and more), and a transparency that changes before your eyes in steps of 5%, besides the size of the letters and the ground behind menus.\n• One design throughout: Menus, messages, the volume bar and the mute sign all share the same character.\n\nHow to use:\n1. Install the skin from this page and wait until it is done.\n2. Press “Use this skin”; only the receiver's screen starts again.\n3. For colour and transparency open Ancient Egypt Skin in the plug-in list of the receiver.\n4. Choose, see the result at once, and save with the green key.\n\nGood to know:\n• Designed on the EGAMI image. It fits itself to other images, where a few small details may be missing.\n• You can go back to your earlier skin at any time in the receiver's settings.",
    "news_ar": "بتأقلم نفسها على OpenATV وباقي الأنظمة، زي باقي السكنات. على EGAMI مفيش فرق.",
    "news_en": "It fits itself to OpenATV and the other images, like the other skins. On EGAMI nothing changes.",
-   "credits": "openDreamy by mmark, mod Madhouse",
+   "credits": "Design, pictures and development: Abo Arslan. Built on the skin openDreamy (mmark / Madhouse)",
    "restart": true,
    "version": "7.5",
    "package": "enigma2-plugin-skins-pharaoh-fhd",
@@ -212,6 +212,144 @@
      ]
     ]
    },
+   "page_fr": {
+    "lead": "Transforme votre récepteur en temple de l'Égypte ancienne : papyrus, gravures, colonnes et scarabée ailé.",
+    "more": [
+     [
+      "Une barre d'info complète",
+      "La chaîne et son programme, force et qualité du signal, satellite et fréquence, formats son et image, température du processeur, mémoire et espace libre."
+     ],
+     [
+      "Météo et prière à l'écran",
+      "Température, humidité et vent dans votre ville, et le temps restant avant la prochaine prière."
+     ],
+     [
+      "Une liste de chaînes riche",
+      "Petite image, signal, météo sur trois jours et détails de l'émission sur une seule page."
+     ],
+     [
+      "Couleurs et transparence au choix",
+      "Sept couleurs prêtes (papyrus, turquoise, bordeaux et d'autres), et une transparence qui change sous vos yeux par pas de 5 %, en plus de la taille des lettres et du fond des menus."
+     ],
+     [
+      "Un même style partout",
+      "Menus, messages, barre de volume et signe muet partagent tous le même caractère."
+     ]
+    ],
+    "steps": [
+     "Installez le skin depuis cette page et attendez la fin.",
+     "Appuyez sur « Utiliser ce skin » ; seul l'écran du récepteur redémarre.",
+     "Pour la couleur et la transparence, ouvrez Ancient Egypt Skin dans la liste des plugins du récepteur.",
+     "Choisissez, voyez le résultat aussitôt et enregistrez avec la touche verte."
+    ],
+    "notes": [
+     "Conçu sur l'image EGAMI. Il s'adapte aux autres images, où quelques petits détails peuvent manquer.",
+     "Vous pouvez revenir à votre ancien skin à tout moment dans les réglages du récepteur."
+    ],
+    "tech": [
+     [
+      "Récepteur",
+      "Récepteurs Enigma2 (tous processeurs)"
+     ],
+     [
+      "Python",
+      "3.12 à 3.14"
+     ],
+     [
+      "Essayé sur",
+      "EGAMI 11.0, Python 3.13"
+     ],
+     [
+      "Écran",
+      "Full HD 1920x1080"
+     ],
+     [
+      "Espace occupé",
+      "37 Mo"
+     ],
+     [
+      "Après l'installation",
+      "Seul l'écran redémarre"
+     ],
+     [
+      "Paquet",
+      "enigma2-plugin-skins-pharaoh-fhd"
+     ]
+    ]
+   },
+   "fr": "Égypte ancienne",
+   "needs_fr": "Il faut une sortie Full HD (1920x1080).",
+   "page_de": {
+    "lead": "Verwandelt deinen Receiver in einen altägyptischen Tempel: Papyrus, Reliefs, Säulen und der geflügelte Skarabäus.",
+    "more": [
+     [
+      "Eine vollständige Infoleiste",
+      "Sender und Programm, Signalstärke und -qualität, Satellit und Frequenz, Ton- und Bildformat, Prozessortemperatur, Speicher und freier Platz."
+     ],
+     [
+      "Wetter und Gebet auf dem Bildschirm",
+      "Temperatur, Feuchte und Wind in deiner Stadt und die Zeit bis zum nächsten Gebet."
+     ],
+     [
+      "Eine reiche Senderliste",
+      "Kleines Bild, Signal, Wetter für drei Tage und Details zur Sendung auf einer Seite."
+     ],
+     [
+      "Farben und Transparenz nach Wahl",
+      "Sieben fertige Farben (Papyrus, Türkis, Weinrot und mehr) und eine Transparenz, die sich vor deinen Augen in 5-%-Schritten ändert, dazu Schriftgröße und Hintergrund der Menüs."
+     ],
+     [
+      "Ein Stil durchgehend",
+      "Menüs, Meldungen, Lautstärkebalken und Stummzeichen haben denselben Charakter."
+     ]
+    ],
+    "steps": [
+     "Installiere den Skin auf dieser Seite und warte, bis er fertig ist.",
+     "Drücke „Diesen Skin verwenden“; nur der Bildschirm des Receivers startet neu.",
+     "Für Farbe und Transparenz öffne Ancient Egypt Skin in der Plugin-Liste des Receivers.",
+     "Wähle, sieh das Ergebnis sofort und speichere mit der grünen Taste."
+    ],
+    "notes": [
+     "Auf dem EGAMI-Image entworfen. Er passt sich anderen Images an, wo einige kleine Details fehlen können.",
+     "Du kannst jederzeit in den Einstellungen des Receivers zu deinem früheren Skin zurück."
+    ],
+    "tech": [
+     [
+      "Receiver",
+      "Enigma2-Receiver (alle Prozessoren)"
+     ],
+     [
+      "Python",
+      "3.12 bis 3.14"
+     ],
+     [
+      "Getestet auf",
+      "EGAMI 11.0, Python 3.13"
+     ],
+     [
+      "Bildschirm",
+      "Full HD 1920x1080"
+     ],
+     [
+      "Platzbedarf",
+      "37 MB"
+     ],
+     [
+      "Nach der Installation",
+      "Nur der Bildschirm startet neu"
+     ],
+     [
+      "Paket",
+      "enigma2-plugin-skins-pharaoh-fhd"
+     ]
+    ]
+   },
+   "de": "Altes Ägypten",
+   "needs_de": "Es braucht Full-HD-Ausgabe (1920x1080).",
+   "credits_ar": "تصميم وصور وتطوير: أبو أرسلان\nمبنية على سكنة ⁨openDreamy (mmark / Madhouse)⁩",
+   "credits_en": "Design, pictures and development: Abo Arslan\nBuilt on the skin openDreamy (mmark / Madhouse)",
+   "credits_fr": "Conception, images et développement : Abo Arslan\nBasé sur le skin openDreamy (mmark / Madhouse)",
+   "credits_de": "Design, Bilder und Entwicklung: Abo Arslan\nAufgebaut auf dem Skin openDreamy (mmark / Madhouse)",
    "shots": [
     "shots/pharaoh-fhd/0.jpg",
     "shots/pharaoh-fhd/1.jpg",
@@ -240,7 +378,7 @@
    "about_en": "The Dome of the Rock at sunset on your receiver, with tile ornaments and frames inspired by the architecture of Jerusalem.\n\nFeatures:\n• A complete info bar: The channel and its programme, signal strength and quality, satellite and frequency, sound and picture formats, processor temperature, memory and free space.\n• Weather and prayer on the screen: Temperature, humidity and wind in your town, and the time left until the next prayer.\n• A rich channel list: Small picture, signal, three days of weather and the details of the broadcast on one page.\n• Colours and transparency of your choice: Five ready colours (light, night, tile blue, wine and turquoise), and a transparency that changes before your eyes in steps of 5%, besides the size of the letters and the ground behind menus.\n• One design throughout: Menus, messages, the volume bar and the mute sign all share the same character.\n\nHow to use:\n1. Install the skin from this page and wait until it is done.\n2. Press “Use this skin”; only the receiver's screen starts again.\n3. For colour and transparency open Aqsa Skin in the plug-in list of the receiver.\n4. Choose, see the result at once, and save with the green key.\n\nGood to know:\n• Designed on the EGAMI image. It fits itself to other images, where a few small details may be missing.\n• You can go back to your earlier skin at any time in the receiver's settings.",
    "news_ar": "شريط المعلومات بقى فيه القدس وقبة الصخرة وغصن زيتون ورا الكلام، وشريط الصوت بقى أعمدة وقناديل دهبي بتكبر مع الصوت، بالألوان الخمسة.",
    "news_en": "Jerusalem with the Dome of the Rock and an olive branch behind the information bar, and a volume bar of golden columns with lamps that grow with the sound, in all five colours.",
-   "credits": "openDreamy by mmark, mod Madhouse",
+   "credits": "Design, pictures and development: Abo Arslan. Built on the skin openDreamy (mmark / Madhouse)",
    "restart": true,
    "version": "1.8",
    "package": "enigma2-plugin-skins-aqsa-fhd",
@@ -442,6 +580,142 @@
      ]
     ]
    },
+   "page_fr": {
+    "lead": "Le Dôme du Rocher au coucher du soleil sur votre récepteur, avec des ornements de faïence et des cadres inspirés de l'architecture de Jérusalem.",
+    "more": [
+     [
+      "Une barre d'info complète",
+      "La chaîne et son programme, force et qualité du signal, satellite et fréquence, formats son et image, température du processeur, mémoire et espace libre."
+     ],
+     [
+      "Météo et prière à l'écran",
+      "Température, humidité et vent dans votre ville, et le temps restant avant la prochaine prière."
+     ],
+     [
+      "Une liste de chaînes riche",
+      "Petite image, signal, météo sur trois jours et détails de l'émission sur une seule page."
+     ],
+     [
+      "Couleurs et transparence au choix",
+      "Cinq couleurs prêtes (clair, nuit, bleu faïence, bordeaux et turquoise), et une transparence qui change sous vos yeux par pas de 5 %, en plus de la taille des lettres et du fond des menus."
+     ],
+     [
+      "Un même style partout",
+      "Menus, messages, barre de volume et signe muet partagent tous le même caractère."
+     ]
+    ],
+    "steps": [
+     "Installez le skin depuis cette page et attendez la fin.",
+     "Appuyez sur « Utiliser ce skin » ; seul l'écran du récepteur redémarre.",
+     "Pour la couleur et la transparence, ouvrez Aqsa Skin dans la liste des plugins du récepteur.",
+     "Choisissez, voyez le résultat aussitôt et enregistrez avec la touche verte."
+    ],
+    "notes": [
+     "Conçu sur l'image EGAMI. Il s'adapte aux autres images, où quelques petits détails peuvent manquer.",
+     "Vous pouvez revenir à votre ancien skin à tout moment dans les réglages du récepteur."
+    ],
+    "tech": [
+     [
+      "Récepteur",
+      "Récepteurs Enigma2 (tous processeurs)"
+     ],
+     [
+      "Python",
+      "3.12 à 3.14"
+     ],
+     [
+      "Essayé sur",
+      "EGAMI 11.0, Python 3.13"
+     ],
+     [
+      "Écran",
+      "Full HD 1920x1080"
+     ],
+     [
+      "Espace occupé",
+      "48 Mo"
+     ],
+     [
+      "Après l'installation",
+      "Seul l'écran redémarre"
+     ],
+     [
+      "Paquet",
+      "enigma2-plugin-skins-aqsa-fhd"
+     ]
+    ]
+   },
+   "needs_fr": "Il faut une sortie Full HD (1920x1080).",
+   "page_de": {
+    "lead": "Der Felsendom bei Sonnenuntergang auf deinem Receiver, mit Fliesenornamenten und Rahmen nach der Architektur Jerusalems.",
+    "more": [
+     [
+      "Eine vollständige Infoleiste",
+      "Sender und Programm, Signalstärke und -qualität, Satellit und Frequenz, Ton- und Bildformat, Prozessortemperatur, Speicher und freier Platz."
+     ],
+     [
+      "Wetter und Gebet auf dem Bildschirm",
+      "Temperatur, Feuchte und Wind in deiner Stadt und die Zeit bis zum nächsten Gebet."
+     ],
+     [
+      "Eine reiche Senderliste",
+      "Kleines Bild, Signal, Wetter für drei Tage und Details zur Sendung auf einer Seite."
+     ],
+     [
+      "Farben und Transparenz nach Wahl",
+      "Fünf fertige Farben (Hell, Nacht, Fliesenblau, Weinrot und Türkis) und eine Transparenz, die sich vor deinen Augen in 5-%-Schritten ändert, dazu Schriftgröße und Hintergrund der Menüs."
+     ],
+     [
+      "Ein Stil durchgehend",
+      "Menüs, Meldungen, Lautstärkebalken und Stummzeichen haben denselben Charakter."
+     ]
+    ],
+    "steps": [
+     "Installiere den Skin auf dieser Seite und warte, bis er fertig ist.",
+     "Drücke „Diesen Skin verwenden“; nur der Bildschirm des Receivers startet neu.",
+     "Für Farbe und Transparenz öffne Aqsa Skin in der Plugin-Liste des Receivers.",
+     "Wähle, sieh das Ergebnis sofort und speichere mit der grünen Taste."
+    ],
+    "notes": [
+     "Auf dem EGAMI-Image entworfen. Er passt sich anderen Images an, wo einige kleine Details fehlen können.",
+     "Du kannst jederzeit in den Einstellungen des Receivers zu deinem früheren Skin zurück."
+    ],
+    "tech": [
+     [
+      "Receiver",
+      "Enigma2-Receiver (alle Prozessoren)"
+     ],
+     [
+      "Python",
+      "3.12 bis 3.14"
+     ],
+     [
+      "Getestet auf",
+      "EGAMI 11.0, Python 3.13"
+     ],
+     [
+      "Bildschirm",
+      "Full HD 1920x1080"
+     ],
+     [
+      "Platzbedarf",
+      "48 MB"
+     ],
+     [
+      "Nach der Installation",
+      "Nur der Bildschirm startet neu"
+     ],
+     [
+      "Paket",
+      "enigma2-plugin-skins-aqsa-fhd"
+     ]
+    ]
+   },
+   "needs_de": "Es braucht Full-HD-Ausgabe (1920x1080).",
+   "credits_ar": "تصميم وصور وتطوير: أبو أرسلان\nمبنية على سكنة ⁨openDreamy (mmark / Madhouse)⁩",
+   "credits_en": "Design, pictures and development: Abo Arslan\nBuilt on the skin openDreamy (mmark / Madhouse)",
+   "credits_fr": "Conception, images et développement : Abo Arslan\nBasé sur le skin openDreamy (mmark / Madhouse)",
+   "credits_de": "Design, Bilder und Entwicklung: Abo Arslan\nAufgebaut auf dem Skin openDreamy (mmark / Madhouse)",
    "shots": [
     "shots/aqsa-fhd/1.jpg",
     "shots/aqsa-fhd/2.jpg",
@@ -474,7 +748,7 @@
    "about_en": "The atmosphere of the Grand Mosque in Makkah: minarets, marble ornaments and gold, in a calm design worthy of the place.\n\nFeatures:\n• A complete info bar: The channel and its programme, signal strength and quality, satellite and frequency, sound and picture formats, processor temperature, memory and free space.\n• Weather and prayer on the screen: Temperature, humidity and wind in your town, and the time left until the next prayer.\n• A rich channel list: Small picture, signal, three days of weather and the details of the broadcast on one page.\n• Colours and transparency of your choice: Five ready colours (light, black and gold, wine, turquoise and brown), and a transparency that changes before your eyes in steps of 5%, besides the size of the letters and the ground behind menus.\n• One design throughout: Menus, messages, the volume bar and the mute sign all share the same character.\n\nHow to use:\n1. Install the skin from this page and wait until it is done.\n2. Press “Use this skin”; only the receiver's screen starts again.\n3. For colour and transparency open Haram Skin in the plug-in list of the receiver.\n4. Choose, see the result at once, and save with the green key.\n\nGood to know:\n• Designed on the EGAMI image. It fits itself to other images, where a few small details may be missing.\n• You can go back to your earlier skin at any time in the receiver's settings.",
    "news_ar": "الحرم ومآذنه بقوا ورا الكلام في شريط المعلومات، وشريط الصوت بقى أعمدة وقناديل دهبي، وصورة الحرم بالمصلين ساعة المغرب بقت خلفية الصفحات، بالألوان الخمسة.",
    "news_en": "Al-Masjid Al-Haram and its minarets behind the information bar, a volume bar of golden columns with lamps, and the Haram at the sunset prayer behind the pages, in all five colours.",
-   "credits": "openDreamy by mmark, mod Madhouse",
+   "credits": "Design, pictures and development: Abo Arslan. Built on the skin openDreamy (mmark / Madhouse)",
    "restart": true,
    "version": "1.6",
    "package": "enigma2-plugin-skins-haram-fhd",
@@ -676,6 +950,142 @@
      ]
     ]
    },
+   "page_fr": {
+    "lead": "L'atmosphère de la Grande Mosquée de La Mecque : minarets, ornements de marbre et or, dans un style calme digne du lieu.",
+    "more": [
+     [
+      "Une barre d'info complète",
+      "La chaîne et son programme, force et qualité du signal, satellite et fréquence, formats son et image, température du processeur, mémoire et espace libre."
+     ],
+     [
+      "Météo et prière à l'écran",
+      "Température, humidité et vent dans votre ville, et le temps restant avant la prochaine prière."
+     ],
+     [
+      "Une liste de chaînes riche",
+      "Petite image, signal, météo sur trois jours et détails de l'émission sur une seule page."
+     ],
+     [
+      "Couleurs et transparence au choix",
+      "Cinq couleurs prêtes (clair, noir et or, bordeaux, turquoise et brun), et une transparence qui change sous vos yeux par pas de 5 %, en plus de la taille des lettres et du fond des menus."
+     ],
+     [
+      "Un même style partout",
+      "Menus, messages, barre de volume et signe muet partagent tous le même caractère."
+     ]
+    ],
+    "steps": [
+     "Installez le skin depuis cette page et attendez la fin.",
+     "Appuyez sur « Utiliser ce skin » ; seul l'écran du récepteur redémarre.",
+     "Pour la couleur et la transparence, ouvrez Haram Skin dans la liste des plugins du récepteur.",
+     "Choisissez, voyez le résultat aussitôt et enregistrez avec la touche verte."
+    ],
+    "notes": [
+     "Conçu sur l'image EGAMI. Il s'adapte aux autres images, où quelques petits détails peuvent manquer.",
+     "Vous pouvez revenir à votre ancien skin à tout moment dans les réglages du récepteur."
+    ],
+    "tech": [
+     [
+      "Récepteur",
+      "Récepteurs Enigma2 (tous processeurs)"
+     ],
+     [
+      "Python",
+      "3.12 à 3.14"
+     ],
+     [
+      "Essayé sur",
+      "EGAMI 11.0, Python 3.13"
+     ],
+     [
+      "Écran",
+      "Full HD 1920x1080"
+     ],
+     [
+      "Espace occupé",
+      "46 Mo"
+     ],
+     [
+      "Après l'installation",
+      "Seul l'écran redémarre"
+     ],
+     [
+      "Paquet",
+      "enigma2-plugin-skins-haram-fhd"
+     ]
+    ]
+   },
+   "needs_fr": "Il faut une sortie Full HD (1920x1080).",
+   "page_de": {
+    "lead": "Die Atmosphäre der Großen Moschee in Mekka: Minarette, Marmorornamente und Gold, in ruhigem, würdigem Stil.",
+    "more": [
+     [
+      "Eine vollständige Infoleiste",
+      "Sender und Programm, Signalstärke und -qualität, Satellit und Frequenz, Ton- und Bildformat, Prozessortemperatur, Speicher und freier Platz."
+     ],
+     [
+      "Wetter und Gebet auf dem Bildschirm",
+      "Temperatur, Feuchte und Wind in deiner Stadt und die Zeit bis zum nächsten Gebet."
+     ],
+     [
+      "Eine reiche Senderliste",
+      "Kleines Bild, Signal, Wetter für drei Tage und Details zur Sendung auf einer Seite."
+     ],
+     [
+      "Farben und Transparenz nach Wahl",
+      "Fünf fertige Farben (Hell, Schwarz-Gold, Weinrot, Türkis und Braun) und eine Transparenz, die sich vor deinen Augen in 5-%-Schritten ändert, dazu Schriftgröße und Hintergrund der Menüs."
+     ],
+     [
+      "Ein Stil durchgehend",
+      "Menüs, Meldungen, Lautstärkebalken und Stummzeichen haben denselben Charakter."
+     ]
+    ],
+    "steps": [
+     "Installiere den Skin auf dieser Seite und warte, bis er fertig ist.",
+     "Drücke „Diesen Skin verwenden“; nur der Bildschirm des Receivers startet neu.",
+     "Für Farbe und Transparenz öffne Haram Skin in der Plugin-Liste des Receivers.",
+     "Wähle, sieh das Ergebnis sofort und speichere mit der grünen Taste."
+    ],
+    "notes": [
+     "Auf dem EGAMI-Image entworfen. Er passt sich anderen Images an, wo einige kleine Details fehlen können.",
+     "Du kannst jederzeit in den Einstellungen des Receivers zu deinem früheren Skin zurück."
+    ],
+    "tech": [
+     [
+      "Receiver",
+      "Enigma2-Receiver (alle Prozessoren)"
+     ],
+     [
+      "Python",
+      "3.12 bis 3.14"
+     ],
+     [
+      "Getestet auf",
+      "EGAMI 11.0, Python 3.13"
+     ],
+     [
+      "Bildschirm",
+      "Full HD 1920x1080"
+     ],
+     [
+      "Platzbedarf",
+      "46 MB"
+     ],
+     [
+      "Nach der Installation",
+      "Nur der Bildschirm startet neu"
+     ],
+     [
+      "Paket",
+      "enigma2-plugin-skins-haram-fhd"
+     ]
+    ]
+   },
+   "needs_de": "Es braucht Full-HD-Ausgabe (1920x1080).",
+   "credits_ar": "تصميم وصور وتطوير: أبو أرسلان\nمبنية على سكنة ⁨openDreamy (mmark / Madhouse)⁩",
+   "credits_en": "Design, pictures and development: Abo Arslan\nBuilt on the skin openDreamy (mmark / Madhouse)",
+   "credits_fr": "Conception, images et développement : Abo Arslan\nBasé sur le skin openDreamy (mmark / Madhouse)",
+   "credits_de": "Design, Bilder und Entwicklung: Abo Arslan\nAufgebaut auf dem Skin openDreamy (mmark / Madhouse)",
    "shots": [
     "shots/haram-fhd/1.jpg",
     "shots/haram-fhd/2.jpg",
@@ -708,7 +1118,7 @@
    "about_en": "The green dome and the arches of the Prophet's Mosque in a calm skin that is easy on the eye.\n\nFeatures:\n• A complete info bar: The channel and its programme, signal strength and quality, satellite and frequency, sound and picture formats, processor temperature, memory and free space.\n• Weather and prayer on the screen: Temperature, humidity and wind in your town, and the time left until the next prayer.\n• A rich channel list: Small picture, signal, three days of weather and the details of the broadcast on one page.\n• Colours and transparency of your choice: Five ready colours (light, night, wine, turquoise and dark green), and a transparency that changes before your eyes in steps of 5%, besides the size of the letters and the ground behind menus.\n• One design throughout: Menus, messages, the volume bar and the mute sign all share the same character.\n\nHow to use:\n1. Install the skin from this page and wait until it is done.\n2. Press “Use this skin”; only the receiver's screen starts again.\n3. For colour and transparency open Nabawi Skin in the plug-in list of the receiver.\n4. Choose, see the result at once, and save with the green key.\n\nGood to know:\n• Designed on the EGAMI image. It fits itself to other images, where a few small details may be missing.\n• You can go back to your earlier skin at any time in the receiver's settings.",
    "news_ar": "القبة الخضرا ومآذن المسجد النبوي بقوا ورا الكلام في شريط المعلومات، وشريط الصوت بقى أعمدة وقناديل دهبي بتكبر مع الصوت، بالألوان الخمسة.",
    "news_en": "The green dome and the minarets of the Prophet's Mosque behind the information bar, and a volume bar of golden columns with lamps that grow with the sound, in all five colours.",
-   "credits": "openDreamy by mmark, mod Madhouse",
+   "credits": "Design, pictures and development: Abo Arslan. Built on the skin openDreamy (mmark / Madhouse)",
    "restart": true,
    "version": "1.6",
    "package": "enigma2-plugin-skins-nabawi-fhd",
@@ -910,6 +1320,142 @@
      ]
     ]
    },
+   "page_fr": {
+    "lead": "Le dôme vert et les arches de la Mosquée du Prophète dans un skin calme et reposant pour les yeux.",
+    "more": [
+     [
+      "Une barre d'info complète",
+      "La chaîne et son programme, force et qualité du signal, satellite et fréquence, formats son et image, température du processeur, mémoire et espace libre."
+     ],
+     [
+      "Météo et prière à l'écran",
+      "Température, humidité et vent dans votre ville, et le temps restant avant la prochaine prière."
+     ],
+     [
+      "Une liste de chaînes riche",
+      "Petite image, signal, météo sur trois jours et détails de l'émission sur une seule page."
+     ],
+     [
+      "Couleurs et transparence au choix",
+      "Cinq couleurs prêtes (clair, nuit, bordeaux, turquoise et vert foncé), et une transparence qui change sous vos yeux par pas de 5 %, en plus de la taille des lettres et du fond des menus."
+     ],
+     [
+      "Un même style partout",
+      "Menus, messages, barre de volume et signe muet partagent tous le même caractère."
+     ]
+    ],
+    "steps": [
+     "Installez le skin depuis cette page et attendez la fin.",
+     "Appuyez sur « Utiliser ce skin » ; seul l'écran du récepteur redémarre.",
+     "Pour la couleur et la transparence, ouvrez Nabawi Skin dans la liste des plugins du récepteur.",
+     "Choisissez, voyez le résultat aussitôt et enregistrez avec la touche verte."
+    ],
+    "notes": [
+     "Conçu sur l'image EGAMI. Il s'adapte aux autres images, où quelques petits détails peuvent manquer.",
+     "Vous pouvez revenir à votre ancien skin à tout moment dans les réglages du récepteur."
+    ],
+    "tech": [
+     [
+      "Récepteur",
+      "Récepteurs Enigma2 (tous processeurs)"
+     ],
+     [
+      "Python",
+      "3.12 à 3.14"
+     ],
+     [
+      "Essayé sur",
+      "EGAMI 11.0, Python 3.13"
+     ],
+     [
+      "Écran",
+      "Full HD 1920x1080"
+     ],
+     [
+      "Espace occupé",
+      "48 Mo"
+     ],
+     [
+      "Après l'installation",
+      "Seul l'écran redémarre"
+     ],
+     [
+      "Paquet",
+      "enigma2-plugin-skins-nabawi-fhd"
+     ]
+    ]
+   },
+   "needs_fr": "Il faut une sortie Full HD (1920x1080).",
+   "page_de": {
+    "lead": "Die grüne Kuppel und die Bögen der Prophetenmoschee in einem ruhigen, augenfreundlichen Skin.",
+    "more": [
+     [
+      "Eine vollständige Infoleiste",
+      "Sender und Programm, Signalstärke und -qualität, Satellit und Frequenz, Ton- und Bildformat, Prozessortemperatur, Speicher und freier Platz."
+     ],
+     [
+      "Wetter und Gebet auf dem Bildschirm",
+      "Temperatur, Feuchte und Wind in deiner Stadt und die Zeit bis zum nächsten Gebet."
+     ],
+     [
+      "Eine reiche Senderliste",
+      "Kleines Bild, Signal, Wetter für drei Tage und Details zur Sendung auf einer Seite."
+     ],
+     [
+      "Farben und Transparenz nach Wahl",
+      "Fünf fertige Farben (Hell, Nacht, Weinrot, Türkis und Dunkelgrün) und eine Transparenz, die sich vor deinen Augen in 5-%-Schritten ändert, dazu Schriftgröße und Hintergrund der Menüs."
+     ],
+     [
+      "Ein Stil durchgehend",
+      "Menüs, Meldungen, Lautstärkebalken und Stummzeichen haben denselben Charakter."
+     ]
+    ],
+    "steps": [
+     "Installiere den Skin auf dieser Seite und warte, bis er fertig ist.",
+     "Drücke „Diesen Skin verwenden“; nur der Bildschirm des Receivers startet neu.",
+     "Für Farbe und Transparenz öffne Nabawi Skin in der Plugin-Liste des Receivers.",
+     "Wähle, sieh das Ergebnis sofort und speichere mit der grünen Taste."
+    ],
+    "notes": [
+     "Auf dem EGAMI-Image entworfen. Er passt sich anderen Images an, wo einige kleine Details fehlen können.",
+     "Du kannst jederzeit in den Einstellungen des Receivers zu deinem früheren Skin zurück."
+    ],
+    "tech": [
+     [
+      "Receiver",
+      "Enigma2-Receiver (alle Prozessoren)"
+     ],
+     [
+      "Python",
+      "3.12 bis 3.14"
+     ],
+     [
+      "Getestet auf",
+      "EGAMI 11.0, Python 3.13"
+     ],
+     [
+      "Bildschirm",
+      "Full HD 1920x1080"
+     ],
+     [
+      "Platzbedarf",
+      "48 MB"
+     ],
+     [
+      "Nach der Installation",
+      "Nur der Bildschirm startet neu"
+     ],
+     [
+      "Paket",
+      "enigma2-plugin-skins-nabawi-fhd"
+     ]
+    ]
+   },
+   "needs_de": "Es braucht Full-HD-Ausgabe (1920x1080).",
+   "credits_ar": "تصميم وصور وتطوير: أبو أرسلان\nمبنية على سكنة ⁨openDreamy (mmark / Madhouse)⁩",
+   "credits_en": "Design, pictures and development: Abo Arslan\nBuilt on the skin openDreamy (mmark / Madhouse)",
+   "credits_fr": "Conception, images et développement : Abo Arslan\nBasé sur le skin openDreamy (mmark / Madhouse)",
+   "credits_de": "Design, Bilder und Entwicklung: Abo Arslan\nAufgebaut auf dem Skin openDreamy (mmark / Madhouse)",
    "shots": [
     "shots/nabawi-fhd/1.jpg",
     "shots/nabawi-fhd/2.jpg",
@@ -942,7 +1488,7 @@
    "about_en": "A world under water on your screen: the sea turtle, coral reefs and sunlight from above.\n\nFeatures:\n• A complete info bar: The channel and its programme, signal strength and quality, satellite and frequency, sound and picture formats, processor temperature, memory and free space.\n• Weather and prayer on the screen: Temperature, humidity and wind in your town, and the time left until the next prayer.\n• A rich channel list: Small picture, signal, three days of weather and the details of the broadcast on one page.\n• Colours and transparency of your choice: Five ready colours (light, night, wine, turquoise and navy), and a transparency that changes before your eyes in steps of 5%, besides the size of the letters and the ground behind menus.\n• One design throughout: Menus, messages, the volume bar and the mute sign all share the same character.\n\nHow to use:\n1. Install the skin from this page and wait until it is done.\n2. Press “Use this skin”; only the receiver's screen starts again.\n3. For colour and transparency open Ocean Skin in the plug-in list of the receiver.\n4. Choose, see the result at once, and save with the green key.\n\nGood to know:\n• Designed on the EGAMI image. It fits itself to other images, where a few small details may be missing.\n• You can go back to your earlier skin at any time in the receiver's settings.",
    "news_ar": "شريط المعلومات بقى فيه قاع البحر وسلحفاة وقنديل وسمك ورا الكلام، وشريط الصوت بقى مرجان دهبي بيكبر مع الصوت، بالألوان الخمسة.",
    "news_en": "The sea floor with a turtle, a jellyfish and small fish behind the information bar, and a volume bar of golden coral that grows with the sound, in all five colours.",
-   "credits": "openDreamy by mmark, mod Madhouse",
+   "credits": "Design, pictures and development: Abo Arslan. Built on the skin openDreamy (mmark / Madhouse)",
    "restart": true,
    "version": "1.6",
    "package": "enigma2-plugin-skins-ocean-fhd",
@@ -1144,6 +1690,144 @@
      ]
     ]
    },
+   "page_fr": {
+    "lead": "Un monde sous-marin sur votre écran : la tortue de mer, les récifs de corail et la lumière du soleil venue d'en haut.",
+    "more": [
+     [
+      "Une barre d'info complète",
+      "La chaîne et son programme, force et qualité du signal, satellite et fréquence, formats son et image, température du processeur, mémoire et espace libre."
+     ],
+     [
+      "Météo et prière à l'écran",
+      "Température, humidité et vent dans votre ville, et le temps restant avant la prochaine prière."
+     ],
+     [
+      "Une liste de chaînes riche",
+      "Petite image, signal, météo sur trois jours et détails de l'émission sur une seule page."
+     ],
+     [
+      "Couleurs et transparence au choix",
+      "Cinq couleurs prêtes (clair, nuit, bordeaux, turquoise et bleu marine), et une transparence qui change sous vos yeux par pas de 5 %, en plus de la taille des lettres et du fond des menus."
+     ],
+     [
+      "Un même style partout",
+      "Menus, messages, barre de volume et signe muet partagent tous le même caractère."
+     ]
+    ],
+    "steps": [
+     "Installez le skin depuis cette page et attendez la fin.",
+     "Appuyez sur « Utiliser ce skin » ; seul l'écran du récepteur redémarre.",
+     "Pour la couleur et la transparence, ouvrez Ocean Skin dans la liste des plugins du récepteur.",
+     "Choisissez, voyez le résultat aussitôt et enregistrez avec la touche verte."
+    ],
+    "notes": [
+     "Conçu sur l'image EGAMI. Il s'adapte aux autres images, où quelques petits détails peuvent manquer.",
+     "Vous pouvez revenir à votre ancien skin à tout moment dans les réglages du récepteur."
+    ],
+    "tech": [
+     [
+      "Récepteur",
+      "Récepteurs Enigma2 (tous processeurs)"
+     ],
+     [
+      "Python",
+      "3.12 à 3.14"
+     ],
+     [
+      "Essayé sur",
+      "EGAMI 11.0, Python 3.13"
+     ],
+     [
+      "Écran",
+      "Full HD 1920x1080"
+     ],
+     [
+      "Espace occupé",
+      "44 Mo"
+     ],
+     [
+      "Après l'installation",
+      "Seul l'écran redémarre"
+     ],
+     [
+      "Paquet",
+      "enigma2-plugin-skins-ocean-fhd"
+     ]
+    ]
+   },
+   "fr": "Océan",
+   "needs_fr": "Il faut une sortie Full HD (1920x1080).",
+   "page_de": {
+    "lead": "Eine Unterwasserwelt auf deinem Bildschirm: Meeresschildkröte, Korallenriffe und Sonnenlicht von oben.",
+    "more": [
+     [
+      "Eine vollständige Infoleiste",
+      "Sender und Programm, Signalstärke und -qualität, Satellit und Frequenz, Ton- und Bildformat, Prozessortemperatur, Speicher und freier Platz."
+     ],
+     [
+      "Wetter und Gebet auf dem Bildschirm",
+      "Temperatur, Feuchte und Wind in deiner Stadt und die Zeit bis zum nächsten Gebet."
+     ],
+     [
+      "Eine reiche Senderliste",
+      "Kleines Bild, Signal, Wetter für drei Tage und Details zur Sendung auf einer Seite."
+     ],
+     [
+      "Farben und Transparenz nach Wahl",
+      "Fünf fertige Farben (Hell, Nacht, Weinrot, Türkis und Marineblau) und eine Transparenz, die sich vor deinen Augen in 5-%-Schritten ändert, dazu Schriftgröße und Hintergrund der Menüs."
+     ],
+     [
+      "Ein Stil durchgehend",
+      "Menüs, Meldungen, Lautstärkebalken und Stummzeichen haben denselben Charakter."
+     ]
+    ],
+    "steps": [
+     "Installiere den Skin auf dieser Seite und warte, bis er fertig ist.",
+     "Drücke „Diesen Skin verwenden“; nur der Bildschirm des Receivers startet neu.",
+     "Für Farbe und Transparenz öffne Ocean Skin in der Plugin-Liste des Receivers.",
+     "Wähle, sieh das Ergebnis sofort und speichere mit der grünen Taste."
+    ],
+    "notes": [
+     "Auf dem EGAMI-Image entworfen. Er passt sich anderen Images an, wo einige kleine Details fehlen können.",
+     "Du kannst jederzeit in den Einstellungen des Receivers zu deinem früheren Skin zurück."
+    ],
+    "tech": [
+     [
+      "Receiver",
+      "Enigma2-Receiver (alle Prozessoren)"
+     ],
+     [
+      "Python",
+      "3.12 bis 3.14"
+     ],
+     [
+      "Getestet auf",
+      "EGAMI 11.0, Python 3.13"
+     ],
+     [
+      "Bildschirm",
+      "Full HD 1920x1080"
+     ],
+     [
+      "Platzbedarf",
+      "44 MB"
+     ],
+     [
+      "Nach der Installation",
+      "Nur der Bildschirm startet neu"
+     ],
+     [
+      "Paket",
+      "enigma2-plugin-skins-ocean-fhd"
+     ]
+    ]
+   },
+   "de": "Ozean",
+   "needs_de": "Es braucht Full-HD-Ausgabe (1920x1080).",
+   "credits_ar": "تصميم وصور وتطوير: أبو أرسلان\nمبنية على سكنة ⁨openDreamy (mmark / Madhouse)⁩",
+   "credits_en": "Design, pictures and development: Abo Arslan\nBuilt on the skin openDreamy (mmark / Madhouse)",
+   "credits_fr": "Conception, images et développement : Abo Arslan\nBasé sur le skin openDreamy (mmark / Madhouse)",
+   "credits_de": "Design, Bilder und Entwicklung: Abo Arslan\nAufgebaut auf dem Skin openDreamy (mmark / Madhouse)",
    "shots": [
     "shots/ocean-fhd/1.jpg",
     "shots/ocean-fhd/2.jpg",
@@ -1176,7 +1860,7 @@
    "about_en": "The lion and the sunset of the African savanna, in a warm skin for lovers of nature and wildlife.\n\nFeatures:\n• A complete info bar: The channel and its programme, signal strength and quality, satellite and frequency, sound and picture formats, processor temperature, memory and free space.\n• Weather and prayer on the screen: Temperature, humidity and wind in your town, and the time left until the next prayer.\n• A rich channel list: Small picture, signal, three days of weather and the details of the broadcast on one page.\n• Colours and transparency of your choice: Five ready colours (light, night, wine, turquoise and olive), and a transparency that changes before your eyes in steps of 5%, besides the size of the letters and the ground behind menus.\n• One design throughout: Menus, messages, the volume bar and the mute sign all share the same character.\n\nHow to use:\n1. Install the skin from this page and wait until it is done.\n2. Press “Use this skin”; only the receiver's screen starts again.\n3. For colour and transparency open Wild Skin in the plug-in list of the receiver.\n4. Choose, see the result at once, and save with the green key.\n\nGood to know:\n• Designed on the EGAMI image. It fits itself to other images, where a few small details may be missing.\n• You can go back to your earlier skin at any time in the receiver's settings.",
    "news_ar": "شريط المعلومات بقى فيه السافانا والأسد والفيلة ورا الكلام، وشريط الصوت بقى سنابل دهبي بتكبر مع الصوت، بالألوان الخمسة.",
    "news_en": "The savanna with a lion and elephants behind the information bar, and a volume bar of golden ears that grow with the sound, in all five colours.",
-   "credits": "openDreamy by mmark, mod Madhouse",
+   "credits": "Design, pictures and development: Abo Arslan. Built on the skin openDreamy (mmark / Madhouse)",
    "restart": true,
    "version": "1.6",
    "package": "enigma2-plugin-skins-wild-fhd",
@@ -1378,6 +2062,144 @@
      ]
     ]
    },
+   "page_fr": {
+    "lead": "Le lion et le coucher du soleil de la savane africaine, dans un skin chaleureux pour les amoureux de la nature.",
+    "more": [
+     [
+      "Une barre d'info complète",
+      "La chaîne et son programme, force et qualité du signal, satellite et fréquence, formats son et image, température du processeur, mémoire et espace libre."
+     ],
+     [
+      "Météo et prière à l'écran",
+      "Température, humidité et vent dans votre ville, et le temps restant avant la prochaine prière."
+     ],
+     [
+      "Une liste de chaînes riche",
+      "Petite image, signal, météo sur trois jours et détails de l'émission sur une seule page."
+     ],
+     [
+      "Couleurs et transparence au choix",
+      "Cinq couleurs prêtes (clair, nuit, bordeaux, turquoise et olive), et une transparence qui change sous vos yeux par pas de 5 %, en plus de la taille des lettres et du fond des menus."
+     ],
+     [
+      "Un même style partout",
+      "Menus, messages, barre de volume et signe muet partagent tous le même caractère."
+     ]
+    ],
+    "steps": [
+     "Installez le skin depuis cette page et attendez la fin.",
+     "Appuyez sur « Utiliser ce skin » ; seul l'écran du récepteur redémarre.",
+     "Pour la couleur et la transparence, ouvrez Wild Skin dans la liste des plugins du récepteur.",
+     "Choisissez, voyez le résultat aussitôt et enregistrez avec la touche verte."
+    ],
+    "notes": [
+     "Conçu sur l'image EGAMI. Il s'adapte aux autres images, où quelques petits détails peuvent manquer.",
+     "Vous pouvez revenir à votre ancien skin à tout moment dans les réglages du récepteur."
+    ],
+    "tech": [
+     [
+      "Récepteur",
+      "Récepteurs Enigma2 (tous processeurs)"
+     ],
+     [
+      "Python",
+      "3.12 à 3.14"
+     ],
+     [
+      "Essayé sur",
+      "EGAMI 11.0, Python 3.13"
+     ],
+     [
+      "Écran",
+      "Full HD 1920x1080"
+     ],
+     [
+      "Espace occupé",
+      "44 Mo"
+     ],
+     [
+      "Après l'installation",
+      "Seul l'écran redémarre"
+     ],
+     [
+      "Paquet",
+      "enigma2-plugin-skins-wild-fhd"
+     ]
+    ]
+   },
+   "fr": "Nature sauvage",
+   "needs_fr": "Il faut une sortie Full HD (1920x1080).",
+   "page_de": {
+    "lead": "Der Löwe und der Sonnenuntergang der afrikanischen Savanne, in einem warmen Skin für Naturfreunde.",
+    "more": [
+     [
+      "Eine vollständige Infoleiste",
+      "Sender und Programm, Signalstärke und -qualität, Satellit und Frequenz, Ton- und Bildformat, Prozessortemperatur, Speicher und freier Platz."
+     ],
+     [
+      "Wetter und Gebet auf dem Bildschirm",
+      "Temperatur, Feuchte und Wind in deiner Stadt und die Zeit bis zum nächsten Gebet."
+     ],
+     [
+      "Eine reiche Senderliste",
+      "Kleines Bild, Signal, Wetter für drei Tage und Details zur Sendung auf einer Seite."
+     ],
+     [
+      "Farben und Transparenz nach Wahl",
+      "Fünf fertige Farben (Hell, Nacht, Weinrot, Türkis und Oliv) und eine Transparenz, die sich vor deinen Augen in 5-%-Schritten ändert, dazu Schriftgröße und Hintergrund der Menüs."
+     ],
+     [
+      "Ein Stil durchgehend",
+      "Menüs, Meldungen, Lautstärkebalken und Stummzeichen haben denselben Charakter."
+     ]
+    ],
+    "steps": [
+     "Installiere den Skin auf dieser Seite und warte, bis er fertig ist.",
+     "Drücke „Diesen Skin verwenden“; nur der Bildschirm des Receivers startet neu.",
+     "Für Farbe und Transparenz öffne Wild Skin in der Plugin-Liste des Receivers.",
+     "Wähle, sieh das Ergebnis sofort und speichere mit der grünen Taste."
+    ],
+    "notes": [
+     "Auf dem EGAMI-Image entworfen. Er passt sich anderen Images an, wo einige kleine Details fehlen können.",
+     "Du kannst jederzeit in den Einstellungen des Receivers zu deinem früheren Skin zurück."
+    ],
+    "tech": [
+     [
+      "Receiver",
+      "Enigma2-Receiver (alle Prozessoren)"
+     ],
+     [
+      "Python",
+      "3.12 bis 3.14"
+     ],
+     [
+      "Getestet auf",
+      "EGAMI 11.0, Python 3.13"
+     ],
+     [
+      "Bildschirm",
+      "Full HD 1920x1080"
+     ],
+     [
+      "Platzbedarf",
+      "44 MB"
+     ],
+     [
+      "Nach der Installation",
+      "Nur der Bildschirm startet neu"
+     ],
+     [
+      "Paket",
+      "enigma2-plugin-skins-wild-fhd"
+     ]
+    ]
+   },
+   "de": "Wildnis",
+   "needs_de": "Es braucht Full-HD-Ausgabe (1920x1080).",
+   "credits_ar": "تصميم وصور وتطوير: أبو أرسلان\nمبنية على سكنة ⁨openDreamy (mmark / Madhouse)⁩",
+   "credits_en": "Design, pictures and development: Abo Arslan\nBuilt on the skin openDreamy (mmark / Madhouse)",
+   "credits_fr": "Conception, images et développement : Abo Arslan\nBasé sur le skin openDreamy (mmark / Madhouse)",
+   "credits_de": "Design, Bilder und Entwicklung: Abo Arslan\nAufgebaut auf dem Skin openDreamy (mmark / Madhouse)",
    "shots": [
     "shots/wild-fhd/1.jpg",
     "shots/wild-fhd/2.jpg",
@@ -1410,7 +2232,7 @@
    "about_en": "The parrots of the rain forest in their bright colours, in a skin full of life.\n\nFeatures:\n• A complete info bar: The channel and its programme, signal strength and quality, satellite and frequency, sound and picture formats, processor temperature, memory and free space.\n• Weather and prayer on the screen: Temperature, humidity and wind in your town, and the time left until the next prayer.\n• A rich channel list: Small picture, signal, three days of weather and the details of the broadcast on one page.\n• Colours and transparency of your choice: Five ready colours (light, night, wine, turquoise and forest green), and a transparency that changes before your eyes in steps of 5%, besides the size of the letters and the ground behind menus.\n• One design throughout: Menus, messages, the volume bar and the mute sign all share the same character.\n\nHow to use:\n1. Install the skin from this page and wait until it is done.\n2. Press “Use this skin”; only the receiver's screen starts again.\n3. For colour and transparency open Birds Skin in the plug-in list of the receiver.\n4. Choose, see the result at once, and save with the green key.\n\nGood to know:\n• Designed on the EGAMI image. It fits itself to other images, where a few small details may be missing.\n• You can go back to your earlier skin at any time in the receiver's settings.",
    "news_ar": "شريط المعلومات بقى فيه غابة وطاووس وببغاء ورا الكلام، وشريط الصوت بقى ريش طاووس دهبي بيكبر مع الصوت، بالألوان الخمسة.",
    "news_en": "A forest with a peacock and a macaw behind the information bar, and a volume bar of golden peacock feathers that grow with the sound, in all five colours.",
-   "credits": "openDreamy by mmark, mod Madhouse",
+   "credits": "Design, pictures and development: Abo Arslan. Built on the skin openDreamy (mmark / Madhouse)",
    "restart": true,
    "version": "1.6",
    "package": "enigma2-plugin-skins-birds-fhd",
@@ -1612,6 +2434,144 @@
      ]
     ]
    },
+   "page_fr": {
+    "lead": "Les perroquets de la forêt tropicale aux couleurs vives, dans un skin plein de vie.",
+    "more": [
+     [
+      "Une barre d'info complète",
+      "La chaîne et son programme, force et qualité du signal, satellite et fréquence, formats son et image, température du processeur, mémoire et espace libre."
+     ],
+     [
+      "Météo et prière à l'écran",
+      "Température, humidité et vent dans votre ville, et le temps restant avant la prochaine prière."
+     ],
+     [
+      "Une liste de chaînes riche",
+      "Petite image, signal, météo sur trois jours et détails de l'émission sur une seule page."
+     ],
+     [
+      "Couleurs et transparence au choix",
+      "Cinq couleurs prêtes (clair, nuit, bordeaux, turquoise et vert forêt), et une transparence qui change sous vos yeux par pas de 5 %, en plus de la taille des lettres et du fond des menus."
+     ],
+     [
+      "Un même style partout",
+      "Menus, messages, barre de volume et signe muet partagent tous le même caractère."
+     ]
+    ],
+    "steps": [
+     "Installez le skin depuis cette page et attendez la fin.",
+     "Appuyez sur « Utiliser ce skin » ; seul l'écran du récepteur redémarre.",
+     "Pour la couleur et la transparence, ouvrez Birds Skin dans la liste des plugins du récepteur.",
+     "Choisissez, voyez le résultat aussitôt et enregistrez avec la touche verte."
+    ],
+    "notes": [
+     "Conçu sur l'image EGAMI. Il s'adapte aux autres images, où quelques petits détails peuvent manquer.",
+     "Vous pouvez revenir à votre ancien skin à tout moment dans les réglages du récepteur."
+    ],
+    "tech": [
+     [
+      "Récepteur",
+      "Récepteurs Enigma2 (tous processeurs)"
+     ],
+     [
+      "Python",
+      "3.12 à 3.14"
+     ],
+     [
+      "Essayé sur",
+      "EGAMI 11.0, Python 3.13"
+     ],
+     [
+      "Écran",
+      "Full HD 1920x1080"
+     ],
+     [
+      "Espace occupé",
+      "45 Mo"
+     ],
+     [
+      "Après l'installation",
+      "Seul l'écran redémarre"
+     ],
+     [
+      "Paquet",
+      "enigma2-plugin-skins-birds-fhd"
+     ]
+    ]
+   },
+   "fr": "Oiseaux",
+   "needs_fr": "Il faut une sortie Full HD (1920x1080).",
+   "page_de": {
+    "lead": "Die Papageien des Regenwalds in leuchtenden Farben, in einem Skin voller Leben.",
+    "more": [
+     [
+      "Eine vollständige Infoleiste",
+      "Sender und Programm, Signalstärke und -qualität, Satellit und Frequenz, Ton- und Bildformat, Prozessortemperatur, Speicher und freier Platz."
+     ],
+     [
+      "Wetter und Gebet auf dem Bildschirm",
+      "Temperatur, Feuchte und Wind in deiner Stadt und die Zeit bis zum nächsten Gebet."
+     ],
+     [
+      "Eine reiche Senderliste",
+      "Kleines Bild, Signal, Wetter für drei Tage und Details zur Sendung auf einer Seite."
+     ],
+     [
+      "Farben und Transparenz nach Wahl",
+      "Fünf fertige Farben (Hell, Nacht, Weinrot, Türkis und Waldgrün) und eine Transparenz, die sich vor deinen Augen in 5-%-Schritten ändert, dazu Schriftgröße und Hintergrund der Menüs."
+     ],
+     [
+      "Ein Stil durchgehend",
+      "Menüs, Meldungen, Lautstärkebalken und Stummzeichen haben denselben Charakter."
+     ]
+    ],
+    "steps": [
+     "Installiere den Skin auf dieser Seite und warte, bis er fertig ist.",
+     "Drücke „Diesen Skin verwenden“; nur der Bildschirm des Receivers startet neu.",
+     "Für Farbe und Transparenz öffne Birds Skin in der Plugin-Liste des Receivers.",
+     "Wähle, sieh das Ergebnis sofort und speichere mit der grünen Taste."
+    ],
+    "notes": [
+     "Auf dem EGAMI-Image entworfen. Er passt sich anderen Images an, wo einige kleine Details fehlen können.",
+     "Du kannst jederzeit in den Einstellungen des Receivers zu deinem früheren Skin zurück."
+    ],
+    "tech": [
+     [
+      "Receiver",
+      "Enigma2-Receiver (alle Prozessoren)"
+     ],
+     [
+      "Python",
+      "3.12 bis 3.14"
+     ],
+     [
+      "Getestet auf",
+      "EGAMI 11.0, Python 3.13"
+     ],
+     [
+      "Bildschirm",
+      "Full HD 1920x1080"
+     ],
+     [
+      "Platzbedarf",
+      "45 MB"
+     ],
+     [
+      "Nach der Installation",
+      "Nur der Bildschirm startet neu"
+     ],
+     [
+      "Paket",
+      "enigma2-plugin-skins-birds-fhd"
+     ]
+    ]
+   },
+   "de": "Vögel",
+   "needs_de": "Es braucht Full-HD-Ausgabe (1920x1080).",
+   "credits_ar": "تصميم وصور وتطوير: أبو أرسلان\nمبنية على سكنة ⁨openDreamy (mmark / Madhouse)⁩",
+   "credits_en": "Design, pictures and development: Abo Arslan\nBuilt on the skin openDreamy (mmark / Madhouse)",
+   "credits_fr": "Conception, images et développement : Abo Arslan\nBasé sur le skin openDreamy (mmark / Madhouse)",
+   "credits_de": "Design, Bilder und Entwicklung: Abo Arslan\nAufgebaut auf dem Skin openDreamy (mmark / Madhouse)",
    "shots": [
     "shots/birds-fhd/1.jpg",
     "shots/birds-fhd/2.jpg",
@@ -1644,7 +2604,7 @@
    "about_en": "A journey among galaxies and nebulae, with Saturn above the info bar, in the colours of deep space.\n\nFeatures:\n• A complete info bar: The channel and its programme, signal strength and quality, satellite and frequency, sound and picture formats, processor temperature, memory and free space.\n• Weather and prayer on the screen: Temperature, humidity and wind in your town, and the time left until the next prayer.\n• A rich channel list: Small picture, signal, three days of weather and the details of the broadcast on one page.\n• Colours and transparency of your choice: Five ready colours (space black, nebula violet, wine, turquoise and light), and a transparency that changes before your eyes in steps of 5%, besides the size of the letters and the ground behind menus.\n• One design throughout: Menus, messages, the volume bar and the mute sign all share the same character.\n\nHow to use:\n1. Install the skin from this page and wait until it is done.\n2. Press “Use this skin”; only the receiver's screen starts again.\n3. For colour and transparency open Space Skin in the plug-in list of the receiver.\n4. Choose, see the result at once, and save with the green key.\n\nGood to know:\n• Designed on the EGAMI image. It fits itself to other images, where a few small details may be missing.\n• You can go back to your earlier skin at any time in the receiver's settings.",
    "news_ar": "شريط الصوت بقى صواريخ دهب بتكبر مع الصوت، وسماعة دهب منقوشة بالنجوم. وزرار الترتيب في صفحة التسجيلات بقى كامل.",
    "news_en": "The volume rises in golden rockets, with a loudspeaker of carved gold and stars. The sorting button on the page of recordings is shown whole.",
-   "credits": "openDreamy by mmark, mod Madhouse",
+   "credits": "Design, pictures and development: Abo Arslan. Built on the skin openDreamy (mmark / Madhouse)",
    "restart": true,
    "version": "1.3",
    "package": "enigma2-plugin-skins-space-fhd",
@@ -1846,6 +2806,144 @@
      ]
     ]
    },
+   "page_fr": {
+    "lead": "Un voyage parmi galaxies et nébuleuses, avec Saturne au-dessus de la barre d'info, aux couleurs de l'espace profond.",
+    "more": [
+     [
+      "Une barre d'info complète",
+      "La chaîne et son programme, force et qualité du signal, satellite et fréquence, formats son et image, température du processeur, mémoire et espace libre."
+     ],
+     [
+      "Météo et prière à l'écran",
+      "Température, humidité et vent dans votre ville, et le temps restant avant la prochaine prière."
+     ],
+     [
+      "Une liste de chaînes riche",
+      "Petite image, signal, météo sur trois jours et détails de l'émission sur une seule page."
+     ],
+     [
+      "Couleurs et transparence au choix",
+      "Cinq couleurs prêtes (noir spatial, violet nébuleuse, bordeaux, turquoise et clair), et une transparence qui change sous vos yeux par pas de 5 %, en plus de la taille des lettres et du fond des menus."
+     ],
+     [
+      "Un même style partout",
+      "Menus, messages, barre de volume et signe muet partagent tous le même caractère."
+     ]
+    ],
+    "steps": [
+     "Installez le skin depuis cette page et attendez la fin.",
+     "Appuyez sur « Utiliser ce skin » ; seul l'écran du récepteur redémarre.",
+     "Pour la couleur et la transparence, ouvrez Space Skin dans la liste des plugins du récepteur.",
+     "Choisissez, voyez le résultat aussitôt et enregistrez avec la touche verte."
+    ],
+    "notes": [
+     "Conçu sur l'image EGAMI. Il s'adapte aux autres images, où quelques petits détails peuvent manquer.",
+     "Vous pouvez revenir à votre ancien skin à tout moment dans les réglages du récepteur."
+    ],
+    "tech": [
+     [
+      "Récepteur",
+      "Récepteurs Enigma2 (tous processeurs)"
+     ],
+     [
+      "Python",
+      "3.12 à 3.14"
+     ],
+     [
+      "Essayé sur",
+      "EGAMI 11.0, Python 3.13"
+     ],
+     [
+      "Écran",
+      "Full HD 1920x1080"
+     ],
+     [
+      "Espace occupé",
+      "41 Mo"
+     ],
+     [
+      "Après l'installation",
+      "Seul l'écran redémarre"
+     ],
+     [
+      "Paquet",
+      "enigma2-plugin-skins-space-fhd"
+     ]
+    ]
+   },
+   "fr": "Espace",
+   "needs_fr": "Il faut une sortie Full HD (1920x1080).",
+   "page_de": {
+    "lead": "Eine Reise durch Galaxien und Nebel, mit Saturn über der Infoleiste, in den Farben des tiefen Alls.",
+    "more": [
+     [
+      "Eine vollständige Infoleiste",
+      "Sender und Programm, Signalstärke und -qualität, Satellit und Frequenz, Ton- und Bildformat, Prozessortemperatur, Speicher und freier Platz."
+     ],
+     [
+      "Wetter und Gebet auf dem Bildschirm",
+      "Temperatur, Feuchte und Wind in deiner Stadt und die Zeit bis zum nächsten Gebet."
+     ],
+     [
+      "Eine reiche Senderliste",
+      "Kleines Bild, Signal, Wetter für drei Tage und Details zur Sendung auf einer Seite."
+     ],
+     [
+      "Farben und Transparenz nach Wahl",
+      "Fünf fertige Farben (Weltraumschwarz, Nebelviolett, Weinrot, Türkis und Hell) und eine Transparenz, die sich vor deinen Augen in 5-%-Schritten ändert, dazu Schriftgröße und Hintergrund der Menüs."
+     ],
+     [
+      "Ein Stil durchgehend",
+      "Menüs, Meldungen, Lautstärkebalken und Stummzeichen haben denselben Charakter."
+     ]
+    ],
+    "steps": [
+     "Installiere den Skin auf dieser Seite und warte, bis er fertig ist.",
+     "Drücke „Diesen Skin verwenden“; nur der Bildschirm des Receivers startet neu.",
+     "Für Farbe und Transparenz öffne Space Skin in der Plugin-Liste des Receivers.",
+     "Wähle, sieh das Ergebnis sofort und speichere mit der grünen Taste."
+    ],
+    "notes": [
+     "Auf dem EGAMI-Image entworfen. Er passt sich anderen Images an, wo einige kleine Details fehlen können.",
+     "Du kannst jederzeit in den Einstellungen des Receivers zu deinem früheren Skin zurück."
+    ],
+    "tech": [
+     [
+      "Receiver",
+      "Enigma2-Receiver (alle Prozessoren)"
+     ],
+     [
+      "Python",
+      "3.12 bis 3.14"
+     ],
+     [
+      "Getestet auf",
+      "EGAMI 11.0, Python 3.13"
+     ],
+     [
+      "Bildschirm",
+      "Full HD 1920x1080"
+     ],
+     [
+      "Platzbedarf",
+      "41 MB"
+     ],
+     [
+      "Nach der Installation",
+      "Nur der Bildschirm startet neu"
+     ],
+     [
+      "Paket",
+      "enigma2-plugin-skins-space-fhd"
+     ]
+    ]
+   },
+   "de": "Weltraum",
+   "needs_de": "Es braucht Full-HD-Ausgabe (1920x1080).",
+   "credits_ar": "تصميم وصور وتطوير: أبو أرسلان\nمبنية على سكنة ⁨openDreamy (mmark / Madhouse)⁩",
+   "credits_en": "Design, pictures and development: Abo Arslan\nBuilt on the skin openDreamy (mmark / Madhouse)",
+   "credits_fr": "Conception, images et développement : Abo Arslan\nBasé sur le skin openDreamy (mmark / Madhouse)",
+   "credits_de": "Design, Bilder und Entwicklung: Abo Arslan\nAufgebaut auf dem Skin openDreamy (mmark / Madhouse)",
    "shots": [
     "shots/space-fhd/1.jpg",
     "shots/space-fhd/2.jpg",
@@ -2068,6 +3166,128 @@
      ]
     ]
    },
+   "page_fr": {
+    "lead": "Un instrument de mesure complet dans le récepteur : il montre le spectre de tout un satellite, mesure chaque fréquence et trouve de nouvelles chaînes.",
+    "more": [
+     [
+      "Balayer tout un satellite",
+      "Un balayage rapide ou complet de chaque fréquence, sans zapper à la main."
+     ],
+     [
+      "Noms des chaînes",
+      "Montre ce que contient chaque fréquence, et ce que vous n'avez pas encore."
+     ],
+     [
+      "Trouve les nouveautés",
+      "Cherche les nouvelles chaînes et les place dans un bouquet à part, après une sauvegarde."
+     ],
+     [
+      "Remarque les changements",
+      "Indique les fréquences qui ont changé et demandent une nouvelle recherche."
+     ],
+     [
+      "Se commande du téléphone",
+      "Avec la télécommande, ou depuis Enigma Tools et Dish Studio."
+     ]
+    ],
+    "steps": [
+     "Installez-le depuis cette page et acceptez de redémarrer l'écran du récepteur.",
+     "Ouvrez-le dans la liste des plugins sous le nom Signal Analyzer, ou depuis Abo Arslan Panel.",
+     "Vert pour un balayage rapide, jaune pour un complet, OK pour toutes les fréquences.",
+     "À la fin, appuyez sur MENU pour chercher de nouvelles chaînes."
+    ],
+    "notes": [
+     "Il ne supprime jamais une de vos chaînes.",
+     "Il ne balaie pas pendant que le récepteur enregistre."
+    ],
+    "tech": [
+     [
+      "Récepteur",
+      "Récepteurs Enigma2 (tous processeurs)"
+     ],
+     [
+      "Python",
+      "3.12 à 3.14"
+     ],
+     [
+      "Essayé sur",
+      "EGAMI 11.0, Python 3.13"
+     ],
+     [
+      "Espace occupé",
+      "2 Mo"
+     ],
+     [
+      "Après l'installation",
+      "Seul l'écran redémarre"
+     ],
+     [
+      "Paquet",
+      "enigma2-plugin-extensions-pharaohsignal"
+     ]
+    ]
+   },
+   "page_de": {
+    "lead": "Ein vollwertiges Messgerät im Receiver: Es zeigt das Spektrum eines ganzen Satelliten, misst jede Frequenz und findet neue Sender.",
+    "more": [
+     [
+      "Einen ganzen Satelliten scannen",
+      "Ein schneller oder vollständiger Scan jeder Frequenz, ohne Umschalten von Hand."
+     ],
+     [
+      "Namen der Sender",
+      "Zeigt, was auf jeder Frequenz ist und was du noch nicht hast."
+     ],
+     [
+      "Findet Neues",
+      "Sucht neue Sender und legt sie nach einer Sicherung in ein eigenes Bouquet."
+     ],
+     [
+      "Bemerkt Änderungen",
+      "Meldet, welche Frequenzen sich geändert haben und eine neue Suche brauchen."
+     ],
+     [
+      "Geht auch vom Handy",
+      "Mit der Fernbedienung oder über Enigma Tools und Dish Studio."
+     ]
+    ],
+    "steps": [
+     "Installiere es auf dieser Seite und stimme dem Neustart des Receiver-Bildschirms zu.",
+     "Öffne es in der Plugin-Liste als Signal Analyzer oder über Abo Arslan Panel.",
+     "Grün für einen schnellen Scan, Gelb für einen vollständigen, OK für jede Frequenz.",
+     "Drücke danach MENU, um neue Sender zu suchen."
+    ],
+    "notes": [
+     "Es löscht nie einen deiner Sender.",
+     "Es scannt nicht, während der Receiver aufnimmt."
+    ],
+    "tech": [
+     [
+      "Receiver",
+      "Enigma2-Receiver (alle Prozessoren)"
+     ],
+     [
+      "Python",
+      "3.12 bis 3.14"
+     ],
+     [
+      "Getestet auf",
+      "EGAMI 11.0, Python 3.13"
+     ],
+     [
+      "Platzbedarf",
+      "2 MB"
+     ],
+     [
+      "Nach der Installation",
+      "Nur der Bildschirm startet neu"
+     ],
+     [
+      "Paket",
+      "enigma2-plugin-extensions-pharaohsignal"
+     ]
+    ]
+   },
    "shots": [
     "shots/pharaoh-signal/1.jpg",
     "shots/pharaoh-signal/2.jpg",
@@ -2283,6 +3503,132 @@
      ]
     ]
    },
+   "page_fr": {
+    "lead": "Une invention d'Abo Arslan : trois moteurs sur la parabole, commandés par un seul tuner, pour le meilleur signal possible sur chaque fréquence.",
+    "more": [
+     [
+      "Trois moteurs",
+      "Skew (angle du LNB), lentille (distance focale) et feedhorn, chacun sur sa propre entrée DiSEqC."
+     ],
+     [
+      "Enregistré pour chaque fréquence",
+      "Gardez la meilleure position pour une fréquence, pour un groupe ou pour tout un satellite."
+     ],
+     [
+      "Modes tout prêts",
+      "Combinaisons des trois moteurs, appliquées d'une seule touche."
+     ],
+     [
+      "Bouge tout seul",
+      "Au changement de chaîne, les moteurs vont à la position enregistrée."
+     ],
+     [
+      "Votre propre câblage",
+      "Choisissez le tuner, et l'entrée DiSEqC de chaque moteur."
+     ]
+    ],
+    "steps": [
+     "Installez-le depuis cette page et acceptez de redémarrer l'écran du récepteur.",
+     "Ouvrez-le dans la liste des plugins sous le nom Ultimate Signal 3X, ou depuis Abo Arslan Panel.",
+     "Choisissez d'abord le tuner de commande et les entrées DiSEqC.",
+     "Réglez le début et la fin de chaque moteur, puis enregistrez ses positions.",
+     "Ouvrez une chaîne, allez au meilleur signal et enregistrez-le pour la fréquence."
+    ],
+    "notes": [
+     "Il faut des moteurs compatibles DiSEqC 1.2 et un commutateur DiSEqC.",
+     "Réglez les limites avant l'usage, pour qu'aucun moteur ne dépasse sa course."
+    ],
+    "tech": [
+     [
+      "Récepteur",
+      "Récepteurs Enigma2 (tous processeurs)"
+     ],
+     [
+      "Python",
+      "3.12 à 3.14"
+     ],
+     [
+      "Essayé sur",
+      "EGAMI 11.0, Python 3.13"
+     ],
+     [
+      "Espace occupé",
+      "2 Mo"
+     ],
+     [
+      "Après l'installation",
+      "Seul l'écran redémarre"
+     ],
+     [
+      "Paquet",
+      "enigma2-plugin-extensions-trimotor"
+     ]
+    ]
+   },
+   "needs_fr": "Il faut des moteurs DiSEqC 1.2 derrière un commutateur.",
+   "page_de": {
+    "lead": "Eine Erfindung von Abo Arslan: drei Motoren an der Schüssel, über einen Tuner gesteuert, für das bestmögliche Signal auf jeder Frequenz.",
+    "more": [
+     [
+      "Drei Motoren",
+      "Skew (LNB-Winkel), Linse (Brennweite) und Feedhorn, jeder an eigenem DiSEqC-Eingang."
+     ],
+     [
+      "Für jede Frequenz gespeichert",
+      "Behalte die beste Position für eine Frequenz, eine Gruppe oder einen ganzen Satelliten."
+     ],
+     [
+      "Fertige Modi",
+      "Kombinationen aller drei Motoren, mit einer Taste angewendet."
+     ],
+     [
+      "Bewegt sich selbst",
+      "Beim Senderwechsel fahren die Motoren an die gespeicherte Position."
+     ],
+     [
+      "Deine eigene Verkabelung",
+      "Wähle den Tuner und den DiSEqC-Eingang jedes Motors."
+     ]
+    ],
+    "steps": [
+     "Installiere es auf dieser Seite und stimme dem Neustart des Receiver-Bildschirms zu.",
+     "Öffne es in der Plugin-Liste als Ultimate Signal 3X oder über Abo Arslan Panel.",
+     "Wähle zuerst den Steuer-Tuner und die DiSEqC-Eingänge.",
+     "Setze Anfang und Ende jedes Motors und speichere dann seine Positionen.",
+     "Öffne einen Sender, fahre zum besten Signal und speichere es für die Frequenz."
+    ],
+    "notes": [
+     "Es braucht Motoren mit DiSEqC 1.2 und einen DiSEqC-Schalter.",
+     "Setze die Grenzen vor dem Gebrauch, damit kein Motor über seinen Bereich hinausfährt."
+    ],
+    "tech": [
+     [
+      "Receiver",
+      "Enigma2-Receiver (alle Prozessoren)"
+     ],
+     [
+      "Python",
+      "3.12 bis 3.14"
+     ],
+     [
+      "Getestet auf",
+      "EGAMI 11.0, Python 3.13"
+     ],
+     [
+      "Platzbedarf",
+      "2 MB"
+     ],
+     [
+      "Nach der Installation",
+      "Nur der Bildschirm startet neu"
+     ],
+     [
+      "Paket",
+      "enigma2-plugin-extensions-trimotor"
+     ]
+    ]
+   },
+   "needs_de": "Es braucht DiSEqC-1.2-Motoren hinter einem Schalter.",
    "shots": [
     "shots/ultimate-signal/1.jpg",
     "shots/ultimate-signal/2.jpg",
@@ -2489,6 +3835,128 @@
      ],
      [
       "Package",
+      "enigma2-plugin-extensions-enigmainfo"
+     ]
+    ]
+   },
+   "page_fr": {
+    "lead": "Un élégant tableau d'informations qui remplit le téléviseur : signal, moteurs, horloge, météo et état du récepteur d'un coup d'œil.",
+    "more": [
+     [
+      "Le signal en détail",
+      "Force, qualité et dB, avec le crédit de signal : ce qui reste avant qu'une chaîne ne se coupe."
+     ],
+     [
+      "Cinq formes pour le signal",
+      "Choisissez l'affichage qui vous plaît."
+     ],
+     [
+      "Comparé à GX",
+      "Montre ce qu'indiquerait un récepteur à processeur GX."
+     ],
+     [
+      "Horloge et météo",
+      "Une grande horloge, et la météo de votre ville sur plusieurs jours."
+     ],
+     [
+      "Couleurs et transparence",
+      "De nombreuses couleurs, avec la chaîne visible en transparence."
+     ]
+    ],
+    "steps": [
+     "Installez-le depuis cette page et acceptez de redémarrer l'écran du récepteur.",
+     "Ouvrez-le dans la liste des plugins sous le nom Enigma Info, ou depuis Abo Arslan Panel.",
+     "Rouge pour la transparence, vert pour la forme du signal.",
+     "Appuyez deux fois sur 0 en regardant pour l'ouvrir aussitôt ; le jaune désactive ce raccourci."
+    ],
+    "notes": [
+     "La page des moteurs demande Ultimate Signal 3X.",
+     "Il existe une application à part pour téléphones et tablettes."
+    ],
+    "tech": [
+     [
+      "Récepteur",
+      "Récepteurs Enigma2 (tous processeurs)"
+     ],
+     [
+      "Python",
+      "3.12 à 3.14"
+     ],
+     [
+      "Essayé sur",
+      "EGAMI 11.0, Python 3.13"
+     ],
+     [
+      "Espace occupé",
+      "15 Mo"
+     ],
+     [
+      "Après l'installation",
+      "Seul l'écran redémarre"
+     ],
+     [
+      "Paquet",
+      "enigma2-plugin-extensions-enigmainfo"
+     ]
+    ]
+   },
+   "page_de": {
+    "lead": "Eine elegante Infotafel für den ganzen Fernseher: Signal, Motoren, Uhr, Wetter und Zustand des Receivers auf einen Blick.",
+    "more": [
+     [
+      "Das Signal im Detail",
+      "Stärke, Qualität und dB, mit dem Signalguthaben: wie viel bleibt, bevor ein Sender abbricht."
+     ],
+     [
+      "Fünf Formen für das Signal",
+      "Wähle die Anzeige, die dir gefällt."
+     ],
+     [
+      "Im Vergleich mit GX",
+      "Zeigt, was ein Receiver mit GX-Prozessor melden würde."
+     ],
+     [
+      "Uhr und Wetter",
+      "Eine große Uhr und das Wetter deiner Stadt für mehrere Tage."
+     ],
+     [
+      "Farben und Transparenz",
+      "Viele Farben, und der Sender scheint dahinter durch."
+     ]
+    ],
+    "steps": [
+     "Installiere es auf dieser Seite und stimme dem Neustart des Receiver-Bildschirms zu.",
+     "Öffne es in der Plugin-Liste als Enigma Info oder über Abo Arslan Panel.",
+     "Rot für die Transparenz, Grün für die Form des Signals.",
+     "Drücke beim Schauen zweimal 0, um es sofort zu öffnen; Gelb schaltet das ab."
+    ],
+    "notes": [
+     "Die Seite der Motoren braucht Ultimate Signal 3X.",
+     "Für Handys und Tablets gibt es eine eigene App."
+    ],
+    "tech": [
+     [
+      "Receiver",
+      "Enigma2-Receiver (alle Prozessoren)"
+     ],
+     [
+      "Python",
+      "3.12 bis 3.14"
+     ],
+     [
+      "Getestet auf",
+      "EGAMI 11.0, Python 3.13"
+     ],
+     [
+      "Platzbedarf",
+      "15 MB"
+     ],
+     [
+      "Nach der Installation",
+      "Nur der Bildschirm startet neu"
+     ],
+     [
+      "Paket",
       "enigma2-plugin-extensions-enigmainfo"
      ]
     ]
@@ -2707,6 +4175,130 @@
      ]
     ]
    },
+   "page_fr": {
+    "lead": "Les heures de prière de votre ville à l'écran, avec une annonce discrète à chaque prière, et l'adhan dans la voix de votre choix si vous le souhaitez.",
+    "more": [
+     [
+      "Exactes",
+      "Calculées selon la méthode de l'autorité égyptienne, pour aujourd'hui et toute la semaine."
+     ],
+     [
+      "Une annonce discrète",
+      "À l'heure de la prière, et avant elle du délai choisi ; le son du téléviseur peut baisser pendant ce temps."
+     ],
+     [
+      "L'adhan à voix haute",
+      "Avec des fichiers son de votre téléphone par l'application Adhkar & Adhan, et une mosquée dans la lumière de l'heure."
+     ],
+     [
+      "Une horloge juste",
+      "Règle l'horloge du récepteur par Internet, car certaines chaînes envoient une heure fausse."
+     ],
+     [
+      "Accordé à votre mosquée",
+      "Une correction en minutes, pour suivre la mosquée proche de chez vous."
+     ]
+    ],
+    "steps": [
+     "Installez-le depuis cette page et acceptez de redémarrer l'écran du récepteur.",
+     "Ouvrez-le dans la liste des plugins sous le nom Prayer Times, ou depuis Abo Arslan Panel.",
+     "Choisissez votre ville à la page Récepteur du magasin.",
+     "Dans les réglages, activez l'annonce, réglez sa durée et utilisez l'essai."
+    ],
+    "notes": [
+     "Ni l'annonce ni son son n'entrent dans un enregistrement.",
+     "EXIT arrête l'adhan aussitôt."
+    ],
+    "tech": [
+     [
+      "Récepteur",
+      "Récepteurs Enigma2 (tous processeurs)"
+     ],
+     [
+      "Python",
+      "3.12 à 3.14"
+     ],
+     [
+      "Essayé sur",
+      "EGAMI 11.0, Python 3.13"
+     ],
+     [
+      "Espace occupé",
+      "9 Mo"
+     ],
+     [
+      "Après l'installation",
+      "Seul l'écran redémarre"
+     ],
+     [
+      "Paquet",
+      "enigma2-plugin-extensions-pharaohprayer"
+     ]
+    ]
+   },
+   "fr": "Heures de prière",
+   "page_de": {
+    "lead": "Die Gebetszeiten deiner Stadt am Fernseher, mit einem stillen Hinweis zu jedem Gebet und auf Wunsch dem Adhan in einer Stimme deiner Wahl.",
+    "more": [
+     [
+      "Genau",
+      "Nach der Methode der ägyptischen Behörde berechnet, für heute und die ganze Woche."
+     ],
+     [
+      "Ein stiller Hinweis",
+      "Zum Gebet und so lange davor, wie du wählst; der Fernseher kann solange leiser werden."
+     ],
+     [
+      "Der Adhan mit Ton",
+      "Mit Tondateien vom Handy über die App Adhkar & Adhan und einer Moschee im Licht der Tageszeit."
+     ],
+     [
+      "Eine richtige Uhr",
+      "Stellt die Uhr des Receivers über das Internet, da manche Sender eine falsche Zeit senden."
+     ],
+     [
+      "Passt zu deiner Moschee",
+      "Eine Korrektur in Minuten, passend zur Moschee in deiner Nähe."
+     ]
+    ],
+    "steps": [
+     "Installiere es auf dieser Seite und stimme dem Neustart des Receiver-Bildschirms zu.",
+     "Öffne es in der Plugin-Liste als Prayer Times oder über Abo Arslan Panel.",
+     "Wähle deine Stadt auf der Seite Receiver im Store.",
+     "Schalte in den Einstellungen den Hinweis ein, stelle seine Dauer ein und nutze den Test."
+    ],
+    "notes": [
+     "Weder der Hinweis noch sein Ton gelangt in eine Aufnahme.",
+     "EXIT stoppt den Adhan sofort."
+    ],
+    "tech": [
+     [
+      "Receiver",
+      "Enigma2-Receiver (alle Prozessoren)"
+     ],
+     [
+      "Python",
+      "3.12 bis 3.14"
+     ],
+     [
+      "Getestet auf",
+      "EGAMI 11.0, Python 3.13"
+     ],
+     [
+      "Platzbedarf",
+      "9 MB"
+     ],
+     [
+      "Nach der Installation",
+      "Nur der Bildschirm startet neu"
+     ],
+     [
+      "Paket",
+      "enigma2-plugin-extensions-pharaohprayer"
+     ]
+    ]
+   },
+   "de": "Gebetszeiten",
    "shots": [
     "shots/pharaoh-prayer/1.jpg",
     "shots/pharaoh-prayer/2.jpg",
@@ -2921,6 +4513,130 @@
      ]
     ]
    },
+   "page_fr": {
+    "lead": "Transforme l'afficheur couleur en façade en tableau vivant : le logo de la chaîne, puis des pages pour les moteurs, le signal, la prière et la météo.",
+    "more": [
+     [
+      "Une page principale à part",
+      "Un grand logo, le programme et ce qu'il en reste, et le crédit de signal."
+     ],
+     [
+      "Une page par moteur",
+      "Skew, lentille et feedhorn, chacun clairement sur sa propre page."
+     ],
+     [
+      "Signal et chaîne",
+      "Force, qualité et dB, et ce qu'indiquerait un récepteur GX."
+     ],
+     [
+      "Prière et météo",
+      "Les heures de prière, et la météo de votre ville."
+     ],
+     [
+      "Dans votre ordre",
+      "Combien de temps chaque page reste, combien de tours avant que la page principale ne se fixe, et quelles pages s'affichent."
+     ]
+    ],
+    "steps": [
+     "Installez-le depuis cette page et acceptez de redémarrer l'écran du récepteur.",
+     "Ouvrez-le dans la liste des plugins sous le nom LCD Pages, ou depuis Abo Arslan Panel.",
+     "Choisissez les pages et la durée de chacune.",
+     "Appuyez sur enregistrer et essayer, et regardez l'afficheur."
+    ],
+    "notes": [
+     "Il faut un afficheur couleur en façade de 800x480.",
+     "Les pages des moteurs n'apparaissent qu'avec Ultimate Signal 3X."
+    ],
+    "tech": [
+     [
+      "Récepteur",
+      "Récepteurs Enigma2 (tous processeurs)"
+     ],
+     [
+      "Python",
+      "3.12 à 3.14"
+     ],
+     [
+      "Essayé sur",
+      "EGAMI 11.0, Python 3.13"
+     ],
+     [
+      "Espace occupé",
+      "7 Mo"
+     ],
+     [
+      "Après l'installation",
+      "Seul l'écran redémarre"
+     ],
+     [
+      "Paquet",
+      "enigma2-plugin-extensions-pharaohlcd"
+     ]
+    ]
+   },
+   "needs_fr": "Il faut un récepteur avec afficheur couleur de 800x480 en façade, comme le Vu+ Ultimo 4K.",
+   "page_de": {
+    "lead": "Macht aus dem Farbdisplay vorn am Receiver eine lebendige Tafel: das Senderlogo, dann Seiten für Motoren, Signal, Gebet und Wetter.",
+    "more": [
+     [
+      "Eine eigene Hauptseite",
+      "Ein großes Logo, das Programm mit Restzeit und das Signalguthaben."
+     ],
+     [
+      "Eine Seite für jeden Motor",
+      "Skew, Linse und Feedhorn, jeder klar auf eigener Seite."
+     ],
+     [
+      "Signal und Sender",
+      "Stärke, Qualität und dB, und was ein GX-Receiver melden würde."
+     ],
+     [
+      "Gebet und Wetter",
+      "Die Gebetszeiten und das Wetter deiner Stadt."
+     ],
+     [
+      "In deiner Reihenfolge",
+      "Wie lange jede Seite bleibt, wie viele Runden bis die Hauptseite stehen bleibt, und welche Seiten erscheinen."
+     ]
+    ],
+    "steps": [
+     "Installiere es auf dieser Seite und stimme dem Neustart des Receiver-Bildschirms zu.",
+     "Öffne es in der Plugin-Liste als LCD Pages oder über Abo Arslan Panel.",
+     "Wähle die Seiten und wie lange jede bleibt.",
+     "Drücke Speichern und Testen und schau aufs Frontdisplay."
+    ],
+    "notes": [
+     "Es braucht ein Farbdisplay vorn mit 800x480.",
+     "Die Motorseiten erscheinen nur mit Ultimate Signal 3X."
+    ],
+    "tech": [
+     [
+      "Receiver",
+      "Enigma2-Receiver (alle Prozessoren)"
+     ],
+     [
+      "Python",
+      "3.12 bis 3.14"
+     ],
+     [
+      "Getestet auf",
+      "EGAMI 11.0, Python 3.13"
+     ],
+     [
+      "Platzbedarf",
+      "7 MB"
+     ],
+     [
+      "Nach der Installation",
+      "Nur der Bildschirm startet neu"
+     ],
+     [
+      "Paket",
+      "enigma2-plugin-extensions-pharaohlcd"
+     ]
+    ]
+   },
+   "needs_de": "Es braucht einen Receiver mit 800x480-Farbdisplay vorn, etwa die Vu+ Ultimo 4K.",
    "shots": [
     "shots/pharaoh-lcd/1.jpg",
     "shots/pharaoh-lcd/2.jpg",
@@ -3137,6 +4853,126 @@
      ]
     ]
    },
+   "page_fr": {
+    "lead": "Une seule porte vers tous les plugins d'Abo Arslan : une liste numérotée qui ouvre chacun d'un chiffre de la télécommande, au lieu de chercher parmi des dizaines d'icônes.",
+    "more": [
+     [
+      "Ouverture par numéro",
+      "Chaque plugin a son chiffre ; appuyez et il s'ouvre."
+     ],
+     [
+      "Des lignes vivantes",
+      "Sous chacun, l'état du moment : signal, prochaine prière, météo, espace libre."
+     ],
+     [
+      "Mises à jour sur place",
+      "Signale une nouvelle version et l'installe sous vos yeux, étape par étape."
+     ],
+     [
+      "Votre propre ordre",
+      "Ajoutez, retirez, et placez en tête ce que vous utilisez le plus."
+     ],
+     [
+      "Un écran de plugins ordonné",
+      "Rassemble nos plugins à l'intérieur, ou les remet dehors, à votre guise."
+     ]
+    ],
+    "steps": [
+     "Installez-le depuis cette page et acceptez de redémarrer l'écran du récepteur.",
+     "Ouvrez Abo Arslan Panel dans la liste des plugins.",
+     "Appuyez sur le chiffre d'un plugin, ou déplacez-vous avec les flèches et appuyez sur OK.",
+     "Le vert ajoute un plugin à la liste ou l'en retire."
+    ],
+    "notes": [
+     "Il ne montre que ce qui est installé."
+    ],
+    "tech": [
+     [
+      "Récepteur",
+      "Récepteurs Enigma2 (tous processeurs)"
+     ],
+     [
+      "Python",
+      "3.12 à 3.14"
+     ],
+     [
+      "Essayé sur",
+      "EGAMI 11.0, Python 3.13"
+     ],
+     [
+      "Espace occupé",
+      "3 Mo"
+     ],
+     [
+      "Après l'installation",
+      "Seul l'écran redémarre"
+     ],
+     [
+      "Paquet",
+      "enigma2-plugin-extensions-pharaohpanel"
+     ]
+    ]
+   },
+   "page_de": {
+    "lead": "Eine Tür zu allen Plugins von Abo Arslan: eine nummerierte Liste, die jedes mit einer Ziffer der Fernbedienung öffnet, statt unter Dutzenden Symbolen zu suchen.",
+    "more": [
+     [
+      "Öffnen per Nummer",
+      "Jedes Plugin hat seine Ziffer; drücke sie, und es öffnet."
+     ],
+     [
+      "Lebendige Zeilen",
+      "Unter jedem steht der aktuelle Stand: Signal, nächstes Gebet, Wetter, freier Platz."
+     ],
+     [
+      "Updates an Ort und Stelle",
+      "Meldet eine neue Version und installiert sie vor deinen Augen, Schritt für Schritt."
+     ],
+     [
+      "Deine eigene Reihenfolge",
+      "Füge hinzu, entferne und stelle nach vorn, was du am meisten nutzt."
+     ],
+     [
+      "Ein aufgeräumter Plugin-Bildschirm",
+      "Sammelt unsere Plugins im Inneren oder legt sie wieder nach außen, wie du willst."
+     ]
+    ],
+    "steps": [
+     "Installiere es auf dieser Seite und stimme dem Neustart des Receiver-Bildschirms zu.",
+     "Öffne Abo Arslan Panel in der Plugin-Liste.",
+     "Drücke die Ziffer eines Plugins, oder gehe mit den Pfeilen und drücke OK.",
+     "Grün fügt ein Plugin zur Liste hinzu oder nimmt es heraus."
+    ],
+    "notes": [
+     "Es zeigt nur, was installiert ist."
+    ],
+    "tech": [
+     [
+      "Receiver",
+      "Enigma2-Receiver (alle Prozessoren)"
+     ],
+     [
+      "Python",
+      "3.12 bis 3.14"
+     ],
+     [
+      "Getestet auf",
+      "EGAMI 11.0, Python 3.13"
+     ],
+     [
+      "Platzbedarf",
+      "3 MB"
+     ],
+     [
+      "Nach der Installation",
+      "Nur der Bildschirm startet neu"
+     ],
+     [
+      "Paket",
+      "enigma2-plugin-extensions-pharaohpanel"
+     ]
+    ]
+   },
    "shots": [
     "shots/pharaoh-panel/1.jpg",
     "shots/pharaoh-panel/2.jpg",
@@ -3333,6 +5169,122 @@
      ]
     ]
    },
+   "page_fr": {
+    "lead": "Un nouveau skin chaque jour sans rien faire : à tour de rôle, ou un skin précis pour chaque jour de la semaine.",
+    "more": [
+     [
+      "À tour de rôle",
+      "Choisissez les skins et leur ordre ; chaque jour, le suivant arrive."
+     ],
+     [
+      "Par jour de semaine",
+      "Chaque jour a le sien, comme Al-Haram le vendredi."
+     ],
+     [
+      "En garder un",
+      "Celui du jour vous plaît ? Gardez-le jusqu'à ce que vous vouliez reprendre la rotation."
+     ],
+     [
+      "Discret",
+      "Il change pendant que le récepteur dort, demande d'abord si vous regardez, et jamais pendant un enregistrement."
+     ]
+    ],
+    "steps": [
+     "Installez-le depuis cette page et acceptez de redémarrer l'écran du récepteur.",
+     "Ouvrez-le dans la liste des plugins sous le nom Daily Skin, ou depuis Abo Arslan Panel.",
+     "Choisissez « à tour de rôle » ou « par jour de semaine » et prenez les skins.",
+     "Réglez l'heure où commence un jour, puis appuyez sur rouge pour démarrer."
+    ],
+    "notes": [
+     "Il faut au moins deux skins de ce magasin.",
+     "L'application Skin du jour le commande depuis le téléphone."
+    ],
+    "tech": [
+     [
+      "Récepteur",
+      "Récepteurs Enigma2 (tous processeurs)"
+     ],
+     [
+      "Python",
+      "3.12 à 3.14"
+     ],
+     [
+      "Essayé sur",
+      "EGAMI 11.0, Python 3.13"
+     ],
+     [
+      "Espace occupé",
+      "2 Mo"
+     ],
+     [
+      "Après l'installation",
+      "Seul l'écran redémarre"
+     ],
+     [
+      "Paquet",
+      "enigma2-plugin-extensions-dailyskin"
+     ]
+    ]
+   },
+   "fr": "Skin du jour",
+   "page_de": {
+    "lead": "Jeden Tag ein neuer Skin ohne Zutun: der Reihe nach, oder ein bestimmter Skin für jeden Wochentag.",
+    "more": [
+     [
+      "Der Reihe nach",
+      "Wähle die Skins und ihre Reihenfolge; jeden Tag kommt der nächste."
+     ],
+     [
+      "Nach Wochentag",
+      "Jeder Tag hat seinen eigenen, etwa Al-Haram am Freitag."
+     ],
+     [
+      "Einen behalten",
+      "Gefällt dir der heutige? Behalte ihn, bis du die Reihe wieder willst."
+     ],
+     [
+      "Rücksichtsvoll",
+      "Es wechselt, während der Receiver schläft, fragt vorher, wenn du schaust, und nie während einer Aufnahme."
+     ]
+    ],
+    "steps": [
+     "Installiere es auf dieser Seite und stimme dem Neustart des Receiver-Bildschirms zu.",
+     "Öffne es in der Plugin-Liste als Daily Skin oder über Abo Arslan Panel.",
+     "Wähle „der Reihe nach“ oder „nach Wochentag“ und nimm die Skins.",
+     "Stelle ein, wann ein Tag beginnt, und drücke dann Rot zum Starten."
+    ],
+    "notes": [
+     "Es braucht mindestens zwei Skins aus diesem Store.",
+     "Die App Skin des Tages steuert es vom Handy."
+    ],
+    "tech": [
+     [
+      "Receiver",
+      "Enigma2-Receiver (alle Prozessoren)"
+     ],
+     [
+      "Python",
+      "3.12 bis 3.14"
+     ],
+     [
+      "Getestet auf",
+      "EGAMI 11.0, Python 3.13"
+     ],
+     [
+      "Platzbedarf",
+      "2 MB"
+     ],
+     [
+      "Nach der Installation",
+      "Nur der Bildschirm startet neu"
+     ],
+     [
+      "Paket",
+      "enigma2-plugin-extensions-dailyskin"
+     ]
+    ]
+   },
+   "de": "Skin des Tages",
    "shots": [
     "shots/daily-skin/1.jpg",
     "shots/daily-skin/2.jpg"
@@ -3516,6 +5468,120 @@
      ],
      [
       "Package",
+      "enigma2-plugin-extensions-adhkar"
+     ]
+    ]
+   },
+   "page_fr": {
+    "lead": "Une invocation qui apparaît à l'écran à intervalles réguliers et s'en va toute seule, sans interrompre ce que vous regardez.",
+    "more": [
+     [
+      "Dix invocations connues",
+      "Choisissez celles que vous voulez ; elles viennent à tour de rôle."
+     ],
+     [
+      "À votre rythme",
+      "Tous les quarts d'heure, toutes les demi-heures ou toutes les heures."
+     ],
+     [
+      "Jamais gênant",
+      "Elle se pose seulement sur la chaîne, et toutes les touches de la télécommande continuent de marcher."
+     ],
+     [
+      "Silence la nuit",
+      "Il peut se taire de minuit à six heures."
+     ]
+    ],
+    "steps": [
+     "Installez-le depuis cette page et acceptez de redémarrer l'écran du récepteur.",
+     "Ouvrez-le dans la liste des plugins sous le nom Adhkar, ou depuis Abo Arslan Panel.",
+     "Prenez celles que vous voulez avec OK, puis leur fréquence.",
+     "Choisissez le haut ou le bas de l'écran, et la durée d'affichage."
+    ],
+    "notes": [
+     "Cela n'entre pas dans un enregistrement.",
+     "Composé dans la police arabe Amiri."
+    ],
+    "tech": [
+     [
+      "Récepteur",
+      "Récepteurs Enigma2 (tous processeurs)"
+     ],
+     [
+      "Python",
+      "3.12 à 3.14"
+     ],
+     [
+      "Essayé sur",
+      "EGAMI 11.0, Python 3.13"
+     ],
+     [
+      "Espace occupé",
+      "2 Mo"
+     ],
+     [
+      "Après l'installation",
+      "Seul l'écran redémarre"
+     ],
+     [
+      "Paquet",
+      "enigma2-plugin-extensions-adhkar"
+     ]
+    ]
+   },
+   "page_de": {
+    "lead": "Ein Gedenkwort, das regelmäßig auf dem Fernseher erscheint und von selbst verschwindet, ohne dein Programm zu unterbrechen.",
+    "more": [
+     [
+      "Zehn bekannte",
+      "Wähle, welche du willst; sie kommen der Reihe nach."
+     ],
+     [
+      "In deinem Takt",
+      "Jede Viertelstunde, halbe Stunde oder Stunde."
+     ],
+     [
+      "Nie im Weg",
+      "Es liegt nur über dem Sender, und jede Taste der Fernbedienung geht weiter."
+     ],
+     [
+      "Nachts still",
+      "Es kann von Mitternacht bis sechs schweigen."
+     ]
+    ],
+    "steps": [
+     "Installiere es auf dieser Seite und stimme dem Neustart des Receiver-Bildschirms zu.",
+     "Öffne es in der Plugin-Liste als Adhkar oder über Abo Arslan Panel.",
+     "Wähle die gewünschten mit OK, dann wie oft sie kommen.",
+     "Wähle oben oder unten auf dem Bildschirm und wie lange sie bleiben."
+    ],
+    "notes": [
+     "Es gelangt nicht in eine Aufnahme.",
+     "Gesetzt in der arabischen Schrift Amiri."
+    ],
+    "tech": [
+     [
+      "Receiver",
+      "Enigma2-Receiver (alle Prozessoren)"
+     ],
+     [
+      "Python",
+      "3.12 bis 3.14"
+     ],
+     [
+      "Getestet auf",
+      "EGAMI 11.0, Python 3.13"
+     ],
+     [
+      "Platzbedarf",
+      "2 MB"
+     ],
+     [
+      "Nach der Installation",
+      "Nur der Bildschirm startet neu"
+     ],
+     [
+      "Paket",
       "enigma2-plugin-extensions-adhkar"
      ]
     ]
@@ -3728,6 +5794,128 @@
      ]
     ]
    },
+   "page_fr": {
+    "lead": "Un lecteur multimédia complet pour le récepteur : films, musique, images et listes M3U, depuis son disque dur ou un disque réseau.",
+    "more": [
+     [
+      "Musique",
+      "La pochette, le chanteur et un égaliseur qui bouge avec le vrai son."
+     ],
+     [
+      "Films",
+      "Choix de la langue audio et des sous-titres, avance et retour."
+     ],
+     [
+      "Images",
+      "Un diaporama qui défile tout seul."
+     ],
+     [
+      "Listes IPTV",
+      "Lit les listes M3U avec leurs groupes."
+     ],
+     [
+      "Une chaîne de remplacement",
+      "Liez une chaîne que vous ne recevez pas à une chaîne IPTV lue à sa place."
+     ]
+    ],
+    "steps": [
+     "Installez-le depuis cette page et acceptez de redémarrer l'écran du récepteur.",
+     "Ouvrez-le dans la liste des plugins sous le nom Nile Player, ou depuis Abo Arslan Panel.",
+     "Choisissez le disque et le dossier, et appuyez sur OK sur un fichier.",
+     "Pour une commande plus facile, installez l'application Nile Player sur le téléphone."
+    ],
+    "notes": [
+     "Certains types de vidéo dépassent la puce du récepteur ; le lecteur le dit, et vous pouvez les lire sur le téléphone.",
+     "Listes et abonnements IPTV sont les vôtres ; le lecteur n'apporte aucune chaîne."
+    ],
+    "tech": [
+     [
+      "Récepteur",
+      "Récepteurs Enigma2 (tous processeurs)"
+     ],
+     [
+      "Python",
+      "3.12 à 3.14"
+     ],
+     [
+      "Essayé sur",
+      "EGAMI 11.0, Python 3.13"
+     ],
+     [
+      "Espace occupé",
+      "2 Mo"
+     ],
+     [
+      "Après l'installation",
+      "Seul l'écran redémarre"
+     ],
+     [
+      "Paquet",
+      "enigma2-plugin-extensions-nileplayer"
+     ]
+    ]
+   },
+   "page_de": {
+    "lead": "Ein vollständiger Mediaplayer für den Receiver: Filme, Musik, Bilder und M3U-Listen, von seiner Festplatte oder einer Netzwerkfestplatte.",
+    "more": [
+     [
+      "Musik",
+      "Das Cover, der Sänger und ein Equalizer, der sich mit dem echten Ton bewegt."
+     ],
+     [
+      "Filme",
+      "Wahl von Tonsprache und Untertiteln, vor und zurück."
+     ],
+     [
+      "Bilder",
+      "Eine Schau, die von selbst läuft."
+     ],
+     [
+      "IPTV-Listen",
+      "Spielt M3U-Listen mit ihren Gruppen."
+     ],
+     [
+      "Ein Ersatzsender",
+      "Verknüpfe einen Sender, den du nicht empfängst, mit einem IPTV-Sender, der an seiner Stelle läuft."
+     ]
+    ],
+    "steps": [
+     "Installiere es auf dieser Seite und stimme dem Neustart des Receiver-Bildschirms zu.",
+     "Öffne es in der Plugin-Liste als Nile Player oder über Abo Arslan Panel.",
+     "Wähle Festplatte und Ordner und drücke OK auf einer Datei.",
+     "Für leichtere Bedienung installiere die App Nile Player auf dem Handy."
+    ],
+    "notes": [
+     "Manche Videoarten kann der Chip des Receivers nicht; der Player sagt es, und du kannst sie auf dem Handy abspielen.",
+     "IPTV-Listen und Abos sind deine eigenen; der Player bringt keine Sender mit."
+    ],
+    "tech": [
+     [
+      "Receiver",
+      "Enigma2-Receiver (alle Prozessoren)"
+     ],
+     [
+      "Python",
+      "3.12 bis 3.14"
+     ],
+     [
+      "Getestet auf",
+      "EGAMI 11.0, Python 3.13"
+     ],
+     [
+      "Platzbedarf",
+      "2 MB"
+     ],
+     [
+      "Nach der Installation",
+      "Nur der Bildschirm startet neu"
+     ],
+     [
+      "Paket",
+      "enigma2-plugin-extensions-nileplayer"
+     ]
+    ]
+   },
    "shots": [
     "shots/nile-player/1.jpg",
     "shots/nile-player/2.jpg"
@@ -3926,6 +6114,118 @@
      ]
     ]
    },
+   "page_fr": {
+    "lead": "Trouve les fichiers dont le récepteur n'a plus besoin et libère leur place sans risque, avec une corbeille pour revenir en arrière.",
+    "more": [
+     [
+      "Un examen approfondi",
+      "Anciens journaux de plantage, fichiers temporaires, restes de timeshift, fichiers d'installation."
+     ],
+     [
+      "Les restes",
+      "Ce que plugins, skins et enregistrements ont laissé après leur suppression."
+     ],
+     [
+      "Une corbeille",
+      "Tout ce qui n'est pas sûr à cent pour cent va à la corbeille et peut revenir."
+     ],
+     [
+      "Expliqué d'abord",
+      "Chaque ligne dit ce que c'est, et si c'est supprimé ou mis à la corbeille."
+     ]
+    ],
+    "steps": [
+     "Installez-le depuis cette page et acceptez de redémarrer l'écran du récepteur.",
+     "Ouvrez-le dans la liste des plugins sous le nom Smart Cleaner, ou depuis Abo Arslan Panel.",
+     "Regardez ce qui est coché, et ouvrez les détails si vous voulez.",
+     "Appuyez sur nettoyer ; pour revenir, ouvrez la corbeille et restaurez."
+    ],
+    "notes": [
+     "Il ne touche ni aux chaînes, ni aux réglages, ni aux enregistrements existants."
+    ],
+    "tech": [
+     [
+      "Récepteur",
+      "Récepteurs Enigma2 (tous processeurs)"
+     ],
+     [
+      "Python",
+      "3.12 à 3.14"
+     ],
+     [
+      "Essayé sur",
+      "EGAMI 11.0, Python 3.13"
+     ],
+     [
+      "Espace occupé",
+      "4 Mo"
+     ],
+     [
+      "Après l'installation",
+      "Seul l'écran redémarre"
+     ],
+     [
+      "Paquet",
+      "enigma2-plugin-extensions-pharaohcleaner"
+     ]
+    ]
+   },
+   "page_de": {
+    "lead": "Findet Dateien, die der Receiver nicht mehr braucht, und gibt ihren Platz sicher frei, mit einem Papierkorb für den Rückweg.",
+    "more": [
+     [
+      "Ein gründlicher Blick",
+      "Alte Absturzprotokolle, temporäre Dateien, Timeshift-Reste, Installationsdateien."
+     ],
+     [
+      "Überbleibsel",
+      "Was Plugins, Skins und Aufnahmen beim Löschen zurückließen."
+     ],
+     [
+      "Ein Papierkorb",
+      "Was nicht zweifelsfrei ist, kommt in den Papierkorb und lässt sich zurückholen."
+     ],
+     [
+      "Erst erklärt",
+      "Jeder Eintrag sagt, was er ist und ob er gelöscht wird oder in den Papierkorb kommt."
+     ]
+    ],
+    "steps": [
+     "Installiere es auf dieser Seite und stimme dem Neustart des Receiver-Bildschirms zu.",
+     "Öffne es in der Plugin-Liste als Smart Cleaner oder über Abo Arslan Panel.",
+     "Sieh dir das Markierte an und öffne bei Bedarf die Details.",
+     "Drücke Bereinigen; für den Rückweg öffne den Papierkorb und hole zurück."
+    ],
+    "notes": [
+     "Es rührt weder Sender noch Einstellungen noch vorhandene Aufnahmen an."
+    ],
+    "tech": [
+     [
+      "Receiver",
+      "Enigma2-Receiver (alle Prozessoren)"
+     ],
+     [
+      "Python",
+      "3.12 bis 3.14"
+     ],
+     [
+      "Getestet auf",
+      "EGAMI 11.0, Python 3.13"
+     ],
+     [
+      "Platzbedarf",
+      "4 MB"
+     ],
+     [
+      "Nach der Installation",
+      "Nur der Bildschirm startet neu"
+     ],
+     [
+      "Paket",
+      "enigma2-plugin-extensions-pharaohcleaner"
+     ]
+    ]
+   },
    "shots": [
     "shots/pharaoh-cleaner/1.jpg",
     "shots/pharaoh-cleaner/2.jpg",
@@ -3944,28 +6244,30 @@
    "en": "Enigma Tools Ultimate",
    "about_ar": "مركز التحكم الكامل في الريسيفر من هاتفك: الريموت والقنوات والإشارة والملفات والنسخ الاحتياطي في تطبيق واحد.\n\nالمميزات:\n• ريموت ومشاهدة: ريموت كامل، وقائمة قنوات تغيّرها بلمسة، ومشاهدة قناة على الهاتف والتلفزيون على غيرها.\n• الإشارة والطبق: كاشف إشارة حي لضبط الطبق من السطح، ومسح للقمر مع تقرير PDF.\n• القنوات واللوجوهات: ترتيب الباقات، واقتراح لوجو لكل قناة، وتوحيد لوجوهات التلفزيون والشاشة الأمامية.\n• الملفات والوسائط: مدير ملفات بين الهاتف والريسيفر، وتشغيل ما على القرص من فيديو وصوت وصور.\n• الصيانة: تركيب الإضافات وحذفها، وتبديل السكنات، ونسخ احتياطي، وحالة المعالج والذاكرة والحرارة.\n• للمحترفين: أوامر Telnet، والتحكم في المواتير الثلاثة، وتصوير شاشة التلفزيون.\n\nطريقة الاستخدام:\n1. ثبّت التطبيق وافتحه والهاتف على شبكة الريسيفر نفسها.\n2. افتح التطبيق، وسيجد الريسيفر على الشبكة وحده، ثم اكتب كلمة السر إن وُجدت.\n3. تنقّل بين الصفحات من الشريط السفلي.\n4. قبل أي تعديل كبير خذ نسخة احتياطية من صفحة الصيانة.\n\nمعلومات مهمة:\n• للاستخدام من خارج المنزل شغّل Tailscale على الهاتف والريسيفر.",
    "about_en": "The complete control centre of your receiver on the phone: remote, channels, signal, files and backup in one app.\n\nFeatures:\n• Remote and watching: A full remote control, channels at a touch, and one channel on the phone while the television shows another.\n• Signal and dish: A live sat finder for the roof, and a scan of the satellite with a PDF report.\n• Channels and logos: Bouquets in order, a logo suggested for every channel, and the same logos on television and front display.\n• Files and media: A file manager between phone and receiver, and the films, music and pictures of the hard disk.\n• Upkeep: Install and remove plug-ins, change skins, make backups, and see processor, memory and temperature.\n• For experts: Telnet commands, the three motors, and pictures of the television screen.\n\nHow to use:\n1. Install the app and open it with the phone on the receiver's network.\n2. Open the app; it finds the receiver on the network by itself. Type its password if it has one.\n3. Move between the pages with the bar at the foot.\n4. Make a backup before any large change.\n\nGood to know:\n• From outside your home, run Tailscale on the phone and on the receiver.",
-   "news_ar": "زرار جديد جنب التحديث: الفحص الذاتي، بعلامة عين حورس. البرنامج يمشي على صفحاته لوحده ويطلّع تقرير PDF.",
-   "news_en": "A new key beside the update: the self-check, with the Eye of Horus. The app goes through its pages by itself and makes a PDF report.",
-   "version": "20.3",
+   "news_ar": "لغتين جداد: الفرنسية والألمانية، مع العربية والإنجليزية. تختار اللغة من زرارها فوق.",
+   "news_en": "Two new languages: French and German, beside Arabic and English. Choose with the language key at the top.",
+   "version": "20.4",
    "package": "com.abuarslan.e2remote",
-   "code": 126,
-   "file": "files/Enigma_Tools_Ultimate_20.3.apk",
-   "size": 12598086,
-   "sha256": "7e5087bd28baf5f8d8bc3fd5d94571ec25ef765f6a0b323e16f3e07e94e44c24",
+   "code": 127,
+   "news_fr": "Deux nouvelles langues : le français et l'allemand, avec l'arabe et l'anglais. Choisissez avec la touche de langue en haut.",
+   "news_de": "Zwei neue Sprachen: Französisch und Deutsch, neben Arabisch und Englisch. Wähle mit der Sprachtaste oben.",
+   "file": "files/Enigma_Tools_Ultimate_20.4.apk",
+   "size": 12676028,
+   "sha256": "7232cf58e0b118c49fb933aa4941514649025861e76dd98b66bb3a55f78d8237",
    "older": [
+    {
+     "version": "20.3",
+     "size": 12598086,
+     "sha256": "7e5087bd28baf5f8d8bc3fd5d94571ec25ef765f6a0b323e16f3e07e94e44c24",
+     "code": 126,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/f259ee619f8afe06d4ba19cd7d24ae76797ea040/files/Enigma_Tools_Ultimate_20.3.apk"
+    },
     {
      "version": "20.2",
      "size": 12593990,
      "sha256": "f879b24b1dc4b272bbc1c6bda73bf5e21b119725f5c76ec3f3ad20978f2eb244",
      "code": 125,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/320e7239cdb565d2a5ceffd3b92ba4881be42286/files/Enigma_Tools_Ultimate_20.2.apk"
-    },
-    {
-     "version": "20.1",
-     "size": 12598086,
-     "sha256": "12d0436ee7e20afd3d2adbfe0789ab95049cd2f743f2987db298b3bf20621726",
-     "code": 124,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/832a12fbeb3a607a98c5dd2890bc1928febda260/files/Enigma_Tools_Ultimate_20.1.apk"
     }
    ],
    "date": "2026-12-27",
@@ -4022,7 +6324,7 @@
      ],
      [
       "اللغات",
-      "العربية والإنجليزية"
+      "العربية والإنجليزية والفرنسية والألمانية"
      ],
      [
       "اسم الحزمة",
@@ -4082,10 +6384,130 @@
      ],
      [
       "Languages",
-      "Arabic and English"
+      "Arabic, English, French and German"
      ],
      [
       "Package",
+      "com.abuarslan.e2remote"
+     ]
+    ]
+   },
+   "page_fr": {
+    "lead": "Le centre de commande complet de votre récepteur sur le téléphone : télécommande, chaînes, signal, fichiers et sauvegarde en une application.",
+    "more": [
+     [
+      "Télécommande et visionnage",
+      "Une télécommande complète, les chaînes d'un geste, et une chaîne sur le téléphone pendant que le téléviseur en montre une autre."
+     ],
+     [
+      "Signal et parabole",
+      "Un chercheur de satellite en direct pour le toit, et un balayage du satellite avec rapport PDF."
+     ],
+     [
+      "Chaînes et logos",
+      "Des bouquets en ordre, un logo proposé pour chaque chaîne, et les mêmes logos sur le téléviseur et l'afficheur."
+     ],
+     [
+      "Fichiers et médias",
+      "Un gestionnaire de fichiers entre téléphone et récepteur, et les films, la musique et les images du disque dur."
+     ],
+     [
+      "Entretien",
+      "Installer et supprimer des plugins, changer de skin, faire des sauvegardes, et voir processeur, mémoire et température."
+     ],
+     [
+      "Pour les experts",
+      "Commandes Telnet, les trois moteurs, et des images de l'écran du téléviseur."
+     ]
+    ],
+    "steps": [
+     "Installez l'application et ouvrez-la, le téléphone étant sur le réseau du récepteur.",
+     "Ouvrez l'application ; elle trouve seule le récepteur sur le réseau. Saisissez son mot de passe s'il en a un.",
+     "Passez d'une page à l'autre avec la barre du bas.",
+     "Faites une sauvegarde avant tout grand changement."
+    ],
+    "notes": [
+     "Hors de la maison, activez Tailscale sur le téléphone et sur le récepteur."
+    ],
+    "tech": [
+     [
+      "Téléphone",
+      "Android 5.0 ou plus (API 21)"
+     ],
+     [
+      "Conçu pour",
+      "Android 14 (API 34)"
+     ],
+     [
+      "Récepteur",
+      "Tout récepteur Enigma2 avec OpenWebif"
+     ],
+     [
+      "Langues",
+      "Arabe, anglais, français et allemand"
+     ],
+     [
+      "Paquet",
+      "com.abuarslan.e2remote"
+     ]
+    ]
+   },
+   "page_de": {
+    "lead": "Die komplette Steuerzentrale deines Receivers auf dem Handy: Fernbedienung, Sender, Signal, Dateien und Sicherung in einer App.",
+    "more": [
+     [
+      "Fernbedienung und Schauen",
+      "Eine volle Fernbedienung, Sender per Tippen, und ein Sender auf dem Handy, während der Fernseher einen anderen zeigt."
+     ],
+     [
+      "Signal und Schüssel",
+      "Ein Live-Satfinder fürs Dach und ein Satellitenscan mit PDF-Bericht."
+     ],
+     [
+      "Sender und Logos",
+      "Geordnete Bouquets, ein Logovorschlag für jeden Sender und dieselben Logos auf Fernseher und Frontdisplay."
+     ],
+     [
+      "Dateien und Medien",
+      "Ein Dateimanager zwischen Handy und Receiver, und Filme, Musik und Bilder der Festplatte."
+     ],
+     [
+      "Pflege",
+      "Plugins installieren und entfernen, Skins wechseln, sichern, und Prozessor, Speicher und Temperatur sehen."
+     ],
+     [
+      "Für Experten",
+      "Telnet-Befehle, die drei Motoren und Bilder des Fernsehbildschirms."
+     ]
+    ],
+    "steps": [
+     "Installiere die App und öffne sie, wenn das Handy im Netzwerk des Receivers ist.",
+     "Öffne die App; sie findet den Receiver im Netzwerk selbst. Tippe sein Passwort ein, wenn er eines hat.",
+     "Wechsle mit der Leiste unten zwischen den Seiten.",
+     "Mach vor jeder großen Änderung eine Sicherung."
+    ],
+    "notes": [
+     "Unterwegs muss Tailscale auf Handy und Receiver laufen."
+    ],
+    "tech": [
+     [
+      "Handy",
+      "Android 5.0 oder neuer (API 21)"
+     ],
+     [
+      "Gebaut für",
+      "Android 14 (API 34)"
+     ],
+     [
+      "Receiver",
+      "Jeder Enigma2-Receiver mit OpenWebif"
+     ],
+     [
+      "Sprachen",
+      "Arabisch, Englisch, Französisch und Deutsch"
+     ],
+     [
+      "Paket",
       "com.abuarslan.e2remote"
      ]
     ]
@@ -4122,30 +6544,32 @@
    "en": "Picon LCD",
    "about_ar": "استوديو كامل للشاشة الأمامية للريسيفر: لوجوهات واضحة بالمقاس الصحيح، وتحكم في كل ما يظهر عليها.\n\nالمميزات:\n• لوجوهات بالمقاس: يقرأ مساحة اللوجو من سكن شاشتك، ويكبّر الصغير ويوضّح حوافه.\n• الوضع الذكي: خلفية بيضاء فقط خلف اللوجوهات الداكنة التي تختفي على الأسود.\n• لوجوهات IPTV: يتعرف على القناة من اسمها ويجد لها لوجو.\n• معاينة قبل الإرسال: ترى النتيجة على شكل شاشتك أولًا.\n• الشاشة من الهاتف: صورة حية لها، والسطوع، وصفحات المواتير والإشارة والطقس.\n\nطريقة الاستخدام:\n1. افتح التطبيق، وسيجد الريسيفر على الشبكة وحده، ثم اكتب كلمة السر إن وُجدت.\n2. اختر الوضع الذكي أو خلفية واحدة للكل.\n3. راجع المعاينة ثم أرسل إلى الريسيفر.\n4. عند إضافة قنوات جديدة استخدم زر القنوات الجديدة فقط.\n\nمعلومات مهمة:\n• اللوجوهات الأصلية لا تُمس، ويمكن الرجوع بضغطة.\n• يحتاج إلى ريسيفر بشاشة أمامية ملونة، مثل Vu+ Ultimo 4K.",
    "about_en": "A complete studio for the display at the front of the receiver: clear logos in the right size, and control over all that it shows.\n\nFeatures:\n• Logos that fit: Reads the place of the logo from the skin of your display, enlarges small ones and sharpens their edges.\n• Smart mode: White only behind dark logos that would vanish on black.\n• Logos for IPTV: Knows a channel by its name and finds a logo for it.\n• See it first: The result on a picture of your display, before it is sent.\n• The display on the phone: A live picture of it, its brightness, and the pages for motors, signal and weather.\n\nHow to use:\n1. Open the app; it finds the receiver on the network by itself. Type its password if it has one.\n2. Choose the smart mode, or one background for all.\n3. Look at the preview, then send it to the receiver.\n4. After adding channels use the key for new channels only.\n\nGood to know:\n• The original logos are not touched, and one key brings them back.\n• It needs a receiver with a colour front display, such as the Vu+ Ultimo 4K.",
-   "news_ar": "زرار جديد جنب التحديث: الفحص الذاتي، بعلامة عين حورس. البرنامج يمشي على صفحاته لوحده ويطلّع تقرير PDF.",
-   "news_en": "A new key beside the update: the self-check, with the Eye of Horus. The app goes through its pages by itself and makes a PDF report.",
-   "version": "2.12",
+   "news_ar": "لغتين جداد: الفرنسية والألمانية، مع العربية والإنجليزية. تختار اللغة من زرارها فوق.",
+   "news_en": "Two new languages: French and German, beside Arabic and English. Choose with the language key at the top.",
+   "version": "2.13",
    "package": "com.abuarslan.lcd",
-   "code": 23,
+   "code": 24,
    "needs_ar": "أندرويد 5 أو أحدث، وريسيفر Enigma2 بشاشة أمامية ملونة على نفس الشبكة.",
    "needs_en": "Android 5 or newer, and an Enigma2 receiver with a colour front display on the same network.",
-   "file": "files/Picon_LCD_2.12.apk",
-   "size": 1409909,
-   "sha256": "34e70dc38f2fc9df35101c4aefa420d4abf59c12c3f633d54d5dab54ad2a516f",
+   "news_fr": "Deux nouvelles langues : le français et l'allemand, avec l'arabe et l'anglais. Choisissez avec la touche de langue en haut.",
+   "news_de": "Zwei neue Sprachen: Französisch und Deutsch, neben Arabisch und Englisch. Wähle mit der Sprachtaste oben.",
+   "file": "files/Picon_LCD_2.13.apk",
+   "size": 1430507,
+   "sha256": "8c9236c524cd67120b61fdefd94f2ffb219c94f11dc0f22dcc7534d20b52559e",
    "older": [
+    {
+     "version": "2.12",
+     "size": 1409909,
+     "sha256": "34e70dc38f2fc9df35101c4aefa420d4abf59c12c3f633d54d5dab54ad2a516f",
+     "code": 23,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/f259ee619f8afe06d4ba19cd7d24ae76797ea040/files/Picon_LCD_2.12.apk"
+    },
     {
      "version": "2.11",
      "size": 1409909,
      "sha256": "556883b4afc02c504b801d6328345f49c615f8e3a9f813f4f7aa02fef2dbb5de",
      "code": 22,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/320e7239cdb565d2a5ceffd3b92ba4881be42286/files/Picon_LCD_2.11.apk"
-    },
-    {
-     "version": "2.10",
-     "size": 1409909,
-     "sha256": "73c55d1508e6d77993755a7ec6bb6645d48d192e36f4943145078ba0cbeae124",
-     "code": 21,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/832a12fbeb3a607a98c5dd2890bc1928febda260/files/Picon_LCD_2.10.apk"
     }
    ],
    "date": "2026-12-27",
@@ -4199,7 +6623,7 @@
      ],
      [
       "اللغات",
-      "العربية والإنجليزية"
+      "العربية والإنجليزية والفرنسية والألمانية"
      ],
      [
       "اسم الحزمة",
@@ -4256,7 +6680,7 @@
      ],
      [
       "Languages",
-      "Arabic and English"
+      "Arabic, English, French and German"
      ],
      [
       "Package",
@@ -4264,6 +6688,122 @@
      ]
     ]
    },
+   "page_fr": {
+    "lead": "Un studio complet pour l'afficheur de façade du récepteur : des logos nets à la bonne taille, et la maîtrise de tout ce qu'il montre.",
+    "more": [
+     [
+      "Des logos à la bonne taille",
+      "Lit l'emplacement du logo dans le skin de votre afficheur, agrandit les petits et affine leurs contours."
+     ],
+     [
+      "Mode intelligent",
+      "Du blanc seulement derrière les logos sombres qui disparaîtraient sur le noir."
+     ],
+     [
+      "Logos pour l'IPTV",
+      "Reconnaît une chaîne à son nom et lui trouve un logo."
+     ],
+     [
+      "À voir d'abord",
+      "Le résultat sur une image de votre afficheur, avant l'envoi."
+     ],
+     [
+      "L'afficheur sur le téléphone",
+      "Son image en direct, sa luminosité, et les pages pour moteurs, signal et météo."
+     ]
+    ],
+    "steps": [
+     "Ouvrez l'application ; elle trouve seule le récepteur sur le réseau. Saisissez son mot de passe s'il en a un.",
+     "Choisissez le mode intelligent, ou un seul fond pour tous.",
+     "Regardez l'aperçu, puis envoyez-le au récepteur.",
+     "Après avoir ajouté des chaînes, utilisez la touche des nouvelles chaînes seulement."
+    ],
+    "notes": [
+     "Les logos d'origine ne sont pas touchés, et une touche les ramène.",
+     "Il faut un récepteur avec afficheur couleur en façade, comme le Vu+ Ultimo 4K."
+    ],
+    "tech": [
+     [
+      "Téléphone",
+      "Android 5.0 ou plus (API 21)"
+     ],
+     [
+      "Conçu pour",
+      "Android 14 (API 34)"
+     ],
+     [
+      "Récepteur",
+      "Tout récepteur Enigma2 avec OpenWebif"
+     ],
+     [
+      "Langues",
+      "Arabe, anglais, français et allemand"
+     ],
+     [
+      "Paquet",
+      "com.abuarslan.lcd"
+     ]
+    ]
+   },
+   "needs_fr": "Android 5 ou plus, et un récepteur Enigma2 avec afficheur couleur sur le même réseau.",
+   "page_de": {
+    "lead": "Ein komplettes Studio für das Frontdisplay des Receivers: klare Logos in richtiger Größe und Kontrolle über alles, was es zeigt.",
+    "more": [
+     [
+      "Logos, die passen",
+      "Liest den Platz des Logos aus dem Skin deines Displays, vergrößert kleine und schärft ihre Kanten."
+     ],
+     [
+      "Automatischer Modus",
+      "Weiß nur hinter dunklen Logos, die auf Schwarz verschwinden würden."
+     ],
+     [
+      "Logos für IPTV",
+      "Erkennt einen Sender am Namen und findet ein Logo dafür."
+     ],
+     [
+      "Erst ansehen",
+      "Das Ergebnis auf einem Bild deines Displays, bevor es gesendet wird."
+     ],
+     [
+      "Das Display auf dem Handy",
+      "Ein Live-Bild davon, seine Helligkeit und die Seiten für Motoren, Signal und Wetter."
+     ]
+    ],
+    "steps": [
+     "Öffne die App; sie findet den Receiver im Netzwerk selbst. Tippe sein Passwort ein, wenn er eines hat.",
+     "Wähle den automatischen Modus oder einen Hintergrund für alle.",
+     "Sieh dir die Vorschau an und sende sie dann an den Receiver.",
+     "Nutze nach dem Hinzufügen von Sendern die Taste nur für neue Sender."
+    ],
+    "notes": [
+     "Die Originallogos bleiben unberührt, und eine Taste holt sie zurück.",
+     "Es braucht einen Receiver mit Farbdisplay vorn, etwa die Vu+ Ultimo 4K."
+    ],
+    "tech": [
+     [
+      "Handy",
+      "Android 5.0 oder neuer (API 21)"
+     ],
+     [
+      "Gebaut für",
+      "Android 14 (API 34)"
+     ],
+     [
+      "Receiver",
+      "Jeder Enigma2-Receiver mit OpenWebif"
+     ],
+     [
+      "Sprachen",
+      "Arabisch, Englisch, Französisch und Deutsch"
+     ],
+     [
+      "Paket",
+      "com.abuarslan.lcd"
+     ]
+    ]
+   },
+   "needs_de": "Android 5 oder neuer und ein Enigma2-Receiver mit Farbdisplay im selben Netzwerk.",
    "shots": [
     "shots/lcd-studio/1.jpg",
     "shots/lcd-studio/2.jpg",
@@ -4282,28 +6822,30 @@
    "en": "MultiBoot Studio",
    "about_ar": "إدارة كل أنظمة المالتي بوت على الريسيفر من الهاتف، دون الدخول إلى كل نظام على حدة.\n\nالمميزات:\n• كل الأنظمة أمامك: يكتشف الأنظمة المركّبة ويعرض صورة كل واحد.\n• نقل الإعدادات: اضبط نظامًا واحدًا وانقل إعداداته إلى الباقي، مع حفظ القديم.\n• تركيب على المغلق: ثبّت السكنات والإضافات على نظام غير مشغّل من مكانك.\n• صور البداية: عشرة مشاهد جاهزة باسم النظام، أو صورة من هاتفك.\n\nطريقة الاستخدام:\n1. افتح التطبيق، وسيجد الريسيفر على الشبكة وحده، ثم اكتب كلمة السر إن وُجدت.\n2. اختر النظام من القائمة.\n3. اختر صورة البداية وشاهدها، ثم أرسلها.\n4. لنقل الإعدادات اختر النظام المصدر ثم الأنظمة المستقبلة.\n\nمعلومات مهمة:\n• الصورة الأصلية محفوظة ويمكن استرجاعها بزر.\n• يحتاج إلى أكثر من نظام على الجهاز.",
    "about_en": "All multiboot systems of the receiver managed from the phone, without starting each of them.\n\nFeatures:\n• Every system in view: Finds the installed systems and shows the picture of each.\n• Settings carried over: Set up one system and copy its settings to the others; the old ones are kept.\n• Install while asleep: Put skins and plug-ins on a system that is not running.\n• Start pictures: Ten ready scenes with the name of the system, or a picture from your phone.\n\nHow to use:\n1. Open the app; it finds the receiver on the network by itself. Type its password if it has one.\n2. Choose a system in the list.\n3. Choose a start picture, look at it, and send it.\n4. For the settings choose where they come from and where they go.\n\nGood to know:\n• The original picture is kept, and one key brings it back.\n• It needs more than one system in the receiver.",
-   "news_ar": "زرار جديد جنب التحديث: الفحص الذاتي، بعلامة عين حورس. البرنامج يمشي على صفحاته لوحده ويطلّع تقرير PDF.",
-   "news_en": "A new key beside the update: the self-check, with the Eye of Horus. The app goes through its pages by itself and makes a PDF report.",
-   "version": "1.12",
+   "news_ar": "لغتين جداد: الفرنسية والألمانية، مع العربية والإنجليزية. تختار اللغة من زرارها فوق.",
+   "news_en": "Two new languages: French and German, beside Arabic and English. Choose with the language key at the top.",
+   "version": "1.13",
    "package": "com.abuarslan.boot",
-   "code": 13,
-   "file": "files/MultiBoot_Studio_1.12.apk",
-   "size": 5342832,
-   "sha256": "602bf9a8ce6d0d815c168822c0acb9793832db819bab5c6057d48f5585b75493",
+   "code": 14,
+   "news_fr": "Deux nouvelles langues : le français et l'allemand, avec l'arabe et l'anglais. Choisissez avec la touche de langue en haut.",
+   "news_de": "Zwei neue Sprachen: Französisch und Deutsch, neben Arabisch und Englisch. Wähle mit der Sprachtaste oben.",
+   "file": "files/MultiBoot_Studio_1.13.apk",
+   "size": 5355238,
+   "sha256": "294c32e6b7b4d3e1583393b01f4bc7db7d694ba746558f54bf9886954f8b27a4",
    "older": [
+    {
+     "version": "1.12",
+     "size": 5342832,
+     "sha256": "602bf9a8ce6d0d815c168822c0acb9793832db819bab5c6057d48f5585b75493",
+     "code": 13,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/f259ee619f8afe06d4ba19cd7d24ae76797ea040/files/MultiBoot_Studio_1.12.apk"
+    },
     {
      "version": "1.11",
      "size": 5338736,
      "sha256": "1be1768c5308b5368c064587188632ba320719f928dc41c1c0e2273913ba8b17",
      "code": 12,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/320e7239cdb565d2a5ceffd3b92ba4881be42286/files/MultiBoot_Studio_1.11.apk"
-    },
-    {
-     "version": "1.10",
-     "size": 5338736,
-     "sha256": "90966563c2d8bd884b3ac7ba34d8738b4fa12a48ac0d6b148802e8e6bc2a8393",
-     "code": 11,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/832a12fbeb3a607a98c5dd2890bc1928febda260/files/MultiBoot_Studio_1.10.apk"
     }
    ],
    "date": "2026-12-27",
@@ -4353,7 +6895,7 @@
      ],
      [
       "اللغات",
-      "العربية والإنجليزية"
+      "العربية والإنجليزية والفرنسية والألمانية"
      ],
      [
       "اسم الحزمة",
@@ -4406,10 +6948,116 @@
      ],
      [
       "Languages",
-      "Arabic and English"
+      "Arabic, English, French and German"
      ],
      [
       "Package",
+      "com.abuarslan.boot"
+     ]
+    ]
+   },
+   "page_fr": {
+    "lead": "Tous les systèmes multiboot du récepteur gérés depuis le téléphone, sans démarrer chacun d'eux.",
+    "more": [
+     [
+      "Tous les systèmes en vue",
+      "Trouve les systèmes installés et montre l'image de chacun."
+     ],
+     [
+      "Réglages transférés",
+      "Réglez un système et copiez ses réglages vers les autres ; les anciens sont gardés."
+     ],
+     [
+      "Installer pendant le sommeil",
+      "Mettez skins et plugins sur un système qui n'est pas en marche."
+     ],
+     [
+      "Images de démarrage",
+      "Dix scènes prêtes avec le nom du système, ou une image de votre téléphone."
+     ]
+    ],
+    "steps": [
+     "Ouvrez l'application ; elle trouve seule le récepteur sur le réseau. Saisissez son mot de passe s'il en a un.",
+     "Choisissez un système dans la liste.",
+     "Choisissez une image de démarrage, regardez-la et envoyez-la.",
+     "Pour les réglages, choisissez d'où ils viennent et où ils vont."
+    ],
+    "notes": [
+     "L'image d'origine est gardée, et une touche la ramène.",
+     "Il faut plus d'un système dans le récepteur."
+    ],
+    "tech": [
+     [
+      "Téléphone",
+      "Android 5.0 ou plus (API 21)"
+     ],
+     [
+      "Conçu pour",
+      "Android 14 (API 34)"
+     ],
+     [
+      "Récepteur",
+      "Tout récepteur Enigma2 avec OpenWebif"
+     ],
+     [
+      "Langues",
+      "Arabe, anglais, français et allemand"
+     ],
+     [
+      "Paquet",
+      "com.abuarslan.boot"
+     ]
+    ]
+   },
+   "page_de": {
+    "lead": "Alle Multiboot-Systeme des Receivers vom Handy verwaltet, ohne jedes zu starten.",
+    "more": [
+     [
+      "Jedes System im Blick",
+      "Findet die installierten Systeme und zeigt das Bild von jedem."
+     ],
+     [
+      "Einstellungen übertragen",
+      "Richte ein System ein und kopiere seine Einstellungen auf die anderen; die alten werden gesichert."
+     ],
+     [
+      "Im Ruhezustand installieren",
+      "Bringe Skins und Plugins auf ein System, das nicht läuft."
+     ],
+     [
+      "Startbilder",
+      "Zehn fertige Szenen mit dem Namen des Systems oder ein Bild vom Handy."
+     ]
+    ],
+    "steps": [
+     "Öffne die App; sie findet den Receiver im Netzwerk selbst. Tippe sein Passwort ein, wenn er eines hat.",
+     "Wähle ein System aus der Liste.",
+     "Wähle ein Startbild, sieh es dir an und sende es.",
+     "Wähle für die Einstellungen, woher sie kommen und wohin sie gehen."
+    ],
+    "notes": [
+     "Das Originalbild bleibt gesichert, und eine Taste holt es zurück.",
+     "Es braucht mehr als ein System im Receiver."
+    ],
+    "tech": [
+     [
+      "Handy",
+      "Android 5.0 oder neuer (API 21)"
+     ],
+     [
+      "Gebaut für",
+      "Android 14 (API 34)"
+     ],
+     [
+      "Receiver",
+      "Jeder Enigma2-Receiver mit OpenWebif"
+     ],
+     [
+      "Sprachen",
+      "Arabisch, Englisch, Französisch und Deutsch"
+     ],
+     [
+      "Paket",
       "com.abuarslan.boot"
      ]
     ]
@@ -4438,28 +7086,30 @@
    "en": "Daily Skin",
    "about_ar": "جدول سكنات الأسبوع من هاتفك: رتّب ما يظهر على الريسيفر كل يوم بلمسات قليلة.\n\nالمميزات:\n• بالدور أو بالأيام: سكن بعد سكن، أو سكن ثابت لكل يوم من الأسبوع.\n• تثبيت بضغطة: أوقف التبديل على سكن أعجبك، وعد إلى الدور متى شئت.\n• تشغيل فوري: غيّر السكن الآن وأنت في مكانك.\n• يجهّز نفسه: يثبّت الإضافة على الريسيفر إن لم تكن موجودة.\n\nطريقة الاستخدام:\n1. افتح التطبيق، وسيجد الريسيفر على الشبكة وحده، ثم اكتب كلمة السر إن وُجدت.\n2. اختر «بالدور» أو «بأيام الأسبوع».\n3. حدد السكنات وترتيبها ثم احفظ.\n\nمعلومات مهمة:\n• ثبّت سكنين على الأقل من المتجر أولًا.",
    "about_en": "The skins of your week on the phone: arrange what the receiver wears each day with a few touches.\n\nFeatures:\n• In turn or by weekday: One after another, or a certain skin for every day.\n• Hold with one touch: Stay with a skin you like, and go back to the turn whenever you want.\n• At once: Change the skin now, from where you sit.\n• Prepares itself: Installs its plug-in on the receiver when it is missing.\n\nHow to use:\n1. Open the app; it finds the receiver on the network by itself. Type its password if it has one.\n2. Choose “in turn” or “by weekday”.\n3. Pick the skins and their order, then save.\n\nGood to know:\n• Install at least two skins from the store first.",
-   "news_ar": "زرار جديد جنب التحديث: الفحص الذاتي، بعلامة عين حورس. البرنامج يمشي على صفحاته لوحده ويطلّع تقرير PDF.",
-   "news_en": "A new key beside the update: the self-check, with the Eye of Horus. The app goes through its pages by itself and makes a PDF report.",
-   "version": "1.9",
+   "news_ar": "لغتين جداد: الفرنسية والألمانية، مع العربية والإنجليزية. تختار اللغة من زرارها فوق.",
+   "news_en": "Two new languages: French and German, beside Arabic and English. Choose with the language key at the top.",
+   "version": "2.0",
    "package": "com.abuarslan.daily",
-   "code": 10,
-   "file": "files/Daily_Skin_1.9.apk",
-   "size": 791225,
-   "sha256": "89f3eb04e03b2c4c5b9fe7e8d57362728f3f152d20189b63fec9559a27f2abc5",
+   "code": 11,
+   "news_fr": "Deux nouvelles langues : le français et l'allemand, avec l'arabe et l'anglais. Choisissez avec la touche de langue en haut.",
+   "news_de": "Zwei neue Sprachen: Französisch und Deutsch, neben Arabisch und Englisch. Wähle mit der Sprachtaste oben.",
+   "file": "files/Daily_Skin_2.0.apk",
+   "size": 803631,
+   "sha256": "86fdf83c316869aabd3de22b7ef05e8f4136c6b7aa0500ee964a550e58634741",
    "older": [
+    {
+     "version": "1.9",
+     "size": 791225,
+     "sha256": "89f3eb04e03b2c4c5b9fe7e8d57362728f3f152d20189b63fec9559a27f2abc5",
+     "code": 10,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/f259ee619f8afe06d4ba19cd7d24ae76797ea040/files/Daily_Skin_1.9.apk"
+    },
     {
      "version": "1.8",
      "size": 791225,
      "sha256": "7ea6a6ac3b7fc6dac3619e70ba3b9f3f85bd22e9a1d35e2bfdd137c73db9535a",
      "code": 9,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/320e7239cdb565d2a5ceffd3b92ba4881be42286/files/Daily_Skin_1.8.apk"
-    },
-    {
-     "version": "1.7",
-     "size": 791225,
-     "sha256": "280da1f58a1d734e2319a31fd5c143ddbfe4a36f2274d5c79a737a0dd1b9a559",
-     "code": 8,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/c6a32a2fac5b8758f7a1c4cde8674ec3e7a46adb/files/Daily_Skin_1.7.apk"
     }
    ],
    "date": "2026-12-27",
@@ -4507,7 +7157,7 @@
      ],
      [
       "اللغات",
-      "العربية والإنجليزية"
+      "العربية والإنجليزية والفرنسية والألمانية"
      ],
      [
       "اسم الحزمة",
@@ -4558,7 +7208,7 @@
      ],
      [
       "Languages",
-      "Arabic and English"
+      "Arabic, English, French and German"
      ],
      [
       "Package",
@@ -4566,6 +7216,110 @@
      ]
     ]
    },
+   "page_fr": {
+    "lead": "Les skins de votre semaine sur le téléphone : arrangez en quelques gestes ce que porte le récepteur chaque jour.",
+    "more": [
+     [
+      "À tour de rôle ou par jour",
+      "L'un après l'autre, ou un skin précis pour chaque jour."
+     ],
+     [
+      "Garder d'un geste",
+      "Restez sur un skin qui vous plaît, et reprenez la rotation quand vous voulez."
+     ],
+     [
+      "Tout de suite",
+      "Changez de skin maintenant, depuis votre place."
+     ],
+     [
+      "Se prépare tout seul",
+      "Installe son plugin sur le récepteur s'il manque."
+     ]
+    ],
+    "steps": [
+     "Ouvrez l'application ; elle trouve seule le récepteur sur le réseau. Saisissez son mot de passe s'il en a un.",
+     "Choisissez « à tour de rôle » ou « par jour de semaine ».",
+     "Prenez les skins et leur ordre, puis enregistrez."
+    ],
+    "notes": [
+     "Installez d'abord au moins deux skins du magasin."
+    ],
+    "tech": [
+     [
+      "Téléphone",
+      "Android 5.0 ou plus (API 21)"
+     ],
+     [
+      "Conçu pour",
+      "Android 14 (API 34)"
+     ],
+     [
+      "Récepteur",
+      "Tout récepteur Enigma2 avec OpenWebif"
+     ],
+     [
+      "Langues",
+      "Arabe, anglais, français et allemand"
+     ],
+     [
+      "Paquet",
+      "com.abuarslan.daily"
+     ]
+    ]
+   },
+   "fr": "Skin du jour",
+   "page_de": {
+    "lead": "Die Skins deiner Woche auf dem Handy: Ordne mit wenigen Berührungen, was der Receiver jeden Tag trägt.",
+    "more": [
+     [
+      "Reihum oder nach Wochentag",
+      "Einer nach dem anderen oder ein bestimmter Skin für jeden Tag."
+     ],
+     [
+      "Mit einem Tippen behalten",
+      "Bleib bei einem Skin, der dir gefällt, und kehre zur Reihe zurück, wann du willst."
+     ],
+     [
+      "Sofort",
+      "Wechsle den Skin jetzt, von deinem Platz aus."
+     ],
+     [
+      "Bereitet sich selbst vor",
+      "Installiert sein Plugin auf dem Receiver, wenn es fehlt."
+     ]
+    ],
+    "steps": [
+     "Öffne die App; sie findet den Receiver im Netzwerk selbst. Tippe sein Passwort ein, wenn er eines hat.",
+     "Wähle „der Reihe nach“ oder „nach Wochentag“.",
+     "Wähle die Skins und ihre Reihenfolge und speichere."
+    ],
+    "notes": [
+     "Installiere zuerst mindestens zwei Skins aus dem Store."
+    ],
+    "tech": [
+     [
+      "Handy",
+      "Android 5.0 oder neuer (API 21)"
+     ],
+     [
+      "Gebaut für",
+      "Android 14 (API 34)"
+     ],
+     [
+      "Receiver",
+      "Jeder Enigma2-Receiver mit OpenWebif"
+     ],
+     [
+      "Sprachen",
+      "Arabisch, Englisch, Französisch und Deutsch"
+     ],
+     [
+      "Paket",
+      "com.abuarslan.daily"
+     ]
+    ]
+   },
+   "de": "Skin des Tages",
    "shots": [
     "shots/daily-skin-app/1.jpg",
     "shots/daily-skin-app/2.jpg"
@@ -4582,28 +7336,30 @@
    "en": "Adhkar & Adhan",
    "about_ar": "تطبيق واحد للأذكار والمؤذن على الريسيفر: اختر الأذكار، وحدد التنبيهات، وأضف أذانًا بصوت تحبه.\n\nالمميزات:\n• الأذكار: تختار ما يظهر، وكل كم من الوقت.\n• المؤذن: تشغيل أو إيقاف كل صلاة وحدها، مع تنبيه قبلها.\n• ستة أصوات للأذان: ملف لكل من الفجر والظهر والعصر والمغرب والعشاء والجمعة.\n• بعيدًا عن التسجيل: لا تدخل الصورة ولا الصوت في تسجيلاتك.\n\nطريقة الاستخدام:\n1. افتح التطبيق، وسيجد الريسيفر على الشبكة وحده، ثم اكتب كلمة السر إن وُجدت.\n2. من صفحة الأذكار اختر الأذكار والمدة.\n3. من صفحة المؤذن اختر الصلوات، ثم اختر ملف الصوت من هاتفك.\n4. استخدم التجربة لتسمع وترى النتيجة على التلفزيون.\n\nمعلومات مهمة:\n• حجم ملف الأذان حتى 20 ميجابايت.\n• ملفات الأذان من اختيارك، ولا يأتي التطبيق بأصوات.",
    "about_en": "One app for the remembrances and the adhan on the receiver: choose, set the signs, and add a call in a voice you love.\n\nFeatures:\n• Remembrances: Which ones appear, and how often.\n• The adhan: Each prayer on or off by itself, with a sign before it.\n• Six voices: A file for dawn, noon, afternoon, sunset, night and Friday.\n• Out of recordings: Neither picture nor sound gets into what you record.\n\nHow to use:\n1. Open the app; it finds the receiver on the network by itself. Type its password if it has one.\n2. On the page of the remembrances choose which and how often.\n3. On the page of the adhan choose the prayers, then a sound file from your phone.\n4. Use the trial to see and hear it on the television.\n\nGood to know:\n• A sound file may have up to 20 MB.\n• The files are your own; the app brings no voices.",
-   "news_ar": "زرار جديد جنب التحديث: الفحص الذاتي، بعلامة عين حورس. البرنامج يمشي على صفحاته لوحده ويطلّع تقرير PDF.",
-   "news_en": "A new key beside the update: the self-check, with the Eye of Horus. The app goes through its pages by itself and makes a PDF report.",
-   "version": "1.9",
+   "news_ar": "لغتين جداد: الفرنسية والألمانية، مع العربية والإنجليزية. تختار اللغة من زرارها فوق.",
+   "news_en": "Two new languages: French and German, beside Arabic and English. Choose with the language key at the top.",
+   "version": "2.0",
    "package": "com.abuarslan.adhkar",
-   "code": 10,
-   "file": "files/Adhkar_and_Adhan_1.9.apk",
-   "size": 823993,
-   "sha256": "76a81c8119794c72e5883e08f932ce6b22d21fdd298d6efe1d322ea0d4ac0554",
+   "code": 11,
+   "news_fr": "Deux nouvelles langues : le français et l'allemand, avec l'arabe et l'anglais. Choisissez avec la touche de langue en haut.",
+   "news_de": "Zwei neue Sprachen: Französisch und Deutsch, neben Arabisch und Englisch. Wähle mit der Sprachtaste oben.",
+   "file": "files/Adhkar_and_Adhan_2.0.apk",
+   "size": 832303,
+   "sha256": "f17be208e3ea41c11b6a0c807b4263095be124be868bc7c7ee89670c0b04484c",
    "older": [
+    {
+     "version": "1.9",
+     "size": 823993,
+     "sha256": "76a81c8119794c72e5883e08f932ce6b22d21fdd298d6efe1d322ea0d4ac0554",
+     "code": 10,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/f259ee619f8afe06d4ba19cd7d24ae76797ea040/files/Adhkar_and_Adhan_1.9.apk"
+    },
     {
      "version": "1.8",
      "size": 819897,
      "sha256": "e960a2fdbd4f9cada536b64d0acf6fda3f4d00d9c34af8ed6f554bb03ff74315",
      "code": 9,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/320e7239cdb565d2a5ceffd3b92ba4881be42286/files/Adhkar_and_Adhan_1.8.apk"
-    },
-    {
-     "version": "1.7",
-     "size": 819897,
-     "sha256": "32b404521910eae62c354eb30f23de86e166c2434109cccb2ffa28531d06088a",
-     "code": 8,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/832a12fbeb3a607a98c5dd2890bc1928febda260/files/Adhkar_and_Adhan_1.7.apk"
     }
    ],
    "date": "2026-12-27",
@@ -4653,7 +7409,7 @@
      ],
      [
       "اللغات",
-      "العربية والإنجليزية"
+      "العربية والإنجليزية والفرنسية والألمانية"
      ],
      [
       "اسم الحزمة",
@@ -4706,10 +7462,116 @@
      ],
      [
       "Languages",
-      "Arabic and English"
+      "Arabic, English, French and German"
      ],
      [
       "Package",
+      "com.abuarslan.adhkar"
+     ]
+    ]
+   },
+   "page_fr": {
+    "lead": "Une seule application pour les invocations et l'adhan sur le récepteur : choisissez, réglez les annonces, et ajoutez un appel dans une voix que vous aimez.",
+    "more": [
+     [
+      "Invocations",
+      "Lesquelles apparaissent, et à quel rythme."
+     ],
+     [
+      "L'adhan",
+      "Chaque prière activée ou non séparément, avec une annonce avant."
+     ],
+     [
+      "Six voix",
+      "Un fichier pour l'aube, midi, l'après-midi, le coucher, la nuit et le vendredi."
+     ],
+     [
+      "Hors des enregistrements",
+      "Ni image ni son n'entrent dans ce que vous enregistrez."
+     ]
+    ],
+    "steps": [
+     "Ouvrez l'application ; elle trouve seule le récepteur sur le réseau. Saisissez son mot de passe s'il en a un.",
+     "À la page des invocations, choisissez lesquelles et à quel rythme.",
+     "À la page de l'adhan, choisissez les prières, puis un fichier son de votre téléphone.",
+     "Utilisez l'essai pour voir et entendre sur le téléviseur."
+    ],
+    "notes": [
+     "Un fichier son peut atteindre 20 Mo.",
+     "Les fichiers sont les vôtres ; l'application n'apporte aucune voix."
+    ],
+    "tech": [
+     [
+      "Téléphone",
+      "Android 5.0 ou plus (API 21)"
+     ],
+     [
+      "Conçu pour",
+      "Android 14 (API 34)"
+     ],
+     [
+      "Récepteur",
+      "Tout récepteur Enigma2 avec OpenWebif"
+     ],
+     [
+      "Langues",
+      "Arabe, anglais, français et allemand"
+     ],
+     [
+      "Paquet",
+      "com.abuarslan.adhkar"
+     ]
+    ]
+   },
+   "page_de": {
+    "lead": "Eine App für Gedenkworte und Adhan auf dem Receiver: Wähle aus, stelle die Hinweise ein und füge einen Ruf in einer Stimme hinzu, die du liebst.",
+    "more": [
+     [
+      "Gedenkworte",
+      "Welche erscheinen und wie oft."
+     ],
+     [
+      "Der Adhan",
+      "Jedes Gebet einzeln an oder aus, mit einem Hinweis davor."
+     ],
+     [
+      "Sechs Stimmen",
+      "Eine Datei für Morgen, Mittag, Nachmittag, Abend, Nacht und Freitag."
+     ],
+     [
+      "Nicht in Aufnahmen",
+      "Weder Bild noch Ton gelangen in deine Aufnahmen."
+     ]
+    ],
+    "steps": [
+     "Öffne die App; sie findet den Receiver im Netzwerk selbst. Tippe sein Passwort ein, wenn er eines hat.",
+     "Wähle auf der Seite der Gedenkworte, welche und wie oft.",
+     "Wähle auf der Seite des Adhan die Gebete, dann eine Tondatei vom Handy.",
+     "Nutze den Test, um es am Fernseher zu sehen und zu hören."
+    ],
+    "notes": [
+     "Eine Tondatei darf bis zu 20 MB haben.",
+     "Die Dateien sind deine eigenen; die App bringt keine Stimmen mit."
+    ],
+    "tech": [
+     [
+      "Handy",
+      "Android 5.0 oder neuer (API 21)"
+     ],
+     [
+      "Gebaut für",
+      "Android 14 (API 34)"
+     ],
+     [
+      "Receiver",
+      "Jeder Enigma2-Receiver mit OpenWebif"
+     ],
+     [
+      "Sprachen",
+      "Arabisch, Englisch, Französisch und Deutsch"
+     ],
+     [
+      "Paket",
       "com.abuarslan.adhkar"
      ]
     ]
@@ -4904,6 +7766,110 @@
      ]
     ]
    },
+   "page_fr": {
+    "lead": "Un contrôleur automatique du travail d'Abo Arslan sur le récepteur : il ouvre, photographie et mesure chaque page en votre absence.",
+    "more": [
+     [
+      "Une tournée complète",
+      "Les plugins, les pages de l'afficheur de façade et les skins installés, l'un après l'autre."
+     ],
+     [
+      "Trouve tout seul",
+      "Les mots coupés, les erreurs et les pages lentes."
+     ],
+     [
+      "Remet tout en place",
+      "Votre skin et votre chaîne reviennent après la tournée."
+     ]
+    ],
+    "steps": [
+     "Installez-le depuis cette page et acceptez de redémarrer l'écran du récepteur.",
+     "Installez l'application Inspector sur le téléphone et appuyez sur démarrer.",
+     "Laissez le récepteur jusqu'à la fin, puis partagez le rapport."
+    ],
+    "notes": [
+     "Toute touche de la télécommande arrête la tournée.",
+     "Il ne regarde que notre travail, jamais les plugins des autres."
+    ],
+    "tech": [
+     [
+      "Récepteur",
+      "Récepteurs Enigma2 (tous processeurs)"
+     ],
+     [
+      "Python",
+      "3.12 à 3.14"
+     ],
+     [
+      "Essayé sur",
+      "EGAMI 11.0, Python 3.13"
+     ],
+     [
+      "Espace occupé",
+      "1 Mo"
+     ],
+     [
+      "Après l'installation",
+      "Seul l'écran redémarre"
+     ],
+     [
+      "Paquet",
+      "enigma2-plugin-extensions-inspector"
+     ]
+    ]
+   },
+   "page_de": {
+    "lead": "Ein automatischer Prüfer der Arbeit von Abo Arslan auf dem Receiver: Er öffnet, fotografiert und misst jede Seite, während du weg bist.",
+    "more": [
+     [
+      "Ein ganzer Rundgang",
+      "Plugins, die Seiten des Frontdisplays und die installierten Skins nacheinander."
+     ],
+     [
+      "Findet selbst",
+      "Abgeschnittene Wörter, Fehler und langsame Seiten."
+     ],
+     [
+      "Stellt alles zurück",
+      "Dein Skin und dein Sender kommen nach dem Rundgang zurück."
+     ]
+    ],
+    "steps": [
+     "Installiere es auf dieser Seite und stimme dem Neustart des Receiver-Bildschirms zu.",
+     "Installiere die App Inspector auf dem Handy und drücke Start.",
+     "Lass den Receiver, bis er fertig ist, und teile dann den Bericht."
+    ],
+    "notes": [
+     "Jede Taste der Fernbedienung stoppt den Rundgang.",
+     "Er sieht nur unsere Arbeit an, nie die Plugins anderer."
+    ],
+    "tech": [
+     [
+      "Receiver",
+      "Enigma2-Receiver (alle Prozessoren)"
+     ],
+     [
+      "Python",
+      "3.12 bis 3.14"
+     ],
+     [
+      "Getestet auf",
+      "EGAMI 11.0, Python 3.13"
+     ],
+     [
+      "Platzbedarf",
+      "1 MB"
+     ],
+     [
+      "Nach der Installation",
+      "Nur der Bildschirm startet neu"
+     ],
+     [
+      "Paket",
+      "enigma2-plugin-extensions-inspector"
+     ]
+    ]
+   },
    "shots": [
     "shots/inspector/1.jpg",
     "shots/inspector/2.jpg"
@@ -4920,28 +7886,30 @@
    "en": "Receiver Live",
    "about_ar": "شاشة الريسيفر بين يديك أينما كنت: ترى ما يظهر على التلفزيون بصوته وقوائمه، وتتحكم فيه مباشرة.\n\nالمميزات:\n• بث حي بالقوائم: صورة القناة وصوتها، وفوقها قوائم الريسيفر كما تظهر على التلفزيون.\n• ريموت كامل: أزرار تحت الصورة، أو على جانبيها في الشاشة الكاملة.\n• تحكم باللمس: اسحب للتنقل، واضغط للاختيار، وضغطة طويلة للخروج.\n• جودة تناسب باقتك: من صور متتابعة إلى الجودة الأصلية، مع عداد للاستهلاك.\n• كتابة من الهاتف: اكتب بلوحة مفاتيح هاتفك في خانات الريسيفر.\n\nطريقة الاستخدام:\n1. افتح التطبيق، وسيجد الريسيفر على الشبكة وحده، ثم اكتب كلمة السر إن وُجدت.\n2. اختر الجودة: «وسط» مناسبة خارج المنزل، و«الأصلي» داخله.\n3. اضغط «كبّر» للشاشة الكاملة.\n4. من خارج المنزل: شغّل Tailscale على الهاتف قبل فتح التطبيق.\n\nمعلومات مهمة:\n• الشاشة هي شاشة التلفزيون نفسه، فما تغيّره يتغير أمام من في المنزل.\n• القنوات التي لا يصل بثها وقنوات IPTV تظهر صورًا متتابعة دون صوت.\n• اترك الريسيفر في وضع الاستعداد لا مغلقًا تمامًا إن أردت تشغيله من بعيد.",
    "about_en": "The screen of the receiver in your hand wherever you are: see what the television shows, with sound and menus, and control it.\n\nFeatures:\n• Live, with the menus: The channel with its sound, and the receiver's menus over it as on the television.\n• A full remote: Keys under the picture, or at its sides in full screen.\n• By touch: Swipe to move, tap to choose, press long to leave.\n• Quality for your data plan: From single pictures to the original, with a counter of what was used.\n• Type on the phone: Write into the fields of the receiver with the keyboard of the phone.\n\nHow to use:\n1. Open the app; it finds the receiver on the network by itself. Type its password if it has one.\n2. Choose the quality: Middle suits outside, Original suits home.\n3. Press Full for the whole screen.\n4. From outside: switch Tailscale on before you open the app.\n\nGood to know:\n• It is the screen of the television itself, so what you change also changes for those at home.\n• Channels whose stream does not come, and IPTV, show as single pictures without sound.\n• Leave the receiver in standby, not off, if you want to wake it from afar.",
-   "news_ar": "زرار جديد جنب التحديث: الفحص الذاتي، بعلامة عين حورس. البرنامج يمشي على صفحاته لوحده ويطلّع تقرير PDF.",
-   "news_en": "A new key beside the update: the self-check, with the Eye of Horus. The app goes through its pages by itself and makes a PDF report.",
-   "version": "1.7",
+   "news_ar": "لغتين جداد: الفرنسية والألمانية، مع العربية والإنجليزية. تختار اللغة من زرارها فوق. والزراير تحت الصورة بقت أسهل في اللمس.",
+   "news_en": "Two new languages: French and German, beside Arabic and English. Choose with the language key at the top. The keys under the picture are easier to touch.",
+   "version": "1.8",
    "package": "com.abuarslan.live",
-   "code": 8,
-   "file": "files/Receiver_Live_1.7.apk",
-   "size": 918407,
-   "sha256": "891a2daf6b328153a0cac980c1051b8af14aeeb79646169f421818e018e53754",
+   "code": 9,
+   "news_fr": "Deux nouvelles langues : le français et l'allemand, avec l'arabe et l'anglais. Choisissez avec la touche de langue en haut. Les touches sous l'image sont plus faciles à toucher.",
+   "news_de": "Zwei neue Sprachen: Französisch und Deutsch, neben Arabisch und Englisch. Wähle mit der Sprachtaste oben. Die Tasten unter dem Bild sind leichter zu treffen.",
+   "file": "files/Receiver_Live_1.8.apk",
+   "size": 930813,
+   "sha256": "e01575208b54493ee75c855c772b0a306e10af30b37b08f9edef51f7683443ec",
    "older": [
+    {
+     "version": "1.7",
+     "size": 918407,
+     "sha256": "891a2daf6b328153a0cac980c1051b8af14aeeb79646169f421818e018e53754",
+     "code": 8,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/f259ee619f8afe06d4ba19cd7d24ae76797ea040/files/Receiver_Live_1.7.apk"
+    },
     {
      "version": "1.6",
      "size": 918407,
      "sha256": "cc63c34bd18ede21825cb42132fffbc49fcfed9f85c26deac288cc20e989e29b",
      "code": 7,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/320e7239cdb565d2a5ceffd3b92ba4881be42286/files/Receiver_Live_1.6.apk"
-    },
-    {
-     "version": "1.5",
-     "size": 918407,
-     "sha256": "0ff0907d05b9307d03d2ee62ee3831cb14ded720a91d15a1418668b3c7b098c7",
-     "code": 6,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/832a12fbeb3a607a98c5dd2890bc1928febda260/files/Receiver_Live_1.5.apk"
     }
    ],
    "date": "2026-12-27",
@@ -4996,7 +7964,7 @@
      ],
      [
       "اللغات",
-      "العربية والإنجليزية"
+      "العربية والإنجليزية والفرنسية والألمانية"
      ],
      [
       "اسم الحزمة",
@@ -5054,10 +8022,126 @@
      ],
      [
       "Languages",
-      "Arabic and English"
+      "Arabic, English, French and German"
      ],
      [
       "Package",
+      "com.abuarslan.live"
+     ]
+    ]
+   },
+   "page_fr": {
+    "lead": "L'écran du récepteur dans votre main où que vous soyez : voyez ce que montre le téléviseur, avec son et menus, et commandez-le.",
+    "more": [
+     [
+      "En direct, avec les menus",
+      "La chaîne avec son son, et les menus du récepteur par-dessus comme sur le téléviseur."
+     ],
+     [
+      "Une télécommande complète",
+      "Les touches sous l'image, ou sur ses côtés en plein écran."
+     ],
+     [
+      "Au toucher",
+      "Glissez pour vous déplacer, touchez pour choisir, appuyez longtemps pour quitter."
+     ],
+     [
+      "Une qualité selon votre forfait",
+      "Des images fixes à l'original, avec un compteur des données utilisées."
+     ],
+     [
+      "Écrire sur le téléphone",
+      "Écrivez dans les champs du récepteur avec le clavier du téléphone."
+     ]
+    ],
+    "steps": [
+     "Ouvrez l'application ; elle trouve seule le récepteur sur le réseau. Saisissez son mot de passe s'il en a un.",
+     "Choisissez la qualité : Moyenne convient à l'extérieur, Originale à la maison.",
+     "Appuyez sur Plein écran pour tout l'écran.",
+     "De l'extérieur : activez Tailscale avant d'ouvrir l'application."
+    ],
+    "notes": [
+     "C'est l'écran du téléviseur lui-même ; ce que vous changez change donc aussi pour ceux de la maison.",
+     "Les chaînes dont le flux n'arrive pas, et l'IPTV, s'affichent en images fixes sans son.",
+     "Laissez le récepteur en veille, pas éteint, si vous voulez le réveiller de loin."
+    ],
+    "tech": [
+     [
+      "Téléphone",
+      "Android 5.0 ou plus (API 21)"
+     ],
+     [
+      "Conçu pour",
+      "Android 14 (API 34)"
+     ],
+     [
+      "Récepteur",
+      "Tout récepteur Enigma2 avec OpenWebif"
+     ],
+     [
+      "Langues",
+      "Arabe, anglais, français et allemand"
+     ],
+     [
+      "Paquet",
+      "com.abuarslan.live"
+     ]
+    ]
+   },
+   "page_de": {
+    "lead": "Der Bildschirm des Receivers in deiner Hand, wo immer du bist: Sieh, was der Fernseher zeigt, mit Ton und Menüs, und steuere ihn.",
+    "more": [
+     [
+      "Live, mit den Menüs",
+      "Der Sender mit Ton und darüber die Menüs des Receivers wie am Fernseher."
+     ],
+     [
+      "Eine volle Fernbedienung",
+      "Tasten unter dem Bild oder im Vollbild an seinen Seiten."
+     ],
+     [
+      "Per Berührung",
+      "Wischen zum Bewegen, Tippen zum Wählen, lange drücken zum Verlassen."
+     ],
+     [
+      "Qualität passend zum Datentarif",
+      "Von Einzelbildern bis zum Original, mit einem Zähler für den Verbrauch."
+     ],
+     [
+      "Auf dem Handy tippen",
+      "Schreibe mit der Handytastatur in die Felder des Receivers."
+     ]
+    ],
+    "steps": [
+     "Öffne die App; sie findet den Receiver im Netzwerk selbst. Tippe sein Passwort ein, wenn er eines hat.",
+     "Wähle die Qualität: Mittel passt für unterwegs, Original für zu Hause.",
+     "Drücke Vollbild für den ganzen Bildschirm.",
+     "Von unterwegs: Schalte Tailscale ein, bevor du die App öffnest."
+    ],
+    "notes": [
+     "Es ist der Bildschirm des Fernsehers selbst, also ändert sich alles auch für die zu Hause.",
+     "Sender, deren Stream nicht kommt, und IPTV erscheinen als Einzelbilder ohne Ton.",
+     "Lass den Receiver im Standby, nicht aus, wenn du ihn aus der Ferne wecken willst."
+    ],
+    "tech": [
+     [
+      "Handy",
+      "Android 5.0 oder neuer (API 21)"
+     ],
+     [
+      "Gebaut für",
+      "Android 14 (API 34)"
+     ],
+     [
+      "Receiver",
+      "Jeder Enigma2-Receiver mit OpenWebif"
+     ],
+     [
+      "Sprachen",
+      "Arabisch, Englisch, Französisch und Deutsch"
+     ],
+     [
+      "Paket",
       "com.abuarslan.live"
      ]
     ]
@@ -5076,28 +8160,30 @@
    "en": "Inspector",
    "about_ar": "اضغط «ابدأ» واترك الريسيفر: جولة كاملة على أعمال أبو أرسلان، وتقرير PDF مصوّر جاهز للإرسال.\n\nالمميزات:\n• تقرير واحد: كل الصفحات بصورها وملاحظاتها في ملف PDF.\n• يكتشف العيوب: كلام مقصوص، وأخطاء، وبطء، وإصدارات قديمة.\n• يكمل وحده: تستمر الجولة حتى لو أغلقت التطبيق.\n\nطريقة الاستخدام:\n1. افتح التطبيق، وسيجد الريسيفر على الشبكة وحده، ثم اكتب كلمة السر إن وُجدت.\n2. حدد ما تريد مراجعته واضغط «ابدأ».\n3. بعد انتهاء الجولة افتح التقرير وشاركه.\n\nمعلومات مهمة:\n• اختر وقتًا لا يشاهد فيه أحد التلفزيون.",
    "about_en": "Press start and leave the receiver: a whole tour of Abo Arslan's work, and an illustrated PDF report ready to send.\n\nFeatures:\n• One report: Every page with its picture and remarks in a PDF.\n• Finds faults: Words cut off, errors, slowness and old versions.\n• Goes on alone: The tour continues even when you close the app.\n\nHow to use:\n1. Open the app; it finds the receiver on the network by itself. Type its password if it has one.\n2. Choose what to review and press start.\n3. When the tour is over, open the report and share it.\n\nGood to know:\n• Choose a time when nobody is watching.",
-   "news_ar": "زرار جديد جنب التحديث: الفحص الذاتي، بعلامة عين حورس. البرنامج يمشي على صفحاته لوحده ويطلّع تقرير PDF.",
-   "news_en": "A new key beside the update: the self-check, with the Eye of Horus. The app goes through its pages by itself and makes a PDF report.",
-   "version": "1.5",
+   "news_ar": "لغتين جداد: الفرنسية والألمانية، مع العربية والإنجليزية. تختار اللغة من زرارها فوق.",
+   "news_en": "Two new languages: French and German, beside Arabic and English. Choose with the language key at the top.",
+   "version": "1.6",
    "package": "com.abuarslan.inspector",
-   "code": 6,
-   "file": "files/Inspector_1.5.apk",
-   "size": 811705,
-   "sha256": "74302e10cac4a34edbe554d577789535a58d2fcd19101735ac59a0dc689ce7e7",
+   "code": 7,
+   "news_fr": "Deux nouvelles langues : le français et l'allemand, avec l'arabe et l'anglais. Choisissez avec la touche de langue en haut.",
+   "news_de": "Zwei neue Sprachen: Französisch und Deutsch, neben Arabisch und Englisch. Wähle mit der Sprachtaste oben.",
+   "file": "files/Inspector_1.6.apk",
+   "size": 824111,
+   "sha256": "5b315ff0db876c222d10be5e8cbdbe0fc446a536b50666953e6e7d6acfa5672f",
    "older": [
+    {
+     "version": "1.5",
+     "size": 811705,
+     "sha256": "74302e10cac4a34edbe554d577789535a58d2fcd19101735ac59a0dc689ce7e7",
+     "code": 6,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/f259ee619f8afe06d4ba19cd7d24ae76797ea040/files/Inspector_1.5.apk"
+    },
     {
      "version": "1.4",
      "size": 807609,
      "sha256": "aadbed0ef900ebf48853f3197759af87704a9757c825974c16055018697ffa27",
      "code": 5,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/320e7239cdb565d2a5ceffd3b92ba4881be42286/files/Inspector_1.4.apk"
-    },
-    {
-     "version": "1.3",
-     "size": 811705,
-     "sha256": "fa3032b9f965a727d60bef0c136c96207232fbf8a4753fb44f6bffb9b27c68fb",
-     "code": 4,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/832a12fbeb3a607a98c5dd2890bc1928febda260/files/Inspector_1.3.apk"
     }
    ],
    "date": "2026-12-27",
@@ -5141,7 +8227,7 @@
      ],
      [
       "اللغات",
-      "العربية والإنجليزية"
+      "العربية والإنجليزية والفرنسية والألمانية"
      ],
      [
       "اسم الحزمة",
@@ -5188,10 +8274,104 @@
      ],
      [
       "Languages",
-      "Arabic and English"
+      "Arabic, English, French and German"
      ],
      [
       "Package",
+      "com.abuarslan.inspector"
+     ]
+    ]
+   },
+   "page_fr": {
+    "lead": "Appuyez sur démarrer et laissez le récepteur : une tournée complète du travail d'Abo Arslan, et un rapport PDF illustré prêt à envoyer.",
+    "more": [
+     [
+      "Un seul rapport",
+      "Chaque page avec son image et ses remarques dans un PDF."
+     ],
+     [
+      "Trouve les défauts",
+      "Mots coupés, erreurs, lenteur et anciennes versions."
+     ],
+     [
+      "Continue tout seul",
+      "La tournée continue même quand vous fermez l'application."
+     ]
+    ],
+    "steps": [
+     "Ouvrez l'application ; elle trouve seule le récepteur sur le réseau. Saisissez son mot de passe s'il en a un.",
+     "Choisissez quoi contrôler et appuyez sur démarrer.",
+     "À la fin de la tournée, ouvrez le rapport et partagez-le."
+    ],
+    "notes": [
+     "Choisissez un moment où personne ne regarde."
+    ],
+    "tech": [
+     [
+      "Téléphone",
+      "Android 5.0 ou plus (API 21)"
+     ],
+     [
+      "Conçu pour",
+      "Android 14 (API 34)"
+     ],
+     [
+      "Récepteur",
+      "Tout récepteur Enigma2 avec OpenWebif"
+     ],
+     [
+      "Langues",
+      "Arabe, anglais, français et allemand"
+     ],
+     [
+      "Paquet",
+      "com.abuarslan.inspector"
+     ]
+    ]
+   },
+   "page_de": {
+    "lead": "Drücke Start und lass den Receiver: ein ganzer Rundgang durch die Arbeit von Abo Arslan und ein bebilderter PDF-Bericht zum Senden.",
+    "more": [
+     [
+      "Ein Bericht",
+      "Jede Seite mit Bild und Anmerkungen in einem PDF."
+     ],
+     [
+      "Findet Fehler",
+      "Abgeschnittene Wörter, Fehler, Langsamkeit und alte Versionen."
+     ],
+     [
+      "Macht allein weiter",
+      "Der Rundgang geht weiter, auch wenn du die App schließt."
+     ]
+    ],
+    "steps": [
+     "Öffne die App; sie findet den Receiver im Netzwerk selbst. Tippe sein Passwort ein, wenn er eines hat.",
+     "Wähle, was geprüft wird, und drücke Start.",
+     "Öffne nach dem Rundgang den Bericht und teile ihn."
+    ],
+    "notes": [
+     "Wähle eine Zeit, in der niemand schaut."
+    ],
+    "tech": [
+     [
+      "Handy",
+      "Android 5.0 oder neuer (API 21)"
+     ],
+     [
+      "Gebaut für",
+      "Android 14 (API 34)"
+     ],
+     [
+      "Receiver",
+      "Jeder Enigma2-Receiver mit OpenWebif"
+     ],
+     [
+      "Sprachen",
+      "Arabisch, Englisch, Französisch und Deutsch"
+     ],
+     [
+      "Paket",
       "com.abuarslan.inspector"
      ]
     ]
@@ -5212,28 +8392,30 @@
    "en": "Quick Shot",
    "about_ar": "زر عائم فوق كل التطبيقات يصوّر شاشة هاتفك أو شاشة الريسيفر، صورة أو فيديو، بلمسة واحدة.\n\nالمميزات:\n• أربع لمسات: صورة للهاتف، وفيديو للهاتف، وصورة للريسيفر، وفيديو للريسيفر.\n• يتبعك أينما كنت: اسحبه إلى أي مكان، وغيّر حجمه وشفافيته.\n• مشاركة سريعة: عدة صور في مرة واحدة، ومع كل فيديو ملخص في صورة.\n• محفوظ في المعرض: كل ما تلتقطه تجده في معرض الهاتف.\n\nطريقة الاستخدام:\n1. افتح التطبيق ووافق على الظهور فوق التطبيقات الأخرى.\n2. اضغط الزر العائم ثم اختر ما تريد تصويره.\n3. شارك مباشرة، أو ارجع إليه لاحقًا في المعرض.\n\nمعلومات مهمة:\n• فيديو الريسيفر صور متتابعة دون صوت، ومناسب لتصوير القوائم.\n• فيديو الهاتف يحتاج إلى موافقتك على تصوير الشاشة.",
    "about_en": "A floating button over all apps that takes the screen of your phone or of the receiver, as a picture or a video, with one touch.\n\nFeatures:\n• Four touches: A picture or a video of the phone, a picture or a video of the receiver.\n• Always there: Drag it anywhere, and change its size and transparency.\n• Quick to share: Several pictures at once, and a summary picture with every video.\n• In the gallery: All that you take is found in the gallery of the phone.\n\nHow to use:\n1. Open the app and allow it to appear over other apps.\n2. Touch the floating button and choose what to take.\n3. Share at once, or find it later in the gallery.\n\nGood to know:\n• The receiver's video is a row of pictures without sound, made for menus.\n• A video of the phone needs your consent to record the screen.",
-   "news_ar": "زرار جديد جنب التحديث: الفحص الذاتي، بعلامة عين حورس. البرنامج يمشي على صفحاته لوحده ويطلّع تقرير PDF.",
-   "news_en": "A new key beside the update: the self-check, with the Eye of Horus. The app goes through its pages by itself and makes a PDF report.",
-   "version": "1.7",
+   "news_ar": "لغتين جداد: الفرنسية والألمانية، مع العربية والإنجليزية. تختار اللغة من زرارها فوق.",
+   "news_en": "Two new languages: French and German, beside Arabic and English. Choose with the language key at the top.",
+   "version": "1.8",
    "package": "com.abuarslan.snap",
-   "code": 8,
-   "file": "files/Quick_Shot_1.7.apk",
-   "size": 783033,
-   "sha256": "7c12c3d1fad6507f8b5659f17f115625db634397f713c3d2a068bf49d33ee70c",
+   "code": 9,
+   "news_fr": "Deux nouvelles langues : le français et l'allemand, avec l'arabe et l'anglais. Choisissez avec la touche de langue en haut.",
+   "news_de": "Zwei neue Sprachen: Französisch und Deutsch, neben Arabisch und Englisch. Wähle mit der Sprachtaste oben.",
+   "file": "files/Quick_Shot_1.8.apk",
+   "size": 795439,
+   "sha256": "2726244bc6306a6147cd03b2cad45bfe44701b747b8cc7cf4e5adfbf7cebcc76",
    "older": [
+    {
+     "version": "1.7",
+     "size": 783033,
+     "sha256": "7c12c3d1fad6507f8b5659f17f115625db634397f713c3d2a068bf49d33ee70c",
+     "code": 8,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/f259ee619f8afe06d4ba19cd7d24ae76797ea040/files/Quick_Shot_1.7.apk"
+    },
     {
      "version": "1.6",
      "size": 778937,
      "sha256": "d326bc3b8fdd6a9810820727d3191659dc9bb7f334d5819e333b0f5cd65979d5",
      "code": 7,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/320e7239cdb565d2a5ceffd3b92ba4881be42286/files/Quick_Shot_1.6.apk"
-    },
-    {
-     "version": "1.5",
-     "size": 783033,
-     "sha256": "c9168f3961ed2437ca75aa9a688d557bcb3190e50b5ec27d36b9af2fcf407a4f",
-     "code": 6,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/832a12fbeb3a607a98c5dd2890bc1928febda260/files/Quick_Shot_1.5.apk"
     }
    ],
    "date": "2026-12-27",
@@ -5282,7 +8464,7 @@
      ],
      [
       "اللغات",
-      "العربية والإنجليزية"
+      "العربية والإنجليزية والفرنسية والألمانية"
      ],
      [
       "اسم الحزمة",
@@ -5334,10 +8516,114 @@
      ],
      [
       "Languages",
-      "Arabic and English"
+      "Arabic, English, French and German"
      ],
      [
       "Package",
+      "com.abuarslan.snap"
+     ]
+    ]
+   },
+   "page_fr": {
+    "lead": "Une touche flottante au-dessus de toutes les applications, qui prend l'écran du téléphone ou du récepteur, en image ou en vidéo, d'un seul geste.",
+    "more": [
+     [
+      "Quatre gestes",
+      "Image ou vidéo du téléphone, image ou vidéo du récepteur."
+     ],
+     [
+      "Toujours là",
+      "Faites-la glisser partout, et changez sa taille et sa transparence."
+     ],
+     [
+      "Partage rapide",
+      "Plusieurs images à la fois, et une image résumé avec chaque vidéo."
+     ],
+     [
+      "Dans la galerie",
+      "Tout ce que vous prenez se retrouve dans la galerie du téléphone."
+     ]
+    ],
+    "steps": [
+     "Ouvrez l'application et autorisez-la à s'afficher par-dessus les autres.",
+     "Touchez la touche flottante et choisissez quoi prendre.",
+     "Partagez aussitôt, ou retrouvez-le plus tard dans la galerie."
+    ],
+    "notes": [
+     "La vidéo du récepteur est une suite d'images sans son, faite pour les menus.",
+     "Une vidéo du téléphone demande votre accord pour enregistrer l'écran."
+    ],
+    "tech": [
+     [
+      "Téléphone",
+      "Android 5.0 ou plus (API 21)"
+     ],
+     [
+      "Conçu pour",
+      "Android 14 (API 34)"
+     ],
+     [
+      "Récepteur",
+      "Tout récepteur Enigma2 avec OpenWebif"
+     ],
+     [
+      "Langues",
+      "Arabe, anglais, français et allemand"
+     ],
+     [
+      "Paquet",
+      "com.abuarslan.snap"
+     ]
+    ]
+   },
+   "page_de": {
+    "lead": "Eine schwebende Taste über allen Apps, die den Bildschirm von Handy oder Receiver mit einem Tippen als Bild oder Video aufnimmt.",
+    "more": [
+     [
+      "Vier Tasten",
+      "Bild oder Video vom Handy, Bild oder Video vom Receiver."
+     ],
+     [
+      "Immer da",
+      "Zieh sie überallhin und ändere Größe und Transparenz."
+     ],
+     [
+      "Schnell geteilt",
+      "Mehrere Bilder auf einmal und zu jedem Video ein Übersichtsbild."
+     ],
+     [
+      "In der Galerie",
+      "Alles, was du aufnimmst, liegt in der Galerie des Handys."
+     ]
+    ],
+    "steps": [
+     "Öffne die App und erlaube ihr, über anderen Apps zu erscheinen.",
+     "Tippe auf die schwebende Taste und wähle, was aufgenommen wird.",
+     "Teile sofort oder finde es später in der Galerie."
+    ],
+    "notes": [
+     "Das Video vom Receiver ist eine Bilderfolge ohne Ton, gedacht für Menüs.",
+     "Ein Video vom Handy braucht deine Zustimmung zur Bildschirmaufnahme."
+    ],
+    "tech": [
+     [
+      "Handy",
+      "Android 5.0 oder neuer (API 21)"
+     ],
+     [
+      "Gebaut für",
+      "Android 14 (API 34)"
+     ],
+     [
+      "Receiver",
+      "Jeder Enigma2-Receiver mit OpenWebif"
+     ],
+     [
+      "Sprachen",
+      "Arabisch, Englisch, Französisch und Deutsch"
+     ],
+     [
+      "Paket",
       "com.abuarslan.snap"
      ]
     ]
@@ -5356,28 +8642,30 @@
    "en": "Nile Player",
    "about_ar": "مكتبتك كلها على هاتفك: اختر الفيلم أو الأغنية أو القناة، وشغّلها على التلفزيون أو على الهاتف نفسه.\n\nالمميزات:\n• أين تشغّل؟: على التلفزيون أو على الهاتف، والاختيار لك كل مرة.\n• كل أماكن ملفاتك: قرص الريسيفر، وقرص الشبكة، وذاكرة الهاتف.\n• قوائم M3U: من رابط أو ملف، بالباقات والبحث السريع.\n• تحكم كامل: تقديم وترجيع، ولغة وترجمة، وعشوائي وتكرار، ومؤقت للنوم.\n• قنوات بديلة: اربط قناة على القمر بقناة IPTV تحل محلها.\n\nطريقة الاستخدام:\n1. افتح التطبيق، وسيجد الريسيفر على الشبكة وحده، ثم اكتب كلمة السر إن وُجدت.\n2. تصفح المجلدات أو افتح قائمة M3U من عندك.\n3. اختر التلفزيون أو الهاتف ثم اضغط على الملف.\n\nمعلومات مهمة:\n• يثبّت المشغل على الريسيفر وحده إن لم يكن موجودًا.\n• القوائم والاشتراكات من عندك، ولا يأتي التطبيق بأي قنوات.",
    "about_en": "Your whole library on the phone: choose a film, a song or a channel, and play it on the television or on the phone itself.\n\nFeatures:\n• Where to?: On the television or on the phone, as you choose each time.\n• Wherever your files are: The receiver's disk, a network disk, or the phone.\n• M3U lists: From a link or a file, with groups and a quick search.\n• Full control: Forward and back, language and subtitles, shuffle and repeat, and a sleep timer.\n• Stand-in channels: Join a satellite channel to an IPTV channel that takes its place.\n\nHow to use:\n1. Open the app; it finds the receiver on the network by itself. Type its password if it has one.\n2. Browse the folders, or open an M3U list of your own.\n3. Choose television or phone, then touch a file.\n\nGood to know:\n• It installs its player on the receiver when it is missing.\n• Lists and subscriptions are your own; the app brings no channels.",
-   "news_ar": "زرار جديد جنب التحديث: الفحص الذاتي، بعلامة عين حورس. البرنامج يمشي على صفحاته لوحده ويطلّع تقرير PDF.",
-   "news_en": "A new key beside the update: the self-check, with the Eye of Horus. The app goes through its pages by itself and makes a PDF report.",
-   "version": "1.25",
+   "news_ar": "لغتين جداد: الفرنسية والألمانية، مع العربية والإنجليزية. تختار اللغة من زرارها فوق.",
+   "news_en": "Two new languages: French and German, beside Arabic and English. Choose with the language key at the top.",
+   "version": "1.26",
    "package": "com.abuarslan.player",
-   "code": 26,
-   "file": "files/Nile_Player_1.25.apk",
-   "size": 992135,
-   "sha256": "576ab28d9001a823762400800f9d1fb96eddbb5a0d50a20285f2d9864f4f03be",
+   "code": 27,
+   "news_fr": "Deux nouvelles langues : le français et l'allemand, avec l'arabe et l'anglais. Choisissez avec la touche de langue en haut.",
+   "news_de": "Zwei neue Sprachen: Französisch und Deutsch, neben Arabisch und Englisch. Wähle mit der Sprachtaste oben.",
+   "file": "files/Nile_Player_1.26.apk",
+   "size": 1012733,
+   "sha256": "b4e601e339de0dbe91c3ebc180075e061f2e905443b5425726af7685d1935e4e",
    "older": [
+    {
+     "version": "1.25",
+     "size": 992135,
+     "sha256": "576ab28d9001a823762400800f9d1fb96eddbb5a0d50a20285f2d9864f4f03be",
+     "code": 26,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/f259ee619f8afe06d4ba19cd7d24ae76797ea040/files/Nile_Player_1.25.apk"
+    },
     {
      "version": "1.24",
      "size": 992135,
      "sha256": "457c3cc5914dbcee0fccadb96e173ef2273ca7a918aaff8f84d12fb62052a756",
      "code": 25,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/320e7239cdb565d2a5ceffd3b92ba4881be42286/files/Nile_Player_1.24.apk"
-    },
-    {
-     "version": "1.23",
-     "size": 992135,
-     "sha256": "c29237ea152b93ea6d53c241eeb1800bec38e1b93bba093e6e88c5615269fd46",
-     "code": 24,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/832a12fbeb3a607a98c5dd2890bc1928febda260/files/Nile_Player_1.23.apk"
     }
    ],
    "date": "2026-12-27",
@@ -5430,7 +8718,7 @@
      ],
      [
       "اللغات",
-      "العربية والإنجليزية"
+      "العربية والإنجليزية والفرنسية والألمانية"
      ],
      [
       "اسم الحزمة",
@@ -5486,10 +8774,122 @@
      ],
      [
       "Languages",
-      "Arabic and English"
+      "Arabic, English, French and German"
      ],
      [
       "Package",
+      "com.abuarslan.player"
+     ]
+    ]
+   },
+   "page_fr": {
+    "lead": "Toute votre médiathèque sur le téléphone : choisissez un film, une chanson ou une chaîne, et lisez-la sur le téléviseur ou sur le téléphone lui-même.",
+    "more": [
+     [
+      "Vers où ?",
+      "Sur le téléviseur ou sur le téléphone, à votre choix à chaque fois."
+     ],
+     [
+      "Où que soient vos fichiers",
+      "Le disque du récepteur, un disque réseau ou le téléphone."
+     ],
+     [
+      "Listes M3U",
+      "Par lien ou fichier, avec groupes et recherche rapide."
+     ],
+     [
+      "Commande complète",
+      "Avance et retour, langue et sous-titres, aléatoire et répétition, et minuterie de sommeil."
+     ],
+     [
+      "Chaînes de remplacement",
+      "Liez une chaîne satellite à une chaîne IPTV qui prend sa place."
+     ]
+    ],
+    "steps": [
+     "Ouvrez l'application ; elle trouve seule le récepteur sur le réseau. Saisissez son mot de passe s'il en a un.",
+     "Parcourez les dossiers, ou ouvrez votre propre liste M3U.",
+     "Choisissez téléviseur ou téléphone, puis touchez un fichier."
+    ],
+    "notes": [
+     "Elle installe son lecteur sur le récepteur s'il manque.",
+     "Listes et abonnements sont les vôtres ; l'application n'apporte aucune chaîne."
+    ],
+    "tech": [
+     [
+      "Téléphone",
+      "Android 5.0 ou plus (API 21)"
+     ],
+     [
+      "Conçu pour",
+      "Android 14 (API 34)"
+     ],
+     [
+      "Récepteur",
+      "Tout récepteur Enigma2 avec OpenWebif"
+     ],
+     [
+      "Langues",
+      "Arabe, anglais, français et allemand"
+     ],
+     [
+      "Paquet",
+      "com.abuarslan.player"
+     ]
+    ]
+   },
+   "page_de": {
+    "lead": "Deine ganze Mediathek auf dem Handy: Wähle Film, Lied oder Sender und spiele ihn am Fernseher oder auf dem Handy selbst ab.",
+    "more": [
+     [
+      "Wohin?",
+      "Am Fernseher oder auf dem Handy, jedes Mal nach Wahl."
+     ],
+     [
+      "Wo immer deine Dateien sind",
+      "Festplatte des Receivers, Netzwerkfestplatte oder Handy."
+     ],
+     [
+      "M3U-Listen",
+      "Über Link oder Datei, mit Gruppen und schneller Suche."
+     ],
+     [
+      "Volle Kontrolle",
+      "Vor und zurück, Sprache und Untertitel, Zufall und Wiederholung, und ein Schlaftimer."
+     ],
+     [
+      "Ersatzsender",
+      "Verknüpfe einen Satellitensender mit einem IPTV-Sender, der ihn ersetzt."
+     ]
+    ],
+    "steps": [
+     "Öffne die App; sie findet den Receiver im Netzwerk selbst. Tippe sein Passwort ein, wenn er eines hat.",
+     "Durchsuche die Ordner oder öffne eine eigene M3U-Liste.",
+     "Wähle Fernseher oder Handy und tippe dann auf eine Datei."
+    ],
+    "notes": [
+     "Sie installiert ihren Player auf dem Receiver, wenn er fehlt.",
+     "Listen und Abos sind deine eigenen; die App bringt keine Sender mit."
+    ],
+    "tech": [
+     [
+      "Handy",
+      "Android 5.0 oder neuer (API 21)"
+     ],
+     [
+      "Gebaut für",
+      "Android 14 (API 34)"
+     ],
+     [
+      "Receiver",
+      "Jeder Enigma2-Receiver mit OpenWebif"
+     ],
+     [
+      "Sprachen",
+      "Arabisch, Englisch, Französisch und Deutsch"
+     ],
+     [
+      "Paket",
       "com.abuarslan.player"
      ]
     ]
@@ -5516,28 +8916,30 @@
    "en": "Dish Studio",
    "about_ar": "رفيقك فوق السطح: قياس الإشارة لحظة بلحظة وأنت تضبط الطبق، ومسح كامل للقمر، وتحكم في المواتير.\n\nالمميزات:\n• كاشف إشارة حي: أرقام كبيرة وصوت يتغير مع الإشارة، فلا تحتاج إلى النظر للشاشة.\n• وضع السطح: عرض واضح مناسب للعمل بجانب الطبق.\n• مسح القمر: كل الترددات في صورة واحدة، مع تقرير PDF.\n• رصيد الإشارة وGX: كم يتبقى قبل التقطيع، وما يقابله على أجهزة GX.\n• المواتير الثلاثة: تحريك وحفظ أوضاع السكيو واللينس والفيد هورن.\n\nطريقة الاستخدام:\n1. افتح التطبيق، وسيجد الريسيفر على الشبكة وحده، ثم اكتب كلمة السر إن وُجدت.\n2. اختر قناة أو ترددًا على القمر المطلوب.\n3. حرّك الطبق ببطء حتى أعلى رقم، ثم ثبّته.\n4. أجرِ مسحًا كاملًا للتأكد من كل الترددات.\n\nمعلومات مهمة:\n• المواتير تحتاج إلى إضافة Ultimate Signal 3X على الريسيفر.",
    "about_en": "Your companion on the roof: the signal live while you align the dish, a scan of the whole satellite, and control of the motors.\n\nFeatures:\n• A live sat finder: Large numbers and a sound that follows the signal, so you need not look.\n• Roof mode: A clear display for working beside the dish.\n• Scan of a satellite: Every frequency in one picture, with a PDF report.\n• Signal credit and GX: How much is left before it breaks up, and what a GX receiver would tell.\n• The three motors: Move skew, lens and feedhorn, and save their places.\n\nHow to use:\n1. Open the app; it finds the receiver on the network by itself. Type its password if it has one.\n2. Choose a channel or a frequency of the satellite.\n3. Move the dish slowly to the highest number, then fix it.\n4. Scan the whole satellite to check every frequency.\n\nGood to know:\n• The motors need the plug-in Ultimate Signal 3X on the receiver.",
-   "news_ar": "زرار جديد جنب التحديث: الفحص الذاتي، بعلامة عين حورس. البرنامج يمشي على صفحاته لوحده ويطلّع تقرير PDF.",
-   "news_en": "A new key beside the update: the self-check, with the Eye of Horus. The app goes through its pages by itself and makes a PDF report.",
-   "version": "1.10",
+   "news_ar": "لغتين جداد: الفرنسية والألمانية، مع العربية والإنجليزية. تختار اللغة من زرارها فوق.",
+   "news_en": "Two new languages: French and German, beside Arabic and English. Choose with the language key at the top.",
+   "version": "1.11",
    "package": "com.abuarslan.dish",
-   "code": 11,
-   "file": "files/Dish_Studio_1.10.apk",
-   "size": 8014285,
-   "sha256": "1853ae3c6453800f67f25c80f4e1b050e570c8aa4bf4d29cec44feaaf473a295",
+   "code": 12,
+   "news_fr": "Deux nouvelles langues : le français et l'allemand, avec l'arabe et l'anglais. Choisissez avec la touche de langue en haut.",
+   "news_de": "Zwei neue Sprachen: Französisch und Deutsch, neben Arabisch und Englisch. Wähle mit der Sprachtaste oben.",
+   "file": "files/Dish_Studio_1.11.apk",
+   "size": 8092227,
+   "sha256": "9b679fee2747b965723f311000d5a24072c552368c5492c7d27a46630fd449a6",
    "older": [
+    {
+     "version": "1.10",
+     "size": 8014285,
+     "sha256": "1853ae3c6453800f67f25c80f4e1b050e570c8aa4bf4d29cec44feaaf473a295",
+     "code": 11,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/f259ee619f8afe06d4ba19cd7d24ae76797ea040/files/Dish_Studio_1.10.apk"
+    },
     {
      "version": "1.9",
      "size": 8010189,
      "sha256": "e664d7376367071e9e16ec29428f0694d1f7386afd584161b2466ec0050cde7f",
      "code": 10,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/320e7239cdb565d2a5ceffd3b92ba4881be42286/files/Dish_Studio_1.9.apk"
-    },
-    {
-     "version": "1.8",
-     "size": 8014285,
-     "sha256": "de967479231ae5f938259f026dbe98fadbd6a5f8965549a4576e7d2d47fa9ae5",
-     "code": 9,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/832a12fbeb3a607a98c5dd2890bc1928febda260/files/Dish_Studio_1.8.apk"
     }
    ],
    "date": "2026-12-27",
@@ -5590,7 +8992,7 @@
      ],
      [
       "اللغات",
-      "العربية والإنجليزية"
+      "العربية والإنجليزية والفرنسية والألمانية"
      ],
      [
       "اسم الحزمة",
@@ -5646,10 +9048,122 @@
      ],
      [
       "Languages",
-      "Arabic and English"
+      "Arabic, English, French and German"
      ],
      [
       "Package",
+      "com.abuarslan.dish"
+     ]
+    ]
+   },
+   "page_fr": {
+    "lead": "Votre compagnon sur le toit : le signal en direct pendant que vous orientez la parabole, un balayage de tout le satellite et la commande des moteurs.",
+    "more": [
+     [
+      "Un chercheur de satellite en direct",
+      "De grands chiffres et un son qui suit le signal, sans avoir à regarder."
+     ],
+     [
+      "Mode toit",
+      "Un affichage clair pour travailler près de la parabole."
+     ],
+     [
+      "Balayage d'un satellite",
+      "Chaque fréquence en une seule image, avec rapport PDF."
+     ],
+     [
+      "Crédit de signal et GX",
+      "Ce qui reste avant la coupure, et ce qu'indiquerait un récepteur GX."
+     ],
+     [
+      "Les trois moteurs",
+      "Bougez skew, lentille et feedhorn, et enregistrez leurs positions."
+     ]
+    ],
+    "steps": [
+     "Ouvrez l'application ; elle trouve seule le récepteur sur le réseau. Saisissez son mot de passe s'il en a un.",
+     "Choisissez une chaîne ou une fréquence du satellite.",
+     "Bougez lentement la parabole jusqu'au chiffre le plus haut, puis fixez-la.",
+     "Balayez tout le satellite pour vérifier chaque fréquence."
+    ],
+    "notes": [
+     "Les moteurs demandent le plugin Ultimate Signal 3X sur le récepteur."
+    ],
+    "tech": [
+     [
+      "Téléphone",
+      "Android 5.0 ou plus (API 21)"
+     ],
+     [
+      "Conçu pour",
+      "Android 14 (API 34)"
+     ],
+     [
+      "Récepteur",
+      "Tout récepteur Enigma2 avec OpenWebif"
+     ],
+     [
+      "Langues",
+      "Arabe, anglais, français et allemand"
+     ],
+     [
+      "Paquet",
+      "com.abuarslan.dish"
+     ]
+    ]
+   },
+   "page_de": {
+    "lead": "Dein Begleiter auf dem Dach: das Signal live beim Ausrichten der Schüssel, ein Scan des ganzen Satelliten und die Steuerung der Motoren.",
+    "more": [
+     [
+      "Ein Live-Satfinder",
+      "Große Zahlen und ein Ton, der dem Signal folgt, damit du nicht hinsehen musst."
+     ],
+     [
+      "Dachmodus",
+      "Eine klare Anzeige für die Arbeit an der Schüssel."
+     ],
+     [
+      "Scan eines Satelliten",
+      "Jede Frequenz in einem Bild, mit PDF-Bericht."
+     ],
+     [
+      "Signalguthaben und GX",
+      "Wie viel bis zum Abbruch bleibt und was ein GX-Receiver melden würde."
+     ],
+     [
+      "Die drei Motoren",
+      "Bewege Skew, Linse und Feedhorn und speichere ihre Positionen."
+     ]
+    ],
+    "steps": [
+     "Öffne die App; sie findet den Receiver im Netzwerk selbst. Tippe sein Passwort ein, wenn er eines hat.",
+     "Wähle einen Sender oder eine Frequenz des Satelliten.",
+     "Bewege die Schüssel langsam zur höchsten Zahl und fixiere sie dann.",
+     "Scanne den ganzen Satelliten, um jede Frequenz zu prüfen."
+    ],
+    "notes": [
+     "Die Motoren brauchen das Plugin Ultimate Signal 3X auf dem Receiver."
+    ],
+    "tech": [
+     [
+      "Handy",
+      "Android 5.0 oder neuer (API 21)"
+     ],
+     [
+      "Gebaut für",
+      "Android 14 (API 34)"
+     ],
+     [
+      "Receiver",
+      "Jeder Enigma2-Receiver mit OpenWebif"
+     ],
+     [
+      "Sprachen",
+      "Arabisch, Englisch, Französisch und Deutsch"
+     ],
+     [
+      "Paket",
       "com.abuarslan.dish"
      ]
     ]
@@ -5672,28 +9186,30 @@
    "en": "Channel Studio",
    "about_ar": "محرر قنوات احترافي على الهاتف: رتّب باقاتك، وأضف أقمارًا كاملة، وامنح كل قناة لوجوها الصحيح.\n\nالمميزات:\n• محرر كامل: ترتيب ونقل وإعادة تسمية الباقات والقنوات، تلفزيون وراديو.\n• إضافة أقمار كاملة: افتح صفحة القمر على LyngSat من داخل التطبيق، وأضف قنواته بباقاته أو اختر منها.\n• مراجعة الترددات: يقارن ملفك بصفحة LyngSat ويقترح تصحيح ما تغيّر.\n• لوجو لكل قناة: اقتراحات جاهزة، أو صورة من هاتفك.\n• ربط بـ IPTV: بديل يعمل عندما لا تصل إشارة القناة.\n\nطريقة الاستخدام:\n1. افتح التطبيق، وسيجد الريسيفر على الشبكة وحده، ثم اكتب كلمة السر إن وُجدت.\n2. خذ نسخة احتياطية من قنواتك أولًا.\n3. عدّل كما تريد، فلا يتغير شيء على الريسيفر حتى تحفظ.\n4. اضغط حفظ لإرسال التعديلات.\n\nمعلومات مهمة:\n• النسخة الاحتياطية تُحفظ على الهاتف أو الريسيفر أو قرص الشبكة أو Google Drive.",
    "about_en": "A professional channel editor on the phone: arrange your bouquets, add whole satellites, and give every channel its proper logo.\n\nFeatures:\n• A complete editor: Order, move and rename bouquets and channels, television and radio.\n• Whole satellites: Open the page of a satellite on LyngSat inside the app, and add its channels with their packages, or some of them.\n• Frequencies checked: Compares your file with the page of LyngSat and proposes corrections.\n• A logo for every channel: Ready suggestions, or a picture from your phone.\n• Joined to IPTV: A stand-in that plays when a channel does not come in.\n\nHow to use:\n1. Open the app; it finds the receiver on the network by itself. Type its password if it has one.\n2. Make a backup of your channels first.\n3. Edit as you like; nothing changes on the receiver until you save.\n4. Press save to send your changes.\n\nGood to know:\n• A backup can be kept on the phone, the receiver, a network disk or Google Drive.",
-   "news_ar": "زرار جديد جنب التحديث: الفحص الذاتي، بعلامة عين حورس. البرنامج يمشي على صفحاته لوحده ويطلّع تقرير PDF.",
-   "news_en": "A new key beside the update: the self-check, with the Eye of Horus. The app goes through its pages by itself and makes a PDF report.",
-   "version": "2.9",
+   "news_ar": "لغتين جداد: الفرنسية والألمانية، مع العربية والإنجليزية. تختار اللغة من زرارها فوق.",
+   "news_en": "Two new languages: French and German, beside Arabic and English. Choose with the language key at the top.",
+   "version": "2.10",
    "package": "com.abuarslan.channels",
-   "code": 20,
-   "file": "files/Channel_Studio_2.9.apk",
-   "size": 5220744,
-   "sha256": "8a6475da52c8c661fcae67e749d01935972fd276f87f044619abbd9c620c5173",
+   "code": 21,
+   "news_fr": "Deux nouvelles langues : le français et l'allemand, avec l'arabe et l'anglais. Choisissez avec la touche de langue en haut.",
+   "news_de": "Zwei neue Sprachen: Französisch und Deutsch, neben Arabisch und Englisch. Wähle mit der Sprachtaste oben.",
+   "file": "files/Channel_Studio_2.10.apk",
+   "size": 5302782,
+   "sha256": "141d3c2d335ab2b9b23e293827cefeb6f14634f02a8c33d69e822bc5708db209",
    "older": [
+    {
+     "version": "2.9",
+     "size": 5220744,
+     "sha256": "8a6475da52c8c661fcae67e749d01935972fd276f87f044619abbd9c620c5173",
+     "code": 20,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/f259ee619f8afe06d4ba19cd7d24ae76797ea040/files/Channel_Studio_2.9.apk"
+    },
     {
      "version": "2.8",
      "size": 5220744,
      "sha256": "d6f00b9b27eae41d064c8d75c7056c0ffa08460ff9c02782b4467b27f369aaa7",
      "code": 19,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/320e7239cdb565d2a5ceffd3b92ba4881be42286/files/Channel_Studio_2.8.apk"
-    },
-    {
-     "version": "2.7",
-     "size": 5220744,
-     "sha256": "a59b3b161d9aa8ba83c464be29062e3ee85661d2efcb187b457466f297e51fa6",
-     "code": 18,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/832a12fbeb3a607a98c5dd2890bc1928febda260/files/Channel_Studio_2.7.apk"
     }
    ],
    "date": "2026-12-27",
@@ -5746,7 +9262,7 @@
      ],
      [
       "اللغات",
-      "العربية والإنجليزية"
+      "العربية والإنجليزية والفرنسية والألمانية"
      ],
      [
       "اسم الحزمة",
@@ -5802,10 +9318,122 @@
      ],
      [
       "Languages",
-      "Arabic and English"
+      "Arabic, English, French and German"
      ],
      [
       "Package",
+      "com.abuarslan.channels"
+     ]
+    ]
+   },
+   "page_fr": {
+    "lead": "Un éditeur de chaînes professionnel sur le téléphone : rangez vos bouquets, ajoutez des satellites entiers et donnez à chaque chaîne son vrai logo.",
+    "more": [
+     [
+      "Un éditeur complet",
+      "Triez, déplacez et renommez bouquets et chaînes, télévision et radio."
+     ],
+     [
+      "Des satellites entiers",
+      "Ouvrez la page d'un satellite sur LyngSat dans l'application, et ajoutez ses chaînes avec leurs bouquets, ou certaines d'entre elles."
+     ],
+     [
+      "Fréquences vérifiées",
+      "Compare votre fichier à la page de LyngSat et propose des corrections."
+     ],
+     [
+      "Un logo pour chaque chaîne",
+      "Des suggestions prêtes, ou une image de votre téléphone."
+     ],
+     [
+      "Liée à l'IPTV",
+      "Un remplaçant lu quand une chaîne ne passe pas."
+     ]
+    ],
+    "steps": [
+     "Ouvrez l'application ; elle trouve seule le récepteur sur le réseau. Saisissez son mot de passe s'il en a un.",
+     "Faites d'abord une sauvegarde de vos chaînes.",
+     "Modifiez à votre guise ; rien ne change sur le récepteur avant l'enregistrement.",
+     "Appuyez sur enregistrer pour envoyer vos changements."
+    ],
+    "notes": [
+     "Une sauvegarde peut se garder sur le téléphone, le récepteur, un disque réseau ou Google Drive."
+    ],
+    "tech": [
+     [
+      "Téléphone",
+      "Android 5.0 ou plus (API 21)"
+     ],
+     [
+      "Conçu pour",
+      "Android 14 (API 34)"
+     ],
+     [
+      "Récepteur",
+      "Tout récepteur Enigma2 avec OpenWebif"
+     ],
+     [
+      "Langues",
+      "Arabe, anglais, français et allemand"
+     ],
+     [
+      "Paquet",
+      "com.abuarslan.channels"
+     ]
+    ]
+   },
+   "page_de": {
+    "lead": "Ein professioneller Sendereditor auf dem Handy: Ordne deine Bouquets, füge ganze Satelliten hinzu und gib jedem Sender sein richtiges Logo.",
+    "more": [
+     [
+      "Ein vollständiger Editor",
+      "Bouquets und Sender ordnen, verschieben und umbenennen, Fernsehen und Radio."
+     ],
+     [
+      "Ganze Satelliten",
+      "Öffne in der App die Seite eines Satelliten bei LyngSat und füge seine Sender mit ihren Paketen hinzu, oder einige davon."
+     ],
+     [
+      "Geprüfte Frequenzen",
+      "Vergleicht deine Datei mit der Seite von LyngSat und schlägt Korrekturen vor."
+     ],
+     [
+      "Ein Logo für jeden Sender",
+      "Fertige Vorschläge oder ein Bild vom Handy."
+     ],
+     [
+      "Mit IPTV verknüpft",
+      "Ein Ersatz, der läuft, wenn ein Sender nicht kommt."
+     ]
+    ],
+    "steps": [
+     "Öffne die App; sie findet den Receiver im Netzwerk selbst. Tippe sein Passwort ein, wenn er eines hat.",
+     "Sichere zuerst deine Sender.",
+     "Bearbeite nach Belieben; auf dem Receiver ändert sich nichts, bis du speicherst.",
+     "Drücke Speichern, um deine Änderungen zu senden."
+    ],
+    "notes": [
+     "Eine Sicherung kann auf Handy, Receiver, Netzwerkfestplatte oder Google Drive liegen."
+    ],
+    "tech": [
+     [
+      "Handy",
+      "Android 5.0 oder neuer (API 21)"
+     ],
+     [
+      "Gebaut für",
+      "Android 14 (API 34)"
+     ],
+     [
+      "Receiver",
+      "Jeder Enigma2-Receiver mit OpenWebif"
+     ],
+     [
+      "Sprachen",
+      "Arabisch, Englisch, Französisch und Deutsch"
+     ],
+     [
+      "Paket",
       "com.abuarslan.channels"
      ]
     ]
@@ -5830,28 +9458,30 @@
    "en": "Enigma Info",
    "about_ar": "شاشة معلومات أنيقة لهاتفك أو التابلت أو Android TV، تعرض ما يحدث على الريسيفر لحظة بلحظة.\n\nالمميزات:\n• كل شيء في لمحة: الإشارة والمواتير والساعة والطقس ومواقيت الصلاة.\n• شاشة دائمة: تعمل كلوحة بجانب التلفزيون، وتتقلب صفحاتها وحدها إن أردت.\n• أشكال وألوان: قاعة المعبد أو الشكل الكلاسيكي، مع ألوان وأشكال متعددة للإشارة.\n• إضاءة هادئة: درجات خافتة تناسب الليل.\n\nطريقة الاستخدام:\n1. افتح التطبيق، وسيجد الريسيفر على الشبكة وحده، ثم اكتب كلمة السر إن وُجدت.\n2. اسحب للتنقل بين الصفحات.\n3. من الإعدادات اختر الشكل واللون وتقليب الصفحات التلقائي.\n\nمعلومات مهمة:\n• صفحة المواتير تحتاج إلى Ultimate Signal 3X على الريسيفر.",
    "about_en": "An elegant information screen for your phone, tablet or Android TV that shows what happens on the receiver as it happens.\n\nFeatures:\n• All at a glance: Signal, motors, clock, weather and prayer times.\n• Always on: A board beside the television, whose pages can turn by themselves.\n• Shapes and colours: The hall of the temple or the classic look, with many colours and shapes for the signal.\n• Gentle light: Dim levels for the night.\n\nHow to use:\n1. Open the app; it finds the receiver on the network by itself. Type its password if it has one.\n2. Swipe to move between the pages.\n3. In the settings choose look, colour and automatic turning.\n\nGood to know:\n• The page of the motors needs Ultimate Signal 3X on the receiver.",
-   "news_ar": "زرار جديد جنب التحديث: الفحص الذاتي، بعلامة عين حورس. البرنامج يمشي على صفحاته لوحده ويطلّع تقرير PDF.",
-   "news_en": "A new key beside the update: the self-check, with the Eye of Horus. The app goes through its pages by itself and makes a PDF report.",
-   "version": "3.10",
+   "news_ar": "أربع لغات: العربية والإنجليزية والفرنسية والألمانية. اللغة أول حاجة بعد الريسيفر في الإعدادات.",
+   "news_en": "Four languages: Arabic, English, French and German. The language is in the settings, just below the receiver.",
+   "version": "3.11",
    "package": "com.abuarslan.e2info",
-   "code": 30,
-   "file": "files/Enigma_Info_3.10.apk",
-   "size": 3545224,
-   "sha256": "0143db2084f8a61be7ceb7dff8d0b734d8fa4d9abc3ebad9d77091699e3c19f6",
+   "code": 31,
+   "news_fr": "Quatre langues : arabe, anglais, français et allemand. La langue est dans les réglages, juste sous le récepteur.",
+   "news_de": "Vier Sprachen: Arabisch, Englisch, Französisch und Deutsch. Die Sprache steht in den Einstellungen, gleich unter dem Receiver.",
+   "file": "files/Enigma_Info_3.11.apk",
+   "size": 3557693,
+   "sha256": "75379802d94e0954e6816a3ca41fa06a34c07b9db89b9cf96f5d840c39029eb8",
    "older": [
+    {
+     "version": "3.10",
+     "size": 3545224,
+     "sha256": "0143db2084f8a61be7ceb7dff8d0b734d8fa4d9abc3ebad9d77091699e3c19f6",
+     "code": 30,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/f259ee619f8afe06d4ba19cd7d24ae76797ea040/files/Enigma_Info_3.10.apk"
+    },
     {
      "version": "3.9",
      "size": 3545224,
      "sha256": "6b348a900fa1ee639ea33a9db4a8c5f489ae7563329961fd477c9f16751e5458",
      "code": 29,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/320e7239cdb565d2a5ceffd3b92ba4881be42286/files/Enigma_Info_3.9.apk"
-    },
-    {
-     "version": "3.8",
-     "size": 3549320,
-     "sha256": "1509222d91e5cf06f305bef10a8e3b4ed67461287306d1d8914573d8616323fe",
-     "code": 28,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/4e49f0fee9495666a4b40f5864968e4e602d3280/files/Enigma_Info_3.8.apk"
     }
    ],
    "date": "2026-12-27",
@@ -5899,7 +9529,7 @@
      ],
      [
       "اللغات",
-      "العربية والإنجليزية"
+      "العربية والإنجليزية والفرنسية والألمانية"
      ],
      [
       "اسم الحزمة",
@@ -5950,10 +9580,112 @@
      ],
      [
       "Languages",
-      "Arabic and English"
+      "Arabic, English, French and German"
      ],
      [
       "Package",
+      "com.abuarslan.e2info"
+     ]
+    ]
+   },
+   "page_fr": {
+    "lead": "Un élégant écran d'informations pour téléphone, tablette ou Android TV, qui montre ce qui se passe sur le récepteur à l'instant même.",
+    "more": [
+     [
+      "Tout d'un coup d'œil",
+      "Signal, moteurs, horloge, météo et heures de prière."
+     ],
+     [
+      "Toujours allumé",
+      "Un tableau à côté du téléviseur, dont les pages peuvent défiler seules."
+     ],
+     [
+      "Formes et couleurs",
+      "La salle du temple ou le style classique, avec de nombreuses couleurs et formes pour le signal."
+     ],
+     [
+      "Lumière douce",
+      "Des niveaux tamisés pour la nuit."
+     ]
+    ],
+    "steps": [
+     "Ouvrez l'application ; elle trouve seule le récepteur sur le réseau. Saisissez son mot de passe s'il en a un.",
+     "Glissez pour passer d'une page à l'autre.",
+     "Dans les réglages, choisissez style, couleur et défilement automatique."
+    ],
+    "notes": [
+     "La page des moteurs demande Ultimate Signal 3X sur le récepteur."
+    ],
+    "tech": [
+     [
+      "Téléphone",
+      "Android 5.0 ou plus (API 21)"
+     ],
+     [
+      "Conçu pour",
+      "Android 14 (API 34)"
+     ],
+     [
+      "Récepteur",
+      "Tout récepteur Enigma2 avec OpenWebif"
+     ],
+     [
+      "Langues",
+      "Arabe, anglais, français et allemand"
+     ],
+     [
+      "Paquet",
+      "com.abuarslan.e2info"
+     ]
+    ]
+   },
+   "page_de": {
+    "lead": "Eine elegante Infoanzeige für Handy, Tablet oder Android TV, die zeigt, was auf dem Receiver gerade passiert.",
+    "more": [
+     [
+      "Alles auf einen Blick",
+      "Signal, Motoren, Uhr, Wetter und Gebetszeiten."
+     ],
+     [
+      "Immer an",
+      "Eine Tafel neben dem Fernseher, deren Seiten von selbst blättern können."
+     ],
+     [
+      "Formen und Farben",
+      "Die Tempelhalle oder das klassische Aussehen, mit vielen Farben und Formen für das Signal."
+     ],
+     [
+      "Sanftes Licht",
+      "Gedimmte Stufen für die Nacht."
+     ]
+    ],
+    "steps": [
+     "Öffne die App; sie findet den Receiver im Netzwerk selbst. Tippe sein Passwort ein, wenn er eines hat.",
+     "Wische, um zwischen den Seiten zu wechseln.",
+     "Wähle in den Einstellungen Aussehen, Farbe und automatisches Blättern."
+    ],
+    "notes": [
+     "Die Seite der Motoren braucht Ultimate Signal 3X auf dem Receiver."
+    ],
+    "tech": [
+     [
+      "Handy",
+      "Android 5.0 oder neuer (API 21)"
+     ],
+     [
+      "Gebaut für",
+      "Android 14 (API 34)"
+     ],
+     [
+      "Receiver",
+      "Jeder Enigma2-Receiver mit OpenWebif"
+     ],
+     [
+      "Sprachen",
+      "Arabisch, Englisch, Französisch und Deutsch"
+     ],
+     [
+      "Paket",
       "com.abuarslan.e2info"
      ]
     ]
@@ -5969,31 +9701,33 @@
   }
  ],
  "store": {
-  "version": "1.41",
-  "news_ar": "زرار جديد جنب التحديث: الفحص الذاتي، بعلامة عين حورس. البرنامج يمشي على صفحاته لوحده ويطلّع تقرير PDF. وزرار «ابعت المتجر لصاحبك» بقى تحت جنب الكاميرا.",
-  "news_en": "A new key beside the update: the self-check, with the Eye of Horus. The app goes through its pages by itself and makes a PDF report. Sharing the store has moved to the foot, beside the camera.",
+  "version": "1.42",
+  "news_ar": "لغتين جداد: الفرنسية والألمانية، مع العربية والإنجليزية. تختار اللغة من زرارها فوق. وصفحات البرامج والسكنات والبلجنات كلها بالأربع لغات.",
+  "news_en": "Two new languages: French and German, beside Arabic and English. Choose with the language key at the top. The pages of all apps, skins and plug-ins are in the four languages too.",
+  "news_fr": "Deux nouvelles langues : le français et l'allemand, avec l'arabe et l'anglais. Choisissez avec la touche de langue en haut. Les pages des applis, skins et plugins sont aussi dans les quatre langues.",
+  "news_de": "Zwei neue Sprachen: Französisch und Deutsch, neben Arabisch und Englisch. Wähle mit der Sprachtaste oben. Auch die Seiten der Apps, Skins und Plugins gibt es in vier Sprachen.",
   "package": "com.abuarslan.store",
-  "code": 42,
-  "file": "files/Abo_Arslan_Store_1.41.apk",
-  "size": 1655641,
-  "sha256": "1e23a1633e5a35b40f50f9fc79f182c3dc28da4b977d188ca7934d7eb6d605a2",
+  "code": 43,
+  "file": "files/Abo_Arslan_Store_1.42.apk",
+  "size": 1680335,
+  "sha256": "739218a86315eae1cedaa8c2928ede61333a76e53cb770aeb07a723d8d6ea4b3",
   "older": [
+   {
+    "version": "1.41",
+    "size": 1655641,
+    "sha256": "1e23a1633e5a35b40f50f9fc79f182c3dc28da4b977d188ca7934d7eb6d605a2",
+    "code": 42,
+    "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/f259ee619f8afe06d4ba19cd7d24ae76797ea040/files/Abo_Arslan_Store_1.41.apk"
+   },
    {
     "version": "1.40",
     "size": 1655641,
     "sha256": "7d73786c7fa9d2fdc8f7576c9fde28eb0bfcc84fcfa528c319befc01f9ef931f",
     "code": 41,
     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/320e7239cdb565d2a5ceffd3b92ba4881be42286/files/Abo_Arslan_Store_1.40.apk"
-   },
-   {
-    "version": "1.39",
-    "size": 1655641,
-    "sha256": "3036a83a8bf7cf8a8c35f6f0a93a453ce8c618b8570af4480e792099bab7b452",
-    "code": 40,
-    "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/e96c2d6bbbcdaa2161440123e9fe9a99c47c60de/files/Abo_Arslan_Store_1.39.apk"
    }
   ],
   "date": "2026-12-27"
  },
- "updated": "2026-12-27 14:50"
+ "updated": "2026-12-27 15:39"
 }
