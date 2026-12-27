@@ -1710,30 +1710,30 @@
    "en": "Enigma Tools Ultimate",
    "about_ar": "كل أدوات الريسيفر من الموبايل. بيلاقي الريسيفر على الشبكة لوحده.\n\n• ريموت كامل، وتغيير القنوات بلمسة\n• مشاهدة قناة على الموبايل والتليفزيون على غيرها، وراديو\n• كاشف إشارة: كل ترددات القمر في صورة، ولوحة إشارة وانت بتظبط الطبق\n• تقرير PDF كامل عن أي قمر\n• محرر الباقات والقنوات، واقتراح لوجو لكل قناة\n• توحيد لوجوهات التليفزيون والشاشة الأمامية\n• مدير ملفات بين الموبايل والريسيفر\n• وسائط الهارد: فيديو وصوت وصور\n• تركيب وحذف البلجنات، وتبديل السكنات\n• نسخ احتياطي ونقل الإعدادات بين الصور\n• حالة الجهاز: المعالج والذاكرة والحرارة\n• التحكم في المواتير التلاتة، وسماعة بلوتوث بالليل\n• تصوير شاشة التليفزيون، وأوامر Telnet\n• أشكال وألوان كتير، وعربي وإنجليزي",
    "about_en": "All tools for the receiver on the phone. It finds the receiver on the network by itself.\n\n• A complete remote control, and channels at a touch\n• Watch one channel on the phone while the TV shows another, and radio\n• Signal finder: a whole satellite in one picture, and a live meter for aiming the dish\n• A full PDF report of any satellite\n• Editor for bouquets and channels, with a logo suggested for each\n• One tidy folder of logos for the TV and one for the front display\n• File manager between phone and receiver\n• Media on the hard disk: video, music and pictures\n• Install and remove plug-ins, change the skin\n• Backup, and settings carried from one image to another\n• State of the receiver: processor, memory, temperature\n• The three motors, and Bluetooth headphones at night\n• Screenshots of the TV, and Telnet commands\n• Many looks and colours, Arabic and English",
-   "news_ar": "أمان: قبل ما يبعت الباسورد بيتأكد إن اللي رد هو الريسيفر فعلًا، مش جهاز غريب على واي فاي تاني.",
-   "news_en": "Security: before the password is sent, it is made sure that the receiver itself answers, not another device on a strange Wi-Fi.",
-   "version": "20.1",
+   "news_ar": "نفس تأمين كلمة السر، بطريقة أبسط.",
+   "news_en": "The same care for the password, in a simpler way.",
+   "version": "20.2",
    "package": "com.abuarslan.e2remote",
-   "code": 124,
+   "code": 125,
    "needs_ar": "أندرويد 5 أو أحدث، وريسيفر Enigma2 على نفس الشبكة.",
    "needs_en": "Android 5 or newer, and an Enigma2 receiver on the same network.",
-   "file": "files/Enigma_Tools_Ultimate_20.1.apk",
-   "size": 12598086,
-   "sha256": "12d0436ee7e20afd3d2adbfe0789ab95049cd2f743f2987db298b3bf20621726",
+   "file": "files/Enigma_Tools_Ultimate_20.2.apk",
+   "size": 12593990,
+   "sha256": "f879b24b1dc4b272bbc1c6bda73bf5e21b119725f5c76ec3f3ad20978f2eb244",
    "older": [
+    {
+     "version": "20.1",
+     "size": 12598086,
+     "sha256": "12d0436ee7e20afd3d2adbfe0789ab95049cd2f743f2987db298b3bf20621726",
+     "code": 124,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/832a12fbeb3a607a98c5dd2890bc1928febda260/files/Enigma_Tools_Ultimate_20.1.apk"
+    },
     {
      "version": "20.0",
      "size": 12593990,
      "sha256": "f690d28aaa20ce85cd0c6daad4b42c07b401bc7f732cab6f54ae56ea7a67ed5e",
      "code": 123,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/3c0258c88ee6c6a3c09b9af7c581c7d721225dd9/files/Enigma_Tools_Ultimate_20.0.apk"
-    },
-    {
-     "version": "19.9",
-     "size": 12593990,
-     "sha256": "a4083a45f3f86de216454d11faab7a0894d6f34c4cb7911c0f14083d64804999",
-     "code": 122,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/5054ea1769a4cb7908a12c3ca4cf426290bc6038/files/Enigma_Tools_Ultimate_19.9.apk"
     }
    ],
    "date": "2026-12-27",
@@ -1770,30 +1770,30 @@
    "en": "Picon LCD",
    "about_ar": "كل حاجة تخص الشاشة الأمامية من الموبايل: لوجوهات القنوات وإعدادات الشاشة.\n\n• بيسحب لوجوهات قنواتك من الريسيفر، والأصل مش بيتلمس\n• خلفية للكل بضغطة، أو لكل لوجو لوحده\n• الوضع الذكي: أبيض بس للوجوهات الغامقة اللي بتختفي على الأسود\n• بيقرا مقاس خانة اللوجو من سكنة شاشتك ويظبط عليه\n• يكبّر اللوجو الصغير ويوضّح حوافه، ويدوّر على نسخة أوضح، أو ياخد صورة من عندك\n• معاينة على شكل شاشتك قبل ما تبعت\n• زرار للقنوات الجديدة: يجهّز لوجوهاتها بس ويبعتها\n• لوجوهات من النت لقنوات الـIPTV، بيتعرف عليها من اسمها\n• صورة حية للشاشة، والسطوع، وصفحات المواتير والإشارة والطقس، والمدينة\n• رجوع زي الأول بضغطة\n\nللأجهزة اللي فيها شاشة أمامية ملونة زي Ultimo 4K.",
    "about_en": "Everything about the front display from the phone: the logos of the channels and the settings of the display.\n\n• Takes a copy of your channels' logos; the originals are not touched\n• One ground for all, or one for each logo\n• Smart: white only behind dark logos that would vanish on black\n• Reads the size of the logo's place from the display's skin\n• Enlarges small logos with crisp edges, looks for clearer ones, or takes a picture of yours\n• A preview of your display before anything is sent\n• One button for new channels: only their logos are made and sent\n• Logos from the internet for IPTV channels, found by their names\n• A live picture of the display, brightness, the pages of motors, signal and weather, and the town\n• One button brings everything back\n\nFor receivers with a colour front display such as the Ultimo 4K.",
-   "news_ar": "أمان: قبل ما يبعت الباسورد بيتأكد إن اللي رد هو الريسيفر فعلًا، مش جهاز غريب على واي فاي تاني.",
-   "news_en": "Security: before the password is sent, it is made sure that the receiver itself answers, not another device on a strange Wi-Fi.",
-   "version": "2.10",
+   "news_ar": "نفس تأمين كلمة السر، بطريقة أبسط.",
+   "news_en": "The same care for the password, in a simpler way.",
+   "version": "2.11",
    "package": "com.abuarslan.lcd",
-   "code": 21,
+   "code": 22,
    "needs_ar": "أندرويد 5 أو أحدث، وريسيفر Enigma2 بشاشة أمامية ملونة على نفس الشبكة.",
    "needs_en": "Android 5 or newer, and an Enigma2 receiver with a colour front display on the same network.",
-   "file": "files/Picon_LCD_2.10.apk",
+   "file": "files/Picon_LCD_2.11.apk",
    "size": 1409909,
-   "sha256": "73c55d1508e6d77993755a7ec6bb6645d48d192e36f4943145078ba0cbeae124",
+   "sha256": "556883b4afc02c504b801d6328345f49c615f8e3a9f813f4f7aa02fef2dbb5de",
    "older": [
+    {
+     "version": "2.10",
+     "size": 1409909,
+     "sha256": "73c55d1508e6d77993755a7ec6bb6645d48d192e36f4943145078ba0cbeae124",
+     "code": 21,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/832a12fbeb3a607a98c5dd2890bc1928febda260/files/Picon_LCD_2.10.apk"
+    },
     {
      "version": "2.9",
      "size": 1409909,
      "sha256": "3a8058cbec355406cacc1ac3ca8128176faa78522ed42010db3cda0b0f847670",
      "code": 20,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/3c0258c88ee6c6a3c09b9af7c581c7d721225dd9/files/Picon_LCD_2.9.apk"
-    },
-    {
-     "version": "2.8",
-     "size": 1393525,
-     "sha256": "0169439793f87f83e53b4d873f6b64ad5cbd83e0bd9d85ebd2e366adf2141d52",
-     "code": 19,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/075fc6a304a1331475402c48b5dd676c54769338/files/Picon_LCD_2.8.apk"
     }
    ],
    "date": "2026-12-27",
@@ -1816,30 +1816,30 @@
    "en": "MultiBoot Studio",
    "about_ar": "كل أنظمة المالتي بوت من الموبايل: صور البداية، ونقل الإعدادات، وتركيب السكنات والبلجنات.\n\n• اظبط نظام واحد وانقل إعداداته للباقي، والقديم بيتحفظ\n• ركّب السكنات والبلجنات على الأنظمة المقفولة من غير ما تفتحها\n• بيلاقي كل الأنظمة اللي على الجهاز ويوريك صورة كل واحد\n• صورة من موبايلك، أو 10 مشاهد جاهزة عليها اسم النظام\n• بتشوفها قبل ما تتبعت\n• الصورة الأصلية مش بتتلمس، وترجع لها بزرار",
    "about_en": "All systems of the multiboot from the phone: start pictures, settings, and our skins and plug-ins.\n\n• Set up one system and carry its settings to the others; what was there is kept\n• Install skins and plug-ins on sleeping systems without starting them\n• Finds all systems in the receiver and shows the picture of each\n• A picture from your phone, or one of 10 ready scenes with the name of the system\n• You see it before it is sent\n• The original picture is not touched, and one tap brings it back",
-   "news_ar": "أمان: قبل ما يبعت الباسورد بيتأكد إن اللي رد هو الريسيفر فعلًا، مش جهاز غريب على واي فاي تاني.",
-   "news_en": "Security: before the password is sent, it is made sure that the receiver itself answers, not another device on a strange Wi-Fi.",
-   "version": "1.10",
+   "news_ar": "نفس تأمين كلمة السر، بطريقة أبسط.",
+   "news_en": "The same care for the password, in a simpler way.",
+   "version": "1.11",
    "package": "com.abuarslan.boot",
-   "code": 11,
+   "code": 12,
    "needs_ar": "أندرويد 5 أو أحدث، وريسيفر Enigma2 على نفس الشبكة.",
    "needs_en": "Android 5 or newer, and an Enigma2 receiver on the same network.",
-   "file": "files/MultiBoot_Studio_1.10.apk",
+   "file": "files/MultiBoot_Studio_1.11.apk",
    "size": 5338736,
-   "sha256": "90966563c2d8bd884b3ac7ba34d8738b4fa12a48ac0d6b148802e8e6bc2a8393",
+   "sha256": "1be1768c5308b5368c064587188632ba320719f928dc41c1c0e2273913ba8b17",
    "older": [
+    {
+     "version": "1.10",
+     "size": 5338736,
+     "sha256": "90966563c2d8bd884b3ac7ba34d8738b4fa12a48ac0d6b148802e8e6bc2a8393",
+     "code": 11,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/832a12fbeb3a607a98c5dd2890bc1928febda260/files/MultiBoot_Studio_1.10.apk"
+    },
     {
      "version": "1.9",
      "size": 5338736,
      "sha256": "b06145249b64d21f4cc7da9f170b5e01d41dc05fd85c5470fcb427d211a1d670",
      "code": 10,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/3c0258c88ee6c6a3c09b9af7c581c7d721225dd9/files/MultiBoot_Studio_1.9.apk"
-    },
-    {
-     "version": "1.8",
-     "size": 5322352,
-     "sha256": "62b0f48918c35afdb147e5f57fe48a3e75b948ca4e13b49a501abad1a85d9675",
-     "code": 9,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/075fc6a304a1331475402c48b5dd676c54769338/files/MultiBoot_Studio_1.8.apk"
     }
    ],
    "date": "2026-12-27",
@@ -1912,30 +1912,30 @@
    "en": "Adhkar & Adhan",
    "about_ar": "برنامج واحد للأذكار والمؤذن اللي على الريسيفر.\n\n• الأذكار: كل ربع أو نص ساعة أو ساعة، وتختار منهم اللي عايزه\n• المؤذن: لكل صلاة لوحدها، وتنبيه قبلها\n• ستة أذانات، لكل واحد صوته من موبايلك: الفجر والظهر والعصر والمغرب والعشاء والجمعة\n• مفيش حاجة منهم بتدخل في التسجيل",
    "about_en": "One app for the remembrances and the call to prayer on the receiver.\n\n• Remembrances every quarter, half or whole hour; choose which\n• The sign for each prayer by itself, and one before it\n• Six calls aloud, each with its own sound from your phone: Fajr, Dhuhr, Asr, Maghrib, Isha and Friday\n• Nothing of it gets into a recording",
-   "news_ar": "أمان: قبل ما يبعت الباسورد بيتأكد إن اللي رد هو الريسيفر فعلًا، مش جهاز غريب على واي فاي تاني.",
-   "news_en": "Security: before the password is sent, it is made sure that the receiver itself answers, not another device on a strange Wi-Fi.",
-   "version": "1.7",
+   "news_ar": "نفس تأمين كلمة السر، بطريقة أبسط.",
+   "news_en": "The same care for the password, in a simpler way.",
+   "version": "1.8",
    "package": "com.abuarslan.adhkar",
-   "code": 8,
+   "code": 9,
    "needs_ar": "أندرويد 5 أو أحدث، وريسيفر Enigma2 على نفس الشبكة.",
    "needs_en": "Android 5 or newer, and an Enigma2 receiver on the same network.",
-   "file": "files/Adhkar_and_Adhan_1.7.apk",
+   "file": "files/Adhkar_and_Adhan_1.8.apk",
    "size": 819897,
-   "sha256": "32b404521910eae62c354eb30f23de86e166c2434109cccb2ffa28531d06088a",
+   "sha256": "e960a2fdbd4f9cada536b64d0acf6fda3f4d00d9c34af8ed6f554bb03ff74315",
    "older": [
+    {
+     "version": "1.7",
+     "size": 819897,
+     "sha256": "32b404521910eae62c354eb30f23de86e166c2434109cccb2ffa28531d06088a",
+     "code": 8,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/832a12fbeb3a607a98c5dd2890bc1928febda260/files/Adhkar_and_Adhan_1.7.apk"
+    },
     {
      "version": "1.6",
      "size": 819897,
      "sha256": "140391db41a7eeae05c18ef94b64ae59bae38321abb22aab4c89f7789d0503ad",
      "code": 7,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/3c0258c88ee6c6a3c09b9af7c581c7d721225dd9/files/Adhkar_and_Adhan_1.6.apk"
-    },
-    {
-     "version": "1.5",
-     "size": 815801,
-     "sha256": "42e2fa533595f75189bd76cd1902eeca3c841460c4e894c151145e88988649fd",
-     "code": 6,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/8166ffb2f391b46d49f60aab36599c21b56d8e83/files/Adhkar_and_Adhan_1.5.apk"
     }
    ],
    "date": "2026-12-27",
@@ -2042,30 +2042,30 @@
    "en": "Receiver Live",
    "about_ar": "شاشة الريسيفر على موبايلك لايف بقوايمها، وتتحكم فيه بالريموت، في البيت أو من برا.\n\n• صورة القناة وصوتها، وفوقها قوايم الريسيفر\n• شاشة كاملة والزراير على الجنب، والسحب واللمس بدل الأسهم وOK\n• تختار الجودة على قد باقتك، وعداد بيقولك استهلكت كام\n• القنوات المشفرة والـ IPTV بتظهر صور متتابعة\n• تكتب من كيبورد الموبايل على شاشة الريسيفر\n• من برا البيت: محتاج Tailscale على الريسيفر والموبايل",
    "about_en": "The screen of the receiver live on your phone, menus included, with its remote control, at home or away.\n\n• The channel with sound, and the menus of the receiver over it\n• Full screen with keys at the sides; swipes and taps instead of arrows and OK\n• The quality fits your data plan, and a counter tells what was used\n• Locked and IPTV channels are shown as single pictures\n• Type on the receiver with the keyboard of the phone\n• From outside: needs Tailscale on the receiver and on the phone",
-   "news_ar": "أمان: قبل ما يبعت الباسورد بيتأكد إن اللي رد هو الريسيفر فعلًا، مش جهاز غريب على واي فاي تاني.",
-   "news_en": "Security: before the password is sent, it is made sure that the receiver itself answers, not another device on a strange Wi-Fi.",
-   "version": "1.5",
+   "news_ar": "نفس تأمين كلمة السر، بطريقة أبسط.",
+   "news_en": "The same care for the password, in a simpler way.",
+   "version": "1.6",
    "package": "com.abuarslan.live",
-   "code": 6,
+   "code": 7,
    "needs_ar": "أندرويد 5 أو أحدث، وريسيفر Enigma2 على نفس الشبكة.",
    "needs_en": "Android 5 or newer, and an Enigma2 receiver on the same network.",
-   "file": "files/Receiver_Live_1.5.apk",
+   "file": "files/Receiver_Live_1.6.apk",
    "size": 918407,
-   "sha256": "0ff0907d05b9307d03d2ee62ee3831cb14ded720a91d15a1418668b3c7b098c7",
+   "sha256": "cc63c34bd18ede21825cb42132fffbc49fcfed9f85c26deac288cc20e989e29b",
    "older": [
+    {
+     "version": "1.5",
+     "size": 918407,
+     "sha256": "0ff0907d05b9307d03d2ee62ee3831cb14ded720a91d15a1418668b3c7b098c7",
+     "code": 6,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/832a12fbeb3a607a98c5dd2890bc1928febda260/files/Receiver_Live_1.5.apk"
+    },
     {
      "version": "1.4",
      "size": 918407,
      "sha256": "766d1e283751663e6787b409521bf50a4f9735f619f289c4788313da7692ea20",
      "code": 5,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/3c0258c88ee6c6a3c09b9af7c581c7d721225dd9/files/Receiver_Live_1.4.apk"
-    },
-    {
-     "version": "1.3",
-     "size": 918407,
-     "sha256": "1895aac196e3be096bb6923e15bf49d86b0a3329c8d35823465a951c2a0dbecc",
-     "code": 4,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/36c51ed6a1b9d160f35be7476a2c072c662b5633/files/Receiver_Live_1.3.apk"
     }
    ],
    "date": "2026-12-27",
@@ -2084,30 +2084,30 @@
    "en": "Inspector",
    "about_ar": "دوس ابدأ وسيب الريسيفر: بيلف لوحده على كل شغل أبو أرسلان ويصوره، وانت تاخد تقرير PDF واحد تبعته لـ Claude.\n\n• البلجنات، والشاشة الصغيرة، وصفحات السكن\n• الكلام المقصوص، والأخطاء، والصفحات البطيئة، والإصدارات القديمة\n• بيكمل حتى لو قفلت البرنامج\n• بيركّب بلجنه على الريسيفر لوحده",
    "about_en": "Press start and leave the receiver: it goes by itself through all the work of Abo Arslan and photographs it, and you get one PDF for Claude.\n\n• Plug-ins, front display and the pages of the skin\n• Cut words, errors, slow pages and old versions\n• Goes on when the app is closed\n• Installs its plug-in on the receiver by itself",
-   "news_ar": "أمان: قبل ما يبعت الباسورد بيتأكد إن اللي رد هو الريسيفر فعلًا، مش جهاز غريب على واي فاي تاني.",
-   "news_en": "Security: before the password is sent, it is made sure that the receiver itself answers, not another device on a strange Wi-Fi.",
-   "version": "1.3",
+   "news_ar": "نفس تأمين كلمة السر، بطريقة أبسط.",
+   "news_en": "The same care for the password, in a simpler way.",
+   "version": "1.4",
    "package": "com.abuarslan.inspector",
-   "code": 4,
+   "code": 5,
    "needs_ar": "أندرويد 5 أو أحدث، وريسيفر Enigma2 على نفس الشبكة.",
    "needs_en": "Android 5 or newer, and an Enigma2 receiver on the same network.",
-   "file": "files/Inspector_1.3.apk",
-   "size": 811705,
-   "sha256": "fa3032b9f965a727d60bef0c136c96207232fbf8a4753fb44f6bffb9b27c68fb",
+   "file": "files/Inspector_1.4.apk",
+   "size": 807609,
+   "sha256": "aadbed0ef900ebf48853f3197759af87704a9757c825974c16055018697ffa27",
    "older": [
+    {
+     "version": "1.3",
+     "size": 811705,
+     "sha256": "fa3032b9f965a727d60bef0c136c96207232fbf8a4753fb44f6bffb9b27c68fb",
+     "code": 4,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/832a12fbeb3a607a98c5dd2890bc1928febda260/files/Inspector_1.3.apk"
+    },
     {
      "version": "1.2",
      "size": 807609,
      "sha256": "900e8c9473c9d3b2f3c6d22fb19fa344cedc32c15bd3e1fc449ed9973414e9b9",
      "code": 3,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/3c0258c88ee6c6a3c09b9af7c581c7d721225dd9/files/Inspector_1.2.apk"
-    },
-    {
-     "version": "1.1",
-     "size": 807609,
-     "sha256": "b278b438fedfbcb37e694f55406a67f929965188eafd85e2c60b3e9a74972e25",
-     "code": 2,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/b37a679c7c05c5d7fa3f86a1302e85c08f0f297b/files/Inspector_1.1.apk"
     }
    ],
    "date": "2026-12-27",
@@ -2128,30 +2128,30 @@
    "en": "Quick Shot",
    "about_ar": "زرار عايم فوق كل البرامج، فيه أربع زراير: صورة أو فيديو للموبايل، وصورة أو فيديو لشاشة الريسيفر.\n\n• تسحبه لأي مكان، وتغير حجمه ووضوحه\n• كله بيتحفظ في المعرض\n• كذا صورة تتبعت مرة واحدة\n• مع كل فيديو ملخص في صورة واحدة تتبعت لـ Claude\n• فيديو الريسيفر صور ورا بعض من غير صوت، مناسب للقوايم",
    "about_en": "A floating key over every app with four keys in it: a picture or a film of the phone, a picture or a film of the television.\n\n• Draw it anywhere, change its size and clearness\n• Everything is kept in the gallery\n• Several pictures go out at once\n• Each film comes with one picture that sums it up, for Claude\n• The film of the television is a row of pictures without sound, good for menus",
-   "news_ar": "أمان: قبل ما يبعت الباسورد بيتأكد إن اللي رد هو الريسيفر فعلًا، مش جهاز غريب على واي فاي تاني.",
-   "news_en": "Security: before the password is sent, it is made sure that the receiver itself answers, not another device on a strange Wi-Fi.",
-   "version": "1.5",
+   "news_ar": "نفس تأمين كلمة السر، بطريقة أبسط.",
+   "news_en": "The same care for the password, in a simpler way.",
+   "version": "1.6",
    "package": "com.abuarslan.snap",
-   "code": 6,
+   "code": 7,
    "needs_ar": "أندرويد 5 أو أحدث، وريسيفر Enigma2 على نفس الشبكة.",
    "needs_en": "Android 5 or newer, and an Enigma2 receiver on the same network.",
-   "file": "files/Quick_Shot_1.5.apk",
-   "size": 783033,
-   "sha256": "c9168f3961ed2437ca75aa9a688d557bcb3190e50b5ec27d36b9af2fcf407a4f",
+   "file": "files/Quick_Shot_1.6.apk",
+   "size": 778937,
+   "sha256": "d326bc3b8fdd6a9810820727d3191659dc9bb7f334d5819e333b0f5cd65979d5",
    "older": [
+    {
+     "version": "1.5",
+     "size": 783033,
+     "sha256": "c9168f3961ed2437ca75aa9a688d557bcb3190e50b5ec27d36b9af2fcf407a4f",
+     "code": 6,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/832a12fbeb3a607a98c5dd2890bc1928febda260/files/Quick_Shot_1.5.apk"
+    },
     {
      "version": "1.4",
      "size": 778937,
      "sha256": "038590330acd2935b0879878db60b5a8b169c03e93cd2e6b3242df2414ce3fb4",
      "code": 5,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/3c0258c88ee6c6a3c09b9af7c581c7d721225dd9/files/Quick_Shot_1.4.apk"
-    },
-    {
-     "version": "1.3",
-     "size": 778937,
-     "sha256": "bccb4bd83d8743c430ea770f9bcb26a5f339ef164b39ff727b40721c4aa13340",
-     "code": 4,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/4d1357267a144e62db0da64bf1c862554ef5e67a/files/Quick_Shot_1.3.apk"
     }
    ],
    "date": "2026-12-27",
@@ -2170,30 +2170,30 @@
    "en": "Nile Player",
    "about_ar": "اختار من الموبايل، ويشتغل على التليفزيون أو على الموبايل نفسه.\n\n• تصفح هارد الريسيفر أو هارد الشبكة (WD)، وشغّل أفلام وأغاني وصور\n• قوايم M3U من لينك أو ملف، بالباقات والبحث\n• تقديم وترجيع وصوت ولغة وترجمة وعشوائي وتكرار\n• يقف لوحده بعد وقت تحدده\n• بيركّب المشغل على الريسيفر لوحده",
    "about_en": "Choose on the phone; it plays on the television or on the phone itself.\n\n• Browse the disk of the receiver or a network disk (WD): films, songs, pictures\n• M3U lists from a link or a file, with groups and search\n• Seeking, volume, sound language, subtitles, shuffle, repeat\n• Stops by itself when you say\n• Installs the player on the receiver by itself",
-   "news_ar": "أمان: قبل ما يبعت الباسورد بيتأكد إن اللي رد هو الريسيفر فعلًا، مش جهاز غريب على واي فاي تاني.",
-   "news_en": "Security: before the password is sent, it is made sure that the receiver itself answers, not another device on a strange Wi-Fi.",
-   "version": "1.23",
+   "news_ar": "نفس تأمين كلمة السر، بطريقة أبسط.",
+   "news_en": "The same care for the password, in a simpler way.",
+   "version": "1.24",
    "package": "com.abuarslan.player",
-   "code": 24,
+   "code": 25,
    "needs_ar": "أندرويد 5 أو أحدث، وريسيفر Enigma2 على نفس الشبكة.",
    "needs_en": "Android 5 or newer, and an Enigma2 receiver on the same network.",
-   "file": "files/Nile_Player_1.23.apk",
+   "file": "files/Nile_Player_1.24.apk",
    "size": 992135,
-   "sha256": "c29237ea152b93ea6d53c241eeb1800bec38e1b93bba093e6e88c5615269fd46",
+   "sha256": "457c3cc5914dbcee0fccadb96e173ef2273ca7a918aaff8f84d12fb62052a756",
    "older": [
+    {
+     "version": "1.23",
+     "size": 992135,
+     "sha256": "c29237ea152b93ea6d53c241eeb1800bec38e1b93bba093e6e88c5615269fd46",
+     "code": 24,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/832a12fbeb3a607a98c5dd2890bc1928febda260/files/Nile_Player_1.23.apk"
+    },
     {
      "version": "1.22",
      "size": 988039,
      "sha256": "2b584a7ad54eb09680c76a7592446f66ff36aec7ef9643ceea70ace420df5a15",
      "code": 23,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/3c0258c88ee6c6a3c09b9af7c581c7d721225dd9/files/Nile_Player_1.22.apk"
-    },
-    {
-     "version": "1.21",
-     "size": 988039,
-     "sha256": "a3c4c234bfe81d1b5569fe791b6d9fd9eb5f50e42544a9399e85b54d05483767",
-     "code": 22,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/7229847178ed01bc5a36c59953a649934cbe7e2b/files/Nile_Player_1.21.apk"
     }
    ],
    "date": "2026-12-27",
@@ -2220,30 +2220,30 @@
    "en": "Dish Studio",
    "about_ar": "كل حاجة تخص الطبق في برنامج لوحده، ويفتح على الإشارة على طول.\n\n• كاشف الإشارة لحظة بلحظة، بصوت، وبوضع السطح للي فوق جنب الطبق\n• مسح كل ترددات القمر، وتقرير PDF\n• المواتير التلاتة: السكيو واللينس والفيد هورن، والأوضاع المحفوظة",
    "about_en": "Everything about the dish in an app of its own that opens on the signal.\n\n• The signal moment by moment, with sound, and a roof mode for whoever stands at the dish\n• A scan of all frequencies of the satellite, and a PDF report\n• The three motors: skew, lens and feedhorn, with their saved positions",
-   "news_ar": "أمان: قبل ما يبعت الباسورد بيتأكد إن اللي رد هو الريسيفر فعلًا، مش جهاز غريب على واي فاي تاني.",
-   "news_en": "Security: before the password is sent, it is made sure that the receiver itself answers, not another device on a strange Wi-Fi.",
-   "version": "1.8",
+   "news_ar": "نفس تأمين كلمة السر، بطريقة أبسط.",
+   "news_en": "The same care for the password, in a simpler way.",
+   "version": "1.9",
    "package": "com.abuarslan.dish",
-   "code": 9,
+   "code": 10,
    "needs_ar": "أندرويد 5 أو أحدث، وريسيفر Enigma2 على نفس الشبكة.",
    "needs_en": "Android 5 or newer, and an Enigma2 receiver on the same network.",
-   "file": "files/Dish_Studio_1.8.apk",
-   "size": 8014285,
-   "sha256": "de967479231ae5f938259f026dbe98fadbd6a5f8965549a4576e7d2d47fa9ae5",
+   "file": "files/Dish_Studio_1.9.apk",
+   "size": 8010189,
+   "sha256": "e664d7376367071e9e16ec29428f0694d1f7386afd584161b2466ec0050cde7f",
    "older": [
+    {
+     "version": "1.8",
+     "size": 8014285,
+     "sha256": "de967479231ae5f938259f026dbe98fadbd6a5f8965549a4576e7d2d47fa9ae5",
+     "code": 9,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/832a12fbeb3a607a98c5dd2890bc1928febda260/files/Dish_Studio_1.8.apk"
+    },
     {
      "version": "1.7",
      "size": 8010189,
      "sha256": "8cb8316cad1513ba364cf7be0c729fa2d9133b2eed3f2c22a682e9c2887d6c9e",
      "code": 8,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/3c0258c88ee6c6a3c09b9af7c581c7d721225dd9/files/Dish_Studio_1.7.apk"
-    },
-    {
-     "version": "1.6",
-     "size": 7956941,
-     "sha256": "5f23b519f6e4550db549ce7c669a3c739002ffa2cfb4228d67a814a5b555b0c6",
-     "code": 7,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/222ca328bcc2adc6ebc3b57a35f3c6fb1d4cd500/files/Dish_Studio_1.6.apk"
     }
    ],
    "date": "2026-12-27",
@@ -2266,30 +2266,30 @@
    "en": "Channel Studio",
    "about_ar": "كل حاجة تخص القنوات في برنامج لوحده، ويفتح على المحرر على طول.\n\n• رتب الباقات والقنوات وانقلهم وغيّر أساميهم، تليفزيون وراديو\n• لوجو لكل قناة: من اقتراحات البرنامج أو صورة من عندك\n• نسخة من القنوات على الموبايل، وترجعها في أي وقت\n• اللوجوهات كلها في فولدر واحد، وتصدير واستيراد",
    "about_en": "Everything about channels in an app of its own that opens on the editor.\n\n• Order, move and rename bouquets and channels, television and radio\n• A logo for each channel: suggested by the app, or a picture of yours\n• A copy of the channels on the phone, to bring back at any time\n• All logos in one folder, with export and import",
-   "news_ar": "أمان: قبل ما يبعت الباسورد بيتأكد إن اللي رد هو الريسيفر فعلًا، مش جهاز غريب على واي فاي تاني.",
-   "news_en": "Security: before the password is sent, it is made sure that the receiver itself answers, not another device on a strange Wi-Fi.",
-   "version": "2.7",
+   "news_ar": "نفس تأمين كلمة السر، بطريقة أبسط.",
+   "news_en": "The same care for the password, in a simpler way.",
+   "version": "2.8",
    "package": "com.abuarslan.channels",
-   "code": 18,
+   "code": 19,
    "needs_ar": "أندرويد 5 أو أحدث، وريسيفر Enigma2 على نفس الشبكة.",
    "needs_en": "Android 5 or newer, and an Enigma2 receiver on the same network.",
-   "file": "files/Channel_Studio_2.7.apk",
+   "file": "files/Channel_Studio_2.8.apk",
    "size": 5220744,
-   "sha256": "a59b3b161d9aa8ba83c464be29062e3ee85661d2efcb187b457466f297e51fa6",
+   "sha256": "d6f00b9b27eae41d064c8d75c7056c0ffa08460ff9c02782b4467b27f369aaa7",
    "older": [
+    {
+     "version": "2.7",
+     "size": 5220744,
+     "sha256": "a59b3b161d9aa8ba83c464be29062e3ee85661d2efcb187b457466f297e51fa6",
+     "code": 18,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/832a12fbeb3a607a98c5dd2890bc1928febda260/files/Channel_Studio_2.7.apk"
+    },
     {
      "version": "2.6",
      "size": 5216648,
      "sha256": "c8d819c28b679dbc76eaf08b63e11d595d0f52031d4bdf475759f134e1f60e1e",
      "code": 17,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/3c0258c88ee6c6a3c09b9af7c581c7d721225dd9/files/Channel_Studio_2.6.apk"
-    },
-    {
-     "version": "2.5",
-     "size": 5212552,
-     "sha256": "7f6216edbbb95a002c24d935e6c70394260658dc2a2246e39be8567bfe16556b",
-     "code": 16,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/a236e1e043ff353240da717a153b469f51bb9e42/files/Channel_Studio_2.5.apk"
     }
    ],
    "date": "2026-12-27",
@@ -2314,30 +2314,30 @@
    "en": "Enigma Info",
    "about_ar": "شاشة معلومات للموبايل أو التابلت أو Android TV: الإشارة والمواتير والساعة والصلاة والطقس من الريسيفر مباشرة.",
    "about_en": "An information screen for a phone, a tablet or Android TV: signal, motors, clock, prayers and weather straight from the receiver.",
-   "news_ar": "أمان: قبل ما يبعت الباسورد بيتأكد إن اللي رد هو الريسيفر فعلًا، مش جهاز غريب على واي فاي تاني.",
-   "news_en": "Security: before the password is sent, it is made sure that the receiver itself answers, not another device on a strange Wi-Fi.",
-   "version": "3.7",
+   "news_ar": "نفس تأمين كلمة السر، بطريقة أبسط.",
+   "news_en": "The same care for the password, in a simpler way.",
+   "version": "3.8",
    "package": "com.abuarslan.e2info",
-   "code": 27,
+   "code": 28,
    "needs_ar": "أندرويد 5 أو أحدث، وريسيفر Enigma2 على نفس الشبكة.",
    "needs_en": "Android 5 or newer, and an Enigma2 receiver on the same network.",
-   "file": "files/Enigma_Info_3.7.apk",
+   "file": "files/Enigma_Info_3.8.apk",
    "size": 3549320,
-   "sha256": "49f006501e5e6f82fb18571fa342534d729bab9c57874d997334d70d5c24bce4",
+   "sha256": "1509222d91e5cf06f305bef10a8e3b4ed67461287306d1d8914573d8616323fe",
    "older": [
+    {
+     "version": "3.7",
+     "size": 3549320,
+     "sha256": "49f006501e5e6f82fb18571fa342534d729bab9c57874d997334d70d5c24bce4",
+     "code": 27,
+     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/832a12fbeb3a607a98c5dd2890bc1928febda260/files/Enigma_Info_3.7.apk"
+    },
     {
      "version": "3.6",
      "size": 3549320,
      "sha256": "e7c5c203af2038a881dfc6583f3924814523dcb20ee11adb725c5fc6219a575a",
      "code": 26,
      "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/3c0258c88ee6c6a3c09b9af7c581c7d721225dd9/files/Enigma_Info_3.6.apk"
-    },
-    {
-     "version": "3.5",
-     "size": 3532936,
-     "sha256": "4356fb128791ac434dcd1e658a0c207f7aa690485a9a5c2fe4499a879ece444f",
-     "code": 25,
-     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/075fc6a304a1331475402c48b5dd676c54769338/files/Enigma_Info_3.5.apk"
     }
    ],
    "date": "2026-12-27",
@@ -2353,31 +2353,31 @@
   }
  ],
  "store": {
-  "version": "1.38",
-  "news_ar": "أمان: قبل ما يبعت الباسورد بيتأكد إن اللي رد هو الريسيفر فعلًا، مش جهاز غريب على واي فاي تاني.",
-  "news_en": "Security: before the password is sent, it is made sure that the receiver itself answers, not another device on a strange Wi-Fi.",
+  "version": "1.39",
+  "news_ar": "نفس تأمين كلمة السر، بطريقة أبسط.",
+  "news_en": "The same care for the password, in a simpler way.",
   "package": "com.abuarslan.store",
-  "code": 39,
-  "file": "files/Abo_Arslan_Store_1.38.apk",
+  "code": 40,
+  "file": "files/Abo_Arslan_Store_1.39.apk",
   "size": 1655641,
-  "sha256": "0c179c09ef09bbda25d85f740b679a4a98bbbd2be7460d57d208860996172526",
+  "sha256": "3036a83a8bf7cf8a8c35f6f0a93a453ce8c618b8570af4480e792099bab7b452",
   "older": [
+   {
+    "version": "1.38",
+    "size": 1655641,
+    "sha256": "0c179c09ef09bbda25d85f740b679a4a98bbbd2be7460d57d208860996172526",
+    "code": 39,
+    "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/832a12fbeb3a607a98c5dd2890bc1928febda260/files/Abo_Arslan_Store_1.38.apk"
+   },
    {
     "version": "1.37",
     "size": 1651545,
     "sha256": "3ccd399c9be29e26feac03368c205e6907d6c0db3cb9d5c84d31b70941d5d033",
     "code": 38,
     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/3c0258c88ee6c6a3c09b9af7c581c7d721225dd9/files/Abo_Arslan_Store_1.37.apk"
-   },
-   {
-    "version": "1.36",
-    "size": 1639257,
-    "sha256": "1256208e1e69bc0424947f74d571544dc31deaf6b5c3753a739c32b1e6b67f48",
-    "code": 37,
-    "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/075fc6a304a1331475402c48b5dd676c54769338/files/Abo_Arslan_Store_1.36.apk"
    }
   ],
   "date": "2026-12-27"
  },
- "updated": "2026-12-27 13:58"
+ "updated": "2026-12-27 14:02"
 }
