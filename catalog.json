@@ -6,8 +6,8 @@
    "kind": "skin",
    "ar": "الحضارة المصرية القديمة",
    "en": "Ancient Egypt",
-   "about_ar": "سكن البردي والمعابد، بسبع ألوان وشفافية تختارها من بلجن Ancient Egypt Skin اللي معاه.\n\nمصممة على صورة EGAMI وشاشة Full HD. على الصور التانية ممكن حاجات بسيطة ماتظهرش.",
-   "about_en": "Papyrus and temples, in seven colours and with a clearness that you choose in its own plug-in.\n\nMade for the EGAMI image and Full HD. On other images small things may be missing.",
+   "about_ar": "سكن كامل يحوّل شاشة الريسيفر إلى معبد مصري قديم: بردي ونقوش وأعمدة، والجعران المجنّح فوق شريط المعلومات.\n\nالمميزات:\n• شريط معلومات كامل: القناة والبرنامج الحالي، وقوة الإشارة وجودتها، والقمر والتردد، ونوع الصوت والصورة، وحرارة المعالج والذاكرة والمساحة الفاضية.\n• الطقس والصلاة على الشاشة: درجة الحرارة والرطوبة والرياح في مدينتك، والوقت الباقي على الصلاة القادمة.\n• قائمة قنوات غنية: صورة القناة المصغرة، والإشارة، وطقس ثلاثة أيام، ومواصفات البث في صفحة واحدة.\n• ألوان وشفافية من اختيارك: سبعة ألوان جاهزة (البردي والفيروزي والنبيتي وغيرها)، والشفافية تتغير أمامك بخطوات من 5%، مع حجم الخط وخلفية القوائم.\n• تصميم موحّد: القوائم والرسائل وشريط الصوت وعلامة الكتم كلها بنفس الطابع.\n\nطريقة الاستخدام:\n1. ثبّت السكن من هذه الصفحة وانتظر حتى يكتمل.\n2. اضغط «شغّل السكنة دي»، وستُعاد تشغيل واجهة الريسيفر وحدها.\n3. لتغيير اللون والشفافية: من قائمة الإضافات على الريسيفر افتح Ancient Egypt Skin.\n4. اختر ما يناسبك وشاهد النتيجة مباشرة، ثم احفظ بالزر الأخضر.\n\nمعلومات مهمة:\n• صُمم على صورة EGAMI. على الصور الأخرى يتكيّف وحده، وقد لا تظهر بعض التفاصيل الصغيرة.\n• يمكنك العودة إلى سكنك السابق في أي وقت من إعدادات الريسيفر.",
+   "about_en": "A complete skin that turns your receiver into an ancient Egyptian temple: papyrus, carvings and columns, with the winged scarab above the info bar.\n\nFeatures:\n• A complete info bar: The channel and its programme, signal strength and quality, satellite and frequency, sound and picture formats, processor temperature, memory and free space.\n• Weather and prayer on the screen: Temperature, humidity and wind in your town, and the time left until the next prayer.\n• A rich channel list: Small picture, signal, three days of weather and the details of the broadcast on one page.\n• Colours and transparency of your choice: Seven ready colours (papyrus, turquoise, wine and more), and a transparency that changes before your eyes in steps of 5%, besides the size of the letters and the ground behind menus.\n• One design throughout: Menus, messages, the volume bar and the mute sign all share the same character.\n\nHow to use:\n1. Install the skin from this page and wait until it is done.\n2. Press “Use this skin”; only the receiver's screen starts again.\n3. For colour and transparency open Ancient Egypt Skin in the plug-in list of the receiver.\n4. Choose, see the result at once, and save with the green key.\n\nGood to know:\n• Designed on the EGAMI image. It fits itself to other images, where a few small details may be missing.\n• You can go back to your earlier skin at any time in the receiver's settings.",
    "news_ar": "بتأقلم نفسها على OpenATV وباقي الأنظمة، زي باقي السكنات. على EGAMI مفيش فرق.",
    "news_en": "It fits itself to OpenATV and the other images, like the other skins. On EGAMI nothing changes.",
    "credits": "openDreamy by mmark, mod Madhouse",
@@ -82,6 +82,136 @@
    ],
    "date": "2026-12-27",
    "icon": "",
+   "page_ar": {
+    "lead": "سكن كامل يحوّل شاشة الريسيفر إلى معبد مصري قديم: بردي ونقوش وأعمدة، والجعران المجنّح فوق شريط المعلومات.",
+    "more": [
+     [
+      "شريط معلومات كامل",
+      "القناة والبرنامج الحالي، وقوة الإشارة وجودتها، والقمر والتردد، ونوع الصوت والصورة، وحرارة المعالج والذاكرة والمساحة الفاضية."
+     ],
+     [
+      "الطقس والصلاة على الشاشة",
+      "درجة الحرارة والرطوبة والرياح في مدينتك، والوقت الباقي على الصلاة القادمة."
+     ],
+     [
+      "قائمة قنوات غنية",
+      "صورة القناة المصغرة، والإشارة، وطقس ثلاثة أيام، ومواصفات البث في صفحة واحدة."
+     ],
+     [
+      "ألوان وشفافية من اختيارك",
+      "سبعة ألوان جاهزة (البردي والفيروزي والنبيتي وغيرها)، والشفافية تتغير أمامك بخطوات من 5%، مع حجم الخط وخلفية القوائم."
+     ],
+     [
+      "تصميم موحّد",
+      "القوائم والرسائل وشريط الصوت وعلامة الكتم كلها بنفس الطابع."
+     ]
+    ],
+    "steps": [
+     "ثبّت السكن من هذه الصفحة وانتظر حتى يكتمل.",
+     "اضغط «شغّل السكنة دي»، وستُعاد تشغيل واجهة الريسيفر وحدها.",
+     "لتغيير اللون والشفافية: من قائمة الإضافات على الريسيفر افتح Ancient Egypt Skin.",
+     "اختر ما يناسبك وشاهد النتيجة مباشرة، ثم احفظ بالزر الأخضر."
+    ],
+    "notes": [
+     "صُمم على صورة EGAMI. على الصور الأخرى يتكيّف وحده، وقد لا تظهر بعض التفاصيل الصغيرة.",
+     "يمكنك العودة إلى سكنك السابق في أي وقت من إعدادات الريسيفر."
+    ],
+    "tech": [
+     [
+      "الريسيفر",
+      "أجهزة Enigma2 (كل المعالجات)"
+     ],
+     [
+      "Python",
+      "من 3.12 إلى 3.14"
+     ],
+     [
+      "مجرّب فعليًا على",
+      "EGAMI 11.0، Python 3.13"
+     ],
+     [
+      "دقة الشاشة",
+      "Full HD 1920×1080"
+     ],
+     [
+      "المساحة بعد التركيب",
+      "37 ميجابايت"
+     ],
+     [
+      "بعد التركيب",
+      "إعادة تشغيل الواجهة فقط"
+     ],
+     [
+      "اسم الحزمة",
+      "enigma2-plugin-skins-pharaoh-fhd"
+     ]
+    ]
+   },
+   "page_en": {
+    "lead": "A complete skin that turns your receiver into an ancient Egyptian temple: papyrus, carvings and columns, with the winged scarab above the info bar.",
+    "more": [
+     [
+      "A complete info bar",
+      "The channel and its programme, signal strength and quality, satellite and frequency, sound and picture formats, processor temperature, memory and free space."
+     ],
+     [
+      "Weather and prayer on the screen",
+      "Temperature, humidity and wind in your town, and the time left until the next prayer."
+     ],
+     [
+      "A rich channel list",
+      "Small picture, signal, three days of weather and the details of the broadcast on one page."
+     ],
+     [
+      "Colours and transparency of your choice",
+      "Seven ready colours (papyrus, turquoise, wine and more), and a transparency that changes before your eyes in steps of 5%, besides the size of the letters and the ground behind menus."
+     ],
+     [
+      "One design throughout",
+      "Menus, messages, the volume bar and the mute sign all share the same character."
+     ]
+    ],
+    "steps": [
+     "Install the skin from this page and wait until it is done.",
+     "Press “Use this skin”; only the receiver's screen starts again.",
+     "For colour and transparency open Ancient Egypt Skin in the plug-in list of the receiver.",
+     "Choose, see the result at once, and save with the green key."
+    ],
+    "notes": [
+     "Designed on the EGAMI image. It fits itself to other images, where a few small details may be missing.",
+     "You can go back to your earlier skin at any time in the receiver's settings."
+    ],
+    "tech": [
+     [
+      "Receiver",
+      "Enigma2 receivers (every processor)"
+     ],
+     [
+      "Python",
+      "3.12 to 3.14"
+     ],
+     [
+      "Tried on",
+      "EGAMI 11.0, Python 3.13"
+     ],
+     [
+      "Screen",
+      "Full HD 1920x1080"
+     ],
+     [
+      "Room it takes",
+      "37 MB"
+     ],
+     [
+      "After installing",
+      "Only the screen starts again"
+     ],
+     [
+      "Package",
+      "enigma2-plugin-skins-pharaoh-fhd"
+     ]
+    ]
+   },
    "shots": [
     "shots/pharaoh-fhd/0.jpg",
     "shots/pharaoh-fhd/1.jpg",
@@ -106,8 +236,8 @@
    "kind": "skin",
    "ar": "المسجد الأقصى",
    "en": "Al-Aqsa",
-   "about_ar": "قبة الصخرة وقت الغروب، بخمس ألوان (فاتح وليلي وأزرق قاشاني ونبيتي وفيروزي) وشفافية تختارها من بلجن Aqsa Skin اللي معاه.\n\nمصممة على صورة EGAMI وشاشة Full HD. على الصور التانية ممكن حاجات بسيطة ماتظهرش.",
-   "about_en": "The Dome of the Rock at sunset, in five colours (light, night, tile blue, wine, turquoise) and with a clearness that you choose in its own plug-in.\n\nMade for the EGAMI image and Full HD. On other images small things may be missing.",
+   "about_ar": "قبة الصخرة وقت الغروب على شاشة الريسيفر، بزخارف القاشاني وإطارات مستوحاة من عمارة القدس.\n\nالمميزات:\n• شريط معلومات كامل: القناة والبرنامج الحالي، وقوة الإشارة وجودتها، والقمر والتردد، ونوع الصوت والصورة، وحرارة المعالج والذاكرة والمساحة الفاضية.\n• الطقس والصلاة على الشاشة: درجة الحرارة والرطوبة والرياح في مدينتك، والوقت الباقي على الصلاة القادمة.\n• قائمة قنوات غنية: صورة القناة المصغرة، والإشارة، وطقس ثلاثة أيام، ومواصفات البث في صفحة واحدة.\n• ألوان وشفافية من اختيارك: خمسة ألوان جاهزة (فاتح وليلي وأزرق قاشاني ونبيتي وفيروزي)، والشفافية تتغير أمامك بخطوات من 5%، مع حجم الخط وخلفية القوائم.\n• تصميم موحّد: القوائم والرسائل وشريط الصوت وعلامة الكتم كلها بنفس الطابع.\n\nطريقة الاستخدام:\n1. ثبّت السكن من هذه الصفحة وانتظر حتى يكتمل.\n2. اضغط «شغّل السكنة دي»، وستُعاد تشغيل واجهة الريسيفر وحدها.\n3. لتغيير اللون والشفافية: من قائمة الإضافات على الريسيفر افتح Aqsa Skin.\n4. اختر ما يناسبك وشاهد النتيجة مباشرة، ثم احفظ بالزر الأخضر.\n\nمعلومات مهمة:\n• صُمم على صورة EGAMI. على الصور الأخرى يتكيّف وحده، وقد لا تظهر بعض التفاصيل الصغيرة.\n• يمكنك العودة إلى سكنك السابق في أي وقت من إعدادات الريسيفر.",
+   "about_en": "The Dome of the Rock at sunset on your receiver, with tile ornaments and frames inspired by the architecture of Jerusalem.\n\nFeatures:\n• A complete info bar: The channel and its programme, signal strength and quality, satellite and frequency, sound and picture formats, processor temperature, memory and free space.\n• Weather and prayer on the screen: Temperature, humidity and wind in your town, and the time left until the next prayer.\n• A rich channel list: Small picture, signal, three days of weather and the details of the broadcast on one page.\n• Colours and transparency of your choice: Five ready colours (light, night, tile blue, wine and turquoise), and a transparency that changes before your eyes in steps of 5%, besides the size of the letters and the ground behind menus.\n• One design throughout: Menus, messages, the volume bar and the mute sign all share the same character.\n\nHow to use:\n1. Install the skin from this page and wait until it is done.\n2. Press “Use this skin”; only the receiver's screen starts again.\n3. For colour and transparency open Aqsa Skin in the plug-in list of the receiver.\n4. Choose, see the result at once, and save with the green key.\n\nGood to know:\n• Designed on the EGAMI image. It fits itself to other images, where a few small details may be missing.\n• You can go back to your earlier skin at any time in the receiver's settings.",
    "news_ar": "شريط المعلومات بقى فيه القدس وقبة الصخرة وغصن زيتون ورا الكلام، وشريط الصوت بقى أعمدة وقناديل دهبي بتكبر مع الصوت، بالألوان الخمسة.",
    "news_en": "Jerusalem with the Dome of the Rock and an olive branch behind the information bar, and a volume bar of golden columns with lamps that grow with the sound, in all five colours.",
    "credits": "openDreamy by mmark, mod Madhouse",
@@ -182,6 +312,136 @@
    ],
    "date": "2026-12-26",
    "icon": "",
+   "page_ar": {
+    "lead": "قبة الصخرة وقت الغروب على شاشة الريسيفر، بزخارف القاشاني وإطارات مستوحاة من عمارة القدس.",
+    "more": [
+     [
+      "شريط معلومات كامل",
+      "القناة والبرنامج الحالي، وقوة الإشارة وجودتها، والقمر والتردد، ونوع الصوت والصورة، وحرارة المعالج والذاكرة والمساحة الفاضية."
+     ],
+     [
+      "الطقس والصلاة على الشاشة",
+      "درجة الحرارة والرطوبة والرياح في مدينتك، والوقت الباقي على الصلاة القادمة."
+     ],
+     [
+      "قائمة قنوات غنية",
+      "صورة القناة المصغرة، والإشارة، وطقس ثلاثة أيام، ومواصفات البث في صفحة واحدة."
+     ],
+     [
+      "ألوان وشفافية من اختيارك",
+      "خمسة ألوان جاهزة (فاتح وليلي وأزرق قاشاني ونبيتي وفيروزي)، والشفافية تتغير أمامك بخطوات من 5%، مع حجم الخط وخلفية القوائم."
+     ],
+     [
+      "تصميم موحّد",
+      "القوائم والرسائل وشريط الصوت وعلامة الكتم كلها بنفس الطابع."
+     ]
+    ],
+    "steps": [
+     "ثبّت السكن من هذه الصفحة وانتظر حتى يكتمل.",
+     "اضغط «شغّل السكنة دي»، وستُعاد تشغيل واجهة الريسيفر وحدها.",
+     "لتغيير اللون والشفافية: من قائمة الإضافات على الريسيفر افتح Aqsa Skin.",
+     "اختر ما يناسبك وشاهد النتيجة مباشرة، ثم احفظ بالزر الأخضر."
+    ],
+    "notes": [
+     "صُمم على صورة EGAMI. على الصور الأخرى يتكيّف وحده، وقد لا تظهر بعض التفاصيل الصغيرة.",
+     "يمكنك العودة إلى سكنك السابق في أي وقت من إعدادات الريسيفر."
+    ],
+    "tech": [
+     [
+      "الريسيفر",
+      "أجهزة Enigma2 (كل المعالجات)"
+     ],
+     [
+      "Python",
+      "من 3.12 إلى 3.14"
+     ],
+     [
+      "مجرّب فعليًا على",
+      "EGAMI 11.0، Python 3.13"
+     ],
+     [
+      "دقة الشاشة",
+      "Full HD 1920×1080"
+     ],
+     [
+      "المساحة بعد التركيب",
+      "48 ميجابايت"
+     ],
+     [
+      "بعد التركيب",
+      "إعادة تشغيل الواجهة فقط"
+     ],
+     [
+      "اسم الحزمة",
+      "enigma2-plugin-skins-aqsa-fhd"
+     ]
+    ]
+   },
+   "page_en": {
+    "lead": "The Dome of the Rock at sunset on your receiver, with tile ornaments and frames inspired by the architecture of Jerusalem.",
+    "more": [
+     [
+      "A complete info bar",
+      "The channel and its programme, signal strength and quality, satellite and frequency, sound and picture formats, processor temperature, memory and free space."
+     ],
+     [
+      "Weather and prayer on the screen",
+      "Temperature, humidity and wind in your town, and the time left until the next prayer."
+     ],
+     [
+      "A rich channel list",
+      "Small picture, signal, three days of weather and the details of the broadcast on one page."
+     ],
+     [
+      "Colours and transparency of your choice",
+      "Five ready colours (light, night, tile blue, wine and turquoise), and a transparency that changes before your eyes in steps of 5%, besides the size of the letters and the ground behind menus."
+     ],
+     [
+      "One design throughout",
+      "Menus, messages, the volume bar and the mute sign all share the same character."
+     ]
+    ],
+    "steps": [
+     "Install the skin from this page and wait until it is done.",
+     "Press “Use this skin”; only the receiver's screen starts again.",
+     "For colour and transparency open Aqsa Skin in the plug-in list of the receiver.",
+     "Choose, see the result at once, and save with the green key."
+    ],
+    "notes": [
+     "Designed on the EGAMI image. It fits itself to other images, where a few small details may be missing.",
+     "You can go back to your earlier skin at any time in the receiver's settings."
+    ],
+    "tech": [
+     [
+      "Receiver",
+      "Enigma2 receivers (every processor)"
+     ],
+     [
+      "Python",
+      "3.12 to 3.14"
+     ],
+     [
+      "Tried on",
+      "EGAMI 11.0, Python 3.13"
+     ],
+     [
+      "Screen",
+      "Full HD 1920x1080"
+     ],
+     [
+      "Room it takes",
+      "48 MB"
+     ],
+     [
+      "After installing",
+      "Only the screen starts again"
+     ],
+     [
+      "Package",
+      "enigma2-plugin-skins-aqsa-fhd"
+     ]
+    ]
+   },
    "shots": [
     "shots/aqsa-fhd/1.jpg",
     "shots/aqsa-fhd/2.jpg",
@@ -210,8 +470,8 @@
    "kind": "skin",
    "ar": "المسجد الحرام",
    "en": "Al-Haram",
-   "about_ar": "مآذن الحرم المكي وزخارف الرخام، بخمس ألوان (فاتح وأسود دهبي ونبيتي وفيروزي وبني) وشفافية تختارها من بلجن Haram Skin اللي معاه.\n\nمصممة على صورة EGAMI وشاشة Full HD. على الصور التانية ممكن حاجات بسيطة ماتظهرش.",
-   "about_en": "The minarets of the Holy Mosque in Mecca, with marble ornaments.\n\nMade for the EGAMI image and Full HD. On other images small things may be missing.",
+   "about_ar": "أجواء المسجد الحرام على شاشتك: المآذن وزخارف الرخام والذهب، بتصميم هادئ يليق بالمكان.\n\nالمميزات:\n• شريط معلومات كامل: القناة والبرنامج الحالي، وقوة الإشارة وجودتها، والقمر والتردد، ونوع الصوت والصورة، وحرارة المعالج والذاكرة والمساحة الفاضية.\n• الطقس والصلاة على الشاشة: درجة الحرارة والرطوبة والرياح في مدينتك، والوقت الباقي على الصلاة القادمة.\n• قائمة قنوات غنية: صورة القناة المصغرة، والإشارة، وطقس ثلاثة أيام، ومواصفات البث في صفحة واحدة.\n• ألوان وشفافية من اختيارك: خمسة ألوان جاهزة (فاتح وأسود ذهبي ونبيتي وفيروزي وبني)، والشفافية تتغير أمامك بخطوات من 5%، مع حجم الخط وخلفية القوائم.\n• تصميم موحّد: القوائم والرسائل وشريط الصوت وعلامة الكتم كلها بنفس الطابع.\n\nطريقة الاستخدام:\n1. ثبّت السكن من هذه الصفحة وانتظر حتى يكتمل.\n2. اضغط «شغّل السكنة دي»، وستُعاد تشغيل واجهة الريسيفر وحدها.\n3. لتغيير اللون والشفافية: من قائمة الإضافات على الريسيفر افتح Haram Skin.\n4. اختر ما يناسبك وشاهد النتيجة مباشرة، ثم احفظ بالزر الأخضر.\n\nمعلومات مهمة:\n• صُمم على صورة EGAMI. على الصور الأخرى يتكيّف وحده، وقد لا تظهر بعض التفاصيل الصغيرة.\n• يمكنك العودة إلى سكنك السابق في أي وقت من إعدادات الريسيفر.",
+   "about_en": "The atmosphere of the Grand Mosque in Makkah: minarets, marble ornaments and gold, in a calm design worthy of the place.\n\nFeatures:\n• A complete info bar: The channel and its programme, signal strength and quality, satellite and frequency, sound and picture formats, processor temperature, memory and free space.\n• Weather and prayer on the screen: Temperature, humidity and wind in your town, and the time left until the next prayer.\n• A rich channel list: Small picture, signal, three days of weather and the details of the broadcast on one page.\n• Colours and transparency of your choice: Five ready colours (light, black and gold, wine, turquoise and brown), and a transparency that changes before your eyes in steps of 5%, besides the size of the letters and the ground behind menus.\n• One design throughout: Menus, messages, the volume bar and the mute sign all share the same character.\n\nHow to use:\n1. Install the skin from this page and wait until it is done.\n2. Press “Use this skin”; only the receiver's screen starts again.\n3. For colour and transparency open Haram Skin in the plug-in list of the receiver.\n4. Choose, see the result at once, and save with the green key.\n\nGood to know:\n• Designed on the EGAMI image. It fits itself to other images, where a few small details may be missing.\n• You can go back to your earlier skin at any time in the receiver's settings.",
    "news_ar": "الحرم ومآذنه بقوا ورا الكلام في شريط المعلومات، وشريط الصوت بقى أعمدة وقناديل دهبي، وصورة الحرم بالمصلين ساعة المغرب بقت خلفية الصفحات، بالألوان الخمسة.",
    "news_en": "Al-Masjid Al-Haram and its minarets behind the information bar, a volume bar of golden columns with lamps, and the Haram at the sunset prayer behind the pages, in all five colours.",
    "credits": "openDreamy by mmark, mod Madhouse",
@@ -286,6 +546,136 @@
    ],
    "date": "2026-12-26",
    "icon": "",
+   "page_ar": {
+    "lead": "أجواء المسجد الحرام على شاشتك: المآذن وزخارف الرخام والذهب، بتصميم هادئ يليق بالمكان.",
+    "more": [
+     [
+      "شريط معلومات كامل",
+      "القناة والبرنامج الحالي، وقوة الإشارة وجودتها، والقمر والتردد، ونوع الصوت والصورة، وحرارة المعالج والذاكرة والمساحة الفاضية."
+     ],
+     [
+      "الطقس والصلاة على الشاشة",
+      "درجة الحرارة والرطوبة والرياح في مدينتك، والوقت الباقي على الصلاة القادمة."
+     ],
+     [
+      "قائمة قنوات غنية",
+      "صورة القناة المصغرة، والإشارة، وطقس ثلاثة أيام، ومواصفات البث في صفحة واحدة."
+     ],
+     [
+      "ألوان وشفافية من اختيارك",
+      "خمسة ألوان جاهزة (فاتح وأسود ذهبي ونبيتي وفيروزي وبني)، والشفافية تتغير أمامك بخطوات من 5%، مع حجم الخط وخلفية القوائم."
+     ],
+     [
+      "تصميم موحّد",
+      "القوائم والرسائل وشريط الصوت وعلامة الكتم كلها بنفس الطابع."
+     ]
+    ],
+    "steps": [
+     "ثبّت السكن من هذه الصفحة وانتظر حتى يكتمل.",
+     "اضغط «شغّل السكنة دي»، وستُعاد تشغيل واجهة الريسيفر وحدها.",
+     "لتغيير اللون والشفافية: من قائمة الإضافات على الريسيفر افتح Haram Skin.",
+     "اختر ما يناسبك وشاهد النتيجة مباشرة، ثم احفظ بالزر الأخضر."
+    ],
+    "notes": [
+     "صُمم على صورة EGAMI. على الصور الأخرى يتكيّف وحده، وقد لا تظهر بعض التفاصيل الصغيرة.",
+     "يمكنك العودة إلى سكنك السابق في أي وقت من إعدادات الريسيفر."
+    ],
+    "tech": [
+     [
+      "الريسيفر",
+      "أجهزة Enigma2 (كل المعالجات)"
+     ],
+     [
+      "Python",
+      "من 3.12 إلى 3.14"
+     ],
+     [
+      "مجرّب فعليًا على",
+      "EGAMI 11.0، Python 3.13"
+     ],
+     [
+      "دقة الشاشة",
+      "Full HD 1920×1080"
+     ],
+     [
+      "المساحة بعد التركيب",
+      "46 ميجابايت"
+     ],
+     [
+      "بعد التركيب",
+      "إعادة تشغيل الواجهة فقط"
+     ],
+     [
+      "اسم الحزمة",
+      "enigma2-plugin-skins-haram-fhd"
+     ]
+    ]
+   },
+   "page_en": {
+    "lead": "The atmosphere of the Grand Mosque in Makkah: minarets, marble ornaments and gold, in a calm design worthy of the place.",
+    "more": [
+     [
+      "A complete info bar",
+      "The channel and its programme, signal strength and quality, satellite and frequency, sound and picture formats, processor temperature, memory and free space."
+     ],
+     [
+      "Weather and prayer on the screen",
+      "Temperature, humidity and wind in your town, and the time left until the next prayer."
+     ],
+     [
+      "A rich channel list",
+      "Small picture, signal, three days of weather and the details of the broadcast on one page."
+     ],
+     [
+      "Colours and transparency of your choice",
+      "Five ready colours (light, black and gold, wine, turquoise and brown), and a transparency that changes before your eyes in steps of 5%, besides the size of the letters and the ground behind menus."
+     ],
+     [
+      "One design throughout",
+      "Menus, messages, the volume bar and the mute sign all share the same character."
+     ]
+    ],
+    "steps": [
+     "Install the skin from this page and wait until it is done.",
+     "Press “Use this skin”; only the receiver's screen starts again.",
+     "For colour and transparency open Haram Skin in the plug-in list of the receiver.",
+     "Choose, see the result at once, and save with the green key."
+    ],
+    "notes": [
+     "Designed on the EGAMI image. It fits itself to other images, where a few small details may be missing.",
+     "You can go back to your earlier skin at any time in the receiver's settings."
+    ],
+    "tech": [
+     [
+      "Receiver",
+      "Enigma2 receivers (every processor)"
+     ],
+     [
+      "Python",
+      "3.12 to 3.14"
+     ],
+     [
+      "Tried on",
+      "EGAMI 11.0, Python 3.13"
+     ],
+     [
+      "Screen",
+      "Full HD 1920x1080"
+     ],
+     [
+      "Room it takes",
+      "46 MB"
+     ],
+     [
+      "After installing",
+      "Only the screen starts again"
+     ],
+     [
+      "Package",
+      "enigma2-plugin-skins-haram-fhd"
+     ]
+    ]
+   },
    "shots": [
     "shots/haram-fhd/1.jpg",
     "shots/haram-fhd/2.jpg",
@@ -314,8 +704,8 @@
    "kind": "skin",
    "ar": "المسجد النبوي",
    "en": "An-Nabawi",
-   "about_ar": "القبة الخضراء والأقواس، بخمس ألوان (فاتح وليلي ونبيتي وفيروزي وأخضر غامق) وشفافية تختارها من بلجن Nabawi Skin اللي معاه.\n\nمصممة على صورة EGAMI وشاشة Full HD. على الصور التانية ممكن حاجات بسيطة ماتظهرش.",
-   "about_en": "The Green Dome and the arches, in green and ivory.\n\nMade for the EGAMI image and Full HD. On other images small things may be missing.",
+   "about_ar": "القبة الخضراء وأقواس المسجد النبوي في سكن هادئ ومريح للعين.\n\nالمميزات:\n• شريط معلومات كامل: القناة والبرنامج الحالي، وقوة الإشارة وجودتها، والقمر والتردد، ونوع الصوت والصورة، وحرارة المعالج والذاكرة والمساحة الفاضية.\n• الطقس والصلاة على الشاشة: درجة الحرارة والرطوبة والرياح في مدينتك، والوقت الباقي على الصلاة القادمة.\n• قائمة قنوات غنية: صورة القناة المصغرة، والإشارة، وطقس ثلاثة أيام، ومواصفات البث في صفحة واحدة.\n• ألوان وشفافية من اختيارك: خمسة ألوان جاهزة (فاتح وليلي ونبيتي وفيروزي وأخضر غامق)، والشفافية تتغير أمامك بخطوات من 5%، مع حجم الخط وخلفية القوائم.\n• تصميم موحّد: القوائم والرسائل وشريط الصوت وعلامة الكتم كلها بنفس الطابع.\n\nطريقة الاستخدام:\n1. ثبّت السكن من هذه الصفحة وانتظر حتى يكتمل.\n2. اضغط «شغّل السكنة دي»، وستُعاد تشغيل واجهة الريسيفر وحدها.\n3. لتغيير اللون والشفافية: من قائمة الإضافات على الريسيفر افتح Nabawi Skin.\n4. اختر ما يناسبك وشاهد النتيجة مباشرة، ثم احفظ بالزر الأخضر.\n\nمعلومات مهمة:\n• صُمم على صورة EGAMI. على الصور الأخرى يتكيّف وحده، وقد لا تظهر بعض التفاصيل الصغيرة.\n• يمكنك العودة إلى سكنك السابق في أي وقت من إعدادات الريسيفر.",
+   "about_en": "The green dome and the arches of the Prophet's Mosque in a calm skin that is easy on the eye.\n\nFeatures:\n• A complete info bar: The channel and its programme, signal strength and quality, satellite and frequency, sound and picture formats, processor temperature, memory and free space.\n• Weather and prayer on the screen: Temperature, humidity and wind in your town, and the time left until the next prayer.\n• A rich channel list: Small picture, signal, three days of weather and the details of the broadcast on one page.\n• Colours and transparency of your choice: Five ready colours (light, night, wine, turquoise and dark green), and a transparency that changes before your eyes in steps of 5%, besides the size of the letters and the ground behind menus.\n• One design throughout: Menus, messages, the volume bar and the mute sign all share the same character.\n\nHow to use:\n1. Install the skin from this page and wait until it is done.\n2. Press “Use this skin”; only the receiver's screen starts again.\n3. For colour and transparency open Nabawi Skin in the plug-in list of the receiver.\n4. Choose, see the result at once, and save with the green key.\n\nGood to know:\n• Designed on the EGAMI image. It fits itself to other images, where a few small details may be missing.\n• You can go back to your earlier skin at any time in the receiver's settings.",
    "news_ar": "القبة الخضرا ومآذن المسجد النبوي بقوا ورا الكلام في شريط المعلومات، وشريط الصوت بقى أعمدة وقناديل دهبي بتكبر مع الصوت، بالألوان الخمسة.",
    "news_en": "The green dome and the minarets of the Prophet's Mosque behind the information bar, and a volume bar of golden columns with lamps that grow with the sound, in all five colours.",
    "credits": "openDreamy by mmark, mod Madhouse",
@@ -390,6 +780,136 @@
    ],
    "date": "2026-12-26",
    "icon": "",
+   "page_ar": {
+    "lead": "القبة الخضراء وأقواس المسجد النبوي في سكن هادئ ومريح للعين.",
+    "more": [
+     [
+      "شريط معلومات كامل",
+      "القناة والبرنامج الحالي، وقوة الإشارة وجودتها، والقمر والتردد، ونوع الصوت والصورة، وحرارة المعالج والذاكرة والمساحة الفاضية."
+     ],
+     [
+      "الطقس والصلاة على الشاشة",
+      "درجة الحرارة والرطوبة والرياح في مدينتك، والوقت الباقي على الصلاة القادمة."
+     ],
+     [
+      "قائمة قنوات غنية",
+      "صورة القناة المصغرة، والإشارة، وطقس ثلاثة أيام، ومواصفات البث في صفحة واحدة."
+     ],
+     [
+      "ألوان وشفافية من اختيارك",
+      "خمسة ألوان جاهزة (فاتح وليلي ونبيتي وفيروزي وأخضر غامق)، والشفافية تتغير أمامك بخطوات من 5%، مع حجم الخط وخلفية القوائم."
+     ],
+     [
+      "تصميم موحّد",
+      "القوائم والرسائل وشريط الصوت وعلامة الكتم كلها بنفس الطابع."
+     ]
+    ],
+    "steps": [
+     "ثبّت السكن من هذه الصفحة وانتظر حتى يكتمل.",
+     "اضغط «شغّل السكنة دي»، وستُعاد تشغيل واجهة الريسيفر وحدها.",
+     "لتغيير اللون والشفافية: من قائمة الإضافات على الريسيفر افتح Nabawi Skin.",
+     "اختر ما يناسبك وشاهد النتيجة مباشرة، ثم احفظ بالزر الأخضر."
+    ],
+    "notes": [
+     "صُمم على صورة EGAMI. على الصور الأخرى يتكيّف وحده، وقد لا تظهر بعض التفاصيل الصغيرة.",
+     "يمكنك العودة إلى سكنك السابق في أي وقت من إعدادات الريسيفر."
+    ],
+    "tech": [
+     [
+      "الريسيفر",
+      "أجهزة Enigma2 (كل المعالجات)"
+     ],
+     [
+      "Python",
+      "من 3.12 إلى 3.14"
+     ],
+     [
+      "مجرّب فعليًا على",
+      "EGAMI 11.0، Python 3.13"
+     ],
+     [
+      "دقة الشاشة",
+      "Full HD 1920×1080"
+     ],
+     [
+      "المساحة بعد التركيب",
+      "48 ميجابايت"
+     ],
+     [
+      "بعد التركيب",
+      "إعادة تشغيل الواجهة فقط"
+     ],
+     [
+      "اسم الحزمة",
+      "enigma2-plugin-skins-nabawi-fhd"
+     ]
+    ]
+   },
+   "page_en": {
+    "lead": "The green dome and the arches of the Prophet's Mosque in a calm skin that is easy on the eye.",
+    "more": [
+     [
+      "A complete info bar",
+      "The channel and its programme, signal strength and quality, satellite and frequency, sound and picture formats, processor temperature, memory and free space."
+     ],
+     [
+      "Weather and prayer on the screen",
+      "Temperature, humidity and wind in your town, and the time left until the next prayer."
+     ],
+     [
+      "A rich channel list",
+      "Small picture, signal, three days of weather and the details of the broadcast on one page."
+     ],
+     [
+      "Colours and transparency of your choice",
+      "Five ready colours (light, night, wine, turquoise and dark green), and a transparency that changes before your eyes in steps of 5%, besides the size of the letters and the ground behind menus."
+     ],
+     [
+      "One design throughout",
+      "Menus, messages, the volume bar and the mute sign all share the same character."
+     ]
+    ],
+    "steps": [
+     "Install the skin from this page and wait until it is done.",
+     "Press “Use this skin”; only the receiver's screen starts again.",
+     "For colour and transparency open Nabawi Skin in the plug-in list of the receiver.",
+     "Choose, see the result at once, and save with the green key."
+    ],
+    "notes": [
+     "Designed on the EGAMI image. It fits itself to other images, where a few small details may be missing.",
+     "You can go back to your earlier skin at any time in the receiver's settings."
+    ],
+    "tech": [
+     [
+      "Receiver",
+      "Enigma2 receivers (every processor)"
+     ],
+     [
+      "Python",
+      "3.12 to 3.14"
+     ],
+     [
+      "Tried on",
+      "EGAMI 11.0, Python 3.13"
+     ],
+     [
+      "Screen",
+      "Full HD 1920x1080"
+     ],
+     [
+      "Room it takes",
+      "48 MB"
+     ],
+     [
+      "After installing",
+      "Only the screen starts again"
+     ],
+     [
+      "Package",
+      "enigma2-plugin-skins-nabawi-fhd"
+     ]
+    ]
+   },
    "shots": [
     "shots/nabawi-fhd/1.jpg",
     "shots/nabawi-fhd/2.jpg",
@@ -418,8 +938,8 @@
    "kind": "skin",
    "ar": "المحيط",
    "en": "Ocean",
-   "about_ar": "السلحفاة والشعاب المرجانية تحت المية، بخمس ألوان (فاتح وليلي ونبيتي وفيروزي وكحلي) وشفافية تختارها من بلجن Ocean Skin اللي معاه.\n\nمصممة على صورة EGAMI وشاشة Full HD. على الصور التانية ممكن حاجات بسيطة ماتظهرش.",
-   "about_en": "A turtle over the coral reef.\n\nMade for the EGAMI image and Full HD. On other images small things may be missing.",
+   "about_ar": "عالم تحت الماء على شاشتك: السلحفاة البحرية والشعاب المرجانية وضوء الشمس من فوق السطح.\n\nالمميزات:\n• شريط معلومات كامل: القناة والبرنامج الحالي، وقوة الإشارة وجودتها، والقمر والتردد، ونوع الصوت والصورة، وحرارة المعالج والذاكرة والمساحة الفاضية.\n• الطقس والصلاة على الشاشة: درجة الحرارة والرطوبة والرياح في مدينتك، والوقت الباقي على الصلاة القادمة.\n• قائمة قنوات غنية: صورة القناة المصغرة، والإشارة، وطقس ثلاثة أيام، ومواصفات البث في صفحة واحدة.\n• ألوان وشفافية من اختيارك: خمسة ألوان جاهزة (فاتح وليلي ونبيتي وفيروزي وكحلي)، والشفافية تتغير أمامك بخطوات من 5%، مع حجم الخط وخلفية القوائم.\n• تصميم موحّد: القوائم والرسائل وشريط الصوت وعلامة الكتم كلها بنفس الطابع.\n\nطريقة الاستخدام:\n1. ثبّت السكن من هذه الصفحة وانتظر حتى يكتمل.\n2. اضغط «شغّل السكنة دي»، وستُعاد تشغيل واجهة الريسيفر وحدها.\n3. لتغيير اللون والشفافية: من قائمة الإضافات على الريسيفر افتح Ocean Skin.\n4. اختر ما يناسبك وشاهد النتيجة مباشرة، ثم احفظ بالزر الأخضر.\n\nمعلومات مهمة:\n• صُمم على صورة EGAMI. على الصور الأخرى يتكيّف وحده، وقد لا تظهر بعض التفاصيل الصغيرة.\n• يمكنك العودة إلى سكنك السابق في أي وقت من إعدادات الريسيفر.",
+   "about_en": "A world under water on your screen: the sea turtle, coral reefs and sunlight from above.\n\nFeatures:\n• A complete info bar: The channel and its programme, signal strength and quality, satellite and frequency, sound and picture formats, processor temperature, memory and free space.\n• Weather and prayer on the screen: Temperature, humidity and wind in your town, and the time left until the next prayer.\n• A rich channel list: Small picture, signal, three days of weather and the details of the broadcast on one page.\n• Colours and transparency of your choice: Five ready colours (light, night, wine, turquoise and navy), and a transparency that changes before your eyes in steps of 5%, besides the size of the letters and the ground behind menus.\n• One design throughout: Menus, messages, the volume bar and the mute sign all share the same character.\n\nHow to use:\n1. Install the skin from this page and wait until it is done.\n2. Press “Use this skin”; only the receiver's screen starts again.\n3. For colour and transparency open Ocean Skin in the plug-in list of the receiver.\n4. Choose, see the result at once, and save with the green key.\n\nGood to know:\n• Designed on the EGAMI image. It fits itself to other images, where a few small details may be missing.\n• You can go back to your earlier skin at any time in the receiver's settings.",
    "news_ar": "شريط المعلومات بقى فيه قاع البحر وسلحفاة وقنديل وسمك ورا الكلام، وشريط الصوت بقى مرجان دهبي بيكبر مع الصوت، بالألوان الخمسة.",
    "news_en": "The sea floor with a turtle, a jellyfish and small fish behind the information bar, and a volume bar of golden coral that grows with the sound, in all five colours.",
    "credits": "openDreamy by mmark, mod Madhouse",
@@ -494,6 +1014,136 @@
    ],
    "date": "2026-12-26",
    "icon": "",
+   "page_ar": {
+    "lead": "عالم تحت الماء على شاشتك: السلحفاة البحرية والشعاب المرجانية وضوء الشمس من فوق السطح.",
+    "more": [
+     [
+      "شريط معلومات كامل",
+      "القناة والبرنامج الحالي، وقوة الإشارة وجودتها، والقمر والتردد، ونوع الصوت والصورة، وحرارة المعالج والذاكرة والمساحة الفاضية."
+     ],
+     [
+      "الطقس والصلاة على الشاشة",
+      "درجة الحرارة والرطوبة والرياح في مدينتك، والوقت الباقي على الصلاة القادمة."
+     ],
+     [
+      "قائمة قنوات غنية",
+      "صورة القناة المصغرة، والإشارة، وطقس ثلاثة أيام، ومواصفات البث في صفحة واحدة."
+     ],
+     [
+      "ألوان وشفافية من اختيارك",
+      "خمسة ألوان جاهزة (فاتح وليلي ونبيتي وفيروزي وكحلي)، والشفافية تتغير أمامك بخطوات من 5%، مع حجم الخط وخلفية القوائم."
+     ],
+     [
+      "تصميم موحّد",
+      "القوائم والرسائل وشريط الصوت وعلامة الكتم كلها بنفس الطابع."
+     ]
+    ],
+    "steps": [
+     "ثبّت السكن من هذه الصفحة وانتظر حتى يكتمل.",
+     "اضغط «شغّل السكنة دي»، وستُعاد تشغيل واجهة الريسيفر وحدها.",
+     "لتغيير اللون والشفافية: من قائمة الإضافات على الريسيفر افتح Ocean Skin.",
+     "اختر ما يناسبك وشاهد النتيجة مباشرة، ثم احفظ بالزر الأخضر."
+    ],
+    "notes": [
+     "صُمم على صورة EGAMI. على الصور الأخرى يتكيّف وحده، وقد لا تظهر بعض التفاصيل الصغيرة.",
+     "يمكنك العودة إلى سكنك السابق في أي وقت من إعدادات الريسيفر."
+    ],
+    "tech": [
+     [
+      "الريسيفر",
+      "أجهزة Enigma2 (كل المعالجات)"
+     ],
+     [
+      "Python",
+      "من 3.12 إلى 3.14"
+     ],
+     [
+      "مجرّب فعليًا على",
+      "EGAMI 11.0، Python 3.13"
+     ],
+     [
+      "دقة الشاشة",
+      "Full HD 1920×1080"
+     ],
+     [
+      "المساحة بعد التركيب",
+      "44 ميجابايت"
+     ],
+     [
+      "بعد التركيب",
+      "إعادة تشغيل الواجهة فقط"
+     ],
+     [
+      "اسم الحزمة",
+      "enigma2-plugin-skins-ocean-fhd"
+     ]
+    ]
+   },
+   "page_en": {
+    "lead": "A world under water on your screen: the sea turtle, coral reefs and sunlight from above.",
+    "more": [
+     [
+      "A complete info bar",
+      "The channel and its programme, signal strength and quality, satellite and frequency, sound and picture formats, processor temperature, memory and free space."
+     ],
+     [
+      "Weather and prayer on the screen",
+      "Temperature, humidity and wind in your town, and the time left until the next prayer."
+     ],
+     [
+      "A rich channel list",
+      "Small picture, signal, three days of weather and the details of the broadcast on one page."
+     ],
+     [
+      "Colours and transparency of your choice",
+      "Five ready colours (light, night, wine, turquoise and navy), and a transparency that changes before your eyes in steps of 5%, besides the size of the letters and the ground behind menus."
+     ],
+     [
+      "One design throughout",
+      "Menus, messages, the volume bar and the mute sign all share the same character."
+     ]
+    ],
+    "steps": [
+     "Install the skin from this page and wait until it is done.",
+     "Press “Use this skin”; only the receiver's screen starts again.",
+     "For colour and transparency open Ocean Skin in the plug-in list of the receiver.",
+     "Choose, see the result at once, and save with the green key."
+    ],
+    "notes": [
+     "Designed on the EGAMI image. It fits itself to other images, where a few small details may be missing.",
+     "You can go back to your earlier skin at any time in the receiver's settings."
+    ],
+    "tech": [
+     [
+      "Receiver",
+      "Enigma2 receivers (every processor)"
+     ],
+     [
+      "Python",
+      "3.12 to 3.14"
+     ],
+     [
+      "Tried on",
+      "EGAMI 11.0, Python 3.13"
+     ],
+     [
+      "Screen",
+      "Full HD 1920x1080"
+     ],
+     [
+      "Room it takes",
+      "44 MB"
+     ],
+     [
+      "After installing",
+      "Only the screen starts again"
+     ],
+     [
+      "Package",
+      "enigma2-plugin-skins-ocean-fhd"
+     ]
+    ]
+   },
    "shots": [
     "shots/ocean-fhd/1.jpg",
     "shots/ocean-fhd/2.jpg",
@@ -522,8 +1172,8 @@
    "kind": "skin",
    "ar": "الحياة البرية",
    "en": "Wild",
-   "about_ar": "الأسد وقت غروب السافانا، بخمس ألوان (فاتح وليلي ونبيتي وفيروزي وزيتوني) وشفافية تختارها من بلجن Wild Skin اللي معاه.\n\nمصممة على صورة EGAMI وشاشة Full HD. على الصور التانية ممكن حاجات بسيطة ماتظهرش.",
-   "about_en": "The lion in the evening of the savanna.\n\nMade for the EGAMI image and Full HD. On other images small things may be missing.",
+   "about_ar": "الأسد وغروب السافانا الأفريقية في سكن دافئ لمحبي الطبيعة والحياة البرية.\n\nالمميزات:\n• شريط معلومات كامل: القناة والبرنامج الحالي، وقوة الإشارة وجودتها، والقمر والتردد، ونوع الصوت والصورة، وحرارة المعالج والذاكرة والمساحة الفاضية.\n• الطقس والصلاة على الشاشة: درجة الحرارة والرطوبة والرياح في مدينتك، والوقت الباقي على الصلاة القادمة.\n• قائمة قنوات غنية: صورة القناة المصغرة، والإشارة، وطقس ثلاثة أيام، ومواصفات البث في صفحة واحدة.\n• ألوان وشفافية من اختيارك: خمسة ألوان جاهزة (فاتح وليلي ونبيتي وفيروزي وزيتوني)، والشفافية تتغير أمامك بخطوات من 5%، مع حجم الخط وخلفية القوائم.\n• تصميم موحّد: القوائم والرسائل وشريط الصوت وعلامة الكتم كلها بنفس الطابع.\n\nطريقة الاستخدام:\n1. ثبّت السكن من هذه الصفحة وانتظر حتى يكتمل.\n2. اضغط «شغّل السكنة دي»، وستُعاد تشغيل واجهة الريسيفر وحدها.\n3. لتغيير اللون والشفافية: من قائمة الإضافات على الريسيفر افتح Wild Skin.\n4. اختر ما يناسبك وشاهد النتيجة مباشرة، ثم احفظ بالزر الأخضر.\n\nمعلومات مهمة:\n• صُمم على صورة EGAMI. على الصور الأخرى يتكيّف وحده، وقد لا تظهر بعض التفاصيل الصغيرة.\n• يمكنك العودة إلى سكنك السابق في أي وقت من إعدادات الريسيفر.",
+   "about_en": "The lion and the sunset of the African savanna, in a warm skin for lovers of nature and wildlife.\n\nFeatures:\n• A complete info bar: The channel and its programme, signal strength and quality, satellite and frequency, sound and picture formats, processor temperature, memory and free space.\n• Weather and prayer on the screen: Temperature, humidity and wind in your town, and the time left until the next prayer.\n• A rich channel list: Small picture, signal, three days of weather and the details of the broadcast on one page.\n• Colours and transparency of your choice: Five ready colours (light, night, wine, turquoise and olive), and a transparency that changes before your eyes in steps of 5%, besides the size of the letters and the ground behind menus.\n• One design throughout: Menus, messages, the volume bar and the mute sign all share the same character.\n\nHow to use:\n1. Install the skin from this page and wait until it is done.\n2. Press “Use this skin”; only the receiver's screen starts again.\n3. For colour and transparency open Wild Skin in the plug-in list of the receiver.\n4. Choose, see the result at once, and save with the green key.\n\nGood to know:\n• Designed on the EGAMI image. It fits itself to other images, where a few small details may be missing.\n• You can go back to your earlier skin at any time in the receiver's settings.",
    "news_ar": "شريط المعلومات بقى فيه السافانا والأسد والفيلة ورا الكلام، وشريط الصوت بقى سنابل دهبي بتكبر مع الصوت، بالألوان الخمسة.",
    "news_en": "The savanna with a lion and elephants behind the information bar, and a volume bar of golden ears that grow with the sound, in all five colours.",
    "credits": "openDreamy by mmark, mod Madhouse",
@@ -598,6 +1248,136 @@
    ],
    "date": "2026-12-26",
    "icon": "",
+   "page_ar": {
+    "lead": "الأسد وغروب السافانا الأفريقية في سكن دافئ لمحبي الطبيعة والحياة البرية.",
+    "more": [
+     [
+      "شريط معلومات كامل",
+      "القناة والبرنامج الحالي، وقوة الإشارة وجودتها، والقمر والتردد، ونوع الصوت والصورة، وحرارة المعالج والذاكرة والمساحة الفاضية."
+     ],
+     [
+      "الطقس والصلاة على الشاشة",
+      "درجة الحرارة والرطوبة والرياح في مدينتك، والوقت الباقي على الصلاة القادمة."
+     ],
+     [
+      "قائمة قنوات غنية",
+      "صورة القناة المصغرة، والإشارة، وطقس ثلاثة أيام، ومواصفات البث في صفحة واحدة."
+     ],
+     [
+      "ألوان وشفافية من اختيارك",
+      "خمسة ألوان جاهزة (فاتح وليلي ونبيتي وفيروزي وزيتوني)، والشفافية تتغير أمامك بخطوات من 5%، مع حجم الخط وخلفية القوائم."
+     ],
+     [
+      "تصميم موحّد",
+      "القوائم والرسائل وشريط الصوت وعلامة الكتم كلها بنفس الطابع."
+     ]
+    ],
+    "steps": [
+     "ثبّت السكن من هذه الصفحة وانتظر حتى يكتمل.",
+     "اضغط «شغّل السكنة دي»، وستُعاد تشغيل واجهة الريسيفر وحدها.",
+     "لتغيير اللون والشفافية: من قائمة الإضافات على الريسيفر افتح Wild Skin.",
+     "اختر ما يناسبك وشاهد النتيجة مباشرة، ثم احفظ بالزر الأخضر."
+    ],
+    "notes": [
+     "صُمم على صورة EGAMI. على الصور الأخرى يتكيّف وحده، وقد لا تظهر بعض التفاصيل الصغيرة.",
+     "يمكنك العودة إلى سكنك السابق في أي وقت من إعدادات الريسيفر."
+    ],
+    "tech": [
+     [
+      "الريسيفر",
+      "أجهزة Enigma2 (كل المعالجات)"
+     ],
+     [
+      "Python",
+      "من 3.12 إلى 3.14"
+     ],
+     [
+      "مجرّب فعليًا على",
+      "EGAMI 11.0، Python 3.13"
+     ],
+     [
+      "دقة الشاشة",
+      "Full HD 1920×1080"
+     ],
+     [
+      "المساحة بعد التركيب",
+      "44 ميجابايت"
+     ],
+     [
+      "بعد التركيب",
+      "إعادة تشغيل الواجهة فقط"
+     ],
+     [
+      "اسم الحزمة",
+      "enigma2-plugin-skins-wild-fhd"
+     ]
+    ]
+   },
+   "page_en": {
+    "lead": "The lion and the sunset of the African savanna, in a warm skin for lovers of nature and wildlife.",
+    "more": [
+     [
+      "A complete info bar",
+      "The channel and its programme, signal strength and quality, satellite and frequency, sound and picture formats, processor temperature, memory and free space."
+     ],
+     [
+      "Weather and prayer on the screen",
+      "Temperature, humidity and wind in your town, and the time left until the next prayer."
+     ],
+     [
+      "A rich channel list",
+      "Small picture, signal, three days of weather and the details of the broadcast on one page."
+     ],
+     [
+      "Colours and transparency of your choice",
+      "Five ready colours (light, night, wine, turquoise and olive), and a transparency that changes before your eyes in steps of 5%, besides the size of the letters and the ground behind menus."
+     ],
+     [
+      "One design throughout",
+      "Menus, messages, the volume bar and the mute sign all share the same character."
+     ]
+    ],
+    "steps": [
+     "Install the skin from this page and wait until it is done.",
+     "Press “Use this skin”; only the receiver's screen starts again.",
+     "For colour and transparency open Wild Skin in the plug-in list of the receiver.",
+     "Choose, see the result at once, and save with the green key."
+    ],
+    "notes": [
+     "Designed on the EGAMI image. It fits itself to other images, where a few small details may be missing.",
+     "You can go back to your earlier skin at any time in the receiver's settings."
+    ],
+    "tech": [
+     [
+      "Receiver",
+      "Enigma2 receivers (every processor)"
+     ],
+     [
+      "Python",
+      "3.12 to 3.14"
+     ],
+     [
+      "Tried on",
+      "EGAMI 11.0, Python 3.13"
+     ],
+     [
+      "Screen",
+      "Full HD 1920x1080"
+     ],
+     [
+      "Room it takes",
+      "44 MB"
+     ],
+     [
+      "After installing",
+      "Only the screen starts again"
+     ],
+     [
+      "Package",
+      "enigma2-plugin-skins-wild-fhd"
+     ]
+    ]
+   },
    "shots": [
     "shots/wild-fhd/1.jpg",
     "shots/wild-fhd/2.jpg",
@@ -626,8 +1406,8 @@
    "kind": "skin",
    "ar": "الطيور",
    "en": "Birds",
-   "about_ar": "بغبغانات الغابة بألوانها، بخمس ألوان (فاتح وليلي ونبيتي وفيروزي وأخضر الغابة) وشفافية تختارها من بلجن Birds Skin اللي معاه.\n\nمصممة على صورة EGAMI وشاشة Full HD. على الصور التانية ممكن حاجات بسيطة ماتظهرش.",
-   "about_en": "Macaws of the rain forest in all their colours.\n\nMade for the EGAMI image and Full HD. On other images small things may be missing.",
+   "about_ar": "ببغاوات الغابة الاستوائية بألوانها الزاهية، في سكن مليء بالحياة.\n\nالمميزات:\n• شريط معلومات كامل: القناة والبرنامج الحالي، وقوة الإشارة وجودتها، والقمر والتردد، ونوع الصوت والصورة، وحرارة المعالج والذاكرة والمساحة الفاضية.\n• الطقس والصلاة على الشاشة: درجة الحرارة والرطوبة والرياح في مدينتك، والوقت الباقي على الصلاة القادمة.\n• قائمة قنوات غنية: صورة القناة المصغرة، والإشارة، وطقس ثلاثة أيام، ومواصفات البث في صفحة واحدة.\n• ألوان وشفافية من اختيارك: خمسة ألوان جاهزة (فاتح وليلي ونبيتي وفيروزي وأخضر الغابة)، والشفافية تتغير أمامك بخطوات من 5%، مع حجم الخط وخلفية القوائم.\n• تصميم موحّد: القوائم والرسائل وشريط الصوت وعلامة الكتم كلها بنفس الطابع.\n\nطريقة الاستخدام:\n1. ثبّت السكن من هذه الصفحة وانتظر حتى يكتمل.\n2. اضغط «شغّل السكنة دي»، وستُعاد تشغيل واجهة الريسيفر وحدها.\n3. لتغيير اللون والشفافية: من قائمة الإضافات على الريسيفر افتح Birds Skin.\n4. اختر ما يناسبك وشاهد النتيجة مباشرة، ثم احفظ بالزر الأخضر.\n\nمعلومات مهمة:\n• صُمم على صورة EGAMI. على الصور الأخرى يتكيّف وحده، وقد لا تظهر بعض التفاصيل الصغيرة.\n• يمكنك العودة إلى سكنك السابق في أي وقت من إعدادات الريسيفر.",
+   "about_en": "The parrots of the rain forest in their bright colours, in a skin full of life.\n\nFeatures:\n• A complete info bar: The channel and its programme, signal strength and quality, satellite and frequency, sound and picture formats, processor temperature, memory and free space.\n• Weather and prayer on the screen: Temperature, humidity and wind in your town, and the time left until the next prayer.\n• A rich channel list: Small picture, signal, three days of weather and the details of the broadcast on one page.\n• Colours and transparency of your choice: Five ready colours (light, night, wine, turquoise and forest green), and a transparency that changes before your eyes in steps of 5%, besides the size of the letters and the ground behind menus.\n• One design throughout: Menus, messages, the volume bar and the mute sign all share the same character.\n\nHow to use:\n1. Install the skin from this page and wait until it is done.\n2. Press “Use this skin”; only the receiver's screen starts again.\n3. For colour and transparency open Birds Skin in the plug-in list of the receiver.\n4. Choose, see the result at once, and save with the green key.\n\nGood to know:\n• Designed on the EGAMI image. It fits itself to other images, where a few small details may be missing.\n• You can go back to your earlier skin at any time in the receiver's settings.",
    "news_ar": "شريط المعلومات بقى فيه غابة وطاووس وببغاء ورا الكلام، وشريط الصوت بقى ريش طاووس دهبي بيكبر مع الصوت، بالألوان الخمسة.",
    "news_en": "A forest with a peacock and a macaw behind the information bar, and a volume bar of golden peacock feathers that grow with the sound, in all five colours.",
    "credits": "openDreamy by mmark, mod Madhouse",
@@ -702,6 +1482,136 @@
    ],
    "date": "2026-12-26",
    "icon": "",
+   "page_ar": {
+    "lead": "ببغاوات الغابة الاستوائية بألوانها الزاهية، في سكن مليء بالحياة.",
+    "more": [
+     [
+      "شريط معلومات كامل",
+      "القناة والبرنامج الحالي، وقوة الإشارة وجودتها، والقمر والتردد، ونوع الصوت والصورة، وحرارة المعالج والذاكرة والمساحة الفاضية."
+     ],
+     [
+      "الطقس والصلاة على الشاشة",
+      "درجة الحرارة والرطوبة والرياح في مدينتك، والوقت الباقي على الصلاة القادمة."
+     ],
+     [
+      "قائمة قنوات غنية",
+      "صورة القناة المصغرة، والإشارة، وطقس ثلاثة أيام، ومواصفات البث في صفحة واحدة."
+     ],
+     [
+      "ألوان وشفافية من اختيارك",
+      "خمسة ألوان جاهزة (فاتح وليلي ونبيتي وفيروزي وأخضر الغابة)، والشفافية تتغير أمامك بخطوات من 5%، مع حجم الخط وخلفية القوائم."
+     ],
+     [
+      "تصميم موحّد",
+      "القوائم والرسائل وشريط الصوت وعلامة الكتم كلها بنفس الطابع."
+     ]
+    ],
+    "steps": [
+     "ثبّت السكن من هذه الصفحة وانتظر حتى يكتمل.",
+     "اضغط «شغّل السكنة دي»، وستُعاد تشغيل واجهة الريسيفر وحدها.",
+     "لتغيير اللون والشفافية: من قائمة الإضافات على الريسيفر افتح Birds Skin.",
+     "اختر ما يناسبك وشاهد النتيجة مباشرة، ثم احفظ بالزر الأخضر."
+    ],
+    "notes": [
+     "صُمم على صورة EGAMI. على الصور الأخرى يتكيّف وحده، وقد لا تظهر بعض التفاصيل الصغيرة.",
+     "يمكنك العودة إلى سكنك السابق في أي وقت من إعدادات الريسيفر."
+    ],
+    "tech": [
+     [
+      "الريسيفر",
+      "أجهزة Enigma2 (كل المعالجات)"
+     ],
+     [
+      "Python",
+      "من 3.12 إلى 3.14"
+     ],
+     [
+      "مجرّب فعليًا على",
+      "EGAMI 11.0، Python 3.13"
+     ],
+     [
+      "دقة الشاشة",
+      "Full HD 1920×1080"
+     ],
+     [
+      "المساحة بعد التركيب",
+      "45 ميجابايت"
+     ],
+     [
+      "بعد التركيب",
+      "إعادة تشغيل الواجهة فقط"
+     ],
+     [
+      "اسم الحزمة",
+      "enigma2-plugin-skins-birds-fhd"
+     ]
+    ]
+   },
+   "page_en": {
+    "lead": "The parrots of the rain forest in their bright colours, in a skin full of life.",
+    "more": [
+     [
+      "A complete info bar",
+      "The channel and its programme, signal strength and quality, satellite and frequency, sound and picture formats, processor temperature, memory and free space."
+     ],
+     [
+      "Weather and prayer on the screen",
+      "Temperature, humidity and wind in your town, and the time left until the next prayer."
+     ],
+     [
+      "A rich channel list",
+      "Small picture, signal, three days of weather and the details of the broadcast on one page."
+     ],
+     [
+      "Colours and transparency of your choice",
+      "Five ready colours (light, night, wine, turquoise and forest green), and a transparency that changes before your eyes in steps of 5%, besides the size of the letters and the ground behind menus."
+     ],
+     [
+      "One design throughout",
+      "Menus, messages, the volume bar and the mute sign all share the same character."
+     ]
+    ],
+    "steps": [
+     "Install the skin from this page and wait until it is done.",
+     "Press “Use this skin”; only the receiver's screen starts again.",
+     "For colour and transparency open Birds Skin in the plug-in list of the receiver.",
+     "Choose, see the result at once, and save with the green key."
+    ],
+    "notes": [
+     "Designed on the EGAMI image. It fits itself to other images, where a few small details may be missing.",
+     "You can go back to your earlier skin at any time in the receiver's settings."
+    ],
+    "tech": [
+     [
+      "Receiver",
+      "Enigma2 receivers (every processor)"
+     ],
+     [
+      "Python",
+      "3.12 to 3.14"
+     ],
+     [
+      "Tried on",
+      "EGAMI 11.0, Python 3.13"
+     ],
+     [
+      "Screen",
+      "Full HD 1920x1080"
+     ],
+     [
+      "Room it takes",
+      "45 MB"
+     ],
+     [
+      "After installing",
+      "Only the screen starts again"
+     ],
+     [
+      "Package",
+      "enigma2-plugin-skins-birds-fhd"
+     ]
+    ]
+   },
    "shots": [
     "shots/birds-fhd/1.jpg",
     "shots/birds-fhd/2.jpg",
@@ -730,8 +1640,8 @@
    "kind": "skin",
    "ar": "الفضاء",
    "en": "Space",
-   "about_ar": "مجرات وسديم وكواكب ونجوم، بخمس ألوان (أسود الفضاء وبنفسجي السديم ونبيتي وفيروزي وفاتح) وشفافية تختارها من بلجن Space Skin اللي معاه.\n\nمصممة على صورة EGAMI وشاشة Full HD. على الصور التانية ممكن حاجات بسيطة ماتظهرش.",
-   "about_en": "Galaxies, nebulae, planets and stars, in five colours and with a clearness that you choose in its own plug-in.\n\nMade for the EGAMI image and Full HD. On other images small things may be missing.",
+   "about_ar": "رحلة بين المجرات والسُدُم، وكوكب زحل فوق شريط المعلومات، بألوان الفضاء العميق.\n\nالمميزات:\n• شريط معلومات كامل: القناة والبرنامج الحالي، وقوة الإشارة وجودتها، والقمر والتردد، ونوع الصوت والصورة، وحرارة المعالج والذاكرة والمساحة الفاضية.\n• الطقس والصلاة على الشاشة: درجة الحرارة والرطوبة والرياح في مدينتك، والوقت الباقي على الصلاة القادمة.\n• قائمة قنوات غنية: صورة القناة المصغرة، والإشارة، وطقس ثلاثة أيام، ومواصفات البث في صفحة واحدة.\n• ألوان وشفافية من اختيارك: خمسة ألوان جاهزة (أسود الفضاء وبنفسجي السديم ونبيتي وفيروزي وفاتح)، والشفافية تتغير أمامك بخطوات من 5%، مع حجم الخط وخلفية القوائم.\n• تصميم موحّد: القوائم والرسائل وشريط الصوت وعلامة الكتم كلها بنفس الطابع.\n\nطريقة الاستخدام:\n1. ثبّت السكن من هذه الصفحة وانتظر حتى يكتمل.\n2. اضغط «شغّل السكنة دي»، وستُعاد تشغيل واجهة الريسيفر وحدها.\n3. لتغيير اللون والشفافية: من قائمة الإضافات على الريسيفر افتح Space Skin.\n4. اختر ما يناسبك وشاهد النتيجة مباشرة، ثم احفظ بالزر الأخضر.\n\nمعلومات مهمة:\n• صُمم على صورة EGAMI. على الصور الأخرى يتكيّف وحده، وقد لا تظهر بعض التفاصيل الصغيرة.\n• يمكنك العودة إلى سكنك السابق في أي وقت من إعدادات الريسيفر.",
+   "about_en": "A journey among galaxies and nebulae, with Saturn above the info bar, in the colours of deep space.\n\nFeatures:\n• A complete info bar: The channel and its programme, signal strength and quality, satellite and frequency, sound and picture formats, processor temperature, memory and free space.\n• Weather and prayer on the screen: Temperature, humidity and wind in your town, and the time left until the next prayer.\n• A rich channel list: Small picture, signal, three days of weather and the details of the broadcast on one page.\n• Colours and transparency of your choice: Five ready colours (space black, nebula violet, wine, turquoise and light), and a transparency that changes before your eyes in steps of 5%, besides the size of the letters and the ground behind menus.\n• One design throughout: Menus, messages, the volume bar and the mute sign all share the same character.\n\nHow to use:\n1. Install the skin from this page and wait until it is done.\n2. Press “Use this skin”; only the receiver's screen starts again.\n3. For colour and transparency open Space Skin in the plug-in list of the receiver.\n4. Choose, see the result at once, and save with the green key.\n\nGood to know:\n• Designed on the EGAMI image. It fits itself to other images, where a few small details may be missing.\n• You can go back to your earlier skin at any time in the receiver's settings.",
    "news_ar": "شريط الصوت بقى صواريخ دهب بتكبر مع الصوت، وسماعة دهب منقوشة بالنجوم. وزرار الترتيب في صفحة التسجيلات بقى كامل.",
    "news_en": "The volume rises in golden rockets, with a loudspeaker of carved gold and stars. The sorting button on the page of recordings is shown whole.",
    "credits": "openDreamy by mmark, mod Madhouse",
@@ -806,6 +1716,136 @@
    ],
    "date": "2026-12-27",
    "icon": "",
+   "page_ar": {
+    "lead": "رحلة بين المجرات والسُدُم، وكوكب زحل فوق شريط المعلومات، بألوان الفضاء العميق.",
+    "more": [
+     [
+      "شريط معلومات كامل",
+      "القناة والبرنامج الحالي، وقوة الإشارة وجودتها، والقمر والتردد، ونوع الصوت والصورة، وحرارة المعالج والذاكرة والمساحة الفاضية."
+     ],
+     [
+      "الطقس والصلاة على الشاشة",
+      "درجة الحرارة والرطوبة والرياح في مدينتك، والوقت الباقي على الصلاة القادمة."
+     ],
+     [
+      "قائمة قنوات غنية",
+      "صورة القناة المصغرة، والإشارة، وطقس ثلاثة أيام، ومواصفات البث في صفحة واحدة."
+     ],
+     [
+      "ألوان وشفافية من اختيارك",
+      "خمسة ألوان جاهزة (أسود الفضاء وبنفسجي السديم ونبيتي وفيروزي وفاتح)، والشفافية تتغير أمامك بخطوات من 5%، مع حجم الخط وخلفية القوائم."
+     ],
+     [
+      "تصميم موحّد",
+      "القوائم والرسائل وشريط الصوت وعلامة الكتم كلها بنفس الطابع."
+     ]
+    ],
+    "steps": [
+     "ثبّت السكن من هذه الصفحة وانتظر حتى يكتمل.",
+     "اضغط «شغّل السكنة دي»، وستُعاد تشغيل واجهة الريسيفر وحدها.",
+     "لتغيير اللون والشفافية: من قائمة الإضافات على الريسيفر افتح Space Skin.",
+     "اختر ما يناسبك وشاهد النتيجة مباشرة، ثم احفظ بالزر الأخضر."
+    ],
+    "notes": [
+     "صُمم على صورة EGAMI. على الصور الأخرى يتكيّف وحده، وقد لا تظهر بعض التفاصيل الصغيرة.",
+     "يمكنك العودة إلى سكنك السابق في أي وقت من إعدادات الريسيفر."
+    ],
+    "tech": [
+     [
+      "الريسيفر",
+      "أجهزة Enigma2 (كل المعالجات)"
+     ],
+     [
+      "Python",
+      "من 3.12 إلى 3.14"
+     ],
+     [
+      "مجرّب فعليًا على",
+      "EGAMI 11.0، Python 3.13"
+     ],
+     [
+      "دقة الشاشة",
+      "Full HD 1920×1080"
+     ],
+     [
+      "المساحة بعد التركيب",
+      "41 ميجابايت"
+     ],
+     [
+      "بعد التركيب",
+      "إعادة تشغيل الواجهة فقط"
+     ],
+     [
+      "اسم الحزمة",
+      "enigma2-plugin-skins-space-fhd"
+     ]
+    ]
+   },
+   "page_en": {
+    "lead": "A journey among galaxies and nebulae, with Saturn above the info bar, in the colours of deep space.",
+    "more": [
+     [
+      "A complete info bar",
+      "The channel and its programme, signal strength and quality, satellite and frequency, sound and picture formats, processor temperature, memory and free space."
+     ],
+     [
+      "Weather and prayer on the screen",
+      "Temperature, humidity and wind in your town, and the time left until the next prayer."
+     ],
+     [
+      "A rich channel list",
+      "Small picture, signal, three days of weather and the details of the broadcast on one page."
+     ],
+     [
+      "Colours and transparency of your choice",
+      "Five ready colours (space black, nebula violet, wine, turquoise and light), and a transparency that changes before your eyes in steps of 5%, besides the size of the letters and the ground behind menus."
+     ],
+     [
+      "One design throughout",
+      "Menus, messages, the volume bar and the mute sign all share the same character."
+     ]
+    ],
+    "steps": [
+     "Install the skin from this page and wait until it is done.",
+     "Press “Use this skin”; only the receiver's screen starts again.",
+     "For colour and transparency open Space Skin in the plug-in list of the receiver.",
+     "Choose, see the result at once, and save with the green key."
+    ],
+    "notes": [
+     "Designed on the EGAMI image. It fits itself to other images, where a few small details may be missing.",
+     "You can go back to your earlier skin at any time in the receiver's settings."
+    ],
+    "tech": [
+     [
+      "Receiver",
+      "Enigma2 receivers (every processor)"
+     ],
+     [
+      "Python",
+      "3.12 to 3.14"
+     ],
+     [
+      "Tried on",
+      "EGAMI 11.0, Python 3.13"
+     ],
+     [
+      "Screen",
+      "Full HD 1920x1080"
+     ],
+     [
+      "Room it takes",
+      "41 MB"
+     ],
+     [
+      "After installing",
+      "Only the screen starts again"
+     ],
+     [
+      "Package",
+      "enigma2-plugin-skins-space-fhd"
+     ]
+    ]
+   },
    "shots": [
     "shots/space-fhd/1.jpg",
     "shots/space-fhd/2.jpg",
@@ -834,8 +1874,8 @@
    "kind": "plugin",
    "ar": "محلل الإشارة",
    "en": "Signal Analyzer",
-   "about_ar": "محلل الإشارة: يقيس كل ترددات القمر من غير ما يقلب القنوات، ويقولك أسماء القنوات على كل تردد، ويدور على الجديد ويثبته في باقة لوحدها.\n\nبيشتغل من الريموت، أو من تطبيق Enigma Tools.\n\nاسمه على الريسيفر: Signal Analyzer",
-   "about_en": "Measures every frequency of a satellite without changing channels, names the channels of each one, and finds new ones and stores them in a bouquet of their own.\n\nBy remote control, or from the Enigma Tools app.",
+   "about_ar": "جهاز قياس كامل داخل الريسيفر: يعرض طيف القمر كله على الشاشة، ويقيس كل تردد، ويكتشف القنوات الجديدة.\n\nالمميزات:\n• مسح القمر كله: مسح سريع أو كامل لكل ترددات القمر، دون التنقل بين القنوات يدويًا.\n• أسماء القنوات: يعرض القنوات الموجودة على كل تردد، وما ينقصك منها.\n• اكتشاف الجديد: يبحث عن القنوات الجديدة ويضعها في باقة مستقلة، بعد حفظ نسخة احتياطية.\n• كشف التغييرات: ينبهك إلى الترددات التي تغيرت إعداداتها وتحتاج إلى بحث جديد.\n• تحكم من الهاتف: يعمل من الريموت أو من تطبيقي Enigma Tools وDish Studio.\n\nطريقة الاستخدام:\n1. ثبّته من هذه الصفحة ووافق على إعادة تشغيل واجهة الريسيفر.\n2. افتحه من قائمة الإضافات باسم Signal Analyzer، أو من Abo Arslan Panel.\n3. الزر الأخضر لمسح سريع، والأصفر لمسح كامل، وOK لكل ترددات القمر.\n4. بعد انتهاء المسح اضغط MENU للبحث عن القنوات الجديدة.\n\nمعلومات مهمة:\n• لا يحذف أي قناة من قنواتك.\n• المسح لا يعمل أثناء التسجيل.",
+   "about_en": "A full measuring instrument inside the receiver: it shows the spectrum of a whole satellite, measures every frequency and finds new channels.\n\nFeatures:\n• Scan a whole satellite: A quick or a full scan of every frequency, without zapping by hand.\n• Names of the channels: Shows what is on each frequency, and what you do not have yet.\n• Finds what is new: Looks for new channels and puts them into a bouquet of their own, after a backup.\n• Notices changes: Tells which frequencies have changed and need a new search.\n• Works from the phone: From the remote control, or from Enigma Tools and Dish Studio.\n\nHow to use:\n1. Install it from this page and agree to start the receiver's screen again.\n2. Open it in the plug-in list as Signal Analyzer, or from Abo Arslan Panel.\n3. Green for a quick scan, yellow for a full one, OK for every frequency.\n4. When it is over, press MENU to look for new channels.\n\nGood to know:\n• It never deletes a channel of yours.\n• It does not scan while the receiver records.",
    "news_ar": "أيقونة جديدة بتدل على شغل البرنامج.",
    "news_en": "A new icon that tells what it does.",
    "restart": true,
@@ -906,6 +1946,128 @@
    ],
    "date": "2026-12-25",
    "icon": "icons/pharaoh-signal.png",
+   "page_ar": {
+    "lead": "جهاز قياس كامل داخل الريسيفر: يعرض طيف القمر كله على الشاشة، ويقيس كل تردد، ويكتشف القنوات الجديدة.",
+    "more": [
+     [
+      "مسح القمر كله",
+      "مسح سريع أو كامل لكل ترددات القمر، دون التنقل بين القنوات يدويًا."
+     ],
+     [
+      "أسماء القنوات",
+      "يعرض القنوات الموجودة على كل تردد، وما ينقصك منها."
+     ],
+     [
+      "اكتشاف الجديد",
+      "يبحث عن القنوات الجديدة ويضعها في باقة مستقلة، بعد حفظ نسخة احتياطية."
+     ],
+     [
+      "كشف التغييرات",
+      "ينبهك إلى الترددات التي تغيرت إعداداتها وتحتاج إلى بحث جديد."
+     ],
+     [
+      "تحكم من الهاتف",
+      "يعمل من الريموت أو من تطبيقي Enigma Tools وDish Studio."
+     ]
+    ],
+    "steps": [
+     "ثبّته من هذه الصفحة ووافق على إعادة تشغيل واجهة الريسيفر.",
+     "افتحه من قائمة الإضافات باسم Signal Analyzer، أو من Abo Arslan Panel.",
+     "الزر الأخضر لمسح سريع، والأصفر لمسح كامل، وOK لكل ترددات القمر.",
+     "بعد انتهاء المسح اضغط MENU للبحث عن القنوات الجديدة."
+    ],
+    "notes": [
+     "لا يحذف أي قناة من قنواتك.",
+     "المسح لا يعمل أثناء التسجيل."
+    ],
+    "tech": [
+     [
+      "الريسيفر",
+      "أجهزة Enigma2 (كل المعالجات)"
+     ],
+     [
+      "Python",
+      "من 3.12 إلى 3.14"
+     ],
+     [
+      "مجرّب فعليًا على",
+      "EGAMI 11.0، Python 3.13"
+     ],
+     [
+      "المساحة بعد التركيب",
+      "2 ميجابايت"
+     ],
+     [
+      "بعد التركيب",
+      "إعادة تشغيل الواجهة فقط"
+     ],
+     [
+      "اسم الحزمة",
+      "enigma2-plugin-extensions-pharaohsignal"
+     ]
+    ]
+   },
+   "page_en": {
+    "lead": "A full measuring instrument inside the receiver: it shows the spectrum of a whole satellite, measures every frequency and finds new channels.",
+    "more": [
+     [
+      "Scan a whole satellite",
+      "A quick or a full scan of every frequency, without zapping by hand."
+     ],
+     [
+      "Names of the channels",
+      "Shows what is on each frequency, and what you do not have yet."
+     ],
+     [
+      "Finds what is new",
+      "Looks for new channels and puts them into a bouquet of their own, after a backup."
+     ],
+     [
+      "Notices changes",
+      "Tells which frequencies have changed and need a new search."
+     ],
+     [
+      "Works from the phone",
+      "From the remote control, or from Enigma Tools and Dish Studio."
+     ]
+    ],
+    "steps": [
+     "Install it from this page and agree to start the receiver's screen again.",
+     "Open it in the plug-in list as Signal Analyzer, or from Abo Arslan Panel.",
+     "Green for a quick scan, yellow for a full one, OK for every frequency.",
+     "When it is over, press MENU to look for new channels."
+    ],
+    "notes": [
+     "It never deletes a channel of yours.",
+     "It does not scan while the receiver records."
+    ],
+    "tech": [
+     [
+      "Receiver",
+      "Enigma2 receivers (every processor)"
+     ],
+     [
+      "Python",
+      "3.12 to 3.14"
+     ],
+     [
+      "Tried on",
+      "EGAMI 11.0, Python 3.13"
+     ],
+     [
+      "Room it takes",
+      "2 MB"
+     ],
+     [
+      "After installing",
+      "Only the screen starts again"
+     ],
+     [
+      "Package",
+      "enigma2-plugin-extensions-pharaohsignal"
+     ]
+    ]
+   },
    "shots": [
     "shots/pharaoh-signal/1.jpg",
     "shots/pharaoh-signal/2.jpg",
@@ -922,8 +2084,8 @@
    "kind": "plugin",
    "ar": "Ultimate Signal 3X",
    "en": "Ultimate Signal 3X",
-   "about_ar": "تحكم في 3 مواتير على الطبق (السكيو واللينس والفيد هورن) من تيونر واحد، بوضع محفوظ لكل تردد. اختراع أبو أرسلان.\n\nمحتاج المواتير والدايزك متركبين.",
-   "about_en": "Moves three motors on the dish (skew, lens and feedhorn) from one tuner, with a stored place for every frequency. Invented by Abo Arslan.\n\nNeeds the motors and the DiSEqC switch.",
+   "about_ar": "ابتكار أبو أرسلان: التحكم في ثلاثة مواتير على الطبق من تيونر واحد، للوصول إلى أفضل إشارة ممكنة لكل تردد.\n\nالمميزات:\n• ثلاثة مواتير: السكيو (زاوية الـ LNB) واللينس (طول البؤرة) والفيد هورن، كل واحد على مدخل دايزك مستقل.\n• وضع محفوظ لكل تردد: احفظ أفضل وضع لتردد واحد، أو لمجموعة ترددات، أو للقمر كله.\n• أوضاع جاهزة: تركيبات تجمع أوضاع المواتير الثلاثة، تُطبَّق بضغطة واحدة.\n• حركة تلقائية: عند تغيير القناة تتحرك المواتير وحدها إلى الوضع المحفوظ.\n• مداخل قابلة للتغيير: تختار التيونر ومدخل الدايزك لكل موتور حسب توصيلك.\n\nطريقة الاستخدام:\n1. ثبّته من هذه الصفحة ووافق على إعادة تشغيل واجهة الريسيفر.\n2. افتحه من قائمة الإضافات باسم Ultimate Signal 3X، أو من Abo Arslan Panel.\n3. اختر تيونر التحكم ومداخل الدايزك أولًا.\n4. اضبط بداية ونهاية كل موتور، ثم احفظ أماكنه.\n5. افتح القناة، حرّك حتى أفضل إشارة، واحفظ للتردد.\n\nمعلومات مهمة:\n• يحتاج إلى مواتير تدعم DiSEqC 1.2 وسويتش دايزك.\n• اضبط نهايات الحركة قبل التشغيل حتى لا يتجاوز الموتور مداه.",
+   "about_en": "An invention of Abo Arslan: three motors on the dish, driven through one tuner, for the best possible signal on every frequency.\n\nFeatures:\n• Three motors: Skew (LNB angle), lens (focal length) and feedhorn, each on its own DiSEqC input.\n• Saved for every frequency: Keep the best position for one frequency, for a group, or for a whole satellite.\n• Ready-made modes: Combinations of all three motors, applied with one key.\n• Moves by itself: When the channel changes, the motors go to the saved position.\n• Your own wiring: Choose the tuner, and the DiSEqC input of every motor.\n\nHow to use:\n1. Install it from this page and agree to start the receiver's screen again.\n2. Open it in the plug-in list as Ultimate Signal 3X, or from Abo Arslan Panel.\n3. First choose the control tuner and the DiSEqC inputs.\n4. Set the start and end of every motor, then save its places.\n5. Open a channel, move to the best signal and save it for the frequency.\n\nGood to know:\n• It needs motors that understand DiSEqC 1.2, and a DiSEqC switch.\n• Set the limits before use, so that no motor goes beyond its range.",
    "news_ar": "رقم الـ dB بقى كامل جنب الـ SNR.",
    "news_en": "The dB value beside SNR is shown whole.",
    "restart": true,
@@ -997,6 +2159,130 @@
    ],
    "date": "2026-12-26",
    "icon": "icons/ultimate-signal.png",
+   "page_ar": {
+    "lead": "ابتكار أبو أرسلان: التحكم في ثلاثة مواتير على الطبق من تيونر واحد، للوصول إلى أفضل إشارة ممكنة لكل تردد.",
+    "more": [
+     [
+      "ثلاثة مواتير",
+      "السكيو (زاوية الـ LNB) واللينس (طول البؤرة) والفيد هورن، كل واحد على مدخل دايزك مستقل."
+     ],
+     [
+      "وضع محفوظ لكل تردد",
+      "احفظ أفضل وضع لتردد واحد، أو لمجموعة ترددات، أو للقمر كله."
+     ],
+     [
+      "أوضاع جاهزة",
+      "تركيبات تجمع أوضاع المواتير الثلاثة، تُطبَّق بضغطة واحدة."
+     ],
+     [
+      "حركة تلقائية",
+      "عند تغيير القناة تتحرك المواتير وحدها إلى الوضع المحفوظ."
+     ],
+     [
+      "مداخل قابلة للتغيير",
+      "تختار التيونر ومدخل الدايزك لكل موتور حسب توصيلك."
+     ]
+    ],
+    "steps": [
+     "ثبّته من هذه الصفحة ووافق على إعادة تشغيل واجهة الريسيفر.",
+     "افتحه من قائمة الإضافات باسم Ultimate Signal 3X، أو من Abo Arslan Panel.",
+     "اختر تيونر التحكم ومداخل الدايزك أولًا.",
+     "اضبط بداية ونهاية كل موتور، ثم احفظ أماكنه.",
+     "افتح القناة، حرّك حتى أفضل إشارة، واحفظ للتردد."
+    ],
+    "notes": [
+     "يحتاج إلى مواتير تدعم DiSEqC 1.2 وسويتش دايزك.",
+     "اضبط نهايات الحركة قبل التشغيل حتى لا يتجاوز الموتور مداه."
+    ],
+    "tech": [
+     [
+      "الريسيفر",
+      "أجهزة Enigma2 (كل المعالجات)"
+     ],
+     [
+      "Python",
+      "من 3.12 إلى 3.14"
+     ],
+     [
+      "مجرّب فعليًا على",
+      "EGAMI 11.0، Python 3.13"
+     ],
+     [
+      "المساحة بعد التركيب",
+      "2 ميجابايت"
+     ],
+     [
+      "بعد التركيب",
+      "إعادة تشغيل الواجهة فقط"
+     ],
+     [
+      "اسم الحزمة",
+      "enigma2-plugin-extensions-trimotor"
+     ]
+    ]
+   },
+   "page_en": {
+    "lead": "An invention of Abo Arslan: three motors on the dish, driven through one tuner, for the best possible signal on every frequency.",
+    "more": [
+     [
+      "Three motors",
+      "Skew (LNB angle), lens (focal length) and feedhorn, each on its own DiSEqC input."
+     ],
+     [
+      "Saved for every frequency",
+      "Keep the best position for one frequency, for a group, or for a whole satellite."
+     ],
+     [
+      "Ready-made modes",
+      "Combinations of all three motors, applied with one key."
+     ],
+     [
+      "Moves by itself",
+      "When the channel changes, the motors go to the saved position."
+     ],
+     [
+      "Your own wiring",
+      "Choose the tuner, and the DiSEqC input of every motor."
+     ]
+    ],
+    "steps": [
+     "Install it from this page and agree to start the receiver's screen again.",
+     "Open it in the plug-in list as Ultimate Signal 3X, or from Abo Arslan Panel.",
+     "First choose the control tuner and the DiSEqC inputs.",
+     "Set the start and end of every motor, then save its places.",
+     "Open a channel, move to the best signal and save it for the frequency."
+    ],
+    "notes": [
+     "It needs motors that understand DiSEqC 1.2, and a DiSEqC switch.",
+     "Set the limits before use, so that no motor goes beyond its range."
+    ],
+    "tech": [
+     [
+      "Receiver",
+      "Enigma2 receivers (every processor)"
+     ],
+     [
+      "Python",
+      "3.12 to 3.14"
+     ],
+     [
+      "Tried on",
+      "EGAMI 11.0, Python 3.13"
+     ],
+     [
+      "Room it takes",
+      "2 MB"
+     ],
+     [
+      "After installing",
+      "Only the screen starts again"
+     ],
+     [
+      "Package",
+      "enigma2-plugin-extensions-trimotor"
+     ]
+    ]
+   },
    "shots": [
     "shots/ultimate-signal/1.jpg",
     "shots/ultimate-signal/2.jpg",
@@ -1013,8 +2299,8 @@
    "kind": "plugin",
    "ar": "Enigma Info",
    "en": "Enigma Info",
-   "about_ar": "لوحة معلومات على التليفزيون: الإشارة والمواتير والساعة والطقس وحالة الجهاز، بألوان كتير وخمس أشكال للإشارة.",
-   "about_en": "An information board on the TV: signal, motors, clock, weather and the state of the receiver.",
+   "about_ar": "لوحة معلومات أنيقة تملأ شاشة التلفزيون: الإشارة والمواتير والساعة والطقس وحالة الجهاز في نظرة واحدة.\n\nالمميزات:\n• الإشارة بالتفصيل: القوة والجودة والـ dB، مع رصيد الإشارة: كم يتبقى قبل أن تتقطع القناة.\n• خمسة أشكال للإشارة: تختار شكل العرض الذي يناسبك.\n• مقارنة بأجهزة GX: يعرض ما يقابل إشارتك على أجهزة الاستقبال ذات معالج GX.\n• الساعة والطقس: ساعة كبيرة، وطقس مدينتك لعدة أيام.\n• ألوان وشفافية: ألوان كثيرة، مع خلفية تظهر من ورائها القناة.\n\nطريقة الاستخدام:\n1. ثبّته من هذه الصفحة ووافق على إعادة تشغيل واجهة الريسيفر.\n2. افتحه من قائمة الإضافات باسم Enigma Info، أو من Abo Arslan Panel.\n3. الزر الأحمر للشفافية، والأخضر لشكل الإشارة.\n4. اضغط 0 مرتين أثناء المشاهدة لفتحه مباشرة، ويمكن إيقاف ذلك بالأصفر.\n\nمعلومات مهمة:\n• صفحة المواتير تحتاج إلى Ultimate Signal 3X.\n• له تطبيق مستقل للهاتف والتابلت.",
+   "about_en": "An elegant information board that fills the television: signal, motors, clock, weather and the state of the receiver at a glance.\n\nFeatures:\n• The signal in detail: Strength, quality and dB, with the signal credit: how much is left before a channel breaks up.\n• Five shapes for the signal: Choose the display that you like.\n• Compared with GX: Shows what a receiver with a GX processor would tell.\n• Clock and weather: A large clock, and the weather of your town for several days.\n• Colours and transparency: Many colours, with the channel showing through behind.\n\nHow to use:\n1. Install it from this page and agree to start the receiver's screen again.\n2. Open it in the plug-in list as Enigma Info, or from Abo Arslan Panel.\n3. Red for the transparency, green for the shape of the signal.\n4. Press 0 twice while watching to open it at once; yellow switches this off.\n\nGood to know:\n• The page of the motors needs Ultimate Signal 3X.\n• There is an app of its own for phones and tablets.",
    "news_ar": "الساعة في الشريط كانت مقصوصة لما الساعة تبقى رقمين، اتظبطت.",
    "news_en": "The clock of the strip was cut when the hour has two digits. Mended.",
    "restart": true,
@@ -1085,6 +2371,128 @@
    ],
    "date": "2026-12-26",
    "icon": "icons/enigma-info.png",
+   "page_ar": {
+    "lead": "لوحة معلومات أنيقة تملأ شاشة التلفزيون: الإشارة والمواتير والساعة والطقس وحالة الجهاز في نظرة واحدة.",
+    "more": [
+     [
+      "الإشارة بالتفصيل",
+      "القوة والجودة والـ dB، مع رصيد الإشارة: كم يتبقى قبل أن تتقطع القناة."
+     ],
+     [
+      "خمسة أشكال للإشارة",
+      "تختار شكل العرض الذي يناسبك."
+     ],
+     [
+      "مقارنة بأجهزة GX",
+      "يعرض ما يقابل إشارتك على أجهزة الاستقبال ذات معالج GX."
+     ],
+     [
+      "الساعة والطقس",
+      "ساعة كبيرة، وطقس مدينتك لعدة أيام."
+     ],
+     [
+      "ألوان وشفافية",
+      "ألوان كثيرة، مع خلفية تظهر من ورائها القناة."
+     ]
+    ],
+    "steps": [
+     "ثبّته من هذه الصفحة ووافق على إعادة تشغيل واجهة الريسيفر.",
+     "افتحه من قائمة الإضافات باسم Enigma Info، أو من Abo Arslan Panel.",
+     "الزر الأحمر للشفافية، والأخضر لشكل الإشارة.",
+     "اضغط 0 مرتين أثناء المشاهدة لفتحه مباشرة، ويمكن إيقاف ذلك بالأصفر."
+    ],
+    "notes": [
+     "صفحة المواتير تحتاج إلى Ultimate Signal 3X.",
+     "له تطبيق مستقل للهاتف والتابلت."
+    ],
+    "tech": [
+     [
+      "الريسيفر",
+      "أجهزة Enigma2 (كل المعالجات)"
+     ],
+     [
+      "Python",
+      "من 3.12 إلى 3.14"
+     ],
+     [
+      "مجرّب فعليًا على",
+      "EGAMI 11.0، Python 3.13"
+     ],
+     [
+      "المساحة بعد التركيب",
+      "15 ميجابايت"
+     ],
+     [
+      "بعد التركيب",
+      "إعادة تشغيل الواجهة فقط"
+     ],
+     [
+      "اسم الحزمة",
+      "enigma2-plugin-extensions-enigmainfo"
+     ]
+    ]
+   },
+   "page_en": {
+    "lead": "An elegant information board that fills the television: signal, motors, clock, weather and the state of the receiver at a glance.",
+    "more": [
+     [
+      "The signal in detail",
+      "Strength, quality and dB, with the signal credit: how much is left before a channel breaks up."
+     ],
+     [
+      "Five shapes for the signal",
+      "Choose the display that you like."
+     ],
+     [
+      "Compared with GX",
+      "Shows what a receiver with a GX processor would tell."
+     ],
+     [
+      "Clock and weather",
+      "A large clock, and the weather of your town for several days."
+     ],
+     [
+      "Colours and transparency",
+      "Many colours, with the channel showing through behind."
+     ]
+    ],
+    "steps": [
+     "Install it from this page and agree to start the receiver's screen again.",
+     "Open it in the plug-in list as Enigma Info, or from Abo Arslan Panel.",
+     "Red for the transparency, green for the shape of the signal.",
+     "Press 0 twice while watching to open it at once; yellow switches this off."
+    ],
+    "notes": [
+     "The page of the motors needs Ultimate Signal 3X.",
+     "There is an app of its own for phones and tablets."
+    ],
+    "tech": [
+     [
+      "Receiver",
+      "Enigma2 receivers (every processor)"
+     ],
+     [
+      "Python",
+      "3.12 to 3.14"
+     ],
+     [
+      "Tried on",
+      "EGAMI 11.0, Python 3.13"
+     ],
+     [
+      "Room it takes",
+      "15 MB"
+     ],
+     [
+      "After installing",
+      "Only the screen starts again"
+     ],
+     [
+      "Package",
+      "enigma2-plugin-extensions-enigmainfo"
+     ]
+    ]
+   },
    "shots": [
     "shots/enigma-info/1.jpg",
     "shots/enigma-info/2.jpg",
@@ -1105,8 +2513,8 @@
    "kind": "plugin",
    "ar": "مواقيت الصلاة",
    "en": "Prayer Times",
-   "about_ar": "مواقيت الصلاة بحساب الهيئة المصرية، وتنبيه هادي على الشاشة وقت كل صلاة، وعداد للصلاة الجاية.\n\nاسمه على الريسيفر: Prayer Times",
-   "about_en": "Prayer times after the Egyptian authority, a quiet sign on the screen at each one, and a countdown to the next.",
+   "about_ar": "مواقيت الصلاة لمدينتك على شاشة التلفزيون، مع تنبيه هادئ عند كل صلاة وأذان بصوتك المفضل إن أردت.\n\nالمميزات:\n• حساب دقيق: المواقيت بحساب الهيئة المصرية، لليوم وللأسبوع كاملًا.\n• تنبيه هادئ: يظهر عند الصلاة، وقبلها بمدة تحددها، ويمكن خفض صوت التلفزيون وقتها.\n• الأذان بالصوت: بملفات صوت من هاتفك عبر تطبيق الأذكار والمؤذن، مع صورة مسجد بضوء الوقت نفسه.\n• ساعة مضبوطة: يضبط ساعة الريسيفر من الإنترنت، لأن بعض القنوات ترسل وقتًا خاطئًا.\n• مطابقة مسجدك: تعديل بالدقائق ليوافق أذان المسجد القريب منك.\n\nطريقة الاستخدام:\n1. ثبّته من هذه الصفحة ووافق على إعادة تشغيل واجهة الريسيفر.\n2. افتحه من قائمة الإضافات باسم Prayer Times، أو من Abo Arslan Panel.\n3. اختر مدينتك من صفحة الريسيفر في المتجر.\n4. من الإعدادات شغّل التنبيه وحدد مدته، ثم استخدم «جرب التنبيه».\n\nمعلومات مهمة:\n• لا يدخل التنبيه ولا صوته في التسجيل.\n• زر EXIT يوقف الأذان فورًا.",
+   "about_en": "The prayer times of your town on the television, with a quiet sign at every prayer, and the adhan in a voice of your choice if you like.\n\nFeatures:\n• Exact: Calculated by the method of the Egyptian authority, for today and for the whole week.\n• A quiet sign: At the prayer, and before it by as long as you choose; the television can be turned down meanwhile.\n• The adhan aloud: With sound files from your phone through the Adhkar & Adhan app, and a mosque in the light of the hour.\n• A clock that is right: Sets the receiver's clock from the internet, as some channels send a wrong time.\n• Fits your mosque: A correction in minutes, to agree with the mosque near you.\n\nHow to use:\n1. Install it from this page and agree to start the receiver's screen again.\n2. Open it in the plug-in list as Prayer Times, or from Abo Arslan Panel.\n3. Choose your town on the Receiver page of the store.\n4. In the settings switch the sign on, set how long it stays, and use the trial.\n\nGood to know:\n• Neither the sign nor its sound gets into a recording.\n• EXIT stops the adhan at once.",
    "news_ar": "صفحة الإعدادات كانت مابتفتحش في الإصدار اللي فات، اتصلحت.",
    "news_en": "The settings page did not open in the last version. Mended.",
    "restart": true,
@@ -1177,6 +2585,128 @@
    ],
    "date": "2026-12-26",
    "icon": "icons/pharaoh-prayer.png",
+   "page_ar": {
+    "lead": "مواقيت الصلاة لمدينتك على شاشة التلفزيون، مع تنبيه هادئ عند كل صلاة وأذان بصوتك المفضل إن أردت.",
+    "more": [
+     [
+      "حساب دقيق",
+      "المواقيت بحساب الهيئة المصرية، لليوم وللأسبوع كاملًا."
+     ],
+     [
+      "تنبيه هادئ",
+      "يظهر عند الصلاة، وقبلها بمدة تحددها، ويمكن خفض صوت التلفزيون وقتها."
+     ],
+     [
+      "الأذان بالصوت",
+      "بملفات صوت من هاتفك عبر تطبيق الأذكار والمؤذن، مع صورة مسجد بضوء الوقت نفسه."
+     ],
+     [
+      "ساعة مضبوطة",
+      "يضبط ساعة الريسيفر من الإنترنت، لأن بعض القنوات ترسل وقتًا خاطئًا."
+     ],
+     [
+      "مطابقة مسجدك",
+      "تعديل بالدقائق ليوافق أذان المسجد القريب منك."
+     ]
+    ],
+    "steps": [
+     "ثبّته من هذه الصفحة ووافق على إعادة تشغيل واجهة الريسيفر.",
+     "افتحه من قائمة الإضافات باسم Prayer Times، أو من Abo Arslan Panel.",
+     "اختر مدينتك من صفحة الريسيفر في المتجر.",
+     "من الإعدادات شغّل التنبيه وحدد مدته، ثم استخدم «جرب التنبيه»."
+    ],
+    "notes": [
+     "لا يدخل التنبيه ولا صوته في التسجيل.",
+     "زر EXIT يوقف الأذان فورًا."
+    ],
+    "tech": [
+     [
+      "الريسيفر",
+      "أجهزة Enigma2 (كل المعالجات)"
+     ],
+     [
+      "Python",
+      "من 3.12 إلى 3.14"
+     ],
+     [
+      "مجرّب فعليًا على",
+      "EGAMI 11.0، Python 3.13"
+     ],
+     [
+      "المساحة بعد التركيب",
+      "9 ميجابايت"
+     ],
+     [
+      "بعد التركيب",
+      "إعادة تشغيل الواجهة فقط"
+     ],
+     [
+      "اسم الحزمة",
+      "enigma2-plugin-extensions-pharaohprayer"
+     ]
+    ]
+   },
+   "page_en": {
+    "lead": "The prayer times of your town on the television, with a quiet sign at every prayer, and the adhan in a voice of your choice if you like.",
+    "more": [
+     [
+      "Exact",
+      "Calculated by the method of the Egyptian authority, for today and for the whole week."
+     ],
+     [
+      "A quiet sign",
+      "At the prayer, and before it by as long as you choose; the television can be turned down meanwhile."
+     ],
+     [
+      "The adhan aloud",
+      "With sound files from your phone through the Adhkar & Adhan app, and a mosque in the light of the hour."
+     ],
+     [
+      "A clock that is right",
+      "Sets the receiver's clock from the internet, as some channels send a wrong time."
+     ],
+     [
+      "Fits your mosque",
+      "A correction in minutes, to agree with the mosque near you."
+     ]
+    ],
+    "steps": [
+     "Install it from this page and agree to start the receiver's screen again.",
+     "Open it in the plug-in list as Prayer Times, or from Abo Arslan Panel.",
+     "Choose your town on the Receiver page of the store.",
+     "In the settings switch the sign on, set how long it stays, and use the trial."
+    ],
+    "notes": [
+     "Neither the sign nor its sound gets into a recording.",
+     "EXIT stops the adhan at once."
+    ],
+    "tech": [
+     [
+      "Receiver",
+      "Enigma2 receivers (every processor)"
+     ],
+     [
+      "Python",
+      "3.12 to 3.14"
+     ],
+     [
+      "Tried on",
+      "EGAMI 11.0, Python 3.13"
+     ],
+     [
+      "Room it takes",
+      "9 MB"
+     ],
+     [
+      "After installing",
+      "Only the screen starts again"
+     ],
+     [
+      "Package",
+      "enigma2-plugin-extensions-pharaohprayer"
+     ]
+    ]
+   },
    "shots": [
     "shots/pharaoh-prayer/1.jpg",
     "shots/pharaoh-prayer/2.jpg",
@@ -1195,8 +2725,8 @@
    "kind": "plugin",
    "ar": "صفحات الشاشة الأمامية",
    "en": "LCD Pages",
-   "about_ar": "صفحات على شاشة الـ LCD الأمامية بعد تغيير القناة: المواتير والإشارة والطقس والصلاة.\n\nللأجهزة اللي فيها شاشة أمامية ملونة زي Ultimo4K.\n\nاسمه على الريسيفر: LCD Pages",
-   "about_en": "Pages on the front display after each channel: motors, signal, weather and prayers.\n\nFor receivers with a colour front display such as the Ultimo4K.",
+   "about_ar": "يحوّل الشاشة الأمامية الملونة للريسيفر إلى لوحة حية: لوجو القناة، ثم صفحات المواتير والإشارة والصلاة والطقس.\n\nالمميزات:\n• صفحة رئيسية مميزة: لوجو القناة كبيرًا، والبرنامج الحالي والوقت المتبقي منه، ورصيد الإشارة.\n• صفحة لكل موتور: السكيو واللينس والفيد هورن، كل واحد في صفحة واضحة.\n• الإشارة والقناة: القوة والجودة والـ dB، وما يقابلها على أجهزة GX.\n• الصلاة والطقس: المواقيت، وطقس مدينتك.\n• تتابع تحدده أنت: مدة كل صفحة، وعدد اللفات قبل أن تثبت الرئيسية، وأي الصفحات تظهر.\n\nطريقة الاستخدام:\n1. ثبّته من هذه الصفحة ووافق على إعادة تشغيل واجهة الريسيفر.\n2. افتحه من قائمة الإضافات باسم LCD Pages، أو من Abo Arslan Panel.\n3. اختر الصفحات ومدة كل واحدة.\n4. اضغط «حفظ وتجربة» وتابع الشاشة الأمامية.\n\nمعلومات مهمة:\n• يحتاج إلى شاشة أمامية ملونة بمقاس 800×480.\n• صفحات المواتير تظهر فقط مع Ultimate Signal 3X.",
+   "about_en": "Turns the colour display at the front of the receiver into a living board: the logo of the channel, then pages for motors, signal, prayer and weather.\n\nFeatures:\n• A main page of its own: A large logo, the programme and how much of it is left, and the signal credit.\n• A page for every motor: Skew, lens and feedhorn, each clearly on its own page.\n• Signal and channel: Strength, quality and dB, and what a GX receiver would tell.\n• Prayer and weather: The prayer times, and the weather of your town.\n• In your order: How long each page stays, how many rounds before the main page rests, and which pages show.\n\nHow to use:\n1. Install it from this page and agree to start the receiver's screen again.\n2. Open it in the plug-in list as LCD Pages, or from Abo Arslan Panel.\n3. Choose the pages and how long each one stays.\n4. Press save and try, and watch the front display.\n\nGood to know:\n• It needs a colour front display of 800x480.\n• The pages of the motors show only with Ultimate Signal 3X.",
    "news_ar": "تصليح مهم: رصيد الإشارة كان بيطلع أكبر من الحقيقي في قنوات DVB-S2، لأن التيونر بيقول عليها QPSK. وحواف اللوجوهات بقت ناعمة من غير نقط بيضا.",
    "news_en": "Important repair: the signal credit was told too large on DVB-S2 channels, for the tuner calls them QPSK. Logo edges are soft, without white dots.",
    "restart": true,
@@ -1269,6 +2799,128 @@
    ],
    "date": "2026-12-26",
    "icon": "icons/pharaoh-lcd.png",
+   "page_ar": {
+    "lead": "يحوّل الشاشة الأمامية الملونة للريسيفر إلى لوحة حية: لوجو القناة، ثم صفحات المواتير والإشارة والصلاة والطقس.",
+    "more": [
+     [
+      "صفحة رئيسية مميزة",
+      "لوجو القناة كبيرًا، والبرنامج الحالي والوقت المتبقي منه، ورصيد الإشارة."
+     ],
+     [
+      "صفحة لكل موتور",
+      "السكيو واللينس والفيد هورن، كل واحد في صفحة واضحة."
+     ],
+     [
+      "الإشارة والقناة",
+      "القوة والجودة والـ dB، وما يقابلها على أجهزة GX."
+     ],
+     [
+      "الصلاة والطقس",
+      "المواقيت، وطقس مدينتك."
+     ],
+     [
+      "تتابع تحدده أنت",
+      "مدة كل صفحة، وعدد اللفات قبل أن تثبت الرئيسية، وأي الصفحات تظهر."
+     ]
+    ],
+    "steps": [
+     "ثبّته من هذه الصفحة ووافق على إعادة تشغيل واجهة الريسيفر.",
+     "افتحه من قائمة الإضافات باسم LCD Pages، أو من Abo Arslan Panel.",
+     "اختر الصفحات ومدة كل واحدة.",
+     "اضغط «حفظ وتجربة» وتابع الشاشة الأمامية."
+    ],
+    "notes": [
+     "يحتاج إلى شاشة أمامية ملونة بمقاس 800×480.",
+     "صفحات المواتير تظهر فقط مع Ultimate Signal 3X."
+    ],
+    "tech": [
+     [
+      "الريسيفر",
+      "أجهزة Enigma2 (كل المعالجات)"
+     ],
+     [
+      "Python",
+      "من 3.12 إلى 3.14"
+     ],
+     [
+      "مجرّب فعليًا على",
+      "EGAMI 11.0، Python 3.13"
+     ],
+     [
+      "المساحة بعد التركيب",
+      "7 ميجابايت"
+     ],
+     [
+      "بعد التركيب",
+      "إعادة تشغيل الواجهة فقط"
+     ],
+     [
+      "اسم الحزمة",
+      "enigma2-plugin-extensions-pharaohlcd"
+     ]
+    ]
+   },
+   "page_en": {
+    "lead": "Turns the colour display at the front of the receiver into a living board: the logo of the channel, then pages for motors, signal, prayer and weather.",
+    "more": [
+     [
+      "A main page of its own",
+      "A large logo, the programme and how much of it is left, and the signal credit."
+     ],
+     [
+      "A page for every motor",
+      "Skew, lens and feedhorn, each clearly on its own page."
+     ],
+     [
+      "Signal and channel",
+      "Strength, quality and dB, and what a GX receiver would tell."
+     ],
+     [
+      "Prayer and weather",
+      "The prayer times, and the weather of your town."
+     ],
+     [
+      "In your order",
+      "How long each page stays, how many rounds before the main page rests, and which pages show."
+     ]
+    ],
+    "steps": [
+     "Install it from this page and agree to start the receiver's screen again.",
+     "Open it in the plug-in list as LCD Pages, or from Abo Arslan Panel.",
+     "Choose the pages and how long each one stays.",
+     "Press save and try, and watch the front display."
+    ],
+    "notes": [
+     "It needs a colour front display of 800x480.",
+     "The pages of the motors show only with Ultimate Signal 3X."
+    ],
+    "tech": [
+     [
+      "Receiver",
+      "Enigma2 receivers (every processor)"
+     ],
+     [
+      "Python",
+      "3.12 to 3.14"
+     ],
+     [
+      "Tried on",
+      "EGAMI 11.0, Python 3.13"
+     ],
+     [
+      "Room it takes",
+      "7 MB"
+     ],
+     [
+      "After installing",
+      "Only the screen starts again"
+     ],
+     [
+      "Package",
+      "enigma2-plugin-extensions-pharaohlcd"
+     ]
+    ]
+   },
    "shots": [
     "shots/pharaoh-lcd/1.jpg",
     "shots/pharaoh-lcd/2.jpg",
@@ -1293,8 +2945,8 @@
    "kind": "plugin",
    "ar": "بانل أبو أرسلان",
    "en": "Abo Arslan Panel",
-   "about_ar": "باب واحد لكل بلجناتنا، في معبد بالنهار وبالليل.\n\nاسمه على الريسيفر: Abo Arslan Panel",
-   "about_en": "One door to all our plug-ins, in a temple by day and by night.",
+   "about_ar": "باب واحد لكل إضافات أبو أرسلان: قائمة مرقمة تفتح أي إضافة برقمها من الريموت، بدل البحث بين عشرات الأيقونات.\n\nالمميزات:\n• فتح بالأرقام: كل إضافة لها رقم، واضغطه لتفتح فورًا.\n• معلومات حية: سطر تحت كل إضافة يخبرك بحالتها الآن: الإشارة، والصلاة القادمة، والطقس، والمساحة.\n• التحديث من مكانه: يخبرك عند وجود إصدار جديد، ويركّبه أمامك خطوة بخطوة.\n• ترتيبك أنت: أضف واحذف وقدّم ما تستخدمه أكثر.\n• شاشة إضافات مرتبة: يجمع إضافاتنا داخله، أو يعيدها إلى مكانها كما تحب.\n\nطريقة الاستخدام:\n1. ثبّته من هذه الصفحة ووافق على إعادة تشغيل واجهة الريسيفر.\n2. افتح Abo Arslan Panel من قائمة الإضافات.\n3. اضغط رقم الإضافة، أو تنقّل بالأسهم ثم OK.\n4. الزر الأخضر لإضافة أو إزالة إضافة من القائمة.\n\nمعلومات مهمة:\n• يعرض الإضافات المركّبة عندك فقط.",
+   "about_en": "One door to all plug-ins of Abo Arslan: a numbered list that opens any of them with a digit of the remote control, instead of a search among dozens of icons.\n\nFeatures:\n• Opened by number: Every plug-in has its digit; press it and it opens.\n• Living lines: Under each one stands how things are now: signal, next prayer, weather, free space.\n• Updates in place: Tells when there is a new version and installs it before your eyes, step by step.\n• Your own order: Add, remove, and put first what you use most.\n• A tidy plug-in screen: Gathers our plug-ins inside, or puts them back outside, as you like.\n\nHow to use:\n1. Install it from this page and agree to start the receiver's screen again.\n2. Open Abo Arslan Panel in the plug-in list.\n3. Press the digit of a plug-in, or walk with the arrows and press OK.\n4. Green adds a plug-in to the list or takes it out.\n\nGood to know:\n• It shows only what is installed.",
    "news_ar": "القناة المشفرة أو اللي من غير صورة: بدل الشاشة السودا تظهر صورة السكنة الشغالة، وتختفي لوحدها أول ما الصورة تيجي. من زرار MENU جوه البانل تشغّلها أو تقفلها.",
    "news_en": "A locked channel or one without a picture: the scene of the skin in use stands in place of the black and goes by itself when the picture comes. MENU inside the panel switches it on or off.",
    "restart": true,
@@ -1365,6 +3017,126 @@
    ],
    "date": "2026-12-26",
    "icon": "icons/pharaoh-panel.png",
+   "page_ar": {
+    "lead": "باب واحد لكل إضافات أبو أرسلان: قائمة مرقمة تفتح أي إضافة برقمها من الريموت، بدل البحث بين عشرات الأيقونات.",
+    "more": [
+     [
+      "فتح بالأرقام",
+      "كل إضافة لها رقم، واضغطه لتفتح فورًا."
+     ],
+     [
+      "معلومات حية",
+      "سطر تحت كل إضافة يخبرك بحالتها الآن: الإشارة، والصلاة القادمة، والطقس، والمساحة."
+     ],
+     [
+      "التحديث من مكانه",
+      "يخبرك عند وجود إصدار جديد، ويركّبه أمامك خطوة بخطوة."
+     ],
+     [
+      "ترتيبك أنت",
+      "أضف واحذف وقدّم ما تستخدمه أكثر."
+     ],
+     [
+      "شاشة إضافات مرتبة",
+      "يجمع إضافاتنا داخله، أو يعيدها إلى مكانها كما تحب."
+     ]
+    ],
+    "steps": [
+     "ثبّته من هذه الصفحة ووافق على إعادة تشغيل واجهة الريسيفر.",
+     "افتح Abo Arslan Panel من قائمة الإضافات.",
+     "اضغط رقم الإضافة، أو تنقّل بالأسهم ثم OK.",
+     "الزر الأخضر لإضافة أو إزالة إضافة من القائمة."
+    ],
+    "notes": [
+     "يعرض الإضافات المركّبة عندك فقط."
+    ],
+    "tech": [
+     [
+      "الريسيفر",
+      "أجهزة Enigma2 (كل المعالجات)"
+     ],
+     [
+      "Python",
+      "من 3.12 إلى 3.14"
+     ],
+     [
+      "مجرّب فعليًا على",
+      "EGAMI 11.0، Python 3.13"
+     ],
+     [
+      "المساحة بعد التركيب",
+      "3 ميجابايت"
+     ],
+     [
+      "بعد التركيب",
+      "إعادة تشغيل الواجهة فقط"
+     ],
+     [
+      "اسم الحزمة",
+      "enigma2-plugin-extensions-pharaohpanel"
+     ]
+    ]
+   },
+   "page_en": {
+    "lead": "One door to all plug-ins of Abo Arslan: a numbered list that opens any of them with a digit of the remote control, instead of a search among dozens of icons.",
+    "more": [
+     [
+      "Opened by number",
+      "Every plug-in has its digit; press it and it opens."
+     ],
+     [
+      "Living lines",
+      "Under each one stands how things are now: signal, next prayer, weather, free space."
+     ],
+     [
+      "Updates in place",
+      "Tells when there is a new version and installs it before your eyes, step by step."
+     ],
+     [
+      "Your own order",
+      "Add, remove, and put first what you use most."
+     ],
+     [
+      "A tidy plug-in screen",
+      "Gathers our plug-ins inside, or puts them back outside, as you like."
+     ]
+    ],
+    "steps": [
+     "Install it from this page and agree to start the receiver's screen again.",
+     "Open Abo Arslan Panel in the plug-in list.",
+     "Press the digit of a plug-in, or walk with the arrows and press OK.",
+     "Green adds a plug-in to the list or takes it out."
+    ],
+    "notes": [
+     "It shows only what is installed."
+    ],
+    "tech": [
+     [
+      "Receiver",
+      "Enigma2 receivers (every processor)"
+     ],
+     [
+      "Python",
+      "3.12 to 3.14"
+     ],
+     [
+      "Tried on",
+      "EGAMI 11.0, Python 3.13"
+     ],
+     [
+      "Room it takes",
+      "3 MB"
+     ],
+     [
+      "After installing",
+      "Only the screen starts again"
+     ],
+     [
+      "Package",
+      "enigma2-plugin-extensions-pharaohpanel"
+     ]
+    ]
+   },
    "shots": [
     "shots/pharaoh-panel/1.jpg",
     "shots/pharaoh-panel/2.jpg",
@@ -1381,8 +3153,8 @@
    "kind": "plugin",
    "ar": "سكن اليوم",
    "en": "Daily Skin",
-   "about_ar": "كل يوم سكن جديد: بالدور، أو كل يوم من أيام الأسبوع له سكنه. وتثبّت اللي يعجبك أو تغيره في أي وقت.\n\nاسمه على الريسيفر: Daily Skin",
-   "about_en": "Another skin every day: in turn, or one for each day of the week. Keep the one you like or change it whenever you want.",
+   "about_ar": "سكن جديد كل يوم دون أن تفعل شيئًا: بالدور، أو سكن محدد لكل يوم من أيام الأسبوع.\n\nالمميزات:\n• بالدور: تختار السكنات وترتيبها، وكل يوم ينتقل إلى التالي.\n• بأيام الأسبوع: لكل يوم سكنه، كالمسجد الحرام ليوم الجمعة.\n• تثبيت: أعجبك سكن؟ ثبّته حتى تقرر العودة إلى الدور.\n• يحترم وقتك: يتغير والجهاز نائم، وإن كنت تشاهد يسألك أولًا، ولا يغيّر أثناء التسجيل.\n\nطريقة الاستخدام:\n1. ثبّته من هذه الصفحة ووافق على إعادة تشغيل واجهة الريسيفر.\n2. افتحه من قائمة الإضافات باسم Daily Skin، أو من Abo Arslan Panel.\n3. اختر «بالدور» أو «بأيام الأسبوع» وحدد السكنات.\n4. حدد ساعة بداية اليوم الجديد، ثم اضغط الأحمر ليبدأ.\n\nمعلومات مهمة:\n• يحتاج إلى سكنين على الأقل من سكنات المتجر.\n• تطبيق Daily Skin يتحكم فيه من الهاتف.",
+   "about_en": "A new skin every day without doing anything: in turn, or a certain skin for each day of the week.\n\nFeatures:\n• In turn: Choose the skins and their order; every day the next one comes.\n• By weekday: Each day has its own, such as Al-Haram on Friday.\n• Hold one: You like today's? Hold it until you want the turn again.\n• Considerate: It changes while the receiver sleeps, asks first when you are watching, and never during a recording.\n\nHow to use:\n1. Install it from this page and agree to start the receiver's screen again.\n2. Open it in the plug-in list as Daily Skin, or from Abo Arslan Panel.\n3. Choose “in turn” or “by weekday” and pick the skins.\n4. Set the hour at which a day begins, then press red to start.\n\nGood to know:\n• It needs at least two skins from this store.\n• The Daily Skin app controls it from the phone.",
    "news_ar": "تصليح داخلي، والتحديثات بقت توصله من البانل.",
    "news_en": "An inner correction; updates now reach it from the panel.",
    "restart": true,
@@ -1447,6 +3219,120 @@
    ],
    "date": "2026-12-26",
    "icon": "icons/daily-skin.png",
+   "page_ar": {
+    "lead": "سكن جديد كل يوم دون أن تفعل شيئًا: بالدور، أو سكن محدد لكل يوم من أيام الأسبوع.",
+    "more": [
+     [
+      "بالدور",
+      "تختار السكنات وترتيبها، وكل يوم ينتقل إلى التالي."
+     ],
+     [
+      "بأيام الأسبوع",
+      "لكل يوم سكنه، كالمسجد الحرام ليوم الجمعة."
+     ],
+     [
+      "تثبيت",
+      "أعجبك سكن؟ ثبّته حتى تقرر العودة إلى الدور."
+     ],
+     [
+      "يحترم وقتك",
+      "يتغير والجهاز نائم، وإن كنت تشاهد يسألك أولًا، ولا يغيّر أثناء التسجيل."
+     ]
+    ],
+    "steps": [
+     "ثبّته من هذه الصفحة ووافق على إعادة تشغيل واجهة الريسيفر.",
+     "افتحه من قائمة الإضافات باسم Daily Skin، أو من Abo Arslan Panel.",
+     "اختر «بالدور» أو «بأيام الأسبوع» وحدد السكنات.",
+     "حدد ساعة بداية اليوم الجديد، ثم اضغط الأحمر ليبدأ."
+    ],
+    "notes": [
+     "يحتاج إلى سكنين على الأقل من سكنات المتجر.",
+     "تطبيق Daily Skin يتحكم فيه من الهاتف."
+    ],
+    "tech": [
+     [
+      "الريسيفر",
+      "أجهزة Enigma2 (كل المعالجات)"
+     ],
+     [
+      "Python",
+      "من 3.12 إلى 3.14"
+     ],
+     [
+      "مجرّب فعليًا على",
+      "EGAMI 11.0، Python 3.13"
+     ],
+     [
+      "المساحة بعد التركيب",
+      "2 ميجابايت"
+     ],
+     [
+      "بعد التركيب",
+      "إعادة تشغيل الواجهة فقط"
+     ],
+     [
+      "اسم الحزمة",
+      "enigma2-plugin-extensions-dailyskin"
+     ]
+    ]
+   },
+   "page_en": {
+    "lead": "A new skin every day without doing anything: in turn, or a certain skin for each day of the week.",
+    "more": [
+     [
+      "In turn",
+      "Choose the skins and their order; every day the next one comes."
+     ],
+     [
+      "By weekday",
+      "Each day has its own, such as Al-Haram on Friday."
+     ],
+     [
+      "Hold one",
+      "You like today's? Hold it until you want the turn again."
+     ],
+     [
+      "Considerate",
+      "It changes while the receiver sleeps, asks first when you are watching, and never during a recording."
+     ]
+    ],
+    "steps": [
+     "Install it from this page and agree to start the receiver's screen again.",
+     "Open it in the plug-in list as Daily Skin, or from Abo Arslan Panel.",
+     "Choose “in turn” or “by weekday” and pick the skins.",
+     "Set the hour at which a day begins, then press red to start."
+    ],
+    "notes": [
+     "It needs at least two skins from this store.",
+     "The Daily Skin app controls it from the phone."
+    ],
+    "tech": [
+     [
+      "Receiver",
+      "Enigma2 receivers (every processor)"
+     ],
+     [
+      "Python",
+      "3.12 to 3.14"
+     ],
+     [
+      "Tried on",
+      "EGAMI 11.0, Python 3.13"
+     ],
+     [
+      "Room it takes",
+      "2 MB"
+     ],
+     [
+      "After installing",
+      "Only the screen starts again"
+     ],
+     [
+      "Package",
+      "enigma2-plugin-extensions-dailyskin"
+     ]
+    ]
+   },
    "shots": [
     "shots/daily-skin/1.jpg",
     "shots/daily-skin/2.jpg"
@@ -1461,8 +3347,8 @@
    "kind": "plugin",
    "ar": "الأذكار",
    "en": "Adhkar",
-   "about_ar": "ذكر يظهر على التليفزيون كل ربع أو نص ساعة أو ساعة، ويختفي لوحده من غير ما يوقف القناة. 10 أذكار مشهورة تختار منهم.\n\nاسمه على الريسيفر: Adhkar",
-   "about_en": "A remembrance over the picture every quarter, half or whole hour. It goes by itself and never stops the channel. Ten well-known ones to choose from.",
+   "about_ar": "ذكر يظهر على شاشة التلفزيون في أوقات منتظمة، ثم يختفي وحده دون أن يقطع ما تشاهده.\n\nالمميزات:\n• عشرة أذكار مشهورة: تختار منها ما تريد، وتظهر بالدور.\n• التوقيت الذي يناسبك: كل ربع ساعة، أو نصف ساعة، أو ساعة.\n• لا يعطلك: يظهر فوق القناة فقط، وكل أزرار الريموت تعمل كالمعتاد.\n• هدوء الليل: يمكن إيقافه من منتصف الليل حتى السادسة صباحًا.\n\nطريقة الاستخدام:\n1. ثبّته من هذه الصفحة ووافق على إعادة تشغيل واجهة الريسيفر.\n2. افتحه من قائمة الإضافات باسم Adhkar، أو من Abo Arslan Panel.\n3. اختر الأذكار بزر OK، ثم حدد كل كم من الوقت تظهر.\n4. حدد مكانها أعلى الشاشة أو أسفلها ومدة ظهورها.\n\nمعلومات مهمة:\n• لا يظهر في التسجيل.\n• بخط Amiri العربي.",
+   "about_en": "A remembrance that appears on the television at regular times and goes away by itself, without interrupting what you watch.\n\nFeatures:\n• Ten well-known ones: Choose which you want; they come in turn.\n• At your pace: Every quarter of an hour, every half hour or every hour.\n• Never in the way: It lies over the channel only, and every key of the remote goes on working.\n• Quiet at night: It can keep silent from midnight until six.\n\nHow to use:\n1. Install it from this page and agree to start the receiver's screen again.\n2. Open it in the plug-in list as Adhkar, or from Abo Arslan Panel.\n3. Pick the ones you want with OK, then how often they come.\n4. Choose the top or the foot of the screen, and how long they stay.\n\nGood to know:\n• It does not get into a recording.\n• Set in the Arabic typeface Amiri.",
    "news_ar": "أول نسخة على المتجر.",
    "news_en": "First version in the store.",
    "restart": true,
@@ -1520,6 +3406,120 @@
    "sha256": "ba1c4874ee61572d5e85e7d099b1534c62cb69644fb1a261a4bcea98b8bd15ec",
    "date": "2026-12-25",
    "icon": "icons/adhkar.png",
+   "page_ar": {
+    "lead": "ذكر يظهر على شاشة التلفزيون في أوقات منتظمة، ثم يختفي وحده دون أن يقطع ما تشاهده.",
+    "more": [
+     [
+      "عشرة أذكار مشهورة",
+      "تختار منها ما تريد، وتظهر بالدور."
+     ],
+     [
+      "التوقيت الذي يناسبك",
+      "كل ربع ساعة، أو نصف ساعة، أو ساعة."
+     ],
+     [
+      "لا يعطلك",
+      "يظهر فوق القناة فقط، وكل أزرار الريموت تعمل كالمعتاد."
+     ],
+     [
+      "هدوء الليل",
+      "يمكن إيقافه من منتصف الليل حتى السادسة صباحًا."
+     ]
+    ],
+    "steps": [
+     "ثبّته من هذه الصفحة ووافق على إعادة تشغيل واجهة الريسيفر.",
+     "افتحه من قائمة الإضافات باسم Adhkar، أو من Abo Arslan Panel.",
+     "اختر الأذكار بزر OK، ثم حدد كل كم من الوقت تظهر.",
+     "حدد مكانها أعلى الشاشة أو أسفلها ومدة ظهورها."
+    ],
+    "notes": [
+     "لا يظهر في التسجيل.",
+     "بخط Amiri العربي."
+    ],
+    "tech": [
+     [
+      "الريسيفر",
+      "أجهزة Enigma2 (كل المعالجات)"
+     ],
+     [
+      "Python",
+      "من 3.12 إلى 3.14"
+     ],
+     [
+      "مجرّب فعليًا على",
+      "EGAMI 11.0، Python 3.13"
+     ],
+     [
+      "المساحة بعد التركيب",
+      "2 ميجابايت"
+     ],
+     [
+      "بعد التركيب",
+      "إعادة تشغيل الواجهة فقط"
+     ],
+     [
+      "اسم الحزمة",
+      "enigma2-plugin-extensions-adhkar"
+     ]
+    ]
+   },
+   "page_en": {
+    "lead": "A remembrance that appears on the television at regular times and goes away by itself, without interrupting what you watch.",
+    "more": [
+     [
+      "Ten well-known ones",
+      "Choose which you want; they come in turn."
+     ],
+     [
+      "At your pace",
+      "Every quarter of an hour, every half hour or every hour."
+     ],
+     [
+      "Never in the way",
+      "It lies over the channel only, and every key of the remote goes on working."
+     ],
+     [
+      "Quiet at night",
+      "It can keep silent from midnight until six."
+     ]
+    ],
+    "steps": [
+     "Install it from this page and agree to start the receiver's screen again.",
+     "Open it in the plug-in list as Adhkar, or from Abo Arslan Panel.",
+     "Pick the ones you want with OK, then how often they come.",
+     "Choose the top or the foot of the screen, and how long they stay."
+    ],
+    "notes": [
+     "It does not get into a recording.",
+     "Set in the Arabic typeface Amiri."
+    ],
+    "tech": [
+     [
+      "Receiver",
+      "Enigma2 receivers (every processor)"
+     ],
+     [
+      "Python",
+      "3.12 to 3.14"
+     ],
+     [
+      "Tried on",
+      "EGAMI 11.0, Python 3.13"
+     ],
+     [
+      "Room it takes",
+      "2 MB"
+     ],
+     [
+      "After installing",
+      "Only the screen starts again"
+     ],
+     [
+      "Package",
+      "enigma2-plugin-extensions-adhkar"
+     ]
+    ]
+   },
    "shots": [
     "shots/adhkar/1.jpg",
     "shots/adhkar/2.jpg"
@@ -1534,8 +3534,8 @@
    "kind": "plugin",
    "ar": "مشغل النيل",
    "en": "Nile Player",
-   "about_ar": "مشغل أفلام وأغاني وصور وقوايم M3U على التليفزيون.\n\n• الأغاني: غلاف الألبوم وإيكولايزر بيتحرك مع الصوت\n• الأفلام: لغة الصوت والترجمة والتقديم\n• الصور: عرض لوحده\n• من هارد الريسيفر أو هارد الشبكة\n\nالتحكم من الريموت، والأحسن من برنامج Nile Player على الموبايل.\n\nاسمه على الريسيفر: Nile Player",
-   "about_en": "Films, songs, pictures and M3U lists on the television.\n\n• Songs: the cover, and bars that move with the sound\n• Films: sound language, subtitles, seeking\n• Pictures: a show that runs by itself\n• From the disk of the receiver or a network disk\n\nUse the remote control, or better the app Nile Player on the phone.",
+   "about_ar": "مشغل وسائط متكامل للريسيفر: أفلام وموسيقى وصور وقوائم M3U، من القرص الصلب أو من قرص الشبكة.\n\nالمميزات:\n• الموسيقى: غلاف الألبوم واسم المطرب، مع إيكولايزر يتحرك مع الصوت الحقيقي.\n• الأفلام: اختيار لغة الصوت والترجمة، والتقديم والترجيع.\n• الصور: عرض متتابع تلقائي.\n• قوائم IPTV: تشغيل قوائم M3U بباقاتها.\n• قناة بديلة: اربط قناة لا تصل إشارتها بقناة IPTV تعمل مكانها.\n\nطريقة الاستخدام:\n1. ثبّته من هذه الصفحة ووافق على إعادة تشغيل واجهة الريسيفر.\n2. افتحه من قائمة الإضافات باسم Nile Player، أو من Abo Arslan Panel.\n3. اختر القرص ثم المجلد، واضغط OK على الملف.\n4. للتحكم المريح ثبّت تطبيق Nile Player على الهاتف.\n\nمعلومات مهمة:\n• بعض أنواع الفيديو لا يدعمها معالج الريسيفر، ويخبرك المشغل بذلك لتشغّلها على الهاتف.\n• قوائم IPTV واشتراكاتها من عندك، ولا يأتي المشغل بأي قنوات.",
+   "about_en": "A complete media player for the receiver: films, music, pictures and M3U lists, from its hard disk or from a network disk.\n\nFeatures:\n• Music: The cover, the singer, and an equalizer that moves with the real sound.\n• Films: Choice of audio language and subtitles, forward and back.\n• Pictures: A show that runs by itself.\n• IPTV lists: Plays M3U lists with their groups.\n• A stand-in channel: Join a channel that you cannot receive to an IPTV channel that plays in its place.\n\nHow to use:\n1. Install it from this page and agree to start the receiver's screen again.\n2. Open it in the plug-in list as Nile Player, or from Abo Arslan Panel.\n3. Choose the disk and the folder, and press OK on a file.\n4. For easier control install the Nile Player app on the phone.\n\nGood to know:\n• Some kinds of video are beyond the receiver's chip; the player says so, and you can play them on the phone.\n• IPTV lists and subscriptions are your own; the player brings no channels.",
    "news_ar": "اتصلح: التقليب بزرار CH بين القنوات المربوطة بيمشي بالترتيب، ومابقاش يرجع لأول القايمة.",
    "news_en": "Mended: turning through joined channels with CH goes on in order and no longer jumps to the top of the list.",
    "restart": true,
@@ -1606,6 +3606,128 @@
    ],
    "date": "2026-12-26",
    "icon": "icons/nile-player.png",
+   "page_ar": {
+    "lead": "مشغل وسائط متكامل للريسيفر: أفلام وموسيقى وصور وقوائم M3U، من القرص الصلب أو من قرص الشبكة.",
+    "more": [
+     [
+      "الموسيقى",
+      "غلاف الألبوم واسم المطرب، مع إيكولايزر يتحرك مع الصوت الحقيقي."
+     ],
+     [
+      "الأفلام",
+      "اختيار لغة الصوت والترجمة، والتقديم والترجيع."
+     ],
+     [
+      "الصور",
+      "عرض متتابع تلقائي."
+     ],
+     [
+      "قوائم IPTV",
+      "تشغيل قوائم M3U بباقاتها."
+     ],
+     [
+      "قناة بديلة",
+      "اربط قناة لا تصل إشارتها بقناة IPTV تعمل مكانها."
+     ]
+    ],
+    "steps": [
+     "ثبّته من هذه الصفحة ووافق على إعادة تشغيل واجهة الريسيفر.",
+     "افتحه من قائمة الإضافات باسم Nile Player، أو من Abo Arslan Panel.",
+     "اختر القرص ثم المجلد، واضغط OK على الملف.",
+     "للتحكم المريح ثبّت تطبيق Nile Player على الهاتف."
+    ],
+    "notes": [
+     "بعض أنواع الفيديو لا يدعمها معالج الريسيفر، ويخبرك المشغل بذلك لتشغّلها على الهاتف.",
+     "قوائم IPTV واشتراكاتها من عندك، ولا يأتي المشغل بأي قنوات."
+    ],
+    "tech": [
+     [
+      "الريسيفر",
+      "أجهزة Enigma2 (كل المعالجات)"
+     ],
+     [
+      "Python",
+      "من 3.12 إلى 3.14"
+     ],
+     [
+      "مجرّب فعليًا على",
+      "EGAMI 11.0، Python 3.13"
+     ],
+     [
+      "المساحة بعد التركيب",
+      "2 ميجابايت"
+     ],
+     [
+      "بعد التركيب",
+      "إعادة تشغيل الواجهة فقط"
+     ],
+     [
+      "اسم الحزمة",
+      "enigma2-plugin-extensions-nileplayer"
+     ]
+    ]
+   },
+   "page_en": {
+    "lead": "A complete media player for the receiver: films, music, pictures and M3U lists, from its hard disk or from a network disk.",
+    "more": [
+     [
+      "Music",
+      "The cover, the singer, and an equalizer that moves with the real sound."
+     ],
+     [
+      "Films",
+      "Choice of audio language and subtitles, forward and back."
+     ],
+     [
+      "Pictures",
+      "A show that runs by itself."
+     ],
+     [
+      "IPTV lists",
+      "Plays M3U lists with their groups."
+     ],
+     [
+      "A stand-in channel",
+      "Join a channel that you cannot receive to an IPTV channel that plays in its place."
+     ]
+    ],
+    "steps": [
+     "Install it from this page and agree to start the receiver's screen again.",
+     "Open it in the plug-in list as Nile Player, or from Abo Arslan Panel.",
+     "Choose the disk and the folder, and press OK on a file.",
+     "For easier control install the Nile Player app on the phone."
+    ],
+    "notes": [
+     "Some kinds of video are beyond the receiver's chip; the player says so, and you can play them on the phone.",
+     "IPTV lists and subscriptions are your own; the player brings no channels."
+    ],
+    "tech": [
+     [
+      "Receiver",
+      "Enigma2 receivers (every processor)"
+     ],
+     [
+      "Python",
+      "3.12 to 3.14"
+     ],
+     [
+      "Tried on",
+      "EGAMI 11.0, Python 3.13"
+     ],
+     [
+      "Room it takes",
+      "2 MB"
+     ],
+     [
+      "After installing",
+      "Only the screen starts again"
+     ],
+     [
+      "Package",
+      "enigma2-plugin-extensions-nileplayer"
+     ]
+    ]
+   },
    "shots": [
     "shots/nile-player/1.jpg",
     "shots/nile-player/2.jpg"
@@ -1620,8 +3742,8 @@
    "kind": "plugin",
    "ar": "منظف الجهاز",
    "en": "Smart Cleaner",
-   "about_ar": "ينضف الجهاز من الملفات اللي مالهاش لازمة، وعنده سلة محذوفات ترجع منها.\n\nاسمه على الريسيفر: Smart Cleaner",
-   "about_en": "Cleans files that nothing needs, with a bin to bring them back from.",
+   "about_ar": "يعثر على الملفات التي لم يعد الريسيفر يحتاجها ويحرر مساحتها بأمان، مع سلة محذوفات للتراجع.\n\nالمميزات:\n• فحص شامل: سجلات الأعطال القديمة، والملفات المؤقتة، وبقايا التايم شيفت، وملفات التثبيت.\n• بقايا المحذوفات: ما تركته إضافات وسكنات وتسجيلات حذفتها من قبل.\n• سلة محذوفات: ما يحتمل الشك يذهب إلى السلة ويمكن استرجاعه.\n• شرح قبل الحذف: كل بند معه توضيح: ما هو، وهل يُمسح نهائيًا أم يذهب إلى السلة.\n\nطريقة الاستخدام:\n1. ثبّته من هذه الصفحة ووافق على إعادة تشغيل واجهة الريسيفر.\n2. افتحه من قائمة الإضافات باسم Smart Cleaner، أو من Abo Arslan Panel.\n3. راجع البنود المحددة، وافتح التفاصيل إن أردت.\n4. اضغط «نضف»، وللتراجع افتح السلة واسترجع.\n\nمعلومات مهمة:\n• لا يلمس القنوات ولا الإعدادات ولا التسجيلات الموجودة.",
+   "about_en": "Finds the files that the receiver no longer needs and frees their space safely, with a bin to go back.\n\nFeatures:\n• A thorough look: Old crash logs, temporary files, what timeshift left behind, installation files.\n• Left-overs: What plug-ins, skins and recordings left when you deleted them.\n• A bin: Whatever is not beyond doubt goes to the bin and can be brought back.\n• Explained first: Every entry tells what it is, and whether it is deleted or goes to the bin.\n\nHow to use:\n1. Install it from this page and agree to start the receiver's screen again.\n2. Open it in the plug-in list as Smart Cleaner, or from Abo Arslan Panel.\n3. Look at what is ticked, and open the details if you like.\n4. Press clean; to go back, open the bin and restore.\n\nGood to know:\n• It does not touch channels, settings or existing recordings.",
    "news_ar": "أيقونة جديدة بتدل على شغل البرنامج.",
    "news_en": "A new icon that tells what it does.",
    "restart": true,
@@ -1692,6 +3814,118 @@
    ],
    "date": "2026-12-25",
    "icon": "icons/pharaoh-cleaner.png",
+   "page_ar": {
+    "lead": "يعثر على الملفات التي لم يعد الريسيفر يحتاجها ويحرر مساحتها بأمان، مع سلة محذوفات للتراجع.",
+    "more": [
+     [
+      "فحص شامل",
+      "سجلات الأعطال القديمة، والملفات المؤقتة، وبقايا التايم شيفت، وملفات التثبيت."
+     ],
+     [
+      "بقايا المحذوفات",
+      "ما تركته إضافات وسكنات وتسجيلات حذفتها من قبل."
+     ],
+     [
+      "سلة محذوفات",
+      "ما يحتمل الشك يذهب إلى السلة ويمكن استرجاعه."
+     ],
+     [
+      "شرح قبل الحذف",
+      "كل بند معه توضيح: ما هو، وهل يُمسح نهائيًا أم يذهب إلى السلة."
+     ]
+    ],
+    "steps": [
+     "ثبّته من هذه الصفحة ووافق على إعادة تشغيل واجهة الريسيفر.",
+     "افتحه من قائمة الإضافات باسم Smart Cleaner، أو من Abo Arslan Panel.",
+     "راجع البنود المحددة، وافتح التفاصيل إن أردت.",
+     "اضغط «نضف»، وللتراجع افتح السلة واسترجع."
+    ],
+    "notes": [
+     "لا يلمس القنوات ولا الإعدادات ولا التسجيلات الموجودة."
+    ],
+    "tech": [
+     [
+      "الريسيفر",
+      "أجهزة Enigma2 (كل المعالجات)"
+     ],
+     [
+      "Python",
+      "من 3.12 إلى 3.14"
+     ],
+     [
+      "مجرّب فعليًا على",
+      "EGAMI 11.0، Python 3.13"
+     ],
+     [
+      "المساحة بعد التركيب",
+      "4 ميجابايت"
+     ],
+     [
+      "بعد التركيب",
+      "إعادة تشغيل الواجهة فقط"
+     ],
+     [
+      "اسم الحزمة",
+      "enigma2-plugin-extensions-pharaohcleaner"
+     ]
+    ]
+   },
+   "page_en": {
+    "lead": "Finds the files that the receiver no longer needs and frees their space safely, with a bin to go back.",
+    "more": [
+     [
+      "A thorough look",
+      "Old crash logs, temporary files, what timeshift left behind, installation files."
+     ],
+     [
+      "Left-overs",
+      "What plug-ins, skins and recordings left when you deleted them."
+     ],
+     [
+      "A bin",
+      "Whatever is not beyond doubt goes to the bin and can be brought back."
+     ],
+     [
+      "Explained first",
+      "Every entry tells what it is, and whether it is deleted or goes to the bin."
+     ]
+    ],
+    "steps": [
+     "Install it from this page and agree to start the receiver's screen again.",
+     "Open it in the plug-in list as Smart Cleaner, or from Abo Arslan Panel.",
+     "Look at what is ticked, and open the details if you like.",
+     "Press clean; to go back, open the bin and restore."
+    ],
+    "notes": [
+     "It does not touch channels, settings or existing recordings."
+    ],
+    "tech": [
+     [
+      "Receiver",
+      "Enigma2 receivers (every processor)"
+     ],
+     [
+      "Python",
+      "3.12 to 3.14"
+     ],
+     [
+      "Tried on",
+      "EGAMI 11.0, Python 3.13"
+     ],
+     [
+      "Room it takes",
+      "4 MB"
+     ],
+     [
+      "After installing",
+      "Only the screen starts again"
+     ],
+     [
+      "Package",
+      "enigma2-plugin-extensions-pharaohcleaner"
+     ]
+    ]
+   },
    "shots": [
     "shots/pharaoh-cleaner/1.jpg",
     "shots/pharaoh-cleaner/2.jpg",
@@ -1708,8 +3942,8 @@
    "kind": "app",
    "ar": "Enigma Tools Ultimate",
    "en": "Enigma Tools Ultimate",
-   "about_ar": "كل أدوات الريسيفر من الموبايل. بيلاقي الريسيفر على الشبكة لوحده.\n\n• ريموت كامل، وتغيير القنوات بلمسة\n• مشاهدة قناة على الموبايل والتليفزيون على غيرها، وراديو\n• كاشف إشارة: كل ترددات القمر في صورة، ولوحة إشارة وانت بتظبط الطبق\n• تقرير PDF كامل عن أي قمر\n• محرر الباقات والقنوات، واقتراح لوجو لكل قناة\n• توحيد لوجوهات التليفزيون والشاشة الأمامية\n• مدير ملفات بين الموبايل والريسيفر\n• وسائط الهارد: فيديو وصوت وصور\n• تركيب وحذف البلجنات، وتبديل السكنات\n• نسخ احتياطي ونقل الإعدادات بين الصور\n• حالة الجهاز: المعالج والذاكرة والحرارة\n• التحكم في المواتير التلاتة، وسماعة بلوتوث بالليل\n• تصوير شاشة التليفزيون، وأوامر Telnet\n• أشكال وألوان كتير، وعربي وإنجليزي",
-   "about_en": "All tools for the receiver on the phone. It finds the receiver on the network by itself.\n\n• A complete remote control, and channels at a touch\n• Watch one channel on the phone while the TV shows another, and radio\n• Signal finder: a whole satellite in one picture, and a live meter for aiming the dish\n• A full PDF report of any satellite\n• Editor for bouquets and channels, with a logo suggested for each\n• One tidy folder of logos for the TV and one for the front display\n• File manager between phone and receiver\n• Media on the hard disk: video, music and pictures\n• Install and remove plug-ins, change the skin\n• Backup, and settings carried from one image to another\n• State of the receiver: processor, memory, temperature\n• The three motors, and Bluetooth headphones at night\n• Screenshots of the TV, and Telnet commands\n• Many looks and colours, Arabic and English",
+   "about_ar": "مركز التحكم الكامل في الريسيفر من هاتفك: الريموت والقنوات والإشارة والملفات والنسخ الاحتياطي في تطبيق واحد.\n\nالمميزات:\n• ريموت ومشاهدة: ريموت كامل، وقائمة قنوات تغيّرها بلمسة، ومشاهدة قناة على الهاتف والتلفزيون على غيرها.\n• الإشارة والطبق: كاشف إشارة حي لضبط الطبق من السطح، ومسح للقمر مع تقرير PDF.\n• القنوات واللوجوهات: ترتيب الباقات، واقتراح لوجو لكل قناة، وتوحيد لوجوهات التلفزيون والشاشة الأمامية.\n• الملفات والوسائط: مدير ملفات بين الهاتف والريسيفر، وتشغيل ما على القرص من فيديو وصوت وصور.\n• الصيانة: تركيب الإضافات وحذفها، وتبديل السكنات، ونسخ احتياطي، وحالة المعالج والذاكرة والحرارة.\n• للمحترفين: أوامر Telnet، والتحكم في المواتير الثلاثة، وتصوير شاشة التلفزيون.\n\nطريقة الاستخدام:\n1. ثبّت التطبيق وافتحه والهاتف على شبكة الريسيفر نفسها.\n2. افتح التطبيق، وسيجد الريسيفر على الشبكة وحده، ثم اكتب كلمة السر إن وُجدت.\n3. تنقّل بين الصفحات من الشريط السفلي.\n4. قبل أي تعديل كبير خذ نسخة احتياطية من صفحة الصيانة.\n\nمعلومات مهمة:\n• للاستخدام من خارج المنزل شغّل Tailscale على الهاتف والريسيفر.",
+   "about_en": "The complete control centre of your receiver on the phone: remote, channels, signal, files and backup in one app.\n\nFeatures:\n• Remote and watching: A full remote control, channels at a touch, and one channel on the phone while the television shows another.\n• Signal and dish: A live sat finder for the roof, and a scan of the satellite with a PDF report.\n• Channels and logos: Bouquets in order, a logo suggested for every channel, and the same logos on television and front display.\n• Files and media: A file manager between phone and receiver, and the films, music and pictures of the hard disk.\n• Upkeep: Install and remove plug-ins, change skins, make backups, and see processor, memory and temperature.\n• For experts: Telnet commands, the three motors, and pictures of the television screen.\n\nHow to use:\n1. Install the app and open it with the phone on the receiver's network.\n2. Open the app; it finds the receiver on the network by itself. Type its password if it has one.\n3. Move between the pages with the bar at the foot.\n4. Make a backup before any large change.\n\nGood to know:\n• From outside your home, run Tailscale on the phone and on the receiver.",
    "news_ar": "نفس تأمين كلمة السر، بطريقة أبسط.",
    "news_en": "The same care for the password, in a simpler way.",
    "version": "20.2",
@@ -1738,6 +3972,126 @@
    ],
    "date": "2026-12-27",
    "icon": "icons/enigma-tools.png",
+   "page_ar": {
+    "lead": "مركز التحكم الكامل في الريسيفر من هاتفك: الريموت والقنوات والإشارة والملفات والنسخ الاحتياطي في تطبيق واحد.",
+    "more": [
+     [
+      "ريموت ومشاهدة",
+      "ريموت كامل، وقائمة قنوات تغيّرها بلمسة، ومشاهدة قناة على الهاتف والتلفزيون على غيرها."
+     ],
+     [
+      "الإشارة والطبق",
+      "كاشف إشارة حي لضبط الطبق من السطح، ومسح للقمر مع تقرير PDF."
+     ],
+     [
+      "القنوات واللوجوهات",
+      "ترتيب الباقات، واقتراح لوجو لكل قناة، وتوحيد لوجوهات التلفزيون والشاشة الأمامية."
+     ],
+     [
+      "الملفات والوسائط",
+      "مدير ملفات بين الهاتف والريسيفر، وتشغيل ما على القرص من فيديو وصوت وصور."
+     ],
+     [
+      "الصيانة",
+      "تركيب الإضافات وحذفها، وتبديل السكنات، ونسخ احتياطي، وحالة المعالج والذاكرة والحرارة."
+     ],
+     [
+      "للمحترفين",
+      "أوامر Telnet، والتحكم في المواتير الثلاثة، وتصوير شاشة التلفزيون."
+     ]
+    ],
+    "steps": [
+     "ثبّت التطبيق وافتحه والهاتف على شبكة الريسيفر نفسها.",
+     "افتح التطبيق، وسيجد الريسيفر على الشبكة وحده، ثم اكتب كلمة السر إن وُجدت.",
+     "تنقّل بين الصفحات من الشريط السفلي.",
+     "قبل أي تعديل كبير خذ نسخة احتياطية من صفحة الصيانة."
+    ],
+    "notes": [
+     "للاستخدام من خارج المنزل شغّل Tailscale على الهاتف والريسيفر."
+    ],
+    "tech": [
+     [
+      "نظام الهاتف",
+      "Android 5.0 أو أحدث (API 21)"
+     ],
+     [
+      "مبني على",
+      "Android 14 (API 34)"
+     ],
+     [
+      "الريسيفر",
+      "أي جهاز Enigma2 بواجهة OpenWebif"
+     ],
+     [
+      "اللغات",
+      "العربية والإنجليزية"
+     ],
+     [
+      "اسم الحزمة",
+      "com.abuarslan.e2remote"
+     ]
+    ]
+   },
+   "page_en": {
+    "lead": "The complete control centre of your receiver on the phone: remote, channels, signal, files and backup in one app.",
+    "more": [
+     [
+      "Remote and watching",
+      "A full remote control, channels at a touch, and one channel on the phone while the television shows another."
+     ],
+     [
+      "Signal and dish",
+      "A live sat finder for the roof, and a scan of the satellite with a PDF report."
+     ],
+     [
+      "Channels and logos",
+      "Bouquets in order, a logo suggested for every channel, and the same logos on television and front display."
+     ],
+     [
+      "Files and media",
+      "A file manager between phone and receiver, and the films, music and pictures of the hard disk."
+     ],
+     [
+      "Upkeep",
+      "Install and remove plug-ins, change skins, make backups, and see processor, memory and temperature."
+     ],
+     [
+      "For experts",
+      "Telnet commands, the three motors, and pictures of the television screen."
+     ]
+    ],
+    "steps": [
+     "Install the app and open it with the phone on the receiver's network.",
+     "Open the app; it finds the receiver on the network by itself. Type its password if it has one.",
+     "Move between the pages with the bar at the foot.",
+     "Make a backup before any large change."
+    ],
+    "notes": [
+     "From outside your home, run Tailscale on the phone and on the receiver."
+    ],
+    "tech": [
+     [
+      "Phone",
+      "Android 5.0 or newer (API 21)"
+     ],
+     [
+      "Built for",
+      "Android 14 (API 34)"
+     ],
+     [
+      "Receiver",
+      "Any Enigma2 receiver with OpenWebif"
+     ],
+     [
+      "Languages",
+      "Arabic and English"
+     ],
+     [
+      "Package",
+      "com.abuarslan.e2remote"
+     ]
+    ]
+   },
    "shots": [
     "shots/enigma-tools/01.jpg",
     "shots/enigma-tools/02.jpg",
@@ -1768,8 +4122,8 @@
    "kind": "app",
    "ar": "Picon LCD",
    "en": "Picon LCD",
-   "about_ar": "كل حاجة تخص الشاشة الأمامية من الموبايل: لوجوهات القنوات وإعدادات الشاشة.\n\n• بيسحب لوجوهات قنواتك من الريسيفر، والأصل مش بيتلمس\n• خلفية للكل بضغطة، أو لكل لوجو لوحده\n• الوضع الذكي: أبيض بس للوجوهات الغامقة اللي بتختفي على الأسود\n• بيقرا مقاس خانة اللوجو من سكنة شاشتك ويظبط عليه\n• يكبّر اللوجو الصغير ويوضّح حوافه، ويدوّر على نسخة أوضح، أو ياخد صورة من عندك\n• معاينة على شكل شاشتك قبل ما تبعت\n• زرار للقنوات الجديدة: يجهّز لوجوهاتها بس ويبعتها\n• لوجوهات من النت لقنوات الـIPTV، بيتعرف عليها من اسمها\n• صورة حية للشاشة، والسطوع، وصفحات المواتير والإشارة والطقس، والمدينة\n• رجوع زي الأول بضغطة\n\nللأجهزة اللي فيها شاشة أمامية ملونة زي Ultimo 4K.",
-   "about_en": "Everything about the front display from the phone: the logos of the channels and the settings of the display.\n\n• Takes a copy of your channels' logos; the originals are not touched\n• One ground for all, or one for each logo\n• Smart: white only behind dark logos that would vanish on black\n• Reads the size of the logo's place from the display's skin\n• Enlarges small logos with crisp edges, looks for clearer ones, or takes a picture of yours\n• A preview of your display before anything is sent\n• One button for new channels: only their logos are made and sent\n• Logos from the internet for IPTV channels, found by their names\n• A live picture of the display, brightness, the pages of motors, signal and weather, and the town\n• One button brings everything back\n\nFor receivers with a colour front display such as the Ultimo 4K.",
+   "about_ar": "استوديو كامل للشاشة الأمامية للريسيفر: لوجوهات واضحة بالمقاس الصحيح، وتحكم في كل ما يظهر عليها.\n\nالمميزات:\n• لوجوهات بالمقاس: يقرأ مساحة اللوجو من سكن شاشتك، ويكبّر الصغير ويوضّح حوافه.\n• الوضع الذكي: خلفية بيضاء فقط خلف اللوجوهات الداكنة التي تختفي على الأسود.\n• لوجوهات IPTV: يتعرف على القناة من اسمها ويجد لها لوجو.\n• معاينة قبل الإرسال: ترى النتيجة على شكل شاشتك أولًا.\n• الشاشة من الهاتف: صورة حية لها، والسطوع، وصفحات المواتير والإشارة والطقس.\n\nطريقة الاستخدام:\n1. افتح التطبيق، وسيجد الريسيفر على الشبكة وحده، ثم اكتب كلمة السر إن وُجدت.\n2. اختر الوضع الذكي أو خلفية واحدة للكل.\n3. راجع المعاينة ثم أرسل إلى الريسيفر.\n4. عند إضافة قنوات جديدة استخدم زر القنوات الجديدة فقط.\n\nمعلومات مهمة:\n• اللوجوهات الأصلية لا تُمس، ويمكن الرجوع بضغطة.\n• يحتاج إلى ريسيفر بشاشة أمامية ملونة، مثل Vu+ Ultimo 4K.",
+   "about_en": "A complete studio for the display at the front of the receiver: clear logos in the right size, and control over all that it shows.\n\nFeatures:\n• Logos that fit: Reads the place of the logo from the skin of your display, enlarges small ones and sharpens their edges.\n• Smart mode: White only behind dark logos that would vanish on black.\n• Logos for IPTV: Knows a channel by its name and finds a logo for it.\n• See it first: The result on a picture of your display, before it is sent.\n• The display on the phone: A live picture of it, its brightness, and the pages for motors, signal and weather.\n\nHow to use:\n1. Open the app; it finds the receiver on the network by itself. Type its password if it has one.\n2. Choose the smart mode, or one background for all.\n3. Look at the preview, then send it to the receiver.\n4. After adding channels use the key for new channels only.\n\nGood to know:\n• The original logos are not touched, and one key brings them back.\n• It needs a receiver with a colour front display, such as the Vu+ Ultimo 4K.",
    "news_ar": "نفس تأمين كلمة السر، بطريقة أبسط.",
    "news_en": "The same care for the password, in a simpler way.",
    "version": "2.11",
@@ -1798,6 +4152,120 @@
    ],
    "date": "2026-12-27",
    "icon": "icons/lcd-studio.png",
+   "page_ar": {
+    "lead": "استوديو كامل للشاشة الأمامية للريسيفر: لوجوهات واضحة بالمقاس الصحيح، وتحكم في كل ما يظهر عليها.",
+    "more": [
+     [
+      "لوجوهات بالمقاس",
+      "يقرأ مساحة اللوجو من سكن شاشتك، ويكبّر الصغير ويوضّح حوافه."
+     ],
+     [
+      "الوضع الذكي",
+      "خلفية بيضاء فقط خلف اللوجوهات الداكنة التي تختفي على الأسود."
+     ],
+     [
+      "لوجوهات IPTV",
+      "يتعرف على القناة من اسمها ويجد لها لوجو."
+     ],
+     [
+      "معاينة قبل الإرسال",
+      "ترى النتيجة على شكل شاشتك أولًا."
+     ],
+     [
+      "الشاشة من الهاتف",
+      "صورة حية لها، والسطوع، وصفحات المواتير والإشارة والطقس."
+     ]
+    ],
+    "steps": [
+     "افتح التطبيق، وسيجد الريسيفر على الشبكة وحده، ثم اكتب كلمة السر إن وُجدت.",
+     "اختر الوضع الذكي أو خلفية واحدة للكل.",
+     "راجع المعاينة ثم أرسل إلى الريسيفر.",
+     "عند إضافة قنوات جديدة استخدم زر القنوات الجديدة فقط."
+    ],
+    "notes": [
+     "اللوجوهات الأصلية لا تُمس، ويمكن الرجوع بضغطة.",
+     "يحتاج إلى ريسيفر بشاشة أمامية ملونة، مثل Vu+ Ultimo 4K."
+    ],
+    "tech": [
+     [
+      "نظام الهاتف",
+      "Android 5.0 أو أحدث (API 21)"
+     ],
+     [
+      "مبني على",
+      "Android 14 (API 34)"
+     ],
+     [
+      "الريسيفر",
+      "أي جهاز Enigma2 بواجهة OpenWebif"
+     ],
+     [
+      "اللغات",
+      "العربية والإنجليزية"
+     ],
+     [
+      "اسم الحزمة",
+      "com.abuarslan.lcd"
+     ]
+    ]
+   },
+   "page_en": {
+    "lead": "A complete studio for the display at the front of the receiver: clear logos in the right size, and control over all that it shows.",
+    "more": [
+     [
+      "Logos that fit",
+      "Reads the place of the logo from the skin of your display, enlarges small ones and sharpens their edges."
+     ],
+     [
+      "Smart mode",
+      "White only behind dark logos that would vanish on black."
+     ],
+     [
+      "Logos for IPTV",
+      "Knows a channel by its name and finds a logo for it."
+     ],
+     [
+      "See it first",
+      "The result on a picture of your display, before it is sent."
+     ],
+     [
+      "The display on the phone",
+      "A live picture of it, its brightness, and the pages for motors, signal and weather."
+     ]
+    ],
+    "steps": [
+     "Open the app; it finds the receiver on the network by itself. Type its password if it has one.",
+     "Choose the smart mode, or one background for all.",
+     "Look at the preview, then send it to the receiver.",
+     "After adding channels use the key for new channels only."
+    ],
+    "notes": [
+     "The original logos are not touched, and one key brings them back.",
+     "It needs a receiver with a colour front display, such as the Vu+ Ultimo 4K."
+    ],
+    "tech": [
+     [
+      "Phone",
+      "Android 5.0 or newer (API 21)"
+     ],
+     [
+      "Built for",
+      "Android 14 (API 34)"
+     ],
+     [
+      "Receiver",
+      "Any Enigma2 receiver with OpenWebif"
+     ],
+     [
+      "Languages",
+      "Arabic and English"
+     ],
+     [
+      "Package",
+      "com.abuarslan.lcd"
+     ]
+    ]
+   },
    "shots": [
     "shots/lcd-studio/1.jpg",
     "shots/lcd-studio/2.jpg",
@@ -1814,8 +4282,8 @@
    "kind": "app",
    "ar": "MultiBoot Studio",
    "en": "MultiBoot Studio",
-   "about_ar": "كل أنظمة المالتي بوت من الموبايل: صور البداية، ونقل الإعدادات، وتركيب السكنات والبلجنات.\n\n• اظبط نظام واحد وانقل إعداداته للباقي، والقديم بيتحفظ\n• ركّب السكنات والبلجنات على الأنظمة المقفولة من غير ما تفتحها\n• بيلاقي كل الأنظمة اللي على الجهاز ويوريك صورة كل واحد\n• صورة من موبايلك، أو 10 مشاهد جاهزة عليها اسم النظام\n• بتشوفها قبل ما تتبعت\n• الصورة الأصلية مش بتتلمس، وترجع لها بزرار",
-   "about_en": "All systems of the multiboot from the phone: start pictures, settings, and our skins and plug-ins.\n\n• Set up one system and carry its settings to the others; what was there is kept\n• Install skins and plug-ins on sleeping systems without starting them\n• Finds all systems in the receiver and shows the picture of each\n• A picture from your phone, or one of 10 ready scenes with the name of the system\n• You see it before it is sent\n• The original picture is not touched, and one tap brings it back",
+   "about_ar": "إدارة كل أنظمة المالتي بوت على الريسيفر من الهاتف، دون الدخول إلى كل نظام على حدة.\n\nالمميزات:\n• كل الأنظمة أمامك: يكتشف الأنظمة المركّبة ويعرض صورة كل واحد.\n• نقل الإعدادات: اضبط نظامًا واحدًا وانقل إعداداته إلى الباقي، مع حفظ القديم.\n• تركيب على المغلق: ثبّت السكنات والإضافات على نظام غير مشغّل من مكانك.\n• صور البداية: عشرة مشاهد جاهزة باسم النظام، أو صورة من هاتفك.\n\nطريقة الاستخدام:\n1. افتح التطبيق، وسيجد الريسيفر على الشبكة وحده، ثم اكتب كلمة السر إن وُجدت.\n2. اختر النظام من القائمة.\n3. اختر صورة البداية وشاهدها، ثم أرسلها.\n4. لنقل الإعدادات اختر النظام المصدر ثم الأنظمة المستقبلة.\n\nمعلومات مهمة:\n• الصورة الأصلية محفوظة ويمكن استرجاعها بزر.\n• يحتاج إلى أكثر من نظام على الجهاز.",
+   "about_en": "All multiboot systems of the receiver managed from the phone, without starting each of them.\n\nFeatures:\n• Every system in view: Finds the installed systems and shows the picture of each.\n• Settings carried over: Set up one system and copy its settings to the others; the old ones are kept.\n• Install while asleep: Put skins and plug-ins on a system that is not running.\n• Start pictures: Ten ready scenes with the name of the system, or a picture from your phone.\n\nHow to use:\n1. Open the app; it finds the receiver on the network by itself. Type its password if it has one.\n2. Choose a system in the list.\n3. Choose a start picture, look at it, and send it.\n4. For the settings choose where they come from and where they go.\n\nGood to know:\n• The original picture is kept, and one key brings it back.\n• It needs more than one system in the receiver.",
    "news_ar": "نفس تأمين كلمة السر، بطريقة أبسط.",
    "news_en": "The same care for the password, in a simpler way.",
    "version": "1.11",
@@ -1844,6 +4312,112 @@
    ],
    "date": "2026-12-27",
    "icon": "icons/multiboot-studio.png",
+   "page_ar": {
+    "lead": "إدارة كل أنظمة المالتي بوت على الريسيفر من الهاتف، دون الدخول إلى كل نظام على حدة.",
+    "more": [
+     [
+      "كل الأنظمة أمامك",
+      "يكتشف الأنظمة المركّبة ويعرض صورة كل واحد."
+     ],
+     [
+      "نقل الإعدادات",
+      "اضبط نظامًا واحدًا وانقل إعداداته إلى الباقي، مع حفظ القديم."
+     ],
+     [
+      "تركيب على المغلق",
+      "ثبّت السكنات والإضافات على نظام غير مشغّل من مكانك."
+     ],
+     [
+      "صور البداية",
+      "عشرة مشاهد جاهزة باسم النظام، أو صورة من هاتفك."
+     ]
+    ],
+    "steps": [
+     "افتح التطبيق، وسيجد الريسيفر على الشبكة وحده، ثم اكتب كلمة السر إن وُجدت.",
+     "اختر النظام من القائمة.",
+     "اختر صورة البداية وشاهدها، ثم أرسلها.",
+     "لنقل الإعدادات اختر النظام المصدر ثم الأنظمة المستقبلة."
+    ],
+    "notes": [
+     "الصورة الأصلية محفوظة ويمكن استرجاعها بزر.",
+     "يحتاج إلى أكثر من نظام على الجهاز."
+    ],
+    "tech": [
+     [
+      "نظام الهاتف",
+      "Android 5.0 أو أحدث (API 21)"
+     ],
+     [
+      "مبني على",
+      "Android 14 (API 34)"
+     ],
+     [
+      "الريسيفر",
+      "أي جهاز Enigma2 بواجهة OpenWebif"
+     ],
+     [
+      "اللغات",
+      "العربية والإنجليزية"
+     ],
+     [
+      "اسم الحزمة",
+      "com.abuarslan.boot"
+     ]
+    ]
+   },
+   "page_en": {
+    "lead": "All multiboot systems of the receiver managed from the phone, without starting each of them.",
+    "more": [
+     [
+      "Every system in view",
+      "Finds the installed systems and shows the picture of each."
+     ],
+     [
+      "Settings carried over",
+      "Set up one system and copy its settings to the others; the old ones are kept."
+     ],
+     [
+      "Install while asleep",
+      "Put skins and plug-ins on a system that is not running."
+     ],
+     [
+      "Start pictures",
+      "Ten ready scenes with the name of the system, or a picture from your phone."
+     ]
+    ],
+    "steps": [
+     "Open the app; it finds the receiver on the network by itself. Type its password if it has one.",
+     "Choose a system in the list.",
+     "Choose a start picture, look at it, and send it.",
+     "For the settings choose where they come from and where they go."
+    ],
+    "notes": [
+     "The original picture is kept, and one key brings it back.",
+     "It needs more than one system in the receiver."
+    ],
+    "tech": [
+     [
+      "Phone",
+      "Android 5.0 or newer (API 21)"
+     ],
+     [
+      "Built for",
+      "Android 14 (API 34)"
+     ],
+     [
+      "Receiver",
+      "Any Enigma2 receiver with OpenWebif"
+     ],
+     [
+      "Languages",
+      "Arabic and English"
+     ],
+     [
+      "Package",
+      "com.abuarslan.boot"
+     ]
+    ]
+   },
    "shots": [
     "shots/multiboot-studio/1.jpg",
     "shots/multiboot-studio/2.jpg",
@@ -1866,8 +4440,8 @@
    "kind": "app",
    "ar": "سكن اليوم",
    "en": "Daily Skin",
-   "about_ar": "رتّب من الموبايل سكن كل يوم على الريسيفر.\n\n• بالدور: كل يوم اللي بعده\n• أو بأيام الأسبوع: كل يوم له سكنه\n• عجبك سكن؟ ثبّته بضغطة، وارجع للدور وقت ما تحب\n• شغّل أي سكن دلوقتي من مكانك\n• لو البلجن مش على الريسيفر، بيركّبه لوحده",
-   "about_en": "Arrange from the phone which skin the receiver wears each day.\n\n• In turn: every day the next one\n• Or by weekday: each day its own\n• Keep the one you like with one tap, and let it change again whenever you want\n• Use any skin at once from where you are\n• Installs the plug-in on the receiver if it is missing",
+   "about_ar": "جدول سكنات الأسبوع من هاتفك: رتّب ما يظهر على الريسيفر كل يوم بلمسات قليلة.\n\nالمميزات:\n• بالدور أو بالأيام: سكن بعد سكن، أو سكن ثابت لكل يوم من الأسبوع.\n• تثبيت بضغطة: أوقف التبديل على سكن أعجبك، وعد إلى الدور متى شئت.\n• تشغيل فوري: غيّر السكن الآن وأنت في مكانك.\n• يجهّز نفسه: يثبّت الإضافة على الريسيفر إن لم تكن موجودة.\n\nطريقة الاستخدام:\n1. افتح التطبيق، وسيجد الريسيفر على الشبكة وحده، ثم اكتب كلمة السر إن وُجدت.\n2. اختر «بالدور» أو «بأيام الأسبوع».\n3. حدد السكنات وترتيبها ثم احفظ.\n\nمعلومات مهمة:\n• ثبّت سكنين على الأقل من المتجر أولًا.",
+   "about_en": "The skins of your week on the phone: arrange what the receiver wears each day with a few touches.\n\nFeatures:\n• In turn or by weekday: One after another, or a certain skin for every day.\n• Hold with one touch: Stay with a skin you like, and go back to the turn whenever you want.\n• At once: Change the skin now, from where you sit.\n• Prepares itself: Installs its plug-in on the receiver when it is missing.\n\nHow to use:\n1. Open the app; it finds the receiver on the network by itself. Type its password if it has one.\n2. Choose “in turn” or “by weekday”.\n3. Pick the skins and their order, then save.\n\nGood to know:\n• Install at least two skins from the store first.",
    "news_ar": "نفس تأمين كلمة السر، بطريقة أبسط.",
    "news_en": "The same care for the password, in a simpler way.",
    "version": "1.8",
@@ -1896,6 +4470,108 @@
    ],
    "date": "2026-12-27",
    "icon": "icons/daily-skin-app.png",
+   "page_ar": {
+    "lead": "جدول سكنات الأسبوع من هاتفك: رتّب ما يظهر على الريسيفر كل يوم بلمسات قليلة.",
+    "more": [
+     [
+      "بالدور أو بالأيام",
+      "سكن بعد سكن، أو سكن ثابت لكل يوم من الأسبوع."
+     ],
+     [
+      "تثبيت بضغطة",
+      "أوقف التبديل على سكن أعجبك، وعد إلى الدور متى شئت."
+     ],
+     [
+      "تشغيل فوري",
+      "غيّر السكن الآن وأنت في مكانك."
+     ],
+     [
+      "يجهّز نفسه",
+      "يثبّت الإضافة على الريسيفر إن لم تكن موجودة."
+     ]
+    ],
+    "steps": [
+     "افتح التطبيق، وسيجد الريسيفر على الشبكة وحده، ثم اكتب كلمة السر إن وُجدت.",
+     "اختر «بالدور» أو «بأيام الأسبوع».",
+     "حدد السكنات وترتيبها ثم احفظ."
+    ],
+    "notes": [
+     "ثبّت سكنين على الأقل من المتجر أولًا."
+    ],
+    "tech": [
+     [
+      "نظام الهاتف",
+      "Android 5.0 أو أحدث (API 21)"
+     ],
+     [
+      "مبني على",
+      "Android 14 (API 34)"
+     ],
+     [
+      "الريسيفر",
+      "أي جهاز Enigma2 بواجهة OpenWebif"
+     ],
+     [
+      "اللغات",
+      "العربية والإنجليزية"
+     ],
+     [
+      "اسم الحزمة",
+      "com.abuarslan.daily"
+     ]
+    ]
+   },
+   "page_en": {
+    "lead": "The skins of your week on the phone: arrange what the receiver wears each day with a few touches.",
+    "more": [
+     [
+      "In turn or by weekday",
+      "One after another, or a certain skin for every day."
+     ],
+     [
+      "Hold with one touch",
+      "Stay with a skin you like, and go back to the turn whenever you want."
+     ],
+     [
+      "At once",
+      "Change the skin now, from where you sit."
+     ],
+     [
+      "Prepares itself",
+      "Installs its plug-in on the receiver when it is missing."
+     ]
+    ],
+    "steps": [
+     "Open the app; it finds the receiver on the network by itself. Type its password if it has one.",
+     "Choose “in turn” or “by weekday”.",
+     "Pick the skins and their order, then save."
+    ],
+    "notes": [
+     "Install at least two skins from the store first."
+    ],
+    "tech": [
+     [
+      "Phone",
+      "Android 5.0 or newer (API 21)"
+     ],
+     [
+      "Built for",
+      "Android 14 (API 34)"
+     ],
+     [
+      "Receiver",
+      "Any Enigma2 receiver with OpenWebif"
+     ],
+     [
+      "Languages",
+      "Arabic and English"
+     ],
+     [
+      "Package",
+      "com.abuarslan.daily"
+     ]
+    ]
+   },
    "shots": [
     "shots/daily-skin-app/1.jpg",
     "shots/daily-skin-app/2.jpg"
@@ -1910,8 +4586,8 @@
    "kind": "app",
    "ar": "الأذكار والمؤذن",
    "en": "Adhkar & Adhan",
-   "about_ar": "برنامج واحد للأذكار والمؤذن اللي على الريسيفر.\n\n• الأذكار: كل ربع أو نص ساعة أو ساعة، وتختار منهم اللي عايزه\n• المؤذن: لكل صلاة لوحدها، وتنبيه قبلها\n• ستة أذانات، لكل واحد صوته من موبايلك: الفجر والظهر والعصر والمغرب والعشاء والجمعة\n• مفيش حاجة منهم بتدخل في التسجيل",
-   "about_en": "One app for the remembrances and the call to prayer on the receiver.\n\n• Remembrances every quarter, half or whole hour; choose which\n• The sign for each prayer by itself, and one before it\n• Six calls aloud, each with its own sound from your phone: Fajr, Dhuhr, Asr, Maghrib, Isha and Friday\n• Nothing of it gets into a recording",
+   "about_ar": "تطبيق واحد للأذكار والمؤذن على الريسيفر: اختر الأذكار، وحدد التنبيهات، وأضف أذانًا بصوت تحبه.\n\nالمميزات:\n• الأذكار: تختار ما يظهر، وكل كم من الوقت.\n• المؤذن: تشغيل أو إيقاف كل صلاة وحدها، مع تنبيه قبلها.\n• ستة أصوات للأذان: ملف لكل من الفجر والظهر والعصر والمغرب والعشاء والجمعة.\n• بعيدًا عن التسجيل: لا تدخل الصورة ولا الصوت في تسجيلاتك.\n\nطريقة الاستخدام:\n1. افتح التطبيق، وسيجد الريسيفر على الشبكة وحده، ثم اكتب كلمة السر إن وُجدت.\n2. من صفحة الأذكار اختر الأذكار والمدة.\n3. من صفحة المؤذن اختر الصلوات، ثم اختر ملف الصوت من هاتفك.\n4. استخدم التجربة لتسمع وترى النتيجة على التلفزيون.\n\nمعلومات مهمة:\n• حجم ملف الأذان حتى 20 ميجابايت.\n• ملفات الأذان من اختيارك، ولا يأتي التطبيق بأصوات.",
+   "about_en": "One app for the remembrances and the adhan on the receiver: choose, set the signs, and add a call in a voice you love.\n\nFeatures:\n• Remembrances: Which ones appear, and how often.\n• The adhan: Each prayer on or off by itself, with a sign before it.\n• Six voices: A file for dawn, noon, afternoon, sunset, night and Friday.\n• Out of recordings: Neither picture nor sound gets into what you record.\n\nHow to use:\n1. Open the app; it finds the receiver on the network by itself. Type its password if it has one.\n2. On the page of the remembrances choose which and how often.\n3. On the page of the adhan choose the prayers, then a sound file from your phone.\n4. Use the trial to see and hear it on the television.\n\nGood to know:\n• A sound file may have up to 20 MB.\n• The files are your own; the app brings no voices.",
    "news_ar": "نفس تأمين كلمة السر، بطريقة أبسط.",
    "news_en": "The same care for the password, in a simpler way.",
    "version": "1.8",
@@ -1940,6 +4616,112 @@
    ],
    "date": "2026-12-27",
    "icon": "icons/adhkar-app.png",
+   "page_ar": {
+    "lead": "تطبيق واحد للأذكار والمؤذن على الريسيفر: اختر الأذكار، وحدد التنبيهات، وأضف أذانًا بصوت تحبه.",
+    "more": [
+     [
+      "الأذكار",
+      "تختار ما يظهر، وكل كم من الوقت."
+     ],
+     [
+      "المؤذن",
+      "تشغيل أو إيقاف كل صلاة وحدها، مع تنبيه قبلها."
+     ],
+     [
+      "ستة أصوات للأذان",
+      "ملف لكل من الفجر والظهر والعصر والمغرب والعشاء والجمعة."
+     ],
+     [
+      "بعيدًا عن التسجيل",
+      "لا تدخل الصورة ولا الصوت في تسجيلاتك."
+     ]
+    ],
+    "steps": [
+     "افتح التطبيق، وسيجد الريسيفر على الشبكة وحده، ثم اكتب كلمة السر إن وُجدت.",
+     "من صفحة الأذكار اختر الأذكار والمدة.",
+     "من صفحة المؤذن اختر الصلوات، ثم اختر ملف الصوت من هاتفك.",
+     "استخدم التجربة لتسمع وترى النتيجة على التلفزيون."
+    ],
+    "notes": [
+     "حجم ملف الأذان حتى 20 ميجابايت.",
+     "ملفات الأذان من اختيارك، ولا يأتي التطبيق بأصوات."
+    ],
+    "tech": [
+     [
+      "نظام الهاتف",
+      "Android 5.0 أو أحدث (API 21)"
+     ],
+     [
+      "مبني على",
+      "Android 14 (API 34)"
+     ],
+     [
+      "الريسيفر",
+      "أي جهاز Enigma2 بواجهة OpenWebif"
+     ],
+     [
+      "اللغات",
+      "العربية والإنجليزية"
+     ],
+     [
+      "اسم الحزمة",
+      "com.abuarslan.adhkar"
+     ]
+    ]
+   },
+   "page_en": {
+    "lead": "One app for the remembrances and the adhan on the receiver: choose, set the signs, and add a call in a voice you love.",
+    "more": [
+     [
+      "Remembrances",
+      "Which ones appear, and how often."
+     ],
+     [
+      "The adhan",
+      "Each prayer on or off by itself, with a sign before it."
+     ],
+     [
+      "Six voices",
+      "A file for dawn, noon, afternoon, sunset, night and Friday."
+     ],
+     [
+      "Out of recordings",
+      "Neither picture nor sound gets into what you record."
+     ]
+    ],
+    "steps": [
+     "Open the app; it finds the receiver on the network by itself. Type its password if it has one.",
+     "On the page of the remembrances choose which and how often.",
+     "On the page of the adhan choose the prayers, then a sound file from your phone.",
+     "Use the trial to see and hear it on the television."
+    ],
+    "notes": [
+     "A sound file may have up to 20 MB.",
+     "The files are your own; the app brings no voices."
+    ],
+    "tech": [
+     [
+      "Phone",
+      "Android 5.0 or newer (API 21)"
+     ],
+     [
+      "Built for",
+      "Android 14 (API 34)"
+     ],
+     [
+      "Receiver",
+      "Any Enigma2 receiver with OpenWebif"
+     ],
+     [
+      "Languages",
+      "Arabic and English"
+     ],
+     [
+      "Package",
+      "com.abuarslan.adhkar"
+     ]
+    ]
+   },
    "shots": [
     "shots/adhkar-app/1.jpg",
     "shots/adhkar-app/2.jpg"
@@ -1954,8 +4736,8 @@
    "kind": "plugin",
    "ar": "Inspector",
    "en": "Inspector",
-   "about_ar": "المفتش: وانت مش بتتفرج، بيلف لوحده على كل بلجنات أبو أرسلان وصفحات الشاشة الصغيرة والسكن الشغال، ويصور كل صفحة، ويقيس الكلام المقصوص والأخطاء والبطء.\n\nالتقرير بيطلع من برنامج Inspector على الموبايل. وأي زرار في الريموت بيوقفه.",
-   "about_en": "While nobody watches it goes by itself through all plug-ins of Abo Arslan, the pages of the front display and the skin in use, photographs every page and measures cut words, errors and slowness.\n\nThe app Inspector on the phone makes the report. Any key of the remote stops it.",
+   "about_ar": "مراجع آلي لأعمال أبو أرسلان على الريسيفر: يفتح كل صفحة ويصورها ويقيسها وأنت بعيد عن الشاشة.\n\nالمميزات:\n• جولة كاملة: الإضافات، وصفحات الشاشة الأمامية، والسكنات المركّبة واحدًا بعد الآخر.\n• فحص تلقائي: يكتشف الكلام المقصوص والأخطاء والصفحات البطيئة.\n• يعيد كل شيء: يرجع إلى سكنك وقناتك بعد الجولة.\n\nطريقة الاستخدام:\n1. ثبّته من هذه الصفحة ووافق على إعادة تشغيل واجهة الريسيفر.\n2. ثبّت تطبيق Inspector على الهاتف واضغط «ابدأ».\n3. اترك الريسيفر حتى ينتهي، ثم شارك التقرير.\n\nمعلومات مهمة:\n• أي زر في الريموت يوقف الجولة.\n• يراجع أعمالنا فقط، ولا يفتح إضافات الآخرين.",
+   "about_en": "An automatic reviewer of Abo Arslan's work on the receiver: it opens, photographs and measures every page while you are away.\n\nFeatures:\n• A whole tour: Plug-ins, the pages of the front display, and the installed skins one after another.\n• Finds by itself: Words that are cut off, errors and slow pages.\n• Puts everything back: Your skin and your channel return after the tour.\n\nHow to use:\n1. Install it from this page and agree to start the receiver's screen again.\n2. Install the Inspector app on the phone and press start.\n3. Leave the receiver until it is done, then share the report.\n\nGood to know:\n• Any key of the remote stops the tour.\n• It looks at our work only, never at the plug-ins of others.",
    "news_ar": "لفّة كل السكنات كانت بتقف بعد أول سكنة، اتصلحت. ولو صفحة عملت مشكلة بيعدّيها ويكمل.",
    "news_en": "The round through all the skins stopped after the first. Mended. A page that makes trouble is passed over.",
    "restart": true,
@@ -2026,6 +4808,110 @@
    ],
    "date": "2026-12-26",
    "icon": "icons/inspector.png",
+   "page_ar": {
+    "lead": "مراجع آلي لأعمال أبو أرسلان على الريسيفر: يفتح كل صفحة ويصورها ويقيسها وأنت بعيد عن الشاشة.",
+    "more": [
+     [
+      "جولة كاملة",
+      "الإضافات، وصفحات الشاشة الأمامية، والسكنات المركّبة واحدًا بعد الآخر."
+     ],
+     [
+      "فحص تلقائي",
+      "يكتشف الكلام المقصوص والأخطاء والصفحات البطيئة."
+     ],
+     [
+      "يعيد كل شيء",
+      "يرجع إلى سكنك وقناتك بعد الجولة."
+     ]
+    ],
+    "steps": [
+     "ثبّته من هذه الصفحة ووافق على إعادة تشغيل واجهة الريسيفر.",
+     "ثبّت تطبيق Inspector على الهاتف واضغط «ابدأ».",
+     "اترك الريسيفر حتى ينتهي، ثم شارك التقرير."
+    ],
+    "notes": [
+     "أي زر في الريموت يوقف الجولة.",
+     "يراجع أعمالنا فقط، ولا يفتح إضافات الآخرين."
+    ],
+    "tech": [
+     [
+      "الريسيفر",
+      "أجهزة Enigma2 (كل المعالجات)"
+     ],
+     [
+      "Python",
+      "من 3.12 إلى 3.14"
+     ],
+     [
+      "مجرّب فعليًا على",
+      "EGAMI 11.0، Python 3.13"
+     ],
+     [
+      "المساحة بعد التركيب",
+      "1 ميجابايت"
+     ],
+     [
+      "بعد التركيب",
+      "إعادة تشغيل الواجهة فقط"
+     ],
+     [
+      "اسم الحزمة",
+      "enigma2-plugin-extensions-inspector"
+     ]
+    ]
+   },
+   "page_en": {
+    "lead": "An automatic reviewer of Abo Arslan's work on the receiver: it opens, photographs and measures every page while you are away.",
+    "more": [
+     [
+      "A whole tour",
+      "Plug-ins, the pages of the front display, and the installed skins one after another."
+     ],
+     [
+      "Finds by itself",
+      "Words that are cut off, errors and slow pages."
+     ],
+     [
+      "Puts everything back",
+      "Your skin and your channel return after the tour."
+     ]
+    ],
+    "steps": [
+     "Install it from this page and agree to start the receiver's screen again.",
+     "Install the Inspector app on the phone and press start.",
+     "Leave the receiver until it is done, then share the report."
+    ],
+    "notes": [
+     "Any key of the remote stops the tour.",
+     "It looks at our work only, never at the plug-ins of others."
+    ],
+    "tech": [
+     [
+      "Receiver",
+      "Enigma2 receivers (every processor)"
+     ],
+     [
+      "Python",
+      "3.12 to 3.14"
+     ],
+     [
+      "Tried on",
+      "EGAMI 11.0, Python 3.13"
+     ],
+     [
+      "Room it takes",
+      "1 MB"
+     ],
+     [
+      "After installing",
+      "Only the screen starts again"
+     ],
+     [
+      "Package",
+      "enigma2-plugin-extensions-inspector"
+     ]
+    ]
+   },
    "shots": [
     "shots/inspector/1.jpg",
     "shots/inspector/2.jpg"
@@ -2040,8 +4926,8 @@
    "kind": "app",
    "ar": "الريسيفر لايف",
    "en": "Receiver Live",
-   "about_ar": "شاشة الريسيفر على موبايلك لايف بقوايمها، وتتحكم فيه بالريموت، في البيت أو من برا.\n\n• صورة القناة وصوتها، وفوقها قوايم الريسيفر\n• شاشة كاملة والزراير على الجنب، والسحب واللمس بدل الأسهم وOK\n• تختار الجودة على قد باقتك، وعداد بيقولك استهلكت كام\n• القنوات المشفرة والـ IPTV بتظهر صور متتابعة\n• تكتب من كيبورد الموبايل على شاشة الريسيفر\n• من برا البيت: محتاج Tailscale على الريسيفر والموبايل",
-   "about_en": "The screen of the receiver live on your phone, menus included, with its remote control, at home or away.\n\n• The channel with sound, and the menus of the receiver over it\n• Full screen with keys at the sides; swipes and taps instead of arrows and OK\n• The quality fits your data plan, and a counter tells what was used\n• Locked and IPTV channels are shown as single pictures\n• Type on the receiver with the keyboard of the phone\n• From outside: needs Tailscale on the receiver and on the phone",
+   "about_ar": "شاشة الريسيفر بين يديك أينما كنت: ترى ما يظهر على التلفزيون بصوته وقوائمه، وتتحكم فيه مباشرة.\n\nالمميزات:\n• بث حي بالقوائم: صورة القناة وصوتها، وفوقها قوائم الريسيفر كما تظهر على التلفزيون.\n• ريموت كامل: أزرار تحت الصورة، أو على جانبيها في الشاشة الكاملة.\n• تحكم باللمس: اسحب للتنقل، واضغط للاختيار، وضغطة طويلة للخروج.\n• جودة تناسب باقتك: من صور متتابعة إلى الجودة الأصلية، مع عداد للاستهلاك.\n• كتابة من الهاتف: اكتب بلوحة مفاتيح هاتفك في خانات الريسيفر.\n\nطريقة الاستخدام:\n1. افتح التطبيق، وسيجد الريسيفر على الشبكة وحده، ثم اكتب كلمة السر إن وُجدت.\n2. اختر الجودة: «وسط» مناسبة خارج المنزل، و«الأصلي» داخله.\n3. اضغط «كبّر» للشاشة الكاملة.\n4. من خارج المنزل: شغّل Tailscale على الهاتف قبل فتح التطبيق.\n\nمعلومات مهمة:\n• الشاشة هي شاشة التلفزيون نفسه، فما تغيّره يتغير أمام من في المنزل.\n• القنوات التي لا يصل بثها وقنوات IPTV تظهر صورًا متتابعة دون صوت.\n• اترك الريسيفر في وضع الاستعداد لا مغلقًا تمامًا إن أردت تشغيله من بعيد.",
+   "about_en": "The screen of the receiver in your hand wherever you are: see what the television shows, with sound and menus, and control it.\n\nFeatures:\n• Live, with the menus: The channel with its sound, and the receiver's menus over it as on the television.\n• A full remote: Keys under the picture, or at its sides in full screen.\n• By touch: Swipe to move, tap to choose, press long to leave.\n• Quality for your data plan: From single pictures to the original, with a counter of what was used.\n• Type on the phone: Write into the fields of the receiver with the keyboard of the phone.\n\nHow to use:\n1. Open the app; it finds the receiver on the network by itself. Type its password if it has one.\n2. Choose the quality: Middle suits outside, Original suits home.\n3. Press Full for the whole screen.\n4. From outside: switch Tailscale on before you open the app.\n\nGood to know:\n• It is the screen of the television itself, so what you change also changes for those at home.\n• Channels whose stream does not come, and IPTV, show as single pictures without sound.\n• Leave the receiver in standby, not off, if you want to wake it from afar.",
    "news_ar": "نفس تأمين كلمة السر، بطريقة أبسط.",
    "news_en": "The same care for the password, in a simpler way.",
    "version": "1.6",
@@ -2070,6 +4956,122 @@
    ],
    "date": "2026-12-27",
    "icon": "icons/receiver-live.png",
+   "page_ar": {
+    "lead": "شاشة الريسيفر بين يديك أينما كنت: ترى ما يظهر على التلفزيون بصوته وقوائمه، وتتحكم فيه مباشرة.",
+    "more": [
+     [
+      "بث حي بالقوائم",
+      "صورة القناة وصوتها، وفوقها قوائم الريسيفر كما تظهر على التلفزيون."
+     ],
+     [
+      "ريموت كامل",
+      "أزرار تحت الصورة، أو على جانبيها في الشاشة الكاملة."
+     ],
+     [
+      "تحكم باللمس",
+      "اسحب للتنقل، واضغط للاختيار، وضغطة طويلة للخروج."
+     ],
+     [
+      "جودة تناسب باقتك",
+      "من صور متتابعة إلى الجودة الأصلية، مع عداد للاستهلاك."
+     ],
+     [
+      "كتابة من الهاتف",
+      "اكتب بلوحة مفاتيح هاتفك في خانات الريسيفر."
+     ]
+    ],
+    "steps": [
+     "افتح التطبيق، وسيجد الريسيفر على الشبكة وحده، ثم اكتب كلمة السر إن وُجدت.",
+     "اختر الجودة: «وسط» مناسبة خارج المنزل، و«الأصلي» داخله.",
+     "اضغط «كبّر» للشاشة الكاملة.",
+     "من خارج المنزل: شغّل Tailscale على الهاتف قبل فتح التطبيق."
+    ],
+    "notes": [
+     "الشاشة هي شاشة التلفزيون نفسه، فما تغيّره يتغير أمام من في المنزل.",
+     "القنوات التي لا يصل بثها وقنوات IPTV تظهر صورًا متتابعة دون صوت.",
+     "اترك الريسيفر في وضع الاستعداد لا مغلقًا تمامًا إن أردت تشغيله من بعيد."
+    ],
+    "tech": [
+     [
+      "نظام الهاتف",
+      "Android 5.0 أو أحدث (API 21)"
+     ],
+     [
+      "مبني على",
+      "Android 14 (API 34)"
+     ],
+     [
+      "الريسيفر",
+      "أي جهاز Enigma2 بواجهة OpenWebif"
+     ],
+     [
+      "اللغات",
+      "العربية والإنجليزية"
+     ],
+     [
+      "اسم الحزمة",
+      "com.abuarslan.live"
+     ]
+    ]
+   },
+   "page_en": {
+    "lead": "The screen of the receiver in your hand wherever you are: see what the television shows, with sound and menus, and control it.",
+    "more": [
+     [
+      "Live, with the menus",
+      "The channel with its sound, and the receiver's menus over it as on the television."
+     ],
+     [
+      "A full remote",
+      "Keys under the picture, or at its sides in full screen."
+     ],
+     [
+      "By touch",
+      "Swipe to move, tap to choose, press long to leave."
+     ],
+     [
+      "Quality for your data plan",
+      "From single pictures to the original, with a counter of what was used."
+     ],
+     [
+      "Type on the phone",
+      "Write into the fields of the receiver with the keyboard of the phone."
+     ]
+    ],
+    "steps": [
+     "Open the app; it finds the receiver on the network by itself. Type its password if it has one.",
+     "Choose the quality: Middle suits outside, Original suits home.",
+     "Press Full for the whole screen.",
+     "From outside: switch Tailscale on before you open the app."
+    ],
+    "notes": [
+     "It is the screen of the television itself, so what you change also changes for those at home.",
+     "Channels whose stream does not come, and IPTV, show as single pictures without sound.",
+     "Leave the receiver in standby, not off, if you want to wake it from afar."
+    ],
+    "tech": [
+     [
+      "Phone",
+      "Android 5.0 or newer (API 21)"
+     ],
+     [
+      "Built for",
+      "Android 14 (API 34)"
+     ],
+     [
+      "Receiver",
+      "Any Enigma2 receiver with OpenWebif"
+     ],
+     [
+      "Languages",
+      "Arabic and English"
+     ],
+     [
+      "Package",
+      "com.abuarslan.live"
+     ]
+    ]
+   },
    "shots": [
     "shots/receiver-live/1.jpg"
    ],
@@ -2082,8 +5084,8 @@
    "kind": "app",
    "ar": "المفتش",
    "en": "Inspector",
-   "about_ar": "دوس ابدأ وسيب الريسيفر: بيلف لوحده على كل شغل أبو أرسلان ويصوره، وانت تاخد تقرير PDF واحد تبعته لـ Claude.\n\n• البلجنات، والشاشة الصغيرة، وصفحات السكن\n• الكلام المقصوص، والأخطاء، والصفحات البطيئة، والإصدارات القديمة\n• بيكمل حتى لو قفلت البرنامج\n• بيركّب بلجنه على الريسيفر لوحده",
-   "about_en": "Press start and leave the receiver: it goes by itself through all the work of Abo Arslan and photographs it, and you get one PDF for Claude.\n\n• Plug-ins, front display and the pages of the skin\n• Cut words, errors, slow pages and old versions\n• Goes on when the app is closed\n• Installs its plug-in on the receiver by itself",
+   "about_ar": "اضغط «ابدأ» واترك الريسيفر: جولة كاملة على أعمال أبو أرسلان، وتقرير PDF مصوّر جاهز للإرسال.\n\nالمميزات:\n• تقرير واحد: كل الصفحات بصورها وملاحظاتها في ملف PDF.\n• يكتشف العيوب: كلام مقصوص، وأخطاء، وبطء، وإصدارات قديمة.\n• يكمل وحده: تستمر الجولة حتى لو أغلقت التطبيق.\n\nطريقة الاستخدام:\n1. افتح التطبيق، وسيجد الريسيفر على الشبكة وحده، ثم اكتب كلمة السر إن وُجدت.\n2. حدد ما تريد مراجعته واضغط «ابدأ».\n3. بعد انتهاء الجولة افتح التقرير وشاركه.\n\nمعلومات مهمة:\n• اختر وقتًا لا يشاهد فيه أحد التلفزيون.",
+   "about_en": "Press start and leave the receiver: a whole tour of Abo Arslan's work, and an illustrated PDF report ready to send.\n\nFeatures:\n• One report: Every page with its picture and remarks in a PDF.\n• Finds faults: Words cut off, errors, slowness and old versions.\n• Goes on alone: The tour continues even when you close the app.\n\nHow to use:\n1. Open the app; it finds the receiver on the network by itself. Type its password if it has one.\n2. Choose what to review and press start.\n3. When the tour is over, open the report and share it.\n\nGood to know:\n• Choose a time when nobody is watching.",
    "news_ar": "نفس تأمين كلمة السر، بطريقة أبسط.",
    "news_en": "The same care for the password, in a simpler way.",
    "version": "1.4",
@@ -2112,6 +5114,100 @@
    ],
    "date": "2026-12-27",
    "icon": "icons/inspector-app.png",
+   "page_ar": {
+    "lead": "اضغط «ابدأ» واترك الريسيفر: جولة كاملة على أعمال أبو أرسلان، وتقرير PDF مصوّر جاهز للإرسال.",
+    "more": [
+     [
+      "تقرير واحد",
+      "كل الصفحات بصورها وملاحظاتها في ملف PDF."
+     ],
+     [
+      "يكتشف العيوب",
+      "كلام مقصوص، وأخطاء، وبطء، وإصدارات قديمة."
+     ],
+     [
+      "يكمل وحده",
+      "تستمر الجولة حتى لو أغلقت التطبيق."
+     ]
+    ],
+    "steps": [
+     "افتح التطبيق، وسيجد الريسيفر على الشبكة وحده، ثم اكتب كلمة السر إن وُجدت.",
+     "حدد ما تريد مراجعته واضغط «ابدأ».",
+     "بعد انتهاء الجولة افتح التقرير وشاركه."
+    ],
+    "notes": [
+     "اختر وقتًا لا يشاهد فيه أحد التلفزيون."
+    ],
+    "tech": [
+     [
+      "نظام الهاتف",
+      "Android 5.0 أو أحدث (API 21)"
+     ],
+     [
+      "مبني على",
+      "Android 14 (API 34)"
+     ],
+     [
+      "الريسيفر",
+      "أي جهاز Enigma2 بواجهة OpenWebif"
+     ],
+     [
+      "اللغات",
+      "العربية والإنجليزية"
+     ],
+     [
+      "اسم الحزمة",
+      "com.abuarslan.inspector"
+     ]
+    ]
+   },
+   "page_en": {
+    "lead": "Press start and leave the receiver: a whole tour of Abo Arslan's work, and an illustrated PDF report ready to send.",
+    "more": [
+     [
+      "One report",
+      "Every page with its picture and remarks in a PDF."
+     ],
+     [
+      "Finds faults",
+      "Words cut off, errors, slowness and old versions."
+     ],
+     [
+      "Goes on alone",
+      "The tour continues even when you close the app."
+     ]
+    ],
+    "steps": [
+     "Open the app; it finds the receiver on the network by itself. Type its password if it has one.",
+     "Choose what to review and press start.",
+     "When the tour is over, open the report and share it."
+    ],
+    "notes": [
+     "Choose a time when nobody is watching."
+    ],
+    "tech": [
+     [
+      "Phone",
+      "Android 5.0 or newer (API 21)"
+     ],
+     [
+      "Built for",
+      "Android 14 (API 34)"
+     ],
+     [
+      "Receiver",
+      "Any Enigma2 receiver with OpenWebif"
+     ],
+     [
+      "Languages",
+      "Arabic and English"
+     ],
+     [
+      "Package",
+      "com.abuarslan.inspector"
+     ]
+    ]
+   },
    "shots": [
     "shots/inspector-app/1.jpg",
     "shots/inspector-app/2.jpg"
@@ -2126,8 +5222,8 @@
    "kind": "app",
    "ar": "Quick Shot",
    "en": "Quick Shot",
-   "about_ar": "زرار عايم فوق كل البرامج، فيه أربع زراير: صورة أو فيديو للموبايل، وصورة أو فيديو لشاشة الريسيفر.\n\n• تسحبه لأي مكان، وتغير حجمه ووضوحه\n• كله بيتحفظ في المعرض\n• كذا صورة تتبعت مرة واحدة\n• مع كل فيديو ملخص في صورة واحدة تتبعت لـ Claude\n• فيديو الريسيفر صور ورا بعض من غير صوت، مناسب للقوايم",
-   "about_en": "A floating key over every app with four keys in it: a picture or a film of the phone, a picture or a film of the television.\n\n• Draw it anywhere, change its size and clearness\n• Everything is kept in the gallery\n• Several pictures go out at once\n• Each film comes with one picture that sums it up, for Claude\n• The film of the television is a row of pictures without sound, good for menus",
+   "about_ar": "زر عائم فوق كل التطبيقات يصوّر شاشة هاتفك أو شاشة الريسيفر، صورة أو فيديو، بلمسة واحدة.\n\nالمميزات:\n• أربع لمسات: صورة للهاتف، وفيديو للهاتف، وصورة للريسيفر، وفيديو للريسيفر.\n• يتبعك أينما كنت: اسحبه إلى أي مكان، وغيّر حجمه وشفافيته.\n• مشاركة سريعة: عدة صور في مرة واحدة، ومع كل فيديو ملخص في صورة.\n• محفوظ في المعرض: كل ما تلتقطه تجده في معرض الهاتف.\n\nطريقة الاستخدام:\n1. افتح التطبيق ووافق على الظهور فوق التطبيقات الأخرى.\n2. اضغط الزر العائم ثم اختر ما تريد تصويره.\n3. شارك مباشرة، أو ارجع إليه لاحقًا في المعرض.\n\nمعلومات مهمة:\n• فيديو الريسيفر صور متتابعة دون صوت، ومناسب لتصوير القوائم.\n• فيديو الهاتف يحتاج إلى موافقتك على تصوير الشاشة.",
+   "about_en": "A floating button over all apps that takes the screen of your phone or of the receiver, as a picture or a video, with one touch.\n\nFeatures:\n• Four touches: A picture or a video of the phone, a picture or a video of the receiver.\n• Always there: Drag it anywhere, and change its size and transparency.\n• Quick to share: Several pictures at once, and a summary picture with every video.\n• In the gallery: All that you take is found in the gallery of the phone.\n\nHow to use:\n1. Open the app and allow it to appear over other apps.\n2. Touch the floating button and choose what to take.\n3. Share at once, or find it later in the gallery.\n\nGood to know:\n• The receiver's video is a row of pictures without sound, made for menus.\n• A video of the phone needs your consent to record the screen.",
    "news_ar": "نفس تأمين كلمة السر، بطريقة أبسط.",
    "news_en": "The same care for the password, in a simpler way.",
    "version": "1.6",
@@ -2156,6 +5252,110 @@
    ],
    "date": "2026-12-27",
    "icon": "icons/quick-shot.png",
+   "page_ar": {
+    "lead": "زر عائم فوق كل التطبيقات يصوّر شاشة هاتفك أو شاشة الريسيفر، صورة أو فيديو، بلمسة واحدة.",
+    "more": [
+     [
+      "أربع لمسات",
+      "صورة للهاتف، وفيديو للهاتف، وصورة للريسيفر، وفيديو للريسيفر."
+     ],
+     [
+      "يتبعك أينما كنت",
+      "اسحبه إلى أي مكان، وغيّر حجمه وشفافيته."
+     ],
+     [
+      "مشاركة سريعة",
+      "عدة صور في مرة واحدة، ومع كل فيديو ملخص في صورة."
+     ],
+     [
+      "محفوظ في المعرض",
+      "كل ما تلتقطه تجده في معرض الهاتف."
+     ]
+    ],
+    "steps": [
+     "افتح التطبيق ووافق على الظهور فوق التطبيقات الأخرى.",
+     "اضغط الزر العائم ثم اختر ما تريد تصويره.",
+     "شارك مباشرة، أو ارجع إليه لاحقًا في المعرض."
+    ],
+    "notes": [
+     "فيديو الريسيفر صور متتابعة دون صوت، ومناسب لتصوير القوائم.",
+     "فيديو الهاتف يحتاج إلى موافقتك على تصوير الشاشة."
+    ],
+    "tech": [
+     [
+      "نظام الهاتف",
+      "Android 5.0 أو أحدث (API 21)"
+     ],
+     [
+      "مبني على",
+      "Android 14 (API 34)"
+     ],
+     [
+      "الريسيفر",
+      "أي جهاز Enigma2 بواجهة OpenWebif"
+     ],
+     [
+      "اللغات",
+      "العربية والإنجليزية"
+     ],
+     [
+      "اسم الحزمة",
+      "com.abuarslan.snap"
+     ]
+    ]
+   },
+   "page_en": {
+    "lead": "A floating button over all apps that takes the screen of your phone or of the receiver, as a picture or a video, with one touch.",
+    "more": [
+     [
+      "Four touches",
+      "A picture or a video of the phone, a picture or a video of the receiver."
+     ],
+     [
+      "Always there",
+      "Drag it anywhere, and change its size and transparency."
+     ],
+     [
+      "Quick to share",
+      "Several pictures at once, and a summary picture with every video."
+     ],
+     [
+      "In the gallery",
+      "All that you take is found in the gallery of the phone."
+     ]
+    ],
+    "steps": [
+     "Open the app and allow it to appear over other apps.",
+     "Touch the floating button and choose what to take.",
+     "Share at once, or find it later in the gallery."
+    ],
+    "notes": [
+     "The receiver's video is a row of pictures without sound, made for menus.",
+     "A video of the phone needs your consent to record the screen."
+    ],
+    "tech": [
+     [
+      "Phone",
+      "Android 5.0 or newer (API 21)"
+     ],
+     [
+      "Built for",
+      "Android 14 (API 34)"
+     ],
+     [
+      "Receiver",
+      "Any Enigma2 receiver with OpenWebif"
+     ],
+     [
+      "Languages",
+      "Arabic and English"
+     ],
+     [
+      "Package",
+      "com.abuarslan.snap"
+     ]
+    ]
+   },
    "shots": [
     "shots/quick-shot/1.jpg"
    ],
@@ -2168,8 +5368,8 @@
    "kind": "app",
    "ar": "Nile Player",
    "en": "Nile Player",
-   "about_ar": "اختار من الموبايل، ويشتغل على التليفزيون أو على الموبايل نفسه.\n\n• تصفح هارد الريسيفر أو هارد الشبكة (WD)، وشغّل أفلام وأغاني وصور\n• قوايم M3U من لينك أو ملف، بالباقات والبحث\n• تقديم وترجيع وصوت ولغة وترجمة وعشوائي وتكرار\n• يقف لوحده بعد وقت تحدده\n• بيركّب المشغل على الريسيفر لوحده",
-   "about_en": "Choose on the phone; it plays on the television or on the phone itself.\n\n• Browse the disk of the receiver or a network disk (WD): films, songs, pictures\n• M3U lists from a link or a file, with groups and search\n• Seeking, volume, sound language, subtitles, shuffle, repeat\n• Stops by itself when you say\n• Installs the player on the receiver by itself",
+   "about_ar": "مكتبتك كلها على هاتفك: اختر الفيلم أو الأغنية أو القناة، وشغّلها على التلفزيون أو على الهاتف نفسه.\n\nالمميزات:\n• أين تشغّل؟: على التلفزيون أو على الهاتف، والاختيار لك كل مرة.\n• كل أماكن ملفاتك: قرص الريسيفر، وقرص الشبكة، وذاكرة الهاتف.\n• قوائم M3U: من رابط أو ملف، بالباقات والبحث السريع.\n• تحكم كامل: تقديم وترجيع، ولغة وترجمة، وعشوائي وتكرار، ومؤقت للنوم.\n• قنوات بديلة: اربط قناة على القمر بقناة IPTV تحل محلها.\n\nطريقة الاستخدام:\n1. افتح التطبيق، وسيجد الريسيفر على الشبكة وحده، ثم اكتب كلمة السر إن وُجدت.\n2. تصفح المجلدات أو افتح قائمة M3U من عندك.\n3. اختر التلفزيون أو الهاتف ثم اضغط على الملف.\n\nمعلومات مهمة:\n• يثبّت المشغل على الريسيفر وحده إن لم يكن موجودًا.\n• القوائم والاشتراكات من عندك، ولا يأتي التطبيق بأي قنوات.",
+   "about_en": "Your whole library on the phone: choose a film, a song or a channel, and play it on the television or on the phone itself.\n\nFeatures:\n• Where to?: On the television or on the phone, as you choose each time.\n• Wherever your files are: The receiver's disk, a network disk, or the phone.\n• M3U lists: From a link or a file, with groups and a quick search.\n• Full control: Forward and back, language and subtitles, shuffle and repeat, and a sleep timer.\n• Stand-in channels: Join a satellite channel to an IPTV channel that takes its place.\n\nHow to use:\n1. Open the app; it finds the receiver on the network by itself. Type its password if it has one.\n2. Browse the folders, or open an M3U list of your own.\n3. Choose television or phone, then touch a file.\n\nGood to know:\n• It installs its player on the receiver when it is missing.\n• Lists and subscriptions are your own; the app brings no channels.",
    "news_ar": "نفس تأمين كلمة السر، بطريقة أبسط.",
    "news_en": "The same care for the password, in a simpler way.",
    "version": "1.24",
@@ -2198,6 +5398,118 @@
    ],
    "date": "2026-12-27",
    "icon": "icons/nile-player-app.png",
+   "page_ar": {
+    "lead": "مكتبتك كلها على هاتفك: اختر الفيلم أو الأغنية أو القناة، وشغّلها على التلفزيون أو على الهاتف نفسه.",
+    "more": [
+     [
+      "أين تشغّل؟",
+      "على التلفزيون أو على الهاتف، والاختيار لك كل مرة."
+     ],
+     [
+      "كل أماكن ملفاتك",
+      "قرص الريسيفر، وقرص الشبكة، وذاكرة الهاتف."
+     ],
+     [
+      "قوائم M3U",
+      "من رابط أو ملف، بالباقات والبحث السريع."
+     ],
+     [
+      "تحكم كامل",
+      "تقديم وترجيع، ولغة وترجمة، وعشوائي وتكرار، ومؤقت للنوم."
+     ],
+     [
+      "قنوات بديلة",
+      "اربط قناة على القمر بقناة IPTV تحل محلها."
+     ]
+    ],
+    "steps": [
+     "افتح التطبيق، وسيجد الريسيفر على الشبكة وحده، ثم اكتب كلمة السر إن وُجدت.",
+     "تصفح المجلدات أو افتح قائمة M3U من عندك.",
+     "اختر التلفزيون أو الهاتف ثم اضغط على الملف."
+    ],
+    "notes": [
+     "يثبّت المشغل على الريسيفر وحده إن لم يكن موجودًا.",
+     "القوائم والاشتراكات من عندك، ولا يأتي التطبيق بأي قنوات."
+    ],
+    "tech": [
+     [
+      "نظام الهاتف",
+      "Android 5.0 أو أحدث (API 21)"
+     ],
+     [
+      "مبني على",
+      "Android 14 (API 34)"
+     ],
+     [
+      "الريسيفر",
+      "أي جهاز Enigma2 بواجهة OpenWebif"
+     ],
+     [
+      "اللغات",
+      "العربية والإنجليزية"
+     ],
+     [
+      "اسم الحزمة",
+      "com.abuarslan.player"
+     ]
+    ]
+   },
+   "page_en": {
+    "lead": "Your whole library on the phone: choose a film, a song or a channel, and play it on the television or on the phone itself.",
+    "more": [
+     [
+      "Where to?",
+      "On the television or on the phone, as you choose each time."
+     ],
+     [
+      "Wherever your files are",
+      "The receiver's disk, a network disk, or the phone."
+     ],
+     [
+      "M3U lists",
+      "From a link or a file, with groups and a quick search."
+     ],
+     [
+      "Full control",
+      "Forward and back, language and subtitles, shuffle and repeat, and a sleep timer."
+     ],
+     [
+      "Stand-in channels",
+      "Join a satellite channel to an IPTV channel that takes its place."
+     ]
+    ],
+    "steps": [
+     "Open the app; it finds the receiver on the network by itself. Type its password if it has one.",
+     "Browse the folders, or open an M3U list of your own.",
+     "Choose television or phone, then touch a file."
+    ],
+    "notes": [
+     "It installs its player on the receiver when it is missing.",
+     "Lists and subscriptions are your own; the app brings no channels."
+    ],
+    "tech": [
+     [
+      "Phone",
+      "Android 5.0 or newer (API 21)"
+     ],
+     [
+      "Built for",
+      "Android 14 (API 34)"
+     ],
+     [
+      "Receiver",
+      "Any Enigma2 receiver with OpenWebif"
+     ],
+     [
+      "Languages",
+      "Arabic and English"
+     ],
+     [
+      "Package",
+      "com.abuarslan.player"
+     ]
+    ]
+   },
    "shots": [
     "shots/nile-player-app/1.jpg",
     "shots/nile-player-app/2.jpg",
@@ -2218,8 +5530,8 @@
    "kind": "app",
    "ar": "Dish Studio",
    "en": "Dish Studio",
-   "about_ar": "كل حاجة تخص الطبق في برنامج لوحده، ويفتح على الإشارة على طول.\n\n• كاشف الإشارة لحظة بلحظة، بصوت، وبوضع السطح للي فوق جنب الطبق\n• مسح كل ترددات القمر، وتقرير PDF\n• المواتير التلاتة: السكيو واللينس والفيد هورن، والأوضاع المحفوظة",
-   "about_en": "Everything about the dish in an app of its own that opens on the signal.\n\n• The signal moment by moment, with sound, and a roof mode for whoever stands at the dish\n• A scan of all frequencies of the satellite, and a PDF report\n• The three motors: skew, lens and feedhorn, with their saved positions",
+   "about_ar": "رفيقك فوق السطح: قياس الإشارة لحظة بلحظة وأنت تضبط الطبق، ومسح كامل للقمر، وتحكم في المواتير.\n\nالمميزات:\n• كاشف إشارة حي: أرقام كبيرة وصوت يتغير مع الإشارة، فلا تحتاج إلى النظر للشاشة.\n• وضع السطح: عرض واضح مناسب للعمل بجانب الطبق.\n• مسح القمر: كل الترددات في صورة واحدة، مع تقرير PDF.\n• رصيد الإشارة وGX: كم يتبقى قبل التقطيع، وما يقابله على أجهزة GX.\n• المواتير الثلاثة: تحريك وحفظ أوضاع السكيو واللينس والفيد هورن.\n\nطريقة الاستخدام:\n1. افتح التطبيق، وسيجد الريسيفر على الشبكة وحده، ثم اكتب كلمة السر إن وُجدت.\n2. اختر قناة أو ترددًا على القمر المطلوب.\n3. حرّك الطبق ببطء حتى أعلى رقم، ثم ثبّته.\n4. أجرِ مسحًا كاملًا للتأكد من كل الترددات.\n\nمعلومات مهمة:\n• المواتير تحتاج إلى إضافة Ultimate Signal 3X على الريسيفر.",
+   "about_en": "Your companion on the roof: the signal live while you align the dish, a scan of the whole satellite, and control of the motors.\n\nFeatures:\n• A live sat finder: Large numbers and a sound that follows the signal, so you need not look.\n• Roof mode: A clear display for working beside the dish.\n• Scan of a satellite: Every frequency in one picture, with a PDF report.\n• Signal credit and GX: How much is left before it breaks up, and what a GX receiver would tell.\n• The three motors: Move skew, lens and feedhorn, and save their places.\n\nHow to use:\n1. Open the app; it finds the receiver on the network by itself. Type its password if it has one.\n2. Choose a channel or a frequency of the satellite.\n3. Move the dish slowly to the highest number, then fix it.\n4. Scan the whole satellite to check every frequency.\n\nGood to know:\n• The motors need the plug-in Ultimate Signal 3X on the receiver.",
    "news_ar": "نفس تأمين كلمة السر، بطريقة أبسط.",
    "news_en": "The same care for the password, in a simpler way.",
    "version": "1.9",
@@ -2248,6 +5560,118 @@
    ],
    "date": "2026-12-27",
    "icon": "icons/dish-studio.png",
+   "page_ar": {
+    "lead": "رفيقك فوق السطح: قياس الإشارة لحظة بلحظة وأنت تضبط الطبق، ومسح كامل للقمر، وتحكم في المواتير.",
+    "more": [
+     [
+      "كاشف إشارة حي",
+      "أرقام كبيرة وصوت يتغير مع الإشارة، فلا تحتاج إلى النظر للشاشة."
+     ],
+     [
+      "وضع السطح",
+      "عرض واضح مناسب للعمل بجانب الطبق."
+     ],
+     [
+      "مسح القمر",
+      "كل الترددات في صورة واحدة، مع تقرير PDF."
+     ],
+     [
+      "رصيد الإشارة وGX",
+      "كم يتبقى قبل التقطيع، وما يقابله على أجهزة GX."
+     ],
+     [
+      "المواتير الثلاثة",
+      "تحريك وحفظ أوضاع السكيو واللينس والفيد هورن."
+     ]
+    ],
+    "steps": [
+     "افتح التطبيق، وسيجد الريسيفر على الشبكة وحده، ثم اكتب كلمة السر إن وُجدت.",
+     "اختر قناة أو ترددًا على القمر المطلوب.",
+     "حرّك الطبق ببطء حتى أعلى رقم، ثم ثبّته.",
+     "أجرِ مسحًا كاملًا للتأكد من كل الترددات."
+    ],
+    "notes": [
+     "المواتير تحتاج إلى إضافة Ultimate Signal 3X على الريسيفر."
+    ],
+    "tech": [
+     [
+      "نظام الهاتف",
+      "Android 5.0 أو أحدث (API 21)"
+     ],
+     [
+      "مبني على",
+      "Android 14 (API 34)"
+     ],
+     [
+      "الريسيفر",
+      "أي جهاز Enigma2 بواجهة OpenWebif"
+     ],
+     [
+      "اللغات",
+      "العربية والإنجليزية"
+     ],
+     [
+      "اسم الحزمة",
+      "com.abuarslan.dish"
+     ]
+    ]
+   },
+   "page_en": {
+    "lead": "Your companion on the roof: the signal live while you align the dish, a scan of the whole satellite, and control of the motors.",
+    "more": [
+     [
+      "A live sat finder",
+      "Large numbers and a sound that follows the signal, so you need not look."
+     ],
+     [
+      "Roof mode",
+      "A clear display for working beside the dish."
+     ],
+     [
+      "Scan of a satellite",
+      "Every frequency in one picture, with a PDF report."
+     ],
+     [
+      "Signal credit and GX",
+      "How much is left before it breaks up, and what a GX receiver would tell."
+     ],
+     [
+      "The three motors",
+      "Move skew, lens and feedhorn, and save their places."
+     ]
+    ],
+    "steps": [
+     "Open the app; it finds the receiver on the network by itself. Type its password if it has one.",
+     "Choose a channel or a frequency of the satellite.",
+     "Move the dish slowly to the highest number, then fix it.",
+     "Scan the whole satellite to check every frequency."
+    ],
+    "notes": [
+     "The motors need the plug-in Ultimate Signal 3X on the receiver."
+    ],
+    "tech": [
+     [
+      "Phone",
+      "Android 5.0 or newer (API 21)"
+     ],
+     [
+      "Built for",
+      "Android 14 (API 34)"
+     ],
+     [
+      "Receiver",
+      "Any Enigma2 receiver with OpenWebif"
+     ],
+     [
+      "Languages",
+      "Arabic and English"
+     ],
+     [
+      "Package",
+      "com.abuarslan.dish"
+     ]
+    ]
+   },
    "shots": [
     "shots/dish-studio/1.jpg",
     "shots/dish-studio/2.jpg",
@@ -2264,8 +5688,8 @@
    "kind": "app",
    "ar": "Channel Studio",
    "en": "Channel Studio",
-   "about_ar": "كل حاجة تخص القنوات في برنامج لوحده، ويفتح على المحرر على طول.\n\n• رتب الباقات والقنوات وانقلهم وغيّر أساميهم، تليفزيون وراديو\n• لوجو لكل قناة: من اقتراحات البرنامج أو صورة من عندك\n• نسخة من القنوات على الموبايل، وترجعها في أي وقت\n• اللوجوهات كلها في فولدر واحد، وتصدير واستيراد",
-   "about_en": "Everything about channels in an app of its own that opens on the editor.\n\n• Order, move and rename bouquets and channels, television and radio\n• A logo for each channel: suggested by the app, or a picture of yours\n• A copy of the channels on the phone, to bring back at any time\n• All logos in one folder, with export and import",
+   "about_ar": "محرر قنوات احترافي على الهاتف: رتّب باقاتك، وأضف أقمارًا كاملة، وامنح كل قناة لوجوها الصحيح.\n\nالمميزات:\n• محرر كامل: ترتيب ونقل وإعادة تسمية الباقات والقنوات، تلفزيون وراديو.\n• إضافة أقمار كاملة: افتح صفحة القمر على LyngSat من داخل التطبيق، وأضف قنواته بباقاته أو اختر منها.\n• مراجعة الترددات: يقارن ملفك بصفحة LyngSat ويقترح تصحيح ما تغيّر.\n• لوجو لكل قناة: اقتراحات جاهزة، أو صورة من هاتفك.\n• ربط بـ IPTV: بديل يعمل عندما لا تصل إشارة القناة.\n\nطريقة الاستخدام:\n1. افتح التطبيق، وسيجد الريسيفر على الشبكة وحده، ثم اكتب كلمة السر إن وُجدت.\n2. خذ نسخة احتياطية من قنواتك أولًا.\n3. عدّل كما تريد، فلا يتغير شيء على الريسيفر حتى تحفظ.\n4. اضغط حفظ لإرسال التعديلات.\n\nمعلومات مهمة:\n• النسخة الاحتياطية تُحفظ على الهاتف أو الريسيفر أو قرص الشبكة أو Google Drive.",
+   "about_en": "A professional channel editor on the phone: arrange your bouquets, add whole satellites, and give every channel its proper logo.\n\nFeatures:\n• A complete editor: Order, move and rename bouquets and channels, television and radio.\n• Whole satellites: Open the page of a satellite on LyngSat inside the app, and add its channels with their packages, or some of them.\n• Frequencies checked: Compares your file with the page of LyngSat and proposes corrections.\n• A logo for every channel: Ready suggestions, or a picture from your phone.\n• Joined to IPTV: A stand-in that plays when a channel does not come in.\n\nHow to use:\n1. Open the app; it finds the receiver on the network by itself. Type its password if it has one.\n2. Make a backup of your channels first.\n3. Edit as you like; nothing changes on the receiver until you save.\n4. Press save to send your changes.\n\nGood to know:\n• A backup can be kept on the phone, the receiver, a network disk or Google Drive.",
    "news_ar": "نفس تأمين كلمة السر، بطريقة أبسط.",
    "news_en": "The same care for the password, in a simpler way.",
    "version": "2.8",
@@ -2294,6 +5718,118 @@
    ],
    "date": "2026-12-27",
    "icon": "icons/channel-studio.png",
+   "page_ar": {
+    "lead": "محرر قنوات احترافي على الهاتف: رتّب باقاتك، وأضف أقمارًا كاملة، وامنح كل قناة لوجوها الصحيح.",
+    "more": [
+     [
+      "محرر كامل",
+      "ترتيب ونقل وإعادة تسمية الباقات والقنوات، تلفزيون وراديو."
+     ],
+     [
+      "إضافة أقمار كاملة",
+      "افتح صفحة القمر على LyngSat من داخل التطبيق، وأضف قنواته بباقاته أو اختر منها."
+     ],
+     [
+      "مراجعة الترددات",
+      "يقارن ملفك بصفحة LyngSat ويقترح تصحيح ما تغيّر."
+     ],
+     [
+      "لوجو لكل قناة",
+      "اقتراحات جاهزة، أو صورة من هاتفك."
+     ],
+     [
+      "ربط بـ IPTV",
+      "بديل يعمل عندما لا تصل إشارة القناة."
+     ]
+    ],
+    "steps": [
+     "افتح التطبيق، وسيجد الريسيفر على الشبكة وحده، ثم اكتب كلمة السر إن وُجدت.",
+     "خذ نسخة احتياطية من قنواتك أولًا.",
+     "عدّل كما تريد، فلا يتغير شيء على الريسيفر حتى تحفظ.",
+     "اضغط حفظ لإرسال التعديلات."
+    ],
+    "notes": [
+     "النسخة الاحتياطية تُحفظ على الهاتف أو الريسيفر أو قرص الشبكة أو Google Drive."
+    ],
+    "tech": [
+     [
+      "نظام الهاتف",
+      "Android 5.0 أو أحدث (API 21)"
+     ],
+     [
+      "مبني على",
+      "Android 14 (API 34)"
+     ],
+     [
+      "الريسيفر",
+      "أي جهاز Enigma2 بواجهة OpenWebif"
+     ],
+     [
+      "اللغات",
+      "العربية والإنجليزية"
+     ],
+     [
+      "اسم الحزمة",
+      "com.abuarslan.channels"
+     ]
+    ]
+   },
+   "page_en": {
+    "lead": "A professional channel editor on the phone: arrange your bouquets, add whole satellites, and give every channel its proper logo.",
+    "more": [
+     [
+      "A complete editor",
+      "Order, move and rename bouquets and channels, television and radio."
+     ],
+     [
+      "Whole satellites",
+      "Open the page of a satellite on LyngSat inside the app, and add its channels with their packages, or some of them."
+     ],
+     [
+      "Frequencies checked",
+      "Compares your file with the page of LyngSat and proposes corrections."
+     ],
+     [
+      "A logo for every channel",
+      "Ready suggestions, or a picture from your phone."
+     ],
+     [
+      "Joined to IPTV",
+      "A stand-in that plays when a channel does not come in."
+     ]
+    ],
+    "steps": [
+     "Open the app; it finds the receiver on the network by itself. Type its password if it has one.",
+     "Make a backup of your channels first.",
+     "Edit as you like; nothing changes on the receiver until you save.",
+     "Press save to send your changes."
+    ],
+    "notes": [
+     "A backup can be kept on the phone, the receiver, a network disk or Google Drive."
+    ],
+    "tech": [
+     [
+      "Phone",
+      "Android 5.0 or newer (API 21)"
+     ],
+     [
+      "Built for",
+      "Android 14 (API 34)"
+     ],
+     [
+      "Receiver",
+      "Any Enigma2 receiver with OpenWebif"
+     ],
+     [
+      "Languages",
+      "Arabic and English"
+     ],
+     [
+      "Package",
+      "com.abuarslan.channels"
+     ]
+    ]
+   },
    "shots": [
     "shots/channel-studio/1.jpg",
     "shots/channel-studio/2.jpg",
@@ -2312,8 +5848,8 @@
    "kind": "app",
    "ar": "Enigma Info",
    "en": "Enigma Info",
-   "about_ar": "شاشة معلومات للموبايل أو التابلت أو Android TV: الإشارة والمواتير والساعة والصلاة والطقس من الريسيفر مباشرة.",
-   "about_en": "An information screen for a phone, a tablet or Android TV: signal, motors, clock, prayers and weather straight from the receiver.",
+   "about_ar": "شاشة معلومات أنيقة لهاتفك أو التابلت أو Android TV، تعرض ما يحدث على الريسيفر لحظة بلحظة.\n\nالمميزات:\n• كل شيء في لمحة: الإشارة والمواتير والساعة والطقس ومواقيت الصلاة.\n• شاشة دائمة: تعمل كلوحة بجانب التلفزيون، وتتقلب صفحاتها وحدها إن أردت.\n• أشكال وألوان: قاعة المعبد أو الشكل الكلاسيكي، مع ألوان وأشكال متعددة للإشارة.\n• إضاءة هادئة: درجات خافتة تناسب الليل.\n\nطريقة الاستخدام:\n1. افتح التطبيق، وسيجد الريسيفر على الشبكة وحده، ثم اكتب كلمة السر إن وُجدت.\n2. اسحب للتنقل بين الصفحات.\n3. من الإعدادات اختر الشكل واللون وتقليب الصفحات التلقائي.\n\nمعلومات مهمة:\n• صفحة المواتير تحتاج إلى Ultimate Signal 3X على الريسيفر.",
+   "about_en": "An elegant information screen for your phone, tablet or Android TV that shows what happens on the receiver as it happens.\n\nFeatures:\n• All at a glance: Signal, motors, clock, weather and prayer times.\n• Always on: A board beside the television, whose pages can turn by themselves.\n• Shapes and colours: The hall of the temple or the classic look, with many colours and shapes for the signal.\n• Gentle light: Dim levels for the night.\n\nHow to use:\n1. Open the app; it finds the receiver on the network by itself. Type its password if it has one.\n2. Swipe to move between the pages.\n3. In the settings choose look, colour and automatic turning.\n\nGood to know:\n• The page of the motors needs Ultimate Signal 3X on the receiver.",
    "news_ar": "نفس تأمين كلمة السر، بطريقة أبسط.",
    "news_en": "The same care for the password, in a simpler way.",
    "version": "3.9",
@@ -2342,6 +5878,108 @@
    ],
    "date": "2026-12-27",
    "icon": "icons/enigma-info-app.png",
+   "page_ar": {
+    "lead": "شاشة معلومات أنيقة لهاتفك أو التابلت أو Android TV، تعرض ما يحدث على الريسيفر لحظة بلحظة.",
+    "more": [
+     [
+      "كل شيء في لمحة",
+      "الإشارة والمواتير والساعة والطقس ومواقيت الصلاة."
+     ],
+     [
+      "شاشة دائمة",
+      "تعمل كلوحة بجانب التلفزيون، وتتقلب صفحاتها وحدها إن أردت."
+     ],
+     [
+      "أشكال وألوان",
+      "قاعة المعبد أو الشكل الكلاسيكي، مع ألوان وأشكال متعددة للإشارة."
+     ],
+     [
+      "إضاءة هادئة",
+      "درجات خافتة تناسب الليل."
+     ]
+    ],
+    "steps": [
+     "افتح التطبيق، وسيجد الريسيفر على الشبكة وحده، ثم اكتب كلمة السر إن وُجدت.",
+     "اسحب للتنقل بين الصفحات.",
+     "من الإعدادات اختر الشكل واللون وتقليب الصفحات التلقائي."
+    ],
+    "notes": [
+     "صفحة المواتير تحتاج إلى Ultimate Signal 3X على الريسيفر."
+    ],
+    "tech": [
+     [
+      "نظام الهاتف",
+      "Android 5.0 أو أحدث (API 21)"
+     ],
+     [
+      "مبني على",
+      "Android 14 (API 34)"
+     ],
+     [
+      "الريسيفر",
+      "أي جهاز Enigma2 بواجهة OpenWebif"
+     ],
+     [
+      "اللغات",
+      "العربية والإنجليزية"
+     ],
+     [
+      "اسم الحزمة",
+      "com.abuarslan.e2info"
+     ]
+    ]
+   },
+   "page_en": {
+    "lead": "An elegant information screen for your phone, tablet or Android TV that shows what happens on the receiver as it happens.",
+    "more": [
+     [
+      "All at a glance",
+      "Signal, motors, clock, weather and prayer times."
+     ],
+     [
+      "Always on",
+      "A board beside the television, whose pages can turn by themselves."
+     ],
+     [
+      "Shapes and colours",
+      "The hall of the temple or the classic look, with many colours and shapes for the signal."
+     ],
+     [
+      "Gentle light",
+      "Dim levels for the night."
+     ]
+    ],
+    "steps": [
+     "Open the app; it finds the receiver on the network by itself. Type its password if it has one.",
+     "Swipe to move between the pages.",
+     "In the settings choose look, colour and automatic turning."
+    ],
+    "notes": [
+     "The page of the motors needs Ultimate Signal 3X on the receiver."
+    ],
+    "tech": [
+     [
+      "Phone",
+      "Android 5.0 or newer (API 21)"
+     ],
+     [
+      "Built for",
+      "Android 14 (API 34)"
+     ],
+     [
+      "Receiver",
+      "Any Enigma2 receiver with OpenWebif"
+     ],
+     [
+      "Languages",
+      "Arabic and English"
+     ],
+     [
+      "Package",
+      "com.abuarslan.e2info"
+     ]
+    ]
+   },
    "shots": [
     "shots/enigma-info-app/1.jpg",
     "shots/enigma-info-app/2.jpg"
@@ -2353,31 +5991,31 @@
   }
  ],
  "store": {
-  "version": "1.39",
-  "news_ar": "نفس تأمين كلمة السر، بطريقة أبسط.",
-  "news_en": "The same care for the password, in a simpler way.",
+  "version": "1.40",
+  "news_ar": "صفحة كاملة لكل برنامج وسكن وبلجن: نبذة، ومميزات، وطريقة استخدام خطوة بخطوة، ومعلومات تقنية عن أندرويد وبايثون والأجهزة المتوافقة.",
+  "news_en": "A complete page for every app, skin and plug-in: what it is, its features, how to use it step by step, and the technical facts on Android, Python and receivers.",
   "package": "com.abuarslan.store",
-  "code": 40,
-  "file": "files/Abo_Arslan_Store_1.39.apk",
+  "code": 41,
+  "file": "files/Abo_Arslan_Store_1.40.apk",
   "size": 1655641,
-  "sha256": "3036a83a8bf7cf8a8c35f6f0a93a453ce8c618b8570af4480e792099bab7b452",
+  "sha256": "7d73786c7fa9d2fdc8f7576c9fde28eb0bfcc84fcfa528c319befc01f9ef931f",
   "older": [
+   {
+    "version": "1.39",
+    "size": 1655641,
+    "sha256": "3036a83a8bf7cf8a8c35f6f0a93a453ce8c618b8570af4480e792099bab7b452",
+    "code": 40,
+    "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/e96c2d6bbbcdaa2161440123e9fe9a99c47c60de/files/Abo_Arslan_Store_1.39.apk"
+   },
    {
     "version": "1.38",
     "size": 1655641,
     "sha256": "0c179c09ef09bbda25d85f740b679a4a98bbbd2be7460d57d208860996172526",
     "code": 39,
     "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/832a12fbeb3a607a98c5dd2890bc1928febda260/files/Abo_Arslan_Store_1.38.apk"
-   },
-   {
-    "version": "1.37",
-    "size": 1651545,
-    "sha256": "3ccd399c9be29e26feac03368c205e6907d6c0db3cb9d5c84d31b70941d5d033",
-    "code": 38,
-    "url": "https://raw.githubusercontent.com/pharaohstoreeg/pharaoh-store/3c0258c88ee6c6a3c09b9af7c581c7d721225dd9/files/Abo_Arslan_Store_1.37.apk"
    }
   ],
   "date": "2026-12-27"
  },
- "updated": "2026-12-27 14:03"
+ "updated": "2026-12-27 14:28"
 }
