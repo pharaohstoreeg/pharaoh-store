@@ -4,7 +4,7 @@ import os, re, sys, time
 HUSH = re.compile(r"(?i)\b\w*(oscam|ncam|cccam|mgcamd|gbox|softcam|osmini)\w*\b")
 def say(text):
     out = getattr(sys.stdout, "buffer", sys.stdout); out.write((HUSH.sub("(...)", text) + "\n").encode("utf-8", "replace")); out.flush()
-BASE = "/usr/lib/enigma2/python/"; real = re.compile(rb"(?<![\w.-])(?:https?://)?t\.me(?:/[\w+/%{}.-]{0,40}|(?=[\"'\x00/]))"); tele = re.compile(rb"(?i)telegram"); auto = re.compile(rb"WHERE_(?:SESSIONSTART|AUTOSTART)"); packed = re.compile(rb"(?i)b64decode|marshal|zlib\.decompress|fernet|pyarmor")
+BASE = "/usr/lib/enigma2/python/"; real = re.compile(rb"(?:https?://|(?<![\w.-]))t\.me(?:/[\w+/%{}.-]{0,40}|(?=[\"'\x00/]))"); tele = re.compile(rb"(?i)telegram"); auto = re.compile(rb"WHERE_(?:SESSIONSTART|AUTOSTART)"); packed = re.compile(rb"(?i)b64decode|marshal|zlib\.decompress|fernet|pyarmor")
 found = {}
 for root in (BASE + "Plugins", BASE + "Components", BASE + "Screens", BASE + "Tools", "/usr/share/enigma2", "/usr/script", "/usr/bin", "/etc"):
     for folder, kids, files in os.walk(root):
