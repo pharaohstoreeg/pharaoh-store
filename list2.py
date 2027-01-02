@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 # Abo Arslan: how the channel lists are arranged. Reads only. No address of an IPTV channel is shown or kept.
-#   python3 list1.py
+#   python3 list2.py
 from __future__ import print_function
 import collections, gzip, io, os, re, sys
 D = os.environ.get("ABO_E2", "/etc/enigma2/")
