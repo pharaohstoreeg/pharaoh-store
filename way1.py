@@ -99,7 +99,7 @@ def main():
         with open("/tmp/abo_resolv.old", "w") as f:
             f.write(old)
     with open(RESOLV, "w") as f:
-        f.write("nameserver %s\nnameserver 1.1.1.1\noptions timeout:2 attempts:1\n" % door)
+        f.write("nameserver %s\nnameserver 1.1.1.1\n" % door)
     say("--- after"); say(run("ip route"))
     good, took = name_(); say("a name of the internet: %s, %.1f s" % ("found" if good else "NOT FOUND", took))
     say(u"تمام: النت دلوقتي من %s، والتاني لسه شغال للبيت." % (u"الكابل" if card.startswith("eth") else u"الواي فاي") if good else u"الطريق اتغير بس الأسماء لسه مش بتيجي. ابعت الصورة دي.")
