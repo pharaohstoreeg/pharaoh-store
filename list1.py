@@ -71,8 +71,9 @@ def bouquet(file, n, depth=0):
             continue
         net = len(f) > 10 and bool(f[10])
         where = u"IP" if net else place(ns)
-        name = said or (f[11] if net and len(f) > 11 else u"") or names.get(key, u"?")
-        name = re.sub(u"[a-zA-Z]+(%3a|:)//\\S+", u"", name)
+        name = said or (f[-1] if net and len(f) > 11 else u"") or names.get(key, u"?")
+        if net and re.search(u"[/@=]|%3a|%2f", name, re.I):          # a piece of its address, not a name
+            name = u"(IPTV)"
         parts[-1][1] += 1; parts[-1][2][where] += 1; sats[where] += 1; used[where] += 1; seen.add(key)
         first.append(name)
         kept.append(u"   %s\t%s" % (where, name))
